@@ -132,17 +132,24 @@ const Uuid = ({data, router, intl}) => {
 };
 
 // Just enough of an organization record for the page to render when the domains
-// API has nothing for this company, or could not be reached.
-function organizationFromUrl(companyUrl) {
+// API has nothing for this company, or could not be reached. Prefer the company
+// name stored with the request; derive one from the domain only when it is absent.
+function organizationFromRequest(item) {
+  const companyUrl = item.companyUrl;
+  const storedName =
+    typeof item.companyName === "string" ? item.companyName.trim() : "";
   const hostname = normalizeDomainInput(companyUrl);
 
   if (!hostname) {
-    return { url: typeof companyUrl === "string" ? companyUrl : "", name: "" };
+    return {
+      url: typeof companyUrl === "string" ? companyUrl : "",
+      name: storedName,
+    };
   }
 
   return {
     url: hostname,
-    name: hostname.split(".")[0],
+    name: storedName || hostname.split(".")[0],
   };
 }
 
@@ -175,7 +182,7 @@ export async function getServerSideProps(context) {
     props: {
       data: {
         item: requestDetails.Item,
-        organization: organization || organizationFromUrl(companyUrl),
+        organization: organization || organizationFromRequest(requestDetails.Item),
       },
       messages,
     },
