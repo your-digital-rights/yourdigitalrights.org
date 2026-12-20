@@ -1,7 +1,7 @@
 import { FormattedMessage, injectIntl } from "react-intl";
 import Typography from "@mui/material/Typography";
 import Fab from '@mui/material/Fab';
-import mailtoLink from "mailto-link";
+import mailtoLink from "../../utils/mailtoLink";
 import {
   FacebookShareButton,
   LinkedinShareButton,

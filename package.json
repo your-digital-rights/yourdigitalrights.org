@@ -38,9 +38,9 @@
     "@fortawesome/free-brands-svg-icons": "^6.7.2",
     "@fortawesome/free-solid-svg-icons": "^7.2.0",
     "@fortawesome/react-fontawesome": "^0.2.3",
-    "@mui/icons-material": "^9.4.0",
-    "@mui/material": "^9.4.0",
-    "@mui/material-nextjs": "^7.2.0",
+    "@mui/icons-material": "^9.6.0",
+    "@mui/material": "^9.6.0",
+    "@mui/material-nextjs": "^9.6.0",
     "@vercel/analytics": "^1.5.0",
     "autoprefixer": "^10.4.21",
     "clean-css": "^5.3.3",
@@ -48,7 +48,6 @@
     "downshift": "^9.0.9",
     "isomorphic-fetch": "^3.0.0",
     "luxon": "^3.6.1",
-    "mailto-link": "^2.0.0",
     "next": "^16.4.6",
     "next-seo": "^6.6.0",
     "next-sitemap": "^4.2.3",
@@ -63,7 +62,7 @@
     "validator": "^13.15.15"
   },
   "devDependencies": {
-    "@playwright/test": "^1.58.2",
+    "@playwright/test": "^1.66.1",
     "babel-plugin-formatjs": "^10.5.38",
     "babel-plugin-jsx-remove-data-test-id": "^3.0.0",
     "mailto-parser": "^1.0.1",
@@ -77,6 +76,7 @@
     "nanoid": "3.3.18",
     "picomatch": "2.3.2",
     "postcss": "8.5.26",
+    "semver@6": "6.3.2",
     "yaml": "1.10.3"
   },
   "prettier": {

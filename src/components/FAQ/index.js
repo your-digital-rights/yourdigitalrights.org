@@ -62,7 +62,11 @@ class FAQ extends Component {
           id={`faq-${index}`}
           expandIcon={<ExpandMoreIcon />}
         >
-          <Typography variant={"body2"}>{heading}</Typography>
+          {/* MUI 9's AccordionSummary inherits the page font size instead of the
+              browser's default button size (13.33px); keep the original 14px. */}
+          <Typography variant={"body2"} sx={{ fontSize: "14px" }}>
+            {heading}
+          </Typography>
         </AccordionSummary>
         <AccordionDetails>
           <S.StyledAccordionBody>

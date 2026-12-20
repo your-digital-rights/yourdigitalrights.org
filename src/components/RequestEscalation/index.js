@@ -125,14 +125,16 @@ const RequestEscalation = ({ intl, requestItem, status }) => {
               required
               value={geograpghy}
               onChange={e => setGeograpghy(e.target.value)}
-              SelectProps={{
-                native: true,
-              }}
               helperText={intl.formatMessage({
                 id: "requestEscalation.geographyText ",
                 defaultMessage: "Please select your place of residence",
               })}
               margin="normal"
+              slotProps={{
+                select: {
+                  native: true,
+                }
+              }}
             >
               {regulation.dpa.geographies.map((geo) => (
                 <option key={geo.countryCode} value={geo.countryCode}>{geo.name}</option>
@@ -183,18 +185,18 @@ const RequestEscalation = ({ intl, requestItem, status }) => {
             ref={form}
           >
             <Typography
-                id="orgName"
-                color="inherit"
-                component="p"
-                sx={(theme) => ({
-                  margin: "30px",
-                  [theme.breakpoints.down('md')]: {
-                    marginTop: "10px",
-                    marginLeft: "0px",
-                    marginRight: "0px", 
-                  }, 
-                })}
-            >
+              id="orgName"
+              component="p"
+              sx={[{
+                color: "inherit"
+              }, (theme) => ({
+                margin: "30px",
+                [theme.breakpoints.down('md')]: {
+                  marginTop: "10px",
+                  marginLeft: "0px",
+                  marginRight: "0px", 
+                }, 
+              })]}>
               <FormattedMessage
                 id="requestEscalation.formDisclamer"
                 defaultMessage="In order to escalate your request you will need to complete a form on the {authority} website. Click the button bellow to open the form in a new tab."
@@ -243,18 +245,18 @@ const RequestEscalation = ({ intl, requestItem, status }) => {
             ref={form}
           >
             <Typography
-                id="orgName"
-                color="inherit"
-                component="p"
-                sx={(theme) => ({
-                  margin: "30px",
-                  [theme.breakpoints.down('md')]: {
-                    marginTop: "10px",
-                    marginLeft: "0px",
-                    marginRight: "0px", 
-                  },
-                })}
-            >
+              id="orgName"
+              component="p"
+              sx={[{
+                color: "inherit"
+              }, (theme) => ({
+                margin: "30px",
+                [theme.breakpoints.down('md')]: {
+                  marginTop: "10px",
+                  marginLeft: "0px",
+                  marginRight: "0px", 
+                },
+              })]}>
               <FormattedMessage
                 id="requestEscalation.phoneDisclamer"
                 defaultMessage="In order to escalate your request please call the {authority} on {phone}."

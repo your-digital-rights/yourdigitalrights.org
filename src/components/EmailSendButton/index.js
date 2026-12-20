@@ -9,7 +9,7 @@ import sarEmail from "../../email-templates/sar";
 import reminderEmail from "../../email-templates/reminder";
 import escalationEmail from "../../email-templates/escalation";
 import getInboundEmailAddress from "../../utils/email";
-import mailtoLink from "mailto-link";
+import mailtoLink from "../../utils/mailtoLink";
 import { useIntl } from "react-intl";
 import ArrowDropDownIcon from '@mui/icons-material/ArrowDropDown';
 import EmailIcon from '@mui/icons-material/Email';

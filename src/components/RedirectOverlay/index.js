@@ -14,7 +14,9 @@ const Overlay = (props) => {
   };
 
   return (
-    <Modal BackdropProps={backdropProps} open={true} onClose={props.close}>
+    <Modal open={true} onClose={props.close} slotProps={{
+      backdrop: backdropProps
+    }}>
       <S.Paper elevation={10}>
         <S.Close onClick={() => props.close()}>
           <S.CloseImg src={Close} />

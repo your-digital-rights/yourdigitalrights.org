@@ -439,11 +439,13 @@ class Form extends Component {
             onChange={this.handleInput("regulationType")}
             required
             value = {this.state.regulationType}
-            SelectProps={{
-              native: true,
-            }}
             helperText={RegulationTypeHelperText}
             margin="normal"
+            slotProps={{
+              select: {
+                native: true,
+              }
+            }}
           >
             {REGULATION_OPTIONS.map(option => (
               <option key={option.value} value={option.value}>
@@ -513,7 +515,7 @@ class Form extends Component {
           </S.StyledFormButton>
         </Paper>
       </div>
-    )
+    );
   }
 }
 export default withRouter(injectIntl(Form));

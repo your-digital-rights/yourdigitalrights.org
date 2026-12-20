@@ -30,9 +30,9 @@ const Hero = ({ selectedCompany }) => {
               <Typography
                 id="orgName"
                 variant="h4"
-                color="inherit"
                 component="p"
-                sx={{ 
+                sx={{
+                  color: "inherit",
                   maxWidth: "100%",
                   marginBottom: "5px",
                   lineHeight: "1em",
@@ -40,12 +40,10 @@ const Hero = ({ selectedCompany }) => {
                     margin: "auto 0px 0px",
                     maxWidth: "100%",
                   }
-                }}
-              >
+                }}>
                 {Capitalize(selectedCompany.url)}
               </Typography>      
               <Typography
-                color="inherit"
                 component="h1"
                 gutterBottom={true}
                 sx={{
@@ -53,9 +51,8 @@ const Hero = ({ selectedCompany }) => {
                   color: "white",
                   fontSize: "1.7rem",
                   paddingTop: "10px",
-                  lineHeight: "1.13333em",
-                }}
-              >
+                  lineHeight: "1.13333em"
+                }}>
                 <FormattedMessage
                   id="orgHero.title"
                   defaultMessage="Delete your {domain} account or request your data."
@@ -65,9 +62,11 @@ const Hero = ({ selectedCompany }) => {
                 />
               </Typography>
               <Typography
-                color="inherit"
                 component="h2"
                 gutterBottom={true}
+                sx={{
+                  color: "inherit"
+                }}
               >
                 <FormattedMessage
                   id="orgHero.subTitle2"
@@ -83,9 +82,11 @@ const Hero = ({ selectedCompany }) => {
             <S.AddOrg id="add-org">
               <Typography
                 variant="h3"
-                color="inherit"
                 gutterBottom={true}
                 component="h1"
+                sx={{
+                  color: "inherit"
+                }}
               >
                 <FormattedMessage
                   id="orgHero.newOrgTitle"
@@ -93,8 +94,10 @@ const Hero = ({ selectedCompany }) => {
                 />
             </Typography>
               <Typography
-                color="inherit"
                 component="h2"
+                sx={{
+                  color: "inherit"
+                }}
               >
                 <FormattedMessage
                   id="orgHero.subTitleNewOrg"

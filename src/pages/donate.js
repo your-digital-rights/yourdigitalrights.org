@@ -105,7 +105,9 @@ export default function DonatePage() {
             <IconWrapper>
               <FavoriteIcon sx={{ fontSize: 32, color: "#ffffff" }} />
             </IconWrapper>
-            <Typography variant="h2" component="h1" gutterBottom fontWeight="bold">
+            <Typography variant="h2" component="h1" gutterBottom sx={{
+              fontWeight: "bold"
+            }}>
               <FormattedMessage id="donate.hero.title" defaultMessage="Support Our Mission" />
             </Typography>
             <Typography variant="h4" sx={{ opacity: 0.9, mb: 4, fontSize: '1.5rem' }}>
@@ -117,7 +119,13 @@ export default function DonatePage() {
         {/* Intro Section */}
         <Box sx={{ py: 10, px: 2, bgcolor: "action.hover" }}>
           <Container maxWidth="md">
-            <Typography variant="body1" paragraph sx={{ fontSize: "1.125rem", lineHeight: 1.7 }}>
+            <Typography
+              variant="body1"
+              sx={{
+                fontSize: "1.125rem",
+                lineHeight: 1.7,
+                marginBottom: "16px"
+              }}>
               <FormattedMessage
                 id="donate.intro.paragraph1"
                 defaultMessage="YourDigitalRights.org is a free, open-source service that helps people reclaim their privacy online. It is maintained by Conscious Digital, a nonprofit organization building people-centered digital initiatives to advance digital human rights."
@@ -135,7 +143,15 @@ export default function DonatePage() {
         {/* Why Donate Section */}
         <Box sx={{ py: 10, px: 2 }}>
           <Container maxWidth="lg">
-            <Typography variant="h2" component="h2" align="center" gutterBottom fontWeight="bold" sx={{ mb: 8 }}>
+            <Typography
+              variant="h2"
+              component="h2"
+              align="center"
+              gutterBottom
+              sx={{
+                fontWeight: "bold",
+                mb: 8
+              }}>
               <FormattedMessage id="donate.whyDonate.title" defaultMessage="Why Donate?" />
             </Typography>
             <Box sx={{
@@ -150,10 +166,14 @@ export default function DonatePage() {
                       <SecurityIcon sx={{ color: "white" }} />
                     </FeatureIconBox>
                     <Box>
-                      <Typography variant="h6" gutterBottom fontWeight="600">
+                      <Typography variant="h6" gutterBottom sx={{
+                        fontWeight: "600"
+                      }}>
                         <FormattedMessage id="donate.whyDonate.privacy.title" defaultMessage="Privacy-first, always" />
                       </Typography>
-                      <Typography variant="body2" color="text.secondary">
+                      <Typography variant="body2" sx={{
+                        color: "text.secondary"
+                      }}>
                         <FormattedMessage id="donate.whyDonate.privacy.description" defaultMessage="No ads. No tracking. No profit motives." />
                       </Typography>
                     </Box>
@@ -168,10 +188,14 @@ export default function DonatePage() {
                       <CheckCircleIcon sx={{ color: "white" }} />
                     </FeatureIconBox>
                     <Box>
-                      <Typography variant="h6" gutterBottom fontWeight="600">
+                      <Typography variant="h6" gutterBottom sx={{
+                        fontWeight: "600"
+                      }}>
                         <FormattedMessage id="donate.whyDonate.transparent.title" defaultMessage="Open and transparent" />
                       </Typography>
-                      <Typography variant="body2" color="text.secondary">
+                      <Typography variant="body2" sx={{
+                        color: "text.secondary"
+                      }}>
                         <FormattedMessage id="donate.whyDonate.transparent.description" defaultMessage="All our code and data are public. You can review our work at any time." />
                       </Typography>
                     </Box>
@@ -186,10 +210,14 @@ export default function DonatePage() {
                       <TrendingUpIcon sx={{ color: "white" }} />
                     </FeatureIconBox>
                     <Box>
-                      <Typography variant="h6" gutterBottom fontWeight="600">
+                      <Typography variant="h6" gutterBottom sx={{
+                        fontWeight: "600"
+                      }}>
                         <FormattedMessage id="donate.whyDonate.impact.title" defaultMessage="Proven impact" />
                       </Typography>
-                      <Typography variant="body2" color="text.secondary">
+                      <Typography variant="body2" sx={{
+                        color: "text.secondary"
+                      }}>
                         <FormattedMessage
                           id="donate.whyDonate.impact.description"
                           defaultMessage="With your help, we've supported 400,000+ privacy requests, 1,800+ regulatory complaints, and reached <strong>4+ billion individuals</strong> across supported jurisdictions."
@@ -210,10 +238,14 @@ export default function DonatePage() {
                       <GroupIcon sx={{ color: "white" }} />
                     </FeatureIconBox>
                     <Box>
-                      <Typography variant="h6" gutterBottom fontWeight="600">
+                      <Typography variant="h6" gutterBottom sx={{
+                        fontWeight: "600"
+                      }}>
                         <FormattedMessage id="donate.whyDonate.change.title" defaultMessage="Real-world change" />
                       </Typography>
-                      <Typography variant="body2" color="text.secondary">
+                      <Typography variant="body2" sx={{
+                        color: "text.secondary"
+                      }}>
                         <FormattedMessage id="donate.whyDonate.change.description" defaultMessage="Every donation helps hold data brokers, tech giants and other organizations accountable." />
                       </Typography>
                     </Box>
@@ -227,10 +259,18 @@ export default function DonatePage() {
         {/* Ways to Give Section */}
         <Box sx={{ py: 10, px: 2, bgcolor: "action.hover" }}>
           <Container maxWidth="md">
-            <Typography variant="h2" component="h2" align="center" gutterBottom fontWeight="bold">
+            <Typography variant="h2" component="h2" align="center" gutterBottom sx={{
+              fontWeight: "bold"
+            }}>
               <FormattedMessage id="donate.waysToGive.title" defaultMessage="Ways to Give" />
             </Typography>
-            <Typography variant="body1" align="center" color="text.secondary" sx={{ mb: 8 }}>
+            <Typography
+              variant="body1"
+              align="center"
+              sx={{
+                color: "text.secondary",
+                mb: 8
+              }}>
               <FormattedMessage id="donate.waysToGive.subtitle" defaultMessage="Choose a method that works for you:" />
             </Typography>
 
@@ -247,10 +287,14 @@ export default function DonatePage() {
                     }}
                   >
                     <Box sx={{ flex: 1 }}>
-                      <Typography variant="h6" gutterBottom fontWeight="600">
+                      <Typography variant="h6" gutterBottom sx={{
+                        fontWeight: "600"
+                      }}>
                         <FormattedMessage id="donate.waysToGive.openCollective.title" defaultMessage="Open Collective" />
                       </Typography>
-                      <Typography variant="body2" color="text.secondary">
+                      <Typography variant="body2" sx={{
+                        color: "text.secondary"
+                      }}>
                         <FormattedMessage id="donate.waysToGive.openCollective.description" defaultMessage="Supports one-time or recurring donations. Ideal for individuals, foundations, or companies. Funds go to Conscious Digital, our parent nonprofit." />
                       </Typography>
                     </Box>
@@ -284,10 +328,14 @@ export default function DonatePage() {
                     }}
                   >
                     <Box sx={{ flex: 1 }}>
-                      <Typography variant="h6" gutterBottom fontWeight="600">
+                      <Typography variant="h6" gutterBottom sx={{
+                        fontWeight: "600"
+                      }}>
                         <FormattedMessage id="donate.waysToGive.github.title" defaultMessage="GitHub Sponsors" />
                       </Typography>
-                      <Typography variant="body2" color="text.secondary">
+                      <Typography variant="body2" sx={{
+                        color: "text.secondary"
+                      }}>
                         <FormattedMessage id="donate.waysToGive.github.description" defaultMessage="Direct support for our developers and infrastructure. Easy for GitHub users." />
                       </Typography>
                     </Box>
@@ -323,10 +371,14 @@ export default function DonatePage() {
                     }}
                   >
                     <Box sx={{ flex: 1 }}>
-                      <Typography variant="h6" gutterBottom fontWeight="600">
+                      <Typography variant="h6" gutterBottom sx={{
+                        fontWeight: "600"
+                      }}>
                         <FormattedMessage id="donate.waysToGive.liberapay.title" defaultMessage="Liberapay" />
                       </Typography>
-                      <Typography variant="body2" color="text.secondary">
+                      <Typography variant="body2" sx={{
+                        color: "text.secondary"
+                      }}>
                         <FormattedMessage id="donate.waysToGive.liberapay.description" defaultMessage="A community-driven platform for weekly or monthly giving." />
                       </Typography>
                     </Box>
@@ -356,12 +408,26 @@ export default function DonatePage() {
         {/* Institutional Support Section */}
         <Box sx={{ py: 10, px: 2 }}>
           <Container maxWidth="md">
-            <Typography variant="h2" component="h2" align="center" gutterBottom fontWeight="bold" sx={{ mb: 6 }}>
+            <Typography
+              variant="h2"
+              component="h2"
+              align="center"
+              gutterBottom
+              sx={{
+                fontWeight: "bold",
+                mb: 6
+              }}>
               <FormattedMessage id="donate.institutional.title" defaultMessage="Institutional Support" />
             </Typography>
             <Card elevation={0} sx={{ border: "2px solid", borderColor: "divider", bgcolor: "action.hover" }}>
               <CardContent sx={{ p: 4 }}>
-                <Typography variant="body1" paragraph sx={{ fontSize: "1.125rem", lineHeight: 1.7 }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    fontSize: "1.125rem",
+                    lineHeight: 1.7,
+                    marginBottom: "16px"
+                  }}>
                   <FormattedMessage
                     id="donate.institutional.paragraph1"
                     defaultMessage="<a>Conscious Digital</a> is a registered nonprofit organization in Estonia (Reg. 80600079). We welcome support from foundations, companies, and philanthropic organizations."
@@ -395,13 +461,17 @@ export default function DonatePage() {
         {/* Closing CTA Section */}
         <ClosingSection>
           <Container maxWidth="md">
-            <Typography variant="h2" component="h2" gutterBottom fontWeight="bold">
+            <Typography variant="h2" component="h2" gutterBottom sx={{
+              fontWeight: "bold"
+            }}>
               <FormattedMessage id="donate.closing.title" defaultMessage="Every Bit Helps" />
             </Typography>
             <Typography variant="h4" sx={{ mb: 4, opacity: 0.9, fontSize: '1.5rem', fontWeight: 400 }}>
               <FormattedMessage id="donate.closing.subtitle" defaultMessage="Your support keeps YourDigitalRights.org free, open, and independent. Whether it's €5 or €500, every donation makes a difference." />
             </Typography>
-            <Typography variant="h3" fontWeight="600">
+            <Typography variant="h3" sx={{
+              fontWeight: "600"
+            }}>
               <FormattedMessage id="donate.closing.thanks" defaultMessage="Thank you for standing up for privacy and empowering people everywhere." />
             </Typography>
           </Container>
@@ -410,7 +480,7 @@ export default function DonatePage() {
 
       <Footer/>
     </>
-  )
+  );
 }
 
 export async function getStaticProps({ locale }) {
