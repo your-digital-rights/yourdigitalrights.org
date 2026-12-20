@@ -10,10 +10,12 @@ const Hero = ({ children }) => {
         <S.Heading>
           <Typography
             variant="h4"
-            color="inherit"
             gutterBottom={true}
             component="p"
             id="hero-heading"
+            sx={{
+              color: "inherit"
+            }}
           >
             <FormattedMessage
               id="hero.heading"
@@ -21,22 +23,25 @@ const Hero = ({ children }) => {
             />
           </Typography>
           <Typography
-            color="inherit"
             component="h1"
             variant="h3"
             gutterBottom={true}
-            sx={{ maxWidth: "650px" }}
-          >  
+            sx={{
+              color: "inherit",
+              maxWidth: "650px"
+            }}>  
             <FormattedMessage
               id="hero.headerText"
               defaultMessage="Get organizations to delete your account or provide a copy of your personal information."
             />
           </Typography>
           <Typography
-            color="inherit"
             component="h2"
-            sx={{ marginBottom: "50px", maxWidth: "650px" }}
-          >
+            sx={{
+              color: "inherit",
+              marginBottom: "50px",
+              maxWidth: "650px"
+            }}>
             <FormattedMessage
               id="hero.intro"
               defaultMessage="Many organizations collect and sell your personal data, often without your consent. Use this free service to send them a data deletion or access request. Start by searching for an organization below."

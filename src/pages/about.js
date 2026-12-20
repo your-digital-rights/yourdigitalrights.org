@@ -163,7 +163,9 @@ const About = ({ router }) => {
               priority
             />
           </Box>
-          <Typography variant="h2" component="h1" gutterBottom fontWeight="bold">
+          <Typography variant="h2" component="h1" gutterBottom sx={{
+            fontWeight: "bold"
+          }}>
             <FormattedMessage id="about.heroTitle" defaultMessage="Taking Back Control of Your Personal Data" />
           </Typography>
           <Typography variant="h5" sx={{ opacity: 0.9, fontSize: "1.25rem", lineHeight: 1.6 }}>
@@ -177,7 +179,7 @@ const About = ({ router }) => {
 
       <Box sx={{ py: 10, px: 2, bgcolor: "action.hover" }}>
         <Container maxWidth="md">
-          <Typography variant="body1" paragraph sx={{ fontSize: "1.125rem", lineHeight: 1.7, mb: 3 }}>
+          <Typography variant="body1" sx={{ fontSize: "1.125rem", lineHeight: 1.7, mb: 3 }}>
             <FormattedMessage
               id="about.introText"
               defaultMessage="With just a few clicks, you can find thousands of companies that hold your data and send them a legally-binding request. Our built-in follow-up system keeps track of your requests and helps you escalate cases to the right regulator when organizations fail to comply."
@@ -193,12 +195,14 @@ const About = ({ router }) => {
               <PublicIcon sx={{ color: "white", fontSize: 32 }} />
             </FeatureIconBox>
             <Box>
-              <Typography variant="h3" component="h2" gutterBottom fontWeight="bold">
+              <Typography variant="h3" component="h2" gutterBottom sx={{
+                fontWeight: "bold"
+              }}>
                 <FormattedMessage id="about.whyWeExist" defaultMessage="Why We Exist" />
               </Typography>
             </Box>
           </Box>
-          <Typography variant="body1" paragraph sx={{ fontSize: "1.125rem", lineHeight: 1.7, mb: 3 }}>
+          <Typography variant="body1" sx={{ fontSize: "1.125rem", lineHeight: 1.7, mb: 3 }}>
             <FormattedMessage
               id="about.whyWeExistText1"
               defaultMessage="The internet was built for people — but today, most of it is powered by the trade in our personal information. We believe everyone deserves digital privacy by default, not just by law. YourDigitalRights.org was created to make those rights practical, simple, and enforceable."
@@ -222,7 +226,15 @@ const About = ({ router }) => {
 
       <Box sx={{ py: 10, px: 2, bgcolor: "action.hover" }}>
         <Container maxWidth="lg">
-          <Typography variant="h3" component="h2" align="center" gutterBottom fontWeight="bold" sx={{ mb: 8 }}>
+          <Typography
+            variant="h3"
+            component="h2"
+            align="center"
+            gutterBottom
+            sx={{
+              fontWeight: "bold",
+              mb: 8
+            }}>
             <FormattedMessage id="about.ourApproach" defaultMessage="Our Approach" />
           </Typography>
           <Box
@@ -239,12 +251,19 @@ const About = ({ router }) => {
                     <SecurityIcon sx={{ color: "white" }} />
                   </FeatureIconBox>
                   <Box>
-                    <Typography variant="h5" gutterBottom fontWeight="600">
+                    <Typography variant="h5" gutterBottom sx={{
+                      fontWeight: "600"
+                    }}>
                       <FormattedMessage id="about.privacyFirstTitle" defaultMessage="Privacy-First by Design" />
                     </Typography>
                   </Box>
                 </Box>
-                <Typography variant="body1" color="text.secondary" sx={{ lineHeight: 1.7 }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    color: "text.secondary",
+                    lineHeight: 1.7
+                  }}>
                   <FormattedMessage
                     id="about.privacyFirstText"
                     defaultMessage="We collect no personal data by default, run no ads, and never sell user information."
@@ -260,12 +279,19 @@ const About = ({ router }) => {
                     <CodeIcon sx={{ color: "white" }} />
                   </FeatureIconBox>
                   <Box>
-                    <Typography variant="h5" gutterBottom fontWeight="600">
+                    <Typography variant="h5" gutterBottom sx={{
+                      fontWeight: "600"
+                    }}>
                       <FormattedMessage id="about.openSourceTitle" defaultMessage="Open Source & Transparent" />
                     </Typography>
                   </Box>
                 </Box>
-                <Typography variant="body1" color="text.secondary" sx={{ lineHeight: 1.7 }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    color: "text.secondary",
+                    lineHeight: 1.7
+                  }}>
                   <FormattedMessage
                     id="about.openSourceText"
                     defaultMessage="All code, data, and methods are public and free to reuse."
@@ -281,12 +307,19 @@ const About = ({ router }) => {
                     <LanguageIcon sx={{ color: "white" }} />
                   </FeatureIconBox>
                   <Box>
-                    <Typography variant="h5" gutterBottom fontWeight="600">
+                    <Typography variant="h5" gutterBottom sx={{
+                      fontWeight: "600"
+                    }}>
                       <FormattedMessage id="about.globalTitle" defaultMessage="Global & Inclusive" />
                     </Typography>
                   </Box>
                 </Box>
-                <Typography variant="body1" color="text.secondary" sx={{ lineHeight: 1.7 }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    color: "text.secondary",
+                    lineHeight: 1.7
+                  }}>
                   <FormattedMessage
                     id="about.globalText"
                     defaultMessage="We support 25+ data protection laws, covering more than four billion people, and our platform is available in multiple languages thanks to a growing volunteer community."
@@ -302,12 +335,19 @@ const About = ({ router }) => {
                     <SupportAgentIcon sx={{ color: "white" }} />
                   </FeatureIconBox>
                   <Box>
-                    <Typography variant="h5" gutterBottom fontWeight="600">
+                    <Typography variant="h5" gutterBottom sx={{
+                      fontWeight: "600"
+                    }}>
                       <FormattedMessage id="about.supportTitle" defaultMessage="End-to-End Support" />
                     </Typography>
                   </Box>
                 </Box>
-                <Typography variant="body1" color="text.secondary" sx={{ lineHeight: 1.7 }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    color: "text.secondary",
+                    lineHeight: 1.7
+                  }}>
                   <FormattedMessage
                     id="about.supportText"
                     defaultMessage="From sending your first request to filing a complaint with a regulator, our tools help you every step of the way."
@@ -326,12 +366,22 @@ const About = ({ router }) => {
               <PersonIcon sx={{ color: "white", fontSize: 32 }} />
             </FeatureIconBox>
             <Box>
-              <Typography variant="h3" component="h2" gutterBottom fontWeight="bold">
+              <Typography variant="h3" component="h2" gutterBottom sx={{
+                fontWeight: "bold"
+              }}>
                 <FormattedMessage id="about.foundersTitle" defaultMessage="Our Founders" />
               </Typography>
             </Box>
           </Box>
-          <Typography variant="body1" align="center" color="text.secondary" sx={{ mb: 8, maxWidth: 700, mx: "auto" }}>
+          <Typography
+            variant="body1"
+            align="center"
+            sx={{
+              color: "text.secondary",
+              mb: 8,
+              maxWidth: 700,
+              mx: "auto"
+            }}>
             <FormattedMessage
               id="about.foundersSubtitle"
               defaultMessage="YourDigitalRights.org was founded by two passionate advocates for digital rights and human-centered design."
@@ -361,10 +411,17 @@ const About = ({ router }) => {
                     }}
                   />
                 </Box>
-                <Typography variant="h5" gutterBottom fontWeight="600">
+                <Typography variant="h5" gutterBottom sx={{
+                  fontWeight: "600"
+                }}>
                   <FormattedMessage id="about.founder1Name" defaultMessage="Yoav Aviram" />
                 </Typography>
-                <Typography variant="body1" color="text.secondary" sx={{ lineHeight: 1.7 }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    color: "text.secondary",
+                    lineHeight: 1.7
+                  }}>
                   <FormattedMessage
                     id="about.founder1Role"
                     defaultMessage="Human Rights Activist, Author, Philosopher"
@@ -388,10 +445,17 @@ const About = ({ router }) => {
                     }}
                   />
                 </Box>
-                <Typography variant="h5" gutterBottom fontWeight="600">
+                <Typography variant="h5" gutterBottom sx={{
+                  fontWeight: "600"
+                }}>
                   <FormattedMessage id="about.founder2Name" defaultMessage="Rafa Prada" />
                 </Typography>
-                <Typography variant="body1" color="text.secondary" sx={{ lineHeight: 1.7 }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    color: "text.secondary",
+                    lineHeight: 1.7
+                  }}>
                   <FormattedMessage
                     id="about.founder2Role"
                     defaultMessage="Design Consultant and Visiting Lecturer at UCL and UAL"
@@ -410,12 +474,22 @@ const About = ({ router }) => {
               <CodeIcon sx={{ color: "white", fontSize: 32 }} />
             </FeatureIconBox>
             <Box>
-              <Typography variant="h3" component="h2" gutterBottom fontWeight="bold">
+              <Typography variant="h3" component="h2" gutterBottom sx={{
+                fontWeight: "bold"
+              }}>
                 <FormattedMessage id="about.contributors" defaultMessage="Contributors" />
               </Typography>
             </Box>
           </Box>
-          <Typography variant="body1" align="center" color="text.secondary" sx={{ mb: 8, maxWidth: 700, mx: "auto" }}>
+          <Typography
+            variant="body1"
+            align="center"
+            sx={{
+              color: "text.secondary",
+              mb: 8,
+              maxWidth: 700,
+              mx: "auto"
+            }}>
             <FormattedMessage
               id="about.contributorsSubtitle"
               defaultMessage="We're grateful to the talented developers and engineers who have contributed their time and expertise to make YourDigitalRights.org better for everyone."
@@ -430,10 +504,17 @@ const About = ({ router }) => {
           >
             <ContributorCard elevation={0}>
               <CardContent sx={{ p: 3 }}>
-                <Typography variant="h6" gutterBottom fontWeight="600">
+                <Typography variant="h6" gutterBottom sx={{
+                  fontWeight: "600"
+                }}>
                   Hans Sprecher
                 </Typography>
-                <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
+                <Typography
+                  variant="body2"
+                  sx={{
+                    color: "text.secondary",
+                    mb: 2
+                  }}>
                   <FormattedMessage
                     id="about.contributorsBody1"
                     defaultMessage="Frontend web developer."
@@ -452,10 +533,17 @@ const About = ({ router }) => {
 
             <ContributorCard elevation={0}>
               <CardContent sx={{ p: 3 }}>
-                <Typography variant="h6" gutterBottom fontWeight="600">
+                <Typography variant="h6" gutterBottom sx={{
+                  fontWeight: "600"
+                }}>
                   Mark Gerrard
                 </Typography>
-                <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
+                <Typography
+                  variant="body2"
+                  sx={{
+                    color: "text.secondary",
+                    mb: 2
+                  }}>
                   <FormattedMessage
                     id="about.contributorsBody3"
                     defaultMessage="Frontend web developer."
@@ -474,10 +562,17 @@ const About = ({ router }) => {
 
             <ContributorCard elevation={0}>
               <CardContent sx={{ p: 3 }}>
-                <Typography variant="h6" gutterBottom fontWeight="600">
+                <Typography variant="h6" gutterBottom sx={{
+                  fontWeight: "600"
+                }}>
                   Ricardo Hernandez
                 </Typography>
-                <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
+                <Typography
+                  variant="body2"
+                  sx={{
+                    color: "text.secondary",
+                    mb: 2
+                  }}>
                   <FormattedMessage
                     id="about.contributorsBody5"
                     defaultMessage="Infrastructure Engineer."
@@ -496,10 +591,17 @@ const About = ({ router }) => {
 
             <ContributorCard elevation={0}>
               <CardContent sx={{ p: 3 }}>
-                <Typography variant="h6" gutterBottom fontWeight="600">
+                <Typography variant="h6" gutterBottom sx={{
+                  fontWeight: "600"
+                }}>
                   Rob Chandler
                 </Typography>
-                <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
+                <Typography
+                  variant="body2"
+                  sx={{
+                    color: "text.secondary",
+                    mb: 2
+                  }}>
                   <FormattedMessage
                     id="about.createdByBody2"
                     defaultMessage="Frontend web developer, mobile app developer and creator of Skyjacker, the AR flight tracking game."
@@ -518,10 +620,17 @@ const About = ({ router }) => {
 
             <ContributorCard elevation={0}>
               <CardContent sx={{ p: 3 }}>
-                <Typography variant="h6" gutterBottom fontWeight="600">
+                <Typography variant="h6" gutterBottom sx={{
+                  fontWeight: "600"
+                }}>
                   Steeve George Vadakkumchery
                 </Typography>
-                <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
+                <Typography
+                  variant="body2"
+                  sx={{
+                    color: "text.secondary",
+                    mb: 2
+                  }}>
                   <FormattedMessage
                     id="about.contributorsBody4"
                     defaultMessage="Frontend web developer."
@@ -540,10 +649,17 @@ const About = ({ router }) => {
 
             <ContributorCard elevation={0}>
               <CardContent sx={{ p: 3 }}>
-                <Typography variant="h6" gutterBottom fontWeight="600">
+                <Typography variant="h6" gutterBottom sx={{
+                  fontWeight: "600"
+                }}>
                   Kyohei Hamaguchi
                 </Typography>
-                <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
+                <Typography
+                  variant="body2"
+                  sx={{
+                    color: "text.secondary",
+                    mb: 2
+                  }}>
                   <FormattedMessage
                     id="about.contributorsBody6"
                     defaultMessage="Full stack engineer, contributed APPI support and overall Japanese translation of the website."
@@ -570,12 +686,22 @@ const About = ({ router }) => {
               <BusinessIcon sx={{ color: "white", fontSize: 32 }} />
             </FeatureIconBox>
             <Box>
-              <Typography variant="h3" component="h2" gutterBottom fontWeight="bold">
+              <Typography variant="h3" component="h2" gutterBottom sx={{
+                fontWeight: "bold"
+              }}>
                 <FormattedMessage id="about.sponsors" defaultMessage="Supporting Organizations" />
               </Typography>
             </Box>
           </Box>
-          <Typography variant="body1" align="center" color="text.secondary" sx={{ mb: 8, maxWidth: 800, mx: "auto" }}>
+          <Typography
+            variant="body1"
+            align="center"
+            sx={{
+              color: "text.secondary",
+              mb: 8,
+              maxWidth: 800,
+              mx: "auto"
+            }}>
             <FormattedMessage id="about.sponsorsTitle" defaultMessage="We'd like to thank the following organizations for supporting our open-source effort by providing a free or discounted version of their services:" />
           </Typography>
           <Box
@@ -599,7 +725,12 @@ const About = ({ router }) => {
                     style={{ objectFit: "contain" }}
                   />
                 </Box>
-                <Typography variant="body1" color="text.secondary" sx={{ lineHeight: 1.7 }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    color: "text.secondary",
+                    lineHeight: 1.7
+                  }}>
                   <FormattedMessage
                     id="about.sponsorsBody2"
                     defaultMessage="{crunchbase} - for providing a snapshot of their company database which we use to enrich our list of organizations."
@@ -627,7 +758,12 @@ const About = ({ router }) => {
                     style={{ objectFit: "contain" }}
                   />
                 </Box>
-                <Typography variant="body1" color="text.secondary" sx={{ lineHeight: 1.7 }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    color: "text.secondary",
+                    lineHeight: 1.7
+                  }}>
                   <FormattedMessage
                     id="about.sponsorsBody3"
                     defaultMessage="{featureupvote} - for providing an effective way to gather community feedback regarding our {roadmap}."
@@ -660,7 +796,12 @@ const About = ({ router }) => {
                     style={{ objectFit: "contain" }}
                   />
                 </Box>
-                <Typography variant="body1" color="text.secondary" sx={{ lineHeight: 1.7 }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    color: "text.secondary",
+                    lineHeight: 1.7
+                  }}>
                   <FormattedMessage
                     id="about.sponsorsBody4"
                     defaultMessage="{innocraft} - for providing a hosted version of Matomo (Piwik), the open-source and privacy-minded web analytics platform."
@@ -688,7 +829,12 @@ const About = ({ router }) => {
                     style={{ objectFit: "contain" }}
                   />
                 </Box>
-                <Typography variant="body1" color="text.secondary" sx={{ lineHeight: 1.7 }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    color: "text.secondary",
+                    lineHeight: 1.7
+                  }}>
                   <FormattedMessage
                     id="about.sponsorsBody6"
                     defaultMessage="{sws} - for helping us implement an SEO strategy."
@@ -716,7 +862,12 @@ const About = ({ router }) => {
                     style={{ objectFit: "contain" }}
                   />
                 </Box>
-                <Typography variant="body1" color="text.secondary" sx={{ lineHeight: 1.7 }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    color: "text.secondary",
+                    lineHeight: 1.7
+                  }}>
                   <FormattedMessage
                     id="about.sponsorsBody7"
                     defaultMessage="{ama} - for helping us understand, and support the Brazilian data privacy regulation, Lei Geral de Proteção de Dados Pessoais (LGPD)."
@@ -734,7 +885,6 @@ const About = ({ router }) => {
           </Box>
         </Container>
       </Box>
-      
 
       <Box sx={{ py: 10, px: 2, bgcolor: "action.hover" }}>
         <Container maxWidth="lg">
@@ -743,7 +893,9 @@ const About = ({ router }) => {
               <TrendingUpIcon sx={{ color: "white", fontSize: 32 }} />
             </FeatureIconBox>
             <Box>
-              <Typography variant="h3" component="h2" gutterBottom fontWeight="bold">
+              <Typography variant="h3" component="h2" gutterBottom sx={{
+                fontWeight: "bold"
+              }}>
                 <FormattedMessage id="about.impactTitle" defaultMessage="Real-World Impact" />
               </Typography>
             </Box>
@@ -760,7 +912,9 @@ const About = ({ router }) => {
               <StatNumber>
                 <FormattedMessage id="about.stat1Number" defaultMessage="410,000+" />
               </StatNumber>
-              <Typography variant="body2" color="text.secondary">
+              <Typography variant="body2" sx={{
+                color: "text.secondary"
+              }}>
                 <FormattedMessage
                   id="about.stat1Text"
                   defaultMessage="Data requests submitted to organizations worldwide"
@@ -773,7 +927,9 @@ const About = ({ router }) => {
               <StatNumber>
                 <FormattedMessage id="about.stat2Number" defaultMessage="1,800+" />
               </StatNumber>
-              <Typography variant="body2" color="text.secondary">
+              <Typography variant="body2" sx={{
+                color: "text.secondary"
+              }}>
                 <FormattedMessage
                   id="about.stat2Text"
                   defaultMessage="Complaints filed with regulators"
@@ -786,7 +942,9 @@ const About = ({ router }) => {
               <StatNumber>
                 <FormattedMessage id="about.stat3Number" defaultMessage="41,000+" />
               </StatNumber>
-              <Typography variant="body2" color="text.secondary">
+              <Typography variant="body2" sx={{
+                color: "text.secondary"
+              }}>
                 <FormattedMessage
                   id="about.stat3Text"
                   defaultMessage="Companies in our database"
@@ -799,7 +957,9 @@ const About = ({ router }) => {
               <StatNumber>
                 <FormattedMessage id="about.stat4Number" defaultMessage="1,000+" />
               </StatNumber>
-              <Typography variant="body2" color="text.secondary">
+              <Typography variant="body2" sx={{
+                color: "text.secondary"
+              }}>
                 <FormattedMessage
                   id="about.stat4Text"
                   defaultMessage="Data brokers tracked through DataBrokersWatch.org"
@@ -812,7 +972,7 @@ const About = ({ router }) => {
       <Donations />
       <Footer />
     </div>
-  )
+  );
 }
 
 export async function getStaticProps({ locale }) {

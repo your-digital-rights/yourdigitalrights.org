@@ -11,10 +11,12 @@ const Subscribe = () => {
           <S.StyledHeading id="subscribe">
           <S.StyledText>
             <Typography
-                color="inherit" 
-                variant="h3"
+                variant="h3" 
                 component="h3"
                 gutterBottom={true}
+                sx={{
+                  color: "inherit"
+                }}
               >
                 <FormattedMessage id="subscribe.title" defaultMessage="Subscribe To Privacy Alerts!" />
               </Typography>          
