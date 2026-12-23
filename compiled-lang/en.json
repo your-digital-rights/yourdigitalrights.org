@@ -411,80 +411,6 @@
       "value": "Credit"
     }
   ],
-  "contribute.crowdinStep1": [
-    {
-      "type": 0,
-      "value": "Make an account at Crowdin by following this "
-    },
-    {
-      "children": [
-        {
-          "type": 0,
-          "value": "link"
-        }
-      ],
-      "type": 8,
-      "value": "a"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
-  "contribute.crowdinStep2": [
-    {
-      "type": 0,
-      "value": "Follow this "
-    },
-    {
-      "children": [
-        {
-          "type": 0,
-          "value": "link"
-        }
-      ],
-      "type": 8,
-      "value": "a"
-    },
-    {
-      "type": 0,
-      "value": " to load the translation system."
-    }
-  ],
-  "contribute.crowdinStep3": [
-    {
-      "type": 0,
-      "value": "Choose a language (you will need to log in to Crowdin to do this)."
-    }
-  ],
-  "contribute.crowdinStep4": [
-    {
-      "type": 0,
-      "value": "You should now see boxes surrounding the various bits of text that make up the website. Hover over the text you wish to translate and click on the icon which will appear at the corner of the text."
-    }
-  ],
-  "contribute.crowdinStep5": [
-    {
-      "type": 0,
-      "value": "An editor will open up where you can provide your translation. Don't forget to click save when done."
-    }
-  ],
-  "contribute.crowdinStep6": [
-    {
-      "type": 0,
-      "value": "If you are experiencing any problems please "
-    },
-    {
-      "children": [
-        {
-          "type": 0,
-          "value": "contact us."
-        }
-      ],
-      "type": 8,
-      "value": "email"
-    }
-  ],
   "contribute.description": [
     {
       "type": 0,
@@ -613,52 +539,6 @@
     {
       "type": 0,
       "value": "Contribute"
-    }
-  ],
-  "contribute.translate1": [
-    {
-      "type": 0,
-      "value": "We would like this service to be available in many languages. Should yours not be among the ones currently available, or be in need of updates or improvement, we would love your help!"
-    }
-  ],
-  "contribute.translate2": [
-    {
-      "type": 0,
-      "value": "We use the online platform "
-    },
-    {
-      "children": [
-        {
-          "type": 0,
-          "value": "Crowdin"
-        }
-      ],
-      "type": 8,
-      "value": "a"
-    },
-    {
-      "type": 0,
-      "value": " to easily craft the translation strings. It makes the process much easier, and doesn't require you to know anything about programming. There is a quick tutorial available "
-    },
-    {
-      "children": [
-        {
-          "type": 0,
-          "value": "here"
-        }
-      ],
-      "type": 8,
-      "value": "b"
-    },
-    {
-      "type": 0,
-      "value": ". Follow these steps to get started:"
-    }
-  ],
-  "contribute.translateTitle": [
-    {
-      "type": 0,
-      "value": "Translate the website"
     }
   ],
   "dataProcessors": [
@@ -1046,7 +926,7 @@
     },
     {
       "type": 0,
-      "value": " if you would like to report a bug, help translate the website, assist with the development, or conduct research."
+      "value": " if you would like to report a bug, assist with the development, or conduct research."
     }
   ],
   "faq.body.data-protection.1": [
@@ -1611,16 +1491,22 @@
       "value": "FAQ"
     }
   ],
-  "nav.helpTranslate": [
-    {
-      "type": 0,
-      "value": "Help translate"
-    }
-  ],
   "nav.howItWorks": [
     {
       "type": 0,
       "value": "How it works"
+    }
+  ],
+  "nav.language": [
+    {
+      "type": 0,
+      "value": "Language"
+    }
+  ],
+  "nav.menu": [
+    {
+      "type": 0,
+      "value": "Menu"
     }
   ],
   "nav.privacyPoilcy": [
@@ -1679,6 +1565,22 @@
     {
       "type": 0,
       "value": "Send GDPR, CCPA and LGPD Data Deletion and Access Requests"
+    }
+  ],
+  "orgHero.deadlineTitle": [
+    {
+      "type": 0,
+      "value": "Time to comply"
+    }
+  ],
+  "orgHero.deadlineUnit": [
+    {
+      "type": 0,
+      "value": "days under the "
+    },
+    {
+      "type": 1,
+      "value": "regulation"
     }
   ],
   "orgHero.newOrgTitle": [
@@ -1873,6 +1775,12 @@
     {
       "type": 0,
       "value": "Support"
+    }
+  ],
+  "personalInfoForm.validDomain": [
+    {
+      "type": 0,
+      "value": "Please enter a domain only, for example example.com"
     }
   ],
   "personalInfoForm.validEmail": [
@@ -2113,38 +2021,6 @@
     {
       "type": 0,
       "value": "We have designed Privacy Alerts based on feedback from the people using our services. It is a simple way to improve your online privacy over time by spending only five minutes a month opting out of the worst-offending companies hand-picked by our research team."
-    }
-  ],
-  "redirect.continueText": [
-    {
-      "type": 0,
-      "value": "Continue"
-    }
-  ],
-  "redirect.headingText": [
-    {
-      "type": 0,
-      "value": "opt-out.eu is now yourdigitalrights.org"
-    }
-  ],
-  "redirect.text": [
-    {
-      "type": 0,
-      "value": "Great news, this service is growing! We have recently launched support for the California Consumer Privacy Act (CCPA), and will soon launch support for additional request types beyond erasure. As a result we feel that the domain name ‘opt-out.eu’ is too limiting. We are more committed than ever to help you exercise your digital rights, welcome to our new home @ "
-    },
-    {
-      "children": [
-        {
-          "type": 0,
-          "value": "yourdigitalrights.org"
-        }
-      ],
-      "type": 8,
-      "value": "style"
-    },
-    {
-      "type": 0,
-      "value": "!"
     }
   ],
   "request.description": [
@@ -5481,7 +5357,7 @@
           "value": [
             {
               "type": 0,
-              "value": "tommorow"
+              "value": "tomorrow"
             }
           ]
         },
@@ -5528,7 +5404,7 @@
           "value": [
             {
               "type": 0,
-              "value": "tommorow"
+              "value": "tomorrow"
             }
           ]
         },
@@ -5768,6 +5644,12 @@
       "value": "Click here to add one"
     }
   ],
+  "sendEmailButton.choose": [
+    {
+      "type": 0,
+      "value": "Choose how to send"
+    }
+  ],
   "sendEmailButton.copy": [
     {
       "type": 0,
@@ -5917,6 +5799,12 @@
       "value": "requestCount"
     }
   ],
+  "stats.unavailable": [
+    {
+      "type": 0,
+      "value": "Statistics are not available right now. Please try again later."
+    }
+  ],
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
@@ -5927,58 +5815,6 @@
     {
       "type": 0,
       "value": "Subscribe To Privacy Alerts!"
-    }
-  ],
-  "support.description1": [
-    {
-      "type": 0,
-      "value": "We understand that getting companies to delete your data can sometimes be frustrating."
-    }
-  ],
-  "support.description2": [
-    {
-      "type": 0,
-      "value": "Our paid support service gives you direct access to one of our staff members, who will be happy to assist you with your data deletion or access request."
-    }
-  ],
-  "support.posPaidtitle": [
-    {
-      "type": 0,
-      "value": "Thank you!"
-    }
-  ],
-  "support.postPaidDescription1": [
-    {
-      "type": 0,
-      "value": "Please contact us via the following email address to access paid support:"
-    }
-  ],
-  "support.postPaidDescription2": [
-    {
-      "type": 1,
-      "value": "email"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
-  "support.seoDescription": [
-    {
-      "type": 0,
-      "value": "Paid support service gives you direct access to one of our staff members"
-    }
-  ],
-  "support.seoTitle": [
-    {
-      "type": 0,
-      "value": "Support"
-    }
-  ],
-  "support.title": [
-    {
-      "type": 0,
-      "value": "Paid Support"
     }
   ],
   "thankyou.copyPart1Copy": [

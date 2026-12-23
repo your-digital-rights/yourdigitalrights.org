@@ -176,24 +176,6 @@
   "contribute.creditTitle": {
     "message": "Credit"
   },
-  "contribute.crowdinStep1": {
-    "message": "Make an account at Crowdin by following this <a>link</a>."
-  },
-  "contribute.crowdinStep2": {
-    "message": "Follow this <a>link</a> to load the translation system."
-  },
-  "contribute.crowdinStep3": {
-    "message": "Choose a language (you will need to log in to Crowdin to do this)."
-  },
-  "contribute.crowdinStep4": {
-    "message": "You should now see boxes surrounding the various bits of text that make up the website. Hover over the text you wish to translate and click on the icon which will appear at the corner of the text."
-  },
-  "contribute.crowdinStep5": {
-    "message": "An editor will open up where you can provide your translation. Don't forget to click save when done."
-  },
-  "contribute.crowdinStep6": {
-    "message": "If you are experiencing any problems please <email>contact us.</email>"
-  },
   "contribute.description": {
     "message": "Help us improve YourDigitalRights.org."
   },
@@ -223,15 +205,6 @@
   },
   "contribute.title": {
     "message": "Contribute"
-  },
-  "contribute.translate1": {
-    "message": "We would like this service to be available in many languages. Should yours not be among the ones currently available, or be in need of updates or improvement, we would love your help!"
-  },
-  "contribute.translate2": {
-    "message": "We use the online platform <a>Crowdin</a> to easily craft the translation strings. It makes the process much easier, and doesn't require you to know anything about programming. There is a quick tutorial available <b>here</b>. Follow these steps to get started:"
-  },
-  "contribute.translateTitle": {
-    "message": "Translate the website"
   },
   "dataProcessors": {
     "message": "Data sharing and processors"
@@ -381,7 +354,7 @@
     "message": "We rely on <a>donations</a> to ensure our long-term financial stability and independence. You can make a contribution here."
   },
   "faq.body.contribute.3": {
-    "message": "Please see the information on <a>this page</a> if you would like to report a bug, help translate the website, assist with the development, or conduct research."
+    "message": "Please see the information on <a>this page</a> if you would like to report a bug, assist with the development, or conduct research."
   },
   "faq.body.data-protection.1": {
     "message": "Data protection laws protect individuals with regard to the processing of their personal information by organizations. They define the responsibilities organizations have when processing personal information and grant individuals certain rights in relation to their data. Many countries have data protection laws; some go further in terms of the protection they provide than others."
@@ -584,11 +557,14 @@
   "nav.faq": {
     "message": "FAQ"
   },
-  "nav.helpTranslate": {
-    "message": "Help translate"
-  },
   "nav.howItWorks": {
     "message": "How it works"
+  },
+  "nav.language": {
+    "message": "Language"
+  },
+  "nav.menu": {
+    "message": "Menu"
   },
   "nav.privacyPoilcy": {
     "message": "Privacy Policy"
@@ -610,6 +586,12 @@
   },
   "org.titleNewOrg": {
     "message": "Send GDPR, CCPA and LGPD Data Deletion and Access Requests"
+  },
+  "orgHero.deadlineTitle": {
+    "message": "Time to comply"
+  },
+  "orgHero.deadlineUnit": {
+    "message": "days under the {regulation}"
   },
   "orgHero.newOrgTitle": {
     "message": "Send a data deletion or access request."
@@ -691,6 +673,9 @@
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Support"
+  },
+  "personalInfoForm.validDomain": {
+    "message": "Please enter a domain only, for example example.com"
   },
   "personalInfoForm.validEmail": {
     "message": "Please enter a valid email."
@@ -799,15 +784,6 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "We have designed Privacy Alerts based on feedback from the people using our services. It is a simple way to improve your online privacy over time by spending only five minutes a month opting out of the worst-offending companies hand-picked by our research team."
-  },
-  "redirect.continueText": {
-    "message": "Continue"
-  },
-  "redirect.headingText": {
-    "message": "opt-out.eu is now yourdigitalrights.org"
-  },
-  "redirect.text": {
-    "message": "Great news, this service is growing! We have recently launched support for the California Consumer Privacy Act (CCPA), and will soon launch support for additional request types beyond erasure. As a result we feel that the domain name ‘opt-out.eu’ is too limiting. We are more committed than ever to help you exercise your digital rights, welcome to our new home @ <style>yourdigitalrights.org</style>!"
   },
   "request.description": {
     "message": "View details about a {regulationType} request submitted with this free service."
@@ -1059,13 +1035,13 @@
     "message": "Escalation sent"
   },
   "request.timeline.sendEscalationDays": {
-    "message": "{days, plural, =0 {today} one {tommorow} other {in # days}}"
+    "message": "{days, plural, =0 {today} one {tomorrow} other {in # days}}"
   },
   "request.timeline.sendReminder": {
     "message": "Send a reminder"
   },
   "request.timeline.sendReminderDays": {
-    "message": "{days, plural, =0 {today} one {tommorow} other {in # days}}"
+    "message": "{days, plural, =0 {today} one {tomorrow} other {in # days}}"
   },
   "request.timeline.sinceEscalationDays": {
     "message": "{days, plural, =0 {today} one {yesterday} other {# days ago}}"
@@ -1111,6 +1087,9 @@
   },
   "search.noResultsMore": {
     "message": "Click here to add one"
+  },
+  "sendEmailButton.choose": {
+    "message": "Choose how to send"
   },
   "sendEmailButton.copy": {
     "message": "Copy email text to clipboard"
@@ -1184,35 +1163,14 @@
   "stats.total": {
     "message": "Total requests sent: {requestCount, number}"
   },
+  "stats.unavailable": {
+    "message": "Statistics are not available right now. Please try again later."
+  },
   "subscribe.alertsOneLiner1": {
     "message": "Stay ahead of online threats and take control of your personal data with Privacy Alerts! Our newsletter provides the latest expert advice, tips, and tricks to safeguard your privacy in the digital world. Subscribe now to stay informed and empowered!"
   },
   "subscribe.title": {
     "message": "Subscribe To Privacy Alerts!"
-  },
-  "support.description1": {
-    "message": "We understand that getting companies to delete your data can sometimes be frustrating."
-  },
-  "support.description2": {
-    "message": "Our paid support service gives you direct access to one of our staff members, who will be happy to assist you with your data deletion or access request."
-  },
-  "support.posPaidtitle": {
-    "message": "Thank you!"
-  },
-  "support.postPaidDescription1": {
-    "message": "Please contact us via the following email address to access paid support:"
-  },
-  "support.postPaidDescription2": {
-    "message": "{email}."
-  },
-  "support.seoDescription": {
-    "message": "Paid support service gives you direct access to one of our staff members"
-  },
-  "support.seoTitle": {
-    "message": "Support"
-  },
-  "support.title": {
-    "message": "Paid Support"
   },
   "thankyou.copyPart1Copy": {
     "message": "has been copied to the clipboard, all you need to do is paste it in an email, reivew it, and click Send."

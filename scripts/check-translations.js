@@ -1,7 +1,11 @@
 #!/usr/bin/env node
 /**
- * Fails when a translation references a variable the English source does not
- * define.
+ * Fails when a locale is missing a message that the English source has, or when
+ * a translation references a variable the English source does not define.
+ *
+ * Translations live only in lang/ (Crowdin was retired), so a new or changed
+ * English string must be translated into every locale in the same change.
+ * Without this check a missing message silently falls back to English.
  *
  * react-intl throws at render time in that case and falls back to the English
  * text, so a single mistranslated placeholder silently breaks a page in one
@@ -9,9 +13,7 @@
  * {domain} while the source and the page pass {org}: every /d/ page view in
  * those locales raised a FORMAT_ERROR.
  *
- * Crowdin does flag this, but the warning was dismissible, and the translations
- * still reached the repo. This is the backstop that does not depend on Crowdin
- * or on translators.
+ * This is the backstop that does not depend on translators.
  *
  * The comparison is deliberately one-directional. A translation that *omits* a
  * placeholder is not an error -- the value simply does not appear -- and plenty
@@ -97,9 +99,14 @@ const locales = fs
   .filter(locale => locale !== SOURCE_LOCALE);
 
 const problems = [];
+const missing = [];
 
 for (const locale of locales) {
   const catalogue = readCatalogue(locale);
+
+  for (const id of Object.keys(source)) {
+    if (!(id in catalogue)) missing.push({ locale, id });
+  }
 
   for (const [id, entry] of Object.entries(catalogue)) {
     if (!(id in sourceVariables)) continue;
@@ -125,6 +132,15 @@ for (const locale of locales) {
   }
 }
 
+if (missing.length) {
+  console.error(`\n${missing.length} message(s) are missing from a locale:\n`);
+  for (const { locale, id } of missing) {
+    console.error(`  ${locale}  ${id}`);
+  }
+  console.error("\nAdd the translation to lang/<locale>.json for every locale listed.\n");
+  process.exitCode = 1;
+}
+
 if (problems.length) {
   console.error(`\n${problems.length} translation(s) reference a variable that is never provided:\n`);
   for (const { locale, id, detail } of problems) {
@@ -133,9 +149,11 @@ if (problems.length) {
   }
   console.error(
     "\nreact-intl throws on these at render time and falls back to English.\n" +
-    "Fix the placeholder in the translation, in Crowdin as well as in lang/.\n"
+    "Fix the placeholder in the translation in lang/.\n"
   );
   process.exit(1);
 }
 
-console.log(`Checked ${locales.length} locales against ${SOURCE_LOCALE}: no undefined variables.`);
+if (process.exitCode) process.exit(process.exitCode);
+
+console.log(`Checked ${locales.length} locales against ${SOURCE_LOCALE}: no missing messages, no undefined variables.`);

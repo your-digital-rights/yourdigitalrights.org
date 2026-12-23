@@ -52,18 +52,6 @@ class Page {
     return this.page.locator('.search-result');
   }
 
-  get redirectOverlay() {
-    const page = this.page;
-    const overlay = page.locator(
-      `//*[contains(text(),'Great news')]/ancestor::div[@role="document"]`
-    );
-
-    return {
-      isDisplayed: () => overlay.isVisible(),
-      close: () => overlay.getByRole('button', {name: 'Continue'}).click(),
-    };
-  }
-
   get thanksMessage() {
     const thanks = this.page.locator('#ThanksMessage');
 
@@ -95,38 +83,38 @@ class Page {
 
     return {
       get nav() {
-        return page.locator('nav');
+        return page.locator('nav[aria-label="Main"]');
       },
       link(num) {
-        return page.locator(`nav li:nth-child(${num})`);
+        return page.locator(`#desktop-nav > li:nth-child(${num})`);
       },
       linkText(num) {
         return this.link(num).textContent();
       },
       get linkLangSelect() {
-        return page.locator('nav li:nth-child(7) > div > div').textContent();
+        return page.locator('#lang-select-desktop').textContent();
       },
       get linkButton() {
-        return page.locator('nav li:nth-child(8) a');
+        return page.locator('#donate-desktop');
       },
       get linkButtonText() {
         return this.linkButton.textContent();
       },
       async triggerMobileMenuToggle() {
-        await page.locator('nav ul + div').click();
-        await page.locator('.mob-navbar ul li').first().waitFor({state: 'visible'});
+        await page.locator('#mobile-menu-toggle').click();
+        await page.locator('#mobile-nav > li').first().waitFor({state: 'visible'});
       },
       mobLink(num) {
-        return page.locator(`.mob-navbar ul li:nth-child(${num})`);
+        return page.locator(`#mobile-nav > li:nth-child(${num})`);
       },
       mobLinkText(num) {
         return this.mobLink(num).textContent();
       },
       get mobLangSelect() {
-        return page.locator('.mob-navbar div > div').textContent();
+        return page.locator('#lang-select-mobile').textContent();
       },
       get mobButton() {
-        return page.locator('.mob-navbar ul > a');
+        return page.locator('#donate-mobile');
       },
       get mobButtonText() {
         return this.mobButton.textContent();
@@ -289,15 +277,15 @@ class Form {
   }
 
   async submit() {
-    await this.page.locator('button.MuiButtonGroup-grouped:nth-child(1)').click();
+    await this.submitButton.click();
   }
 
   get submitButton() {
-    return this.page.locator('button.MuiButtonGroup-grouped:nth-child(1)');
+    return this.page.locator('#EmailSendButton');
   }
 
   get dropdownButton() {
-    return this.page.locator('button.MuiButtonGroup-grouped:nth-child(2)');
+    return this.page.locator('#EmailSendButtonMenu');
   }
 
   async openGmailDropdown() {
@@ -307,7 +295,7 @@ class Form {
 
     await this.page.waitForTimeout(1000);
 
-    const menuItem = this.page.locator("//li[contains(., 'Open in Gmail')]");
+    const menuItem = this.page.getByRole('menuitem', {name: 'Open in Gmail'});
     await menuItem.waitFor({state: 'visible', timeout: 60_000});
     await menuItem.click();
   }

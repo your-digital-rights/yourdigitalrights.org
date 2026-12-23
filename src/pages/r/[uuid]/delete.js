@@ -2,41 +2,10 @@ import { useIntl, FormattedMessage } from "react-intl";
 import Footer from "../../../components/Footer";
 import DeletePII from "../../../components/DeletePII";
 import Nav from "../../../components/Nav";
-import Paper from "@mui/material/Paper";
-import { container } from "../../../styles/layout";
-import { styled } from '@mui/material/styles';
+import { Container } from "../../../components/Report";
 import { NextSeo } from 'next-seo';
 import {generateCanonical, generateLangLinks} from "../../../utils/langUtils";
 import { useRouter } from 'next/router'
-
-
-const Hero = styled('div')(() => ({
-  position: "relative",
-  with: "100%",
-  height: "200px",
-  backgroundColor: "#0973BE",
-}));
-
-const StyledContainer = styled('div')(() => ({
-  position: "relative",
-  ...container,
-  marginTop: "-80px",
-}));
-
-const StyledPaper = styled(Paper)(({ theme }) => ({
-  paddingLeft: 120,
-  paddingRight: 120,
-  paddingTop: 50,
-  paddingBottom: 50,
-  [theme.breakpoints.down('md')]: {
-    paddingLeft: 30,
-    paddingRight: 30,
-  },
-}));
-
-const DeleteComponent = styled('div')(() => ({
-  width: "100%",
-}));
 
 
 const DeleteData = ({ initialUuid }) => {
@@ -58,13 +27,11 @@ const DeleteData = ({ initialUuid }) => {
         languageAlternates = {generateLangLinks(BaseURL)}
       />   
       <Nav />
-      <Hero>
-      </Hero>
-      <StyledContainer>
-        <StyledPaper elevation={2} >
-          <DeletePII uuid={uuid} sx={{ width: "100%" }} />
-        </StyledPaper>
-      </StyledContainer>  
+      <main className="py-12 md:py-16">
+        <Container>
+          <DeletePII uuid={uuid} />
+        </Container>
+      </main>
       <Footer showRoadmap={false} />
     </div>
   );

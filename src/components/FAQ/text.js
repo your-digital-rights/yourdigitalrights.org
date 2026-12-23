@@ -1,13 +1,7 @@
 import { FormattedMessage } from "react-intl";
 import Regulations from "../../utils/regulations";
 import Link from "next/link";
-import Table from '@mui/material/Table';
-import TableBody from '@mui/material/TableBody';
-import TableCell from '@mui/material/TableCell';
-import TableContainer from '@mui/material/TableContainer';
-import TableHead from '@mui/material/TableHead';
-import TableRow from '@mui/material/TableRow';
-import Paper from '@mui/material/Paper';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 
 export const Title = (
   <FormattedMessage id="faq.title" defaultMessage="Frequently Asked Questions" />
@@ -50,29 +44,27 @@ export default [
       />
     ),
     body: [
-      <div key="table" style={{overflow: "auto", margin: "0 -24px", display: "flex", justifyContent: "center"}}>
-        <TableContainer component={Paper} style={{minWidth: "100%", maxWidth: "fit-content"}} >
-          <Table size="small" aria-label="regulation table" style={{fontSize: "16px", minWidth: "100%"}}>
-            <TableHead>
-              <TableRow>
-                <TableCell style={{fontWeight: "600"}}><FormattedMessage id="faq.body.regulations.location" defaultMessage="Location"/></TableCell>
-                <TableCell style={{fontWeight: "600"}}><FormattedMessage id="faq.body.regulations.short-name" defaultMessage="Abbreviation"/></TableCell>
-                <TableCell style={{fontWeight: "600"}}><FormattedMessage id="faq.body.regulations.name" defaultMessage="Full Name"/></TableCell>
-                <TableCell sx={{fontWeight: "600", display: { xs: "none", sm: "none", md: "table-cell" }}}><FormattedMessage id="faq.body.regulations.timelimit" defaultMessage="Time to Reply"/></TableCell>
+      <div key="table" className="-mx-1 overflow-x-auto border-t-[3px] border-ink">
+        <Table aria-label="regulation table" className="text-base">
+          <TableHeader>
+            <TableRow>
+              <TableHead><FormattedMessage id="faq.body.regulations.location" defaultMessage="Location"/></TableHead>
+              <TableHead><FormattedMessage id="faq.body.regulations.short-name" defaultMessage="Abbreviation"/></TableHead>
+              <TableHead><FormattedMessage id="faq.body.regulations.name" defaultMessage="Full Name"/></TableHead>
+              <TableHead className="hidden md:table-cell"><FormattedMessage id="faq.body.regulations.timelimit" defaultMessage="Time to Reply"/></TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
+            { Object.keys(Regulations).sort().map((key) =>
+              <TableRow key={key}>
+                <TableCell>{Regulations[key].geography}</TableCell>
+                <TableCell><a rel="noreferrer noopener" href={Regulations[key].regulationURL} target="_blank">{Regulations[key].displayName}</a></TableCell>
+                <TableCell className="whitespace-normal">{Regulations[key].longName}</TableCell>
+                <TableCell className="hidden md:table-cell">{Regulations[key].timeLimit} days</TableCell>
               </TableRow>
-            </TableHead>
-            <TableBody>           
-              { Object.keys(Regulations).sort().map((key) => 
-                <TableRow key={key}>
-                  <TableCell style={{fontWeight: "500"}}>{Regulations[key].geography}</TableCell>
-                  <TableCell style={{fontWeight: "500"}}><a rel="noreferrer noopener" href={Regulations[key].regulationURL} target="_blank" >{Regulations[key].displayName}</a></TableCell>
-                  <TableCell style={{fontWeight: "500"}}>{Regulations[key].longName}</TableCell>
-                  <TableCell sx={{fontWeight: "500", display: { xs: "none", sm: "none", md: "table-cell" }}}>{Regulations[key].timeLimit} days</TableCell>
-                </TableRow>
-              )}
-            </TableBody>
-          </Table>
-        </TableContainer>
+            )}
+          </TableBody>
+        </Table>
       </div>,
       <FormattedMessage
         id="faq.body.regulations.1"
@@ -353,7 +345,7 @@ export default [
       />,
       <FormattedMessage
         id="faq.body.contribute.3"
-        defaultMessage="Please see the information on <a>this page</a> if you would like to report a bug, help translate the website, assist with the development, or conduct research."
+        defaultMessage="Please see the information on <a>this page</a> if you would like to report a bug, assist with the development, or conduct research."
         values={{
           a: txt => (<Link key="faq-contribute-page-link" href="/contribute" target="_blank">{txt}</Link>),
         }}        

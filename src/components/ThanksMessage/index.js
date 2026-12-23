@@ -10,7 +10,8 @@ import {
 } from "./text";
 import {useIntl} from 'react-intl';
 import Regulations from "../../utils/regulations";
-import * as S from "./styles";
+import { Container } from "../Report";
+import DeadlineSeal from "../OrgHero/DeadlineSeal";
 
 const ThanksMessage = (props) => {
   const intl = useIntl();
@@ -40,52 +41,41 @@ const ThanksMessage = (props) => {
   };
 
   return (
-    <S.Root
-      elevation={10}
-      id="ThanksMessage"
-    >
-      <S.Content>
-        <S.Title
-          variant="h4"
-          gutterBottom={true}
-          id="ThanksMessageTitle"
-        >
-          {ThanksTitleText}
-        </S.Title>
-        <S.Text
-          component="p"
-          gutterBottom={true}
-          id="ThanksMessageText"
-        >
-          {requestTypeText}{" "}{ThanksCopyPart1}{" "}{replyTimeText}
-        </S.Text>
-        <br/>
-        <S.Text
-          component="p"
-          variant="h5"
-          gutterBottom={false}
-        >      
-          <FormattedMessage
-            id="thankyou.donation"
-            defaultMessage="Help us keep this service free by <a>making a donation</a> to help ensure our long-term financial stability and independence."
-            values={{
-              a: txt => ( <a rel="noreferrer noopener" href="https://opencollective.com/consciousdigital" target="_blank">{txt}</a>),
-            }}
-          />
-        </S.Text>
-      </S.Content>
+    <div id="ThanksMessage">
+      <section className="pb-14 pt-10 md:pb-20 md:pt-14">
+        <Container className="grid gap-8 md:grid-cols-12 md:gap-6">
+          <div className="md:col-span-8">
+            <h1
+              id="ThanksMessageTitle"
+              className="text-[2.75rem] font-black leading-none tracking-[-0.02em] text-brand md:text-[4rem]"
+            >
+              {ThanksTitleText}
+            </h1>
+            <p
+              id="ThanksMessageText"
+              className="mt-5 max-w-[60ch] text-lg leading-relaxed text-ink-2 md:text-[1.1875rem] [&_em]:font-bold [&_em]:not-italic [&_em]:text-ink"
+            >
+              {requestTypeText}{" "}{ThanksCopyPart1}{" "}{replyTimeText}
+            </p>
+            <p className="report-section mt-8 max-w-[60ch] pt-4 text-[1.0625rem] leading-relaxed text-ink-2 [&_a]:font-bold [&_a]:text-brand [&_a]:underline [&_a]:underline-offset-[3px]">
+              <FormattedMessage
+                id="thankyou.donation"
+                defaultMessage="Help us keep this service free by <a>making a donation</a> to help ensure our long-term financial stability and independence."
+                values={{
+                  a: txt => ( <a rel="noreferrer noopener" href="https://opencollective.com/consciousdigital" target="_blank">{txt}</a>),
+                }}
+              />
+            </p>
+          </div>
+          {regulationType && Regulations[regulationType] && (
+            <div className="md:col-span-3 md:col-start-10 md:flex md:justify-end">
+              <DeadlineSeal regulationType={regulationType} />
+            </div>
+          )}
+        </Container>
+      </section>
       <Subscribe/>
-{/*      <S.StartAgainBtn
-          variant="contained"
-          color="secondary"
-          type="submit"
-          id="ThanksMessageBtn"
-          onClick={hide}
-        >
-          {FindCompanyText}
-      </S.StartAgainBtn>      
-*/}      
-    </S.Root>
+    </div>
   );
 };
 

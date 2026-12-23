@@ -1,9 +1,4 @@
 import React from 'react';
-import ClickAwayListener from '@mui/material/ClickAwayListener';
-import Grow from '@mui/material/Grow';
-import Paper from '@mui/material/Paper';
-import MenuItem from '@mui/material/MenuItem';
-import MenuList from '@mui/material/MenuList';
 import erasureEmail from "../../email-templates/erasure";
 import sarEmail from "../../email-templates/sar";
 import reminderEmail from "../../email-templates/reminder";
@@ -11,11 +6,15 @@ import escalationEmail from "../../email-templates/escalation";
 import getInboundEmailAddress from "../../utils/email";
 import mailtoLink from "../../utils/mailtoLink";
 import { useIntl } from "react-intl";
-import ArrowDropDownIcon from '@mui/icons-material/ArrowDropDown';
-import EmailIcon from '@mui/icons-material/Email';
-import AssignmentIcon from '@mui/icons-material/Assignment';
-import Image from "next/image"
-import * as S from "./styles";
+import { ChevronDownIcon, ClipboardCopyIcon, MailIcon } from "lucide-react";
+import Image from "next/image";
+import { Button } from "@/components/ui/button";
+import {
+    DropdownMenu,
+    DropdownMenuContent,
+    DropdownMenuItem,
+    DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 function defaultAction(to, cc, subject, body) {
     return function() {
@@ -53,39 +52,37 @@ function copyAction(to, cc, subject, body) {
     };
 }
 
-const EmailSendButton = ({ children, emailType, onClick}) => {
+const EmailSendButton = ({ children, emailType, onClick, id = "EmailSendButton", className }) => {
     const intl = useIntl();
-    const [open, setOpen] = React.useState(false);
-    const anchorRef = React.useRef(null);
     const buttonRef = React.useRef(null);
-    const [selectedIndex, setSelectedIndex] = React.useState(0);
+    const selectedActionRef = React.useRef(null);
 
     const emailOptions = [
         {
             name: 'Default',
-            text: intl.formatMessage({id: "sendEmailButton.default", defaultMessage: "Open in your default email client"}), 
-            icon: <S.MenuItemIcon><EmailIcon /></S.MenuItemIcon>, 
+            text: intl.formatMessage({id: "sendEmailButton.default", defaultMessage: "Open in your default email client"}),
+            icon: <MailIcon aria-hidden="true" className="size-5 text-brand" />,
             run: defaultAction},
         {
             name: 'Gmail',
-            text: intl.formatMessage({id: "sendEmailButton.gmail", defaultMessage: "Open in Gmail"}), 
-            icon: <S.MenuItemIcon><Image src="/images/sh/gmail-logo.png" alt="gmail" width={24} height={24} /></S.MenuItemIcon>, 
-            run: gmailAction}, 
+            text: intl.formatMessage({id: "sendEmailButton.gmail", defaultMessage: "Open in Gmail"}),
+            icon: <Image src="/images/sh/gmail-logo.png" alt="" width={20} height={20} loading="eager" />,
+            run: gmailAction},
         {
             name: 'Yahoo mail',
-            text: intl.formatMessage({id: "sendEmailButton.yahoo", defaultMessage: "Open in Yahoo Mail"}), 
-            icon: <S.MenuItemIcon><Image src="/images/sh/yahoo-mail-logo.png" alt="gmail" width={24} height={24} /></S.MenuItemIcon>, 
-            run: yahooAction}, 
+            text: intl.formatMessage({id: "sendEmailButton.yahoo", defaultMessage: "Open in Yahoo Mail"}),
+            icon: <Image src="/images/sh/yahoo-mail-logo.png" alt="" width={20} height={20} loading="eager" />,
+            run: yahooAction},
         {
             name: 'Copy',
-            text: intl.formatMessage({id: "sendEmailButton.copy", defaultMessage: "Copy email text to clipboard"}), 
-            icon: <S.MenuItemIcon><AssignmentIcon /></S.MenuItemIcon>, 
+            text: intl.formatMessage({id: "sendEmailButton.copy", defaultMessage: "Copy email text to clipboard"}),
+            icon: <ClipboardCopyIcon aria-hidden="true" className="size-5 text-brand" />,
             run: copyAction},
     ];
-    
-    var selectedAction = emailOptions[0];
 
     const generateEmailFields = (data) => {
+        const selectedAction = selectedActionRef.current || emailOptions[0];
+        selectedActionRef.current = null;
         var to, cc, subject, body;
         if (emailType === 'DELETION' || emailType === 'ACCESS') {
             const emailTemplate = emailType === 'DELETION' ? erasureEmail : sarEmail;
@@ -102,86 +99,63 @@ const EmailSendButton = ({ children, emailType, onClick}) => {
             to = data.geo.email;
             cc = `${data.requestItem.requestEmailTo},${getInboundEmailAddress(data.requestItem.id, 'escalation')}`;
             subject = escalationEmail.subject(data);
-            body = escalationEmail.body(data);                
+            body = escalationEmail.body(data);
         } else {
-            throw new Error(`Unsupported email type: ${emailType}`); 
+            throw new Error(`Unsupported email type: ${emailType}`);
         }
         return {
-            name: selectedAction.name, 
+            name: selectedAction.name,
             run: selectedAction.run(to, cc, subject, body)
         };
     };
 
     const handleClick = () => {
         onClick(generateEmailFields);
-        setOpen(false);
     };
 
-    const handleMenuItemClick = (event, index) => {
-        selectedAction = emailOptions[index];
+    const handleMenuItemClick = (index) => {
+        selectedActionRef.current = emailOptions[index];
         buttonRef.current.click();
     };
 
-    const handleToggle = () => {
-        setOpen((prevOpen) => !prevOpen);
-    };
-
-    const handleClose = (event) => {
-        if (anchorRef.current && anchorRef.current.contains(event.target)) {
-            return;
-        }
-        setOpen(false);
-    };
-
     return (
-        <>
-            <S.BorderButtonGroup variant="contained" color="primary" ref={anchorRef} aria-label="split button">
-                <S.BorderButton 
-                    onClick={handleClick} 
-                    ref={buttonRef}
-                    type="submit"
-                >
-                    {children}
-                </S.BorderButton>
-                <S.BorderButton
-                    color="primary"
-                    size="small"
-                    aria-controls={open ? 'split-button-menu' : undefined}
-                    aria-expanded={open ? 'true' : undefined}
-                    aria-label="Review & Send"
-                    aria-haspopup="menu"
-                    onClick={handleToggle}
-                >
-                    <ArrowDropDownIcon />
-                </S.BorderButton>
-            </S.BorderButtonGroup>
-            <S.StyledPopper open={open} anchorEl={anchorRef.current} role={undefined} transition disablePortal >
-                {({ TransitionProps, placement }) => (
-                    <Grow
-                        {...TransitionProps}
-                        style={{
-                            transformOrigin: placement === 'bottom' ? 'center top' : 'center bottom',
-                        }}
+        <div role="group" className={`flex w-full sm:inline-flex sm:w-auto ${className || ""}`}>
+            <Button
+                id={id}
+                ref={buttonRef}
+                onClick={handleClick}
+                type="submit"
+                size="lg"
+                className="h-auto min-h-14 min-w-0 flex-1 whitespace-normal px-7 py-3 leading-tight"
+            >
+                {children}
+            </Button>
+            <DropdownMenu modal={false}>
+                <DropdownMenuTrigger asChild>
+                    <Button
+                        id={`${id}Menu`}
+                        type="button"
+                        size="icon-lg"
+                        className="h-auto min-h-14 self-stretch border-l border-brand-on/40"
+                        aria-label={intl.formatMessage({id: "sendEmailButton.choose", defaultMessage: "Choose how to send"})}
                     >
-                        <Paper>
-                            <ClickAwayListener onClickAway={handleClose}>
-                                <MenuList id="split-button-menu">
-                                    {emailOptions.map((option, index) => (
-                                        <MenuItem
-                                            key={option.name}
-                                            onClick={(event) => handleMenuItemClick(event, index)}
-                                        >
-                                            {option.icon}
-                                            {option.text}
-                                        </MenuItem>
-                                    ))}
-                                </MenuList>
-                            </ClickAwayListener>
-                        </Paper>
-                    </Grow>
-                )}
-            </S.StyledPopper>
-        </>
+                        <ChevronDownIcon aria-hidden="true" className="size-6" />
+                    </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="start" sideOffset={4} className="z-50 min-w-[18rem]">
+                    {emailOptions.map((option, index) => (
+                        <DropdownMenuItem
+                            key={option.name}
+                            onSelect={() => handleMenuItemClick(index)}
+                            className="min-h-11 gap-3 text-base"
+                        >
+                            {option.icon}
+                            {option.text}
+                        </DropdownMenuItem>
+                    ))}
+                </DropdownMenuContent>
+            </DropdownMenu>
+        </div>
     );
 }
 

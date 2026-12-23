@@ -24,24 +24,40 @@ import {
 } from "./text";
 import { injectIntl } from "react-intl";
 import React, { Component, Fragment } from "react";
-import Paper from "@mui/material/Paper";
-import TextField from "@mui/material/TextField";
-import Typography from "@mui/material/Typography";
 import fetch from "isomorphic-fetch";
 import tracking from "../../utils/tracking";
-import FormControlLabel from "@mui/material/FormControlLabel";
-import FormControl from "@mui/material/FormControl";
-import FormHelperText from '@mui/material/FormHelperText';
-import FormLabel from "@mui/material/FormLabel";
-import Radio from "@mui/material/Radio";
-import RadioGroup from "@mui/material/RadioGroup";
 import {getRegulationbyGeolocation} from "../../utils/geolocation";
 import { normalizeDomainInput } from "../../utils/domains";
 import Regulations from "../../utils/regulations";
 import EmailSendButton from "../EmailSendButton";
 import { withRouter } from 'next/router'
 import isEmail from 'validator/lib/isEmail';
-import * as S from "./styles";
+import { RadioGroup as RadioGroupPrimitive } from "radix-ui";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
+import { NativeSelect } from "@/components/ui/native-select";
+import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
+
+// One labelled field with its helper text, wired for screen readers.
+function Field({ id, label, required, helper, children }) {
+  return (
+    <div className="mt-5 first:mt-0">
+      <Label htmlFor={id}>
+        <span>
+          {label}
+          {required && <span aria-hidden="true" className="text-ink-3"> *</span>}
+        </span>
+      </Label>
+      <div className="mt-2">{children}</div>
+      {helper && (
+        <p id={`${id}-helper`} className="mt-1.5 text-sm leading-snug text-ink-3 [&_strong]:text-ink">
+          {helper}
+        </p>
+      )}
+    </div>
+  );
+}
 
 
 const GEOLOCATION_IDLE_TIMEOUT_MS = 2000;
@@ -100,7 +116,7 @@ class Form extends Component {
     const setRegulationFromGeolocation = async () => {
       const regulation = await getRegulationbyGeolocation();
       if (!this.isUnmounted && regulation) {
-        this.setState({ regulationType: regulation });
+        this.setRegulation(regulation);
       }
     };
 
@@ -128,6 +144,13 @@ class Form extends Component {
       clearTimeout(this.companyEmailValidationTimeout);
     }
   }
+
+  setRegulation = (regulationType) => {
+    this.setState({ regulationType });
+    if (this.props.onRegulationChange) {
+      this.props.onRegulationChange(regulationType);
+    }
+  };
 
   handleInput = (name) => {
     if (!this.handlers[name]) {
@@ -330,181 +353,152 @@ class Form extends Component {
 
     return (
       <div data-nosnippet id="Form">
-        <Paper
-          component={S.StyledFormContainer}
+        <form
           onSubmit={this.handleFormSubmit}
           id="personalInfoForm"
-          elevation={10}
           ref={this.form}
+          className="report-section border-x border-b border-x-rule border-b-rule bg-surface px-5 pb-6 pt-5 sm:px-7 sm:pb-7"
         >
-{/*
-          <S.Support>
-              <S.SupportButton 
-                variant="contained" 
-                startIcon={<SupportAgentIcon />} 
-                onClick={this.onSupportButtonClick}
-              >
-                {supportButtonCTA}
-              </S.SupportButton>
-          </S.Support>
-*/}          
-          <Typography gutterBottom={true} variant={"body1"}>
-            <span>
-              {Headline}
-            </span>
-          </Typography>
-          <FormControl
-            variant="outlined"
-            required={true}
-            focused={true}
-            component={S.StyledFormControl}
-          >
-            <FormLabel>{RequestTypeLabelText}</FormLabel>
-            <RadioGroup
-              name="request1"
-              sx={{
-                margin: (theme) => theme.spacing(1),
-                flexDirection: "row",
-              }}
-              onChange={this.handleInput("requestType")}
-              value={this.state.requestType}
-            >
-              <FormControlLabel
-                value="DELETION"
-                control={<Radio />}
-                label={DeletionRequestLabelText}
-              />
-              <FormControlLabel
-                value="ACCESS"
-                control={<Radio />}
-                label={AccessRequestLabelText}
-              />
-            </RadioGroup>
-          </FormControl>
+          <p className="mb-6 text-base font-semibold text-ink">{Headline}</p>
 
-          {!selectedCompany && (
-            <Fragment>
-              <TextField
-                inputRef={this.companyNameRef}
-                variant="outlined"
-                id="companyName"
-                label={CompanyNameLabelText}
+          <fieldset>
+            <legend className="text-[0.9375rem] font-bold text-ink">
+              {RequestTypeLabelText}
+              <span aria-hidden="true" className="text-ink-3"> *</span>
+            </legend>
+            <RadioGroupPrimitive.Root
+              name="request1"
+              required
+              value={this.state.requestType}
+              onValueChange={(requestType) => this.setState({ requestType })}
+              className="mt-2 grid grid-cols-2 border border-ink"
+            >
+              {[
+                ["DELETION", DeletionRequestLabelText],
+                ["ACCESS", AccessRequestLabelText],
+              ].map(([value, text]) => (
+                <RadioGroupPrimitive.Item
+                  key={value}
+                  value={value}
+                  className="min-h-12 cursor-pointer border-l border-ink px-3 py-2.5 text-left text-[0.9375rem] font-semibold leading-snug text-ink outline-none transition-colors duration-150 first:border-l-0 hover:bg-brand-tint focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-ink data-[state=checked]:bg-orange data-[state=checked]:font-bold"
+                >
+                  {text}
+                </RadioGroupPrimitive.Item>
+              ))}
+            </RadioGroupPrimitive.Root>
+          </fieldset>
+
+          <div className="mt-6">
+            {!selectedCompany && (
+              <Fragment>
+                <Field id="companyName" label={CompanyNameLabelText} required helper={CompanyNameHelperText}>
+                  <Input
+                    ref={this.companyNameRef}
+                    id="companyName"
+                    defaultValue=""
+                    required
+                    aria-describedby="companyName-helper"
+                    autoFocus={!selectedCompany}
+                  />
+                </Field>
+                <Field id="companyDomain" label={CompanyDomainLabelText} required helper={CompanyDomainHelperText}>
+                  <Input
+                    ref={this.companyDomainRef}
+                    id="companyDomain"
+                    defaultValue=""
+                    required
+                    inputMode="url"
+                    autoCapitalize="none"
+                    spellCheck={false}
+                    aria-describedby="companyDomain-helper"
+                    onChange={this.handleCompanyDomainInput}
+                    onBlur={this.handleCompanyDomainBlur}
+                  />
+                </Field>
+                <Field id="companyEmail" label={CompanyEmailLabelText} required helper={CompanyEmailHelperText}>
+                  <Input
+                    ref={this.companyEmail}
+                    id="companyEmail"
+                    defaultValue=""
+                    required
+                    inputMode="email"
+                    autoCapitalize="none"
+                    spellCheck={false}
+                    aria-describedby="companyEmail-helper"
+                    onChange={this.handleCompanyEmailInput}
+                  />
+                </Field>
+              </Fragment>
+            )}
+            <Field id="name" label={NameLabelText} required helper={NameHelperText}>
+              <Input
+                ref={this.nameRef}
+                id="name"
                 defaultValue=""
-                margin="normal"
                 required
-                helperText={CompanyNameHelperText}
-                autoFocus={!selectedCompany}
+                autoComplete="name"
+                aria-describedby="name-helper"
+                autoFocus={!!selectedCompany}
               />
-              <TextField
-                inputRef={this.companyDomainRef}
-                variant="outlined"
-                id="companyDomain"
-                label={CompanyDomainLabelText}
+            </Field>
+            <Field id="regulationType" label={RegulationTypeText} required helper={RegulationTypeHelperText}>
+              <NativeSelect
+                id="regulationType"
+                required
+                value={this.state.regulationType}
+                onChange={(event) => this.setRegulation(event.target.value)}
+                aria-describedby="regulationType-helper"
+              >
+                {REGULATION_OPTIONS.map(option => (
+                  <option key={option.value} value={option.value}>
+                    {option.label}
+                  </option>
+                ))}
+              </NativeSelect>
+            </Field>
+            <Field id="identifyingInfo" label={IdentifyingInfoLabelText} helper={IdentifyingInfoHelperText}>
+              <Textarea
+                ref={this.identifyingInfoRef}
+                id="identifyingInfo"
                 defaultValue=""
-                onChange={this.handleCompanyDomainInput}
-                onBlur={this.handleCompanyDomainBlur}
-                margin="normal"
-                required
-                helperText={CompanyDomainHelperText}
+                rows={4}
+                aria-describedby="identifyingInfo-helper"
               />
-              <TextField
-                inputRef={this.companyEmail}
-                variant="outlined"
-                id="companyEmail"
-                label={CompanyEmailLabelText}
-                defaultValue=""
-                onChange={this.handleCompanyEmailInput}
-                margin="normal"
-                required
-                helperText={CompanyEmailHelperText}
-              />
-            </Fragment>
+            </Field>
+          </div>
+
+          {selectedCompany && (
+            <input type="hidden" name="companyUrl" value={selectedCompany.url} />
           )}
-          <TextField
-            inputRef={this.nameRef}
-            variant="outlined"
-            id="name"
-            label={NameLabelText}
-            defaultValue=""
-            margin="normal"
-            required
-            helperText={NameHelperText}
-            autoFocus={!!selectedCompany}
-          />
-          <TextField
-            variant="outlined"
-            id="regulationType"
-            select
-            label={RegulationTypeText}
-            onChange={this.handleInput("regulationType")}
-            required
-            value = {this.state.regulationType}
-            helperText={RegulationTypeHelperText}
-            margin="normal"
-            slotProps={{
-              select: {
-                native: true,
-              }
-            }}
-          >
-            {REGULATION_OPTIONS.map(option => (
-              <option key={option.value} value={option.value}>
-                {option.label}
-              </option>
-            ))}
-          </TextField>
-          <TextField
-            inputRef={this.identifyingInfoRef}
-            variant="outlined"
-            id="identifyingInfo"
-            label={IdentifyingInfoLabelText}
-            defaultValue=""
-            margin="normal"
-            multiline
-            minRows={4}
-            helperText={IdentifyingInfoHelperText}
-          />
-          {this.props.selectedCompany && (
-            <input
-              type="hidden"
-              name="companyUrl"
-              value={this.props.selectedCompany.url}
-            />
-          )}
-          <FormControl
-            variant="outlined"
-            focused={true}
-            component={S.StyledFormControl}
-          >
-            <FormLabel>{FollowUpLabelText}</FormLabel>
+
+          <fieldset className="mt-7 border-t border-rule pt-5">
+            <legend className="float-left w-full text-[0.9375rem] font-bold text-ink">{FollowUpLabelText}</legend>
             <RadioGroup
               name="followup1"
-              sx={{
-                margin: (theme) => theme.spacing(1),
-                flexDirection: "row",
-              }}
-              onChange={this.handleInput("followUp")}
               value={this.state.followUp}
+              onValueChange={(followUp) => this.setState({ followUp })}
+              className="clear-both grid gap-3 pt-3 sm:grid-cols-2"
+              aria-describedby="followUp-helper"
             >
-              <FormControlLabel
-                value="YES"
-                control={<Radio />}
-                label={YesFollowUpLabelText}
-              />
-              <FormControlLabel
-                value="NO"
-                control={<Radio />}
-                label={NoFollowUpLabelText}
-              />
+              {[
+                ["YES", YesFollowUpLabelText],
+                ["NO", NoFollowUpLabelText],
+              ].map(([value, text]) => (
+                <div key={value} className="flex items-start gap-2.5">
+                  <RadioGroupItem value={value} id={`followUp-${value}`} className="mt-px" />
+                  <Label htmlFor={`followUp-${value}`} className="cursor-pointer text-base font-semibold leading-snug">
+                    {text}
+                  </Label>
+                </div>
+              ))}
             </RadioGroup>
-            <FormHelperText>
-              {FollowUpDetailsText}
-              <br/>
-              <br/>
-              {FollowUpDetailsTextWarning}
-            </FormHelperText>
-          </FormControl>
-          <S.StyledFormButton>
+            <div id="followUp-helper" className="mt-3 flex flex-col gap-2 text-sm leading-snug text-ink-3 [&_strong]:font-normal">
+              <p>{FollowUpDetailsText}</p>
+              <p>{FollowUpDetailsTextWarning}</p>
+            </div>
+          </fieldset>
+
+          <div className="mt-7">
             <EmailSendButton
               id="EmailSendButton"
               emailType={this.state.requestType}
@@ -512,8 +506,8 @@ class Form extends Component {
             >
               {SubmitButtonText}
             </EmailSendButton>
-          </S.StyledFormButton>
-        </Paper>
+          </div>
+        </form>
       </div>
     );
   }

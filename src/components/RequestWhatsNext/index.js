@@ -1,8 +1,8 @@
 import React from "react";
 import { Component } from "react";
 import { FormattedMessage } from "react-intl";
-import * as S from "./styles";
-import Button from "@mui/material/Button";
+import { Button } from "@/components/ui/button";
+import { Container } from "../Report";
 import Regulations from "../../utils/regulations";
 import RequestEscalation from "../RequestEscalation";
 import tracking from "../../utils/tracking";
@@ -47,28 +47,30 @@ class WhatsNext extends Component {
     const { requestItem } = this.props;
     const authority = Regulations[requestItem.regulationType].dpa.longName;
     return (
-      <S.StyledButtons>
+      <ul className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-start">
         <li>
           <form onSubmit={this.handleReminderFormSubmit} ref={this.reminderForm}>
-            <S.StyledButton>
-              <EmailSendButton
-                emailType="REMINDER"
-                onClick={this.handleReminderEmailSendClick}
-              >
-                <FormattedMessage
-                  id="request.next.reminderButton"
-                  defaultMessage="Send the organization a reminder email"
-                />
-              </EmailSendButton>
-            </S.StyledButton>
+            <EmailSendButton
+              id="ReminderSendButton"
+              emailType="REMINDER"
+              onClick={this.handleReminderEmailSendClick}
+            >
+              <FormattedMessage
+                id="request.next.reminderButton"
+                defaultMessage="Send the organization a reminder email"
+              />
+            </EmailSendButton>
           </form>
         </li>
         <li>
-          <S.StyledEscalateButton
-            variant="contained"
-            color="primary"
-            type="submit"
-            onClick={e => this.setState({showEscalation: true})}
+          <Button
+            variant="outline"
+            size="lg"
+            type="button"
+            className="h-auto min-h-14 w-full whitespace-normal py-3 leading-tight sm:w-auto"
+            aria-expanded={this.state.showEscalation}
+            aria-controls="escalationForm"
+            onClick={() => this.setState({showEscalation: true})}
           >
             <FormattedMessage
               id="request.next.esclateButton"
@@ -77,37 +79,39 @@ class WhatsNext extends Component {
                 authority: authority,
               }}
             />
-          </S.StyledEscalateButton>
+          </Button>
         </li>
-      </S.StyledButtons>
+      </ul>
     )
   }
 
   render() {
     const { requestItem, days, selectedCompany, intl, status, children} = this.props;
     return (
-      <S.StyledRoot id="whatsNext">
-        <S.StyledContainer>
-          <S.StyledHeader><FormattedMessage id="request.next.whatsNext" defaultMessage="What's next" /></S.StyledHeader>
-          <Recommendations 
-            requestItem={requestItem} 
-            days={days} 
-            selectedCompany={selectedCompany} 
-            status={status}
-          />
-          { this.props.status !== 'SUCCESS' && (
-            this.buttons()
-          )}
-          { this.state.showEscalation && (
-            <RequestEscalation 
+      <section id="whatsNext" className="py-12 md:py-16">
+        <Container>
+          <div className="report-section">
+            <h2 className="report-title px-0"><FormattedMessage id="request.next.whatsNext" defaultMessage="What's next" /></h2>
+            <Recommendations
               requestItem={requestItem}
-              intl={intl}
+              days={days}
+              selectedCompany={selectedCompany}
               status={status}
             />
-          )}
+            { this.props.status !== 'SUCCESS' && (
+              this.buttons()
+            )}
+            { this.state.showEscalation && (
+              <RequestEscalation
+                requestItem={requestItem}
+                intl={intl}
+                status={status}
+              />
+            )}
+          </div>
           {children}
-        </S.StyledContainer>
-      </S.StyledRoot>
+        </Container>
+      </section>
     );
   }
 };

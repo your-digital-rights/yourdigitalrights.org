@@ -4,7 +4,6 @@ import { DynamoDBClient } from "@aws-sdk/client-dynamodb";
 import { DynamoDBDocumentClient, GetCommand } from "@aws-sdk/lib-dynamodb";
 import { NextSeo } from 'next-seo';
 import { withRouter } from "next/router";
-import { styled } from '@mui/material/styles';
 import Subscribe from "../../../components/Subscribe";
 import Footer from "../../../components/Footer";
 import Nav from "../../../components/Nav";
@@ -36,13 +35,6 @@ async function getRequest(id) {
   };
   return await dynamodb.send(new GetCommand(params));
 }
-
-const StyledSubscribeContainer = styled('div')(({ theme }) => ({
-  backgroundColor: theme.palette.primary.main,
-  marginTop: "-145px",
-  paddingTop: "150px",
-  paddingBottom: "30px",
-}));
 
 const Uuid = ({data, router, intl}) => {
   const requestItem = data.item;
@@ -93,6 +85,7 @@ const Uuid = ({data, router, intl}) => {
         languageAlternates = {generateLangLinks(BaseURL)}
       />       
       <Nav />
+      <main>
       <RequestHero
         selectedCompany={data.organization}
         requestItem={requestItem}
@@ -121,11 +114,10 @@ const Uuid = ({data, router, intl}) => {
               status={status}
             />
           </RequestWhatsNext>
-          <StyledSubscribeContainer>
-            <Subscribe page="requests"/>
-          </StyledSubscribeContainer>
         </>
       )}
+      </main>
+      { requestItem.requestEmailSentAt && <Subscribe page="requests"/> }
       <Footer showRoadmap={false}/>
     </div>
   )

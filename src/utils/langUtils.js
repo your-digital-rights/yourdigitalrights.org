@@ -2,7 +2,6 @@ import {DOMAIN} from "./domain";
 import config from "../../ydr-config.json";
 
 const ALT_LANGUAGES = config.altLanguages;
-const TRANSLATION_PSEUDO_LOCAL = 'az';
 
 
 function generateCanonical(base_url, locale) {
@@ -17,4 +16,4 @@ function generateLangLinks(base_url) {
 }
 
 
-export {generateCanonical, generateLangLinks, ALT_LANGUAGES, TRANSLATION_PSEUDO_LOCAL};
+export {generateCanonical, generateLangLinks, ALT_LANGUAGES};

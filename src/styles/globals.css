@@ -1,0 +1,212 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Test report world: pale blue-grey paper, ink, brand blue, one orange for the
+ * selected choice (always with dark text) and one green for "ready" status
+ * (always with dark text). Square corners, one-pixel rules, a three-pixel ink
+ * rule heading every report section.
+ */
+:root {
+  --paper: #f4f7fa;
+  --surface: #ffffff;
+  --ink: #14212e;
+  --ink-2: #2a3949;
+  --ink-3: #566475;
+  --rule: #c5d0db;
+  --rule-soft: #dde4eb;
+  --brand: #005ea5;
+  --brand-hover: #004a83;
+  --brand-tint: #e3eef7;
+  --brand-on: #ffffff;
+  --brand-on-soft: #cfe2f1;
+  --orange: #ea9e13;
+  --orange-hover: #d98f0a;
+  --orange-tint: #fdebc6;
+  --green: #00ae8d;
+  --green-ink: #06261f;
+  --danger: #b3261e;
+
+  /* shadcn/ui contract, mapped onto the world */
+  --radius: 0rem;
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary: var(--brand);
+  --primary-foreground: var(--brand-on);
+  --secondary: var(--surface);
+  --secondary-foreground: var(--ink);
+  --muted: var(--rule-soft);
+  --muted-foreground: var(--ink-3);
+  --accent: var(--brand-tint);
+  --accent-foreground: var(--ink);
+  --destructive: var(--danger);
+  --border: var(--rule);
+  --input: var(--ink);
+  --ring: var(--brand);
+}
+
+@theme inline {
+  --font-sans: var(--font-source-sans), "Source Sans Pro", ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-rule: var(--rule);
+  --color-rule-soft: var(--rule-soft);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-tint: var(--brand-tint);
+  --color-brand-on: var(--brand-on);
+  --color-brand-on-soft: var(--brand-on-soft);
+  --color-orange: var(--orange);
+  --color-orange-hover: var(--orange-hover);
+  --color-orange-tint: var(--orange-tint);
+  --shadow-float: 0 12px 28px rgba(20, 33, 46, 0.14);
+  --color-green: var(--green);
+  --color-green-ink: var(--green-ink);
+  --color-danger: var(--danger);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+  --radius-xl: var(--radius);
+
+  --text-display: 3.25rem;
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.015em;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    scrollbar-color: var(--rule) var(--paper);
+  }
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    font-size: 1rem;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+    caret-color: var(--brand);
+  }
+  ::selection {
+    background: var(--orange-tint);
+    color: var(--ink);
+  }
+  a {
+    text-underline-offset: 3px;
+  }
+  :focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+  }
+  .on-brand :focus-visible {
+    outline-color: var(--brand-on);
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer components {
+  /* A report section: three-pixel ink head rule, tracked caps title. */
+  .report-section {
+    border-top: 3px solid var(--ink);
+  }
+  .report-title {
+    font-size: 0.875rem;
+    line-height: 1;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.875rem 0 0.625rem;
+    color: var(--ink);
+  }
+  .prose-report {
+    color: var(--ink-2);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  .prose-report > * + * {
+    margin-top: 1em;
+  }
+  .prose-report h2 {
+    color: var(--brand);
+    font-weight: 900;
+    font-size: 1.75rem;
+    line-height: 1.15;
+    margin-top: 2em;
+  }
+  .prose-report h3 {
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-top: 1.6em;
+  }
+  .prose-report a {
+    color: var(--brand);
+    font-weight: 700;
+    text-decoration: underline;
+  }
+  .prose-report ul {
+    list-style: disc;
+    padding-left: 1.25em;
+  }
+  .prose-report ol {
+    list-style: decimal;
+    padding-left: 1.25em;
+  }
+  .prose-report li + li {
+    margin-top: 0.4em;
+  }
+  .prose-report strong {
+    color: var(--ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
