@@ -1,101 +1,43 @@
-import { useIntl, FormattedMessage } from "react-intl";
+import { useIntl, FormattedMessage, FormattedNumber } from "react-intl";
 import Footer from "../components/Footer";
 import Nav from "../components/Nav";
-import Paper from "@mui/material/Paper";
-import Typography from "@mui/material/Typography";
-import { container } from "../styles/layout";
-import { styled } from '@mui/material/styles';
 import Subscribe from "../components/Subscribe";
 import { NextSeo } from 'next-seo';
 import {generateCanonical, generateLangLinks} from "../utils/langUtils";
-import Table from '@mui/material/Table';
-import TableBody from '@mui/material/TableBody';
-import TableCell from '@mui/material/TableCell';
-import TableContainer from '@mui/material/TableContainer';
-import TableRow from '@mui/material/TableRow';
 import fetch from "isomorphic-fetch";
 import { withRouter } from "next/router";
 import useSwr from 'swr'
-import CircularProgress from "@mui/material/CircularProgress";
-
-const StyledContainer = styled('div')(({ theme }) => ({
-  position: "relative",
-  ...container,
-  paddingTop: "50px",
-  marginTop: "60px",
-}));
-
-const StyledPaper = styled(Paper)(({ theme }) => ({
-  padding: 30,
-}));
-
-const StyledColumns = styled('div')(({ theme }) => ({
-  marginTop: "2em",
-  display: "flex",
-  [theme.breakpoints.down('md')]: {
-    flexDirection: "column",
-  },
-}));
-
-const StyledColumn = styled('div')(({ theme }) => ({
-  width: "100%",
-  margin: "10px",
-  textAlign: "center",
-  [theme.breakpoints.down('md')]: {
-    width: "100%",
-  },    
-}));
-
-const StyledSubscribeContainer = styled('div')(({ theme }) => ({
-  backgroundColor: theme.palette.primary.main,
-  marginTop: "-145px",
-  paddingTop: "200px",
-  paddingBottom: "30px",
-}));
-
-const StyledTable = styled(TableContainer)(({ theme }) => ({
-  marginTop: "10px",
-  fontSize: "16px"
-}));
-
-const StyledProgress = styled('div')(({ theme }) => ({
-  width: "100%",
-  height: "520px",
-  justifyContent: "center",
-  alignItems: "center",
-  display: "flex",
-  [theme.breakpoints.down('md')]: {
-    height: "200px",
-  },     
-}));
+import { LoaderCircleIcon } from "lucide-react";
+import { Container, PageHead, ReportSection, linkClass } from "../components/Report";
+import { Table, TableBody, TableCell, TableRow } from "@/components/ui/table";
 
 function getTable(data, bucket, message) {
-  if (bucket in data) {
-    return (
-      <StyledColumn>
-        <Typography gutterBottom={true} variant="h7">
-          {message}
-        </Typography>
-        <StyledTable component={Paper} >
-          <Table size="small" >
-            <TableBody>           
-              {data[bucket].map((row) => (
-                <TableRow key={bucket}>
-                  <TableCell style={{fontWeight: "500"}}>{row.requestCount}</TableCell>
-                  <TableCell style={{fontWeight: "500"}}><a href={`/d/${row.companyUrl}`} target="_blank" rel="noreferrer noopener" >{row.companyUrl}</a></TableCell>
-                </TableRow>
-              ))}
-            </TableBody>
-          </Table>
-        </StyledTable>
-      </StyledColumn>
-      );
-    } else {
-      return;
-    }
+  if (!(bucket in data)) return null;
+  return (
+    <ReportSection title={message} titleAs="h3">
+      <Table>
+        <TableBody>
+          {data[bucket].map((row) => (
+            <TableRow key={row.companyUrl}>
+              <TableCell className="w-20 text-right font-bold"><FormattedNumber value={row.requestCount} /></TableCell>
+              <TableCell>
+                <a className={linkClass} href={`/d/${row.companyUrl}`} target="_blank" rel="noreferrer noopener">
+                  {row.companyUrl}
+                </a>
+              </TableCell>
+            </TableRow>
+          ))}
+        </TableBody>
+      </Table>
+    </ReportSection>
+  );
 }
 
-const fetcher = (url) => fetch(url).then((res) => res.json())
+const fetcher = (url) =>
+  fetch(url).then((res) => {
+    if (!res.ok) throw new Error(`Statistics request failed: ${res.status}`);
+    return res.json();
+  });
 
 const Stats = ({ router}) => {
   const intl = useIntl();
@@ -116,76 +58,50 @@ const Stats = ({ router}) => {
         languageAlternates = {generateLangLinks(BaseURL)}
       />    
       <Nav />
-      <StyledContainer>
-        <StyledPaper elevation={2} >
-          <Typography component="h1" variant="h4" gutterBottom={true}>
-            <FormattedMessage
-              id="stats.statsTitle"
-              defaultMessage="Request Statistics"
-            />
-          </Typography>
-          <Typography gutterBottom={true}>
+      <main className="pb-16 md:pb-20">
+        <PageHead
+          title={<FormattedMessage id="stats.statsTitle" defaultMessage="Request Statistics" />}
+          lead={
             <FormattedMessage
               id="stats.statsSubTitle"
               defaultMessage="Our mission is to help individuals regain control of their online privacy by empowering them to request that organizations delete or provide a copy of their personal information. The following statistics show which organizations have received the most requests for different time periods."
             />
-          </Typography>
+          }
+        />
+        <Container>
           { data && (
             <>
-              <StyledColumns>
-                {getTable(
-                  data, 
-                  'week', 
-                  <FormattedMessage 
-                    id="stats.titleWeek" 
-                    defaultMessage="Top requests this week" 
-                  />
-                )}
-                {getTable(
-                  data, 
-                  'month', 
-                  <FormattedMessage 
-                    id="stats.titleMonth" 
-                    defaultMessage="Top requests this month" 
-                  />
-                )}
-                {getTable(
-                  data, 
-                  'year', 
-                  <FormattedMessage 
-                    id="stats.titleYear" 
-                    defaultMessage="Top requests this year" 
-                  />
-                )}
-                {getTable(
-                  data, 
-                  'alltime', 
-                  <FormattedMessage 
-                    id="stats.titleAlltime" 
-                    defaultMessage="Top all-time requests" 
-                  />
-                )}                                                
-              </StyledColumns>
-              <br/>
-              <Typography gutterBottom={true} variant="h5">
-                <FormattedMessage 
-                  id="stats.total" 
-                  defaultMessage="Total requests sent: {requestCount, number}" 
+              <p className="mb-10 text-2xl font-bold text-ink">
+                <FormattedMessage
+                  id="stats.total"
+                  defaultMessage="Total requests sent: {requestCount, number}"
                   values={{ requestCount: data ? data['total'] : "..."}}
                 />
-              </Typography>
+              </p>
+              <div className="grid gap-x-6 gap-y-10 md:grid-cols-2 xl:grid-cols-4">
+                {getTable(data, 'week', <FormattedMessage id="stats.titleWeek" defaultMessage="Top requests this week" />)}
+                {getTable(data, 'month', <FormattedMessage id="stats.titleMonth" defaultMessage="Top requests this month" />)}
+                {getTable(data, 'year', <FormattedMessage id="stats.titleYear" defaultMessage="Top requests this year" />)}
+                {getTable(data, 'alltime', <FormattedMessage id="stats.titleAlltime" defaultMessage="Top all-time requests" />)}
+              </div>
             </>
           )}
-          { !data && (
-            <StyledProgress>
-              <CircularProgress size={48} />
-            </StyledProgress>
+          { error && !data && (
+            <p className="report-section pt-6 text-lg text-ink-2" role="alert">
+              <FormattedMessage
+                id="stats.unavailable"
+                defaultMessage="Statistics are not available right now. Please try again later."
+              />
+            </p>
           )}
-        </StyledPaper>
-      </StyledContainer>
-      <StyledSubscribeContainer>
-            <Subscribe page="org"/>
-      </StyledSubscribeContainer>
+          { !data && !error && (
+            <div className="flex h-52 items-center justify-center md:h-[32rem]" role="status" aria-busy="true">
+              <LoaderCircleIcon aria-hidden="true" className="size-12 animate-spin text-brand" />
+            </div>
+          )}
+        </Container>
+      </main>
+      <Subscribe page="org"/>
       <Footer showRoadmap={false} />
     </div>
   );

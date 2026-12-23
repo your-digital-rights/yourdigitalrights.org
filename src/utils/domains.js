@@ -4,7 +4,6 @@ import fetch from "isomorphic-fetch";
 var allDomains = null;
 var domainDetails = {};
 var dd = null;
-const headers = {'X-API-Key': process.env.NEXT_PUBLIC_DOMAIN_API_KEY};
 
 // "We could not reach the domains API" is not the same answer as "this domain
 // is not in the dataset". Transient failures are raised as this error so that
@@ -70,7 +69,7 @@ async function fetchDomains() {
   if (allDomains == null) {
     // Only a successful lookup gets memoised. Caching a rejection would pin the
     // failure to this process for as long as it stays warm.
-    allDomains = fetch(url, {headers: headers})
+    allDomains = fetch(url)
       .then((response) => {
         if (response.ok) {
           return response.json();
@@ -93,7 +92,7 @@ async function fetchDomainDetails(domain) {
 
   if (!(normalizedDomain in domainDetails)) {
     const url = new URL(`/domains/${encodeURIComponent(normalizedDomain)}`, DOMAINS_API_URL).toString();
-    domainDetails[normalizedDomain] = fetch(url, {headers: headers})
+    domainDetails[normalizedDomain] = fetch(url)
       .then((response) => {
         // A 404 is a real answer -- the domain is absent from the dataset -- so
         // it is safe to remember. Any other non-ok status means we got no answer

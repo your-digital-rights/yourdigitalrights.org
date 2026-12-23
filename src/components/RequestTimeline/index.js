@@ -1,29 +1,42 @@
-import * as S from "./styles";
+import { Container } from "../Report";
 import { FormattedMessage, FormattedDate} from 'react-intl'
 
 const Timeline = ({ requestItem, days }) => {
   const completionRatio = Math.min(days.sinceRequest / (days.reminderTimeLimit * 2), 1);
-  const timelineTrackerStyle = {
-    left: `calc(${Math.floor(completionRatio * 200 - 50)}% - 17px)`,
-  };
-  
+  const sent = typeof requestItem.requestEmailSentAt !== 'undefined';
+
   return (
-    <S.StyledRoot id="requestTimeline">
-      <S.StyledContainer>
-        <S.StyledHeader>
-          <FormattedMessage 
-            id="request.timeline.requestTimeline" 
-            defaultMessage="Your request timeline" 
+    <section id="requestTimeline" className="bg-surface py-10 md:py-12">
+      <Container>
+        <h2 className="report-title px-0">
+          <FormattedMessage
+            id="request.timeline.requestTimeline"
+            defaultMessage="Your request timeline"
           />
-        </S.StyledHeader>
-        <S.StyledTimeline>
+        </h2>
+        {sent && (
+          <div className="relative mb-2 mt-12 h-1.5 bg-rule-soft" aria-hidden="true">
+            <div
+              className="absolute inset-y-0 left-0 bg-brand transition-[width] duration-700 ease-out-expo"
+              style={{ width: `${completionRatio * 100}%` }}
+            />
+            <span className="absolute top-1/2 left-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-surface bg-ink" />
+            <span
+              className="absolute bottom-full mb-2 -translate-x-1/2 whitespace-nowrap bg-brand px-2 py-0.5 text-sm font-bold tabular-nums text-brand-on"
+              style={{ left: `${completionRatio * 100}%` }}
+            >
+              {Math.floor(days.sinceRequest)}
+            </span>
+          </div>
+        )}
+        <ol className="grid grid-cols-3 gap-4 text-left [&>li:nth-child(2)]:text-center [&>li:nth-child(3)]:text-right">
           {typeof requestItem.requestEmailSentAt === 'undefined' && (
-            <S.StyledTimelineItem>
+            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
               <FormattedMessage id="request.timeline.requestNotSent" defaultMessage="Request not sent" />
-            </S.StyledTimelineItem> 
+            </li> 
           )}
           {typeof requestItem.requestEmailSentAt !== 'undefined' && (
-          <S.StyledTimelineItem>
+          <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
             <FormattedMessage id="request.timeline.requestSent" defaultMessage="Request sent" />
             <br />
             <FormattedMessage 
@@ -31,12 +44,11 @@ const Timeline = ({ requestItem, days }) => {
                 defaultMessage="{days, plural, =0 {today} one {yesterday} other {# days ago}}"
                 values={{ days: days.sinceRequest }}
             />
-          </S.StyledTimelineItem>
+          </li>
           )}
           {typeof days.sinceReminder === 'number' && (
-            <S.StyledTimelineItem>
-              <S.StyledTimelineTracker style={timelineTrackerStyle}><span>{ days.sinceRequest }</span></S.StyledTimelineTracker>
-              <FormattedMessage 
+            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
+                            <FormattedMessage 
                 id="request.timeline.reminderSent" 
                 defaultMessage="Reminder sent" 
               />
@@ -46,34 +58,32 @@ const Timeline = ({ requestItem, days }) => {
                 defaultMessage="{days, plural, =0 {today} one {yesterday} other {# days ago}}"
                 values={{ days: days.sinceReminder }} 
               />              
-            </S.StyledTimelineItem>
+            </li>
           )}
           {typeof days.sinceReminder !== 'number' && days.toReminder >= 0 && (
-            <S.StyledTimelineItem>
-              <S.StyledTimelineTracker style={timelineTrackerStyle}><span>{ days.sinceRequest }</span></S.StyledTimelineTracker>
-              <FormattedMessage 
+            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
+                            <FormattedMessage 
                 id="request.timeline.sendReminder" 
                 defaultMessage="Send a reminder"
               />
-              <br/>
+              <br />
               <FormattedMessage 
                 id="request.timeline.sendReminderDays" 
-                defaultMessage="{days, plural, =0 {today} one {tommorow} other {in # days}}"
+                defaultMessage="{days, plural, =0 {today} one {tomorrow} other {in # days}}"
                 values={{ days: days.toReminder }} 
               />
-            </S.StyledTimelineItem>
+            </li>
           )}
           {typeof days.sinceReminder !== 'number' && days.toReminder < 0 && (
-            <S.StyledTimelineItem>
-              <S.StyledTimelineTracker style={timelineTrackerStyle}><span>{ days.sinceRequest }</span></S.StyledTimelineTracker>
-              <FormattedMessage 
+            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
+                            <FormattedMessage 
                 id="request.timeline.sendReminder" 
                 defaultMessage="Send a reminder"
               />
-            </S.StyledTimelineItem>
+            </li>
           )}          
           {typeof days.sinceEscalation === 'number' && (
-            <S.StyledTimelineItem>
+            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
               <FormattedMessage 
                 id="request.timeline.sendEscalation" 
                 defaultMessage="Escalation sent" 
@@ -84,33 +94,33 @@ const Timeline = ({ requestItem, days }) => {
                 defaultMessage="{days, plural, =0 {today} one {yesterday} other {# days ago}}"
                 values={{ days: days.sinceEscalation }} 
               />  
-            </S.StyledTimelineItem>
+            </li>
           )}
           {typeof days.sinceEscalation !== 'number' && days.toEscalation >= 0 && (
-            <S.StyledTimelineItem>
+            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
               <FormattedMessage 
                 id="request.timeline.esclateTo" 
                 defaultMessage="Escalate your request" 
               />
-              <br/>
+              <br />
               <FormattedMessage 
                 id="request.timeline.sendEscalationDays" 
-                defaultMessage="{days, plural, =0 {today} one {tommorow} other {in # days}}"
+                defaultMessage="{days, plural, =0 {today} one {tomorrow} other {in # days}}"
                 values={{ days: days.toEscalation }} 
               />
-            </S.StyledTimelineItem>
+            </li>
           )}
           {typeof days.sinceEscalation !== 'number' && days.toEscalation < 0 && (
-            <S.StyledTimelineItem>
+            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
               <FormattedMessage 
                 id="request.timeline.esclateTo" 
                 defaultMessage="Escalate your request" 
               />
-            </S.StyledTimelineItem>
+            </li>
           )}          
-        </S.StyledTimeline>
-      </S.StyledContainer>
-    </S.StyledRoot>
+        </ol>
+      </Container>
+    </section>
   );
 };
 export default Timeline;

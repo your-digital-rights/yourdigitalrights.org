@@ -1,8 +1,6 @@
 import { Title } from "./text";
-import Typography from "@mui/material/Typography";
-import * as S from "./styles";
-import useMediaQuery from '@mui/material/useMediaQuery';
-import { useTheme } from '@mui/material/styles';
+import { cn } from "cn";
+import { Container } from "../Report";
 
 const items = [
   { name: "Fast Company", image: "/images/press/fastcompany.png", url: "https://www.fastcompany.com/90310803/here-are-the-data-brokers-quietly-buying-and-selling-your-personal-information" },
@@ -20,39 +18,30 @@ const items = [
 
 
 const PressCoverage = () => {
-
-  const theme = useTheme();
-  const slicedItems = useMediaQuery(theme.breakpoints.up('md')) ? items : items.slice(0,4);
   return (
-    <S.Container>
-        <Typography
-          variant={"h5"}
-          gutterBottom={true}
-          component={"h2"}
-        >
-        {Title}
-      </Typography>
-      <S.Inner>
-        <S.GridList>
-          {slicedItems.map((item) => (
-            <S.GridListItem
-              key={item.url}
-            >
-              <a
-                href={item.url}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <S.PressLogo
-                  src={item.image}
-                  alt={item.name}
-                />
-              </a>
-            </S.GridListItem>
-          ))}
-        </S.GridList>
-      </S.Inner>
-    </S.Container>
+    <section aria-labelledby="press-title" className="pb-12 md:pb-16">
+      <Container>
+        <div className="report-section flex flex-col gap-5 pt-4 lg:flex-row lg:items-center lg:gap-10">
+          <h2 id="press-title" className="report-title shrink-0 p-0">
+            {Title}
+          </h2>
+          <ul className="flex flex-wrap items-center gap-x-10 gap-y-5">
+            {items.map((item, index) => (
+              <li key={item.url} className={cn(index >= 4 && "hidden md:block")}>
+                <a
+                  href={item.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block opacity-70 grayscale transition-[opacity,filter] duration-200 hover:opacity-100 hover:grayscale-0"
+                >
+                  <img src={item.image} alt={item.name} loading="lazy" className="h-6 w-auto max-w-[8.5rem] object-contain md:h-7" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Container>
+    </section>
   );
 };
 export default PressCoverage;

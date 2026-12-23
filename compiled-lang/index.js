@@ -4,7 +4,6 @@ import * as de from './de';
 import * as fr from './fr';
 import * as es from './es';
 import * as pt from './pt';
-import * as az from './az';
 import * as ja from './ja';
 import * as zh from './zh';
 import * as th from './th';
@@ -27,4 +26,4 @@ import * as et from './et';
 import * as hi from './hi';
 
 
-export {en, it, es, pt, de, fr, az, ja, zh, th, pl, ro, nl, el, cs, hu, sv, bg, da, sk, fi, hr, lt, sl, lv, et, hi};
+export {en, it, es, pt, de, fr, ja, zh, th, pl, ro, nl, el, cs, hu, sv, bg, da, sk, fi, hr, lt, sl, lv, et, hi};

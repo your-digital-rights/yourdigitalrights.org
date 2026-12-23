@@ -153,11 +153,11 @@ const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
     }
   }
   return (
-    <div>
+    <div className="flex max-w-[66ch] flex-col gap-3 text-[1.0625rem] leading-relaxed text-ink-2 [&_strong]:font-bold [&_strong]:text-ink [&_a]:font-bold [&_a]:text-brand [&_a]:underline [&_a]:underline-offset-[3px]">
       {reply.map((r, i) => {
-        return <span key={i}>{r}</span>
+        return <p key={i}>{r}</p>
       })}
-      <p>{action}</p>
+      {action && <p>{action}</p>}
     </div>
   );
 };
