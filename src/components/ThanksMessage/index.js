@@ -12,6 +12,7 @@ import {useIntl} from 'react-intl';
 import Regulations from "../../utils/regulations";
 import { Container } from "../Report";
 import DeadlineSeal from "../OrgHero/DeadlineSeal";
+import DropPromo from "../DropPromo";
 
 const ThanksMessage = (props) => {
   const intl = useIntl();
@@ -74,6 +75,7 @@ const ThanksMessage = (props) => {
           )}
         </Container>
       </section>
+      <DropPromo />
       <Subscribe/>
     </div>
   );

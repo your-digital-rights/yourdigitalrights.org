@@ -130,6 +130,10 @@ export default {
     this.trackEvent("Wishlist Click");
   },
 
+  trackDrop(source) {
+    this.trackEvent("DROP Click", "DROP From " + source);
+  },
+
   trackFindAnotherOrg() {
     this.trackEvent("Find Another Organization Click");
   },

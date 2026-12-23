@@ -3,6 +3,7 @@ import Link from "next/link";
 import tracking from "../../utils/tracking";
 import { Button } from "@/components/ui/button";
 import { Container } from "../Report";
+import { dropHref, useShowDrop } from "../DropPromo";
 
 const footerLink =
   "text-[0.9375rem] font-semibold text-ink underline decoration-rule underline-offset-[3px] hover:text-brand hover:decoration-brand";
@@ -22,6 +23,7 @@ const DisclaimerText = (
 );
 
 const Footer = ({ showRoadmap = true }) => {
+  const showDrop = useShowDrop();
   return (
     <footer className="bg-paper pb-12 pt-10">
       <Container>
@@ -40,6 +42,23 @@ const Footer = ({ showRoadmap = true }) => {
                 }}
               />
             </li>
+            {showDrop && (
+              <li className="flex flex-wrap items-center gap-2">
+                <a
+                  id="FooterDropLink"
+                  className={footerLink}
+                  target="_blank"
+                  rel="noopener"
+                  href={dropHref("footer")}
+                  onClick={() => tracking.trackDrop("Footer")}
+                >
+                  Digital Rite of Passage
+                </a>
+                <span className="bg-orange-tint px-[7px] py-[3px] text-xs font-bold uppercase tracking-[0.06em] text-ink">
+                  New
+                </span>
+              </li>
+            )}
             <li>
               <FormattedMessage
                 id="footer.stats"
