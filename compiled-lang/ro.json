@@ -1623,6 +1623,42 @@
       "value": " sau solicitați datele dvs."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Alegeți tipul cererii și adăugați-vă numele."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Completați formularul"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Activați asistența inteligentă de urmărire și vă vom trimite un email când va fi momentul să trimiteți o reamintire sau o plângere la agenția de protecție a datelor."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Primiți ajutor dacă nu răspund"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Redactăm noi cererea legală pentru dvs. Se deschide în emailul dvs., gata de trimis."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Trimiteți-o de pe propriul email"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1769,6 +1805,26 @@
     {
       "type": 0,
       "value": "Revizuiește și trimite"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Cererea dvs. se deschide în propriul email, adresată către "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Nu se trimite nimic până nu apăsați butonul de trimitere."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Cererea dvs. se deschide în propriul email. Nu se trimite nimic până nu apăsați butonul de trimitere."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

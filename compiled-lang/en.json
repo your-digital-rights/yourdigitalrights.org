@@ -1623,6 +1623,42 @@
       "value": " account or request your data."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Choose a request type and add your name."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Fill in the form"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Turn on Smart Follow-up and we email you when it is time to send a reminder or a complaint to the regulator."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Get help if they do not reply"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "We write the legal request for you. It opens in your email, ready to send."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Send it from your own email"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1769,6 +1805,26 @@
     {
       "type": 0,
       "value": "Review and Send"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Your request opens in your own email, addressed to "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Nothing goes out until you press send."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Your request opens in your own email. Nothing goes out until you press send."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

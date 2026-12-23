@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Vymažte svůj účet u {domain} nebo si vyžádejte svá data."
   },
+  "orgSteps.fillBody": {
+    "message": "Zvolte typ žádosti a doplňte své jméno."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Vyplňte formulář"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Zapněte chytrou asistenci následných kroků a my vám pošleme e-mail, až bude čas poslat připomínku nebo stížnost úřadu na ochranu osobních údajů."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Pomoc, když neodpoví"
+  },
+  "orgSteps.sendBody": {
+    "message": "Právní žádost za vás sepíšeme. Otevře se ve vašem e-mailu připravená k odeslání."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Odešlete ji ze svého e-mailu"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Abychom zajistili, že organizace splní vaši žádost, pošleme vám e-mail, až přijde čas podniknout další kroky. Budete mít možnost poslat organizaci připomínku, nebo žádost postoupit místnímu úřadu na ochranu osobních údajů."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Zkontrolovat a odeslat"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Vaše žádost se otevře ve vašem vlastním e-mailu s adresou {email}. Nic se neodešle, dokud nestisknete Odeslat."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Vaše žádost se otevře ve vašem vlastním e-mailu. Nic se neodešle, dokud nestisknete Odeslat."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Podpora"

@@ -1,4 +1,4 @@
-import { useIntl } from "react-intl";
+import { useIntl, FormattedMessage } from "react-intl";
 import { useState } from "react";
 import AboutOrg, { OrgProfile } from "../../components/AboutOrg";
 import Subscribe from "../../components/Subscribe";
@@ -8,35 +8,40 @@ import Nav from "../../components/Nav";
 import PersonalInfoForm from "../../components/PersonalInfoForm";
 import SearchForm from "../../components/SearchForm";
 import { Container, ReportSection } from "../../components/Report";
-import {
-  Title as HowItWorksTitle,
-  SearchTitle,
-  SearchBody,
-  FillInTitle,
-  FillInBody,
-  SendTitle,
-  SendBody,
-} from "../../components/HowItWorks/text";
+import { Title as HowItWorksTitle } from "../../components/HowItWorks/text";
 import { fetchDomainDetails } from "../../utils/domains";
 import { NextSeo } from 'next-seo';
 import {generateCanonical, generateLangLinks} from "../../utils/langUtils";
 import { withRouter } from "next/router";
 
 const STEPS = [
-  { title: SearchTitle, body: SearchBody },
-  { title: FillInTitle, body: FillInBody },
-  { title: SendTitle, body: SendBody },
+  {
+    title: <FormattedMessage id="orgSteps.fillTitle" defaultMessage="Fill in the form" />,
+    body: <FormattedMessage id="orgSteps.fillBody" defaultMessage="Choose a request type and add your name." />,
+  },
+  {
+    title: <FormattedMessage id="orgSteps.sendTitle" defaultMessage="Send it from your own email" />,
+    body: <FormattedMessage id="orgSteps.sendBody" defaultMessage="We write the legal request for you. It opens in your email, ready to send." />,
+  },
+  {
+    title: <FormattedMessage id="orgSteps.followUpTitle" defaultMessage="Get help if they do not reply" />,
+    body: <FormattedMessage id="orgSteps.followUpBody" defaultMessage="Turn on Smart Follow-up and we email you when it is time to send a reminder or a complaint to the regulator." />,
+  },
 ];
 
-// The three steps, compact, for the left column of the report.
-function HowItWorksSteps() {
+// What happens, in order, beside the form. The sequence is the information,
+// so the steps carry numbers.
+function OrgSteps() {
   return (
-    <ReportSection title={HowItWorksTitle}>
+    <ReportSection id="org-steps" title={HowItWorksTitle}>
       <ol>
         {STEPS.map((step, index) => (
-          <li key={index} className="grid grid-cols-[1.75rem_1fr] gap-x-2 border-t border-rule py-2.5 text-[0.9375rem] leading-snug text-ink-2">
-            <span aria-hidden="true" className="font-black text-brand">{index + 1}</span>
-            <p><strong className="font-bold text-ink">{step.title}</strong> {step.body}</p>
+          <li key={index} className="grid grid-cols-[2.25rem_1fr] gap-x-3 border-t border-rule py-3 first:border-t-0 first:pt-1">
+            <span aria-hidden="true" className="text-[1.75rem] font-black leading-none text-brand tabular-nums">{index + 1}</span>
+            <div>
+              <p className="text-base font-bold leading-snug text-ink">{step.title}</p>
+              <p className="mt-0.5 text-[0.9375rem] leading-snug text-ink-2">{step.body}</p>
+            </div>
           </li>
         ))}
       </ol>
@@ -83,8 +88,8 @@ const Org = ({ organization, router, newOrg }) => {
         <Hero selectedCompany={organization} regulationType={regulationType} />
         <Container className="grid gap-10 pb-16 md:pb-20 lg:grid-cols-12 lg:gap-6">
           <div className="order-2 flex flex-col gap-8 lg:order-1 lg:col-span-5">
+            <OrgSteps />
             {!newOrg && organization && <AboutOrg selectedCompany={organization} />}
-            <HowItWorksSteps />
             {!newOrg && organization && <OrgProfile selectedCompany={organization} />}
           </div>
           <div className="order-1 lg:order-2 lg:col-span-6 lg:col-start-7">

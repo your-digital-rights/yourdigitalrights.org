@@ -1631,6 +1631,42 @@
       "value": " alebo požiadajte o Vaše údaje."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Vyberte typ žiadosti a zadajte svoje meno."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Vyplňte formulár"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Zapnite inteligentnú pomoc s nadväzujúcimi krokmi a pošleme vám e-mail, keď bude čas poslať pripomienkový e-mail alebo sťažnosť úradu na ochranu údajov."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Pomoc, ak neodpovedia"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Právnu žiadosť napíšeme za vás. Otvorí sa vo vašom e-maile, pripravená na odoslanie."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Odošlite ju zo svojho e-mailu"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1777,6 +1813,26 @@
     {
       "type": 0,
       "value": "Skontrolovať a odoslať"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Vaša žiadosť sa otvorí vo vašom vlastnom e-maile, adresovaná na "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Nič sa neodošle, kým nestlačíte Odoslať."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Vaša žiadosť sa otvorí vo vašom vlastnom e-maile. Nič sa neodošle, kým nestlačíte Odoslať."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

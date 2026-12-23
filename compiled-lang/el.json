@@ -1627,6 +1627,42 @@
       "value": " ή αιτηθείτε τα δεδομένα σας."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Επιλέξτε τύπο αιτήματος και προσθέστε το όνομά σας."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Συμπληρώστε τη φόρμα"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Ενεργοποιήστε την Έξυπνη Βοήθεια Παρακολούθησης και θα σας στείλουμε email όταν έρθει η ώρα για υπενθύμιση ή για καταγγελία στην αρχή προστασίας δεδομένων."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Βοήθεια αν δεν απαντήσουν"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Συντάσσουμε για εσάς το νομικό αίτημα. Ανοίγει στο email σας, έτοιμο για αποστολή."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Στείλτε το από το δικό σας email"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1773,6 +1809,26 @@
     {
       "type": 0,
       "value": "Αναθεωρήστε και στείλτε"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Το αίτημά σας ανοίγει στο δικό σας email, με παραλήπτη το "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Τίποτα δεν αποστέλλεται μέχρι να πατήσετε αποστολή."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Το αίτημά σας ανοίγει στο δικό σας email. Τίποτα δεν αποστέλλεται μέχρι να πατήσετε αποστολή."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

@@ -1619,6 +1619,42 @@
       "value": "-konto eller begär dina uppgifter."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Välj typ av förfrågan och ange ditt namn."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Fyll i formuläret"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Aktivera smart uppföljningsassistans så mejlar vi dig när det är dags att skicka en påminnelse eller ett klagomål till dataskyddsmyndigheten."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Få hjälp om de inte svarar"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Vi skriver den juridiska förfrågan åt dig. Den öppnas i din e-post, redo att skickas."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Skicka från din egen e-post"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1765,6 +1801,26 @@
     {
       "type": 0,
       "value": "Granska och skicka"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Din förfrågan öppnas i din egen e-post, adresserad till "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Inget skickas förrän du trycker på skicka."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Din förfrågan öppnas i din egen e-post. Inget skickas förrän du trycker på skicka."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

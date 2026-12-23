@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Verwijder uw {domain}-account of vraag uw gegevens op."
   },
+  "orgSteps.fillBody": {
+    "message": "Kies een soort verzoek en vul uw naam in."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Vul het formulier in"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Schakel slimme opvolghulp in en wij mailen u wanneer het tijd is om een herinnering of een klacht naar de gegevensbeschermingsautoriteit te sturen."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Hulp als ze niet reageren"
+  },
+  "orgSteps.sendBody": {
+    "message": "Wij schrijven het juridische verzoek voor u. Het opent in uw e-mail, klaar om te versturen."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Verstuur het vanuit uw eigen e-mail"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Om ervoor te zorgen dat de organisatie aan uw verzoek voldoet, sturen we u een e-mail wanneer het tijd is om verdere actie te ondernemen. U krijgt dan de keuze om de organisatie een herinneringsmail te sturen of te escaleren naar de lokale gegevensbeschermingsautoriteit."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Controleren en verzenden"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Uw verzoek opent in uw eigen e-mail, gericht aan {email}. Er wordt niets verstuurd totdat u op verzenden drukt."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Uw verzoek opent in uw eigen e-mail. Er wordt niets verstuurd totdat u op verzenden drukt."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Ondersteuning"

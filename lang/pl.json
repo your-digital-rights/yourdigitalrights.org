@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Usuń swoje konto {domain} lub poproś o swoje dane."
   },
+  "orgSteps.fillBody": {
+    "message": "Wybierz rodzaj żądania i podaj swoje imię i nazwisko."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Wypełnij formularz"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Włącz inteligentne wsparcie w kontynuacji, a powiadomimy Cię e-mailem, gdy nadejdzie czas na wysłanie przypomnienia lub skargi do organu ds. ochrony danych."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Pomoc, gdy nie odpowiadają"
+  },
+  "orgSteps.sendBody": {
+    "message": "Napiszemy za Ciebie żądanie prawne. Otworzy się ono w Twojej poczcie, gotowe do wysłania."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Wyślij ze swojej poczty e-mail"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Aby mieć pewność, że organizacja wypełni Twoje żądanie, poinformujemy Cię e-mailem, gdy nadejdzie czas na dalsze działanie. Otrzymasz możliwość wysłania organizacji wiadomości przypominającej lub eskalacji do lokalnego organu ds. ochrony danych."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Przejrzyj i wyślij"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Twoje żądanie otworzy się w Twojej poczcie e-mail, zaadresowane do {email}. Nic nie zostanie wysłane, dopóki nie klikniesz „Wyślij”."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Twoje żądanie otworzy się w Twojej poczcie e-mail. Nic nie zostanie wysłane, dopóki nie klikniesz „Wyślij”."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Wsparcie"

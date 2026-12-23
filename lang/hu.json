@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Töröltesse {domain} fiókját, vagy kérje adatait."
   },
+  "orgSteps.fillBody": {
+    "message": "Válaszd ki a kérelem típusát, és add meg a neved."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Töltsd ki az űrlapot"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Kapcsold be az Okos nyomon követést, és e-mailt küldünk, amikor ideje emlékeztetőt vagy panaszt küldeni az adatvédelmi hatóságnak."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Segítség, ha nem válaszolnak"
+  },
+  "orgSteps.sendBody": {
+    "message": "Megírjuk helyetted a jogi kérelmet. A levelezőprogramodban nyílik meg, küldésre készen."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Küldd el a saját e-mailedből"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Annak érdekében, hogy biztosítsuk a szervezet kérelmednek megfelelő teljesítését, e-mailt küldünk neked, ha további lépésekre van szükség. Választhatsz, hogy emlékeztető e-mailt küldesz a szervezetnek, vagy jelented az ügyet a helyi adatvédelmi hatóságnál."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Ellenőrzés és küldés"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "A kérelmed a saját levelezőprogramodban nyílik meg, {email} címzettel. Semmi sem megy el, amíg meg nem nyomod a küldés gombot."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "A kérelmed a saját levelezőprogramodban nyílik meg. Semmi sem megy el, amíg meg nem nyomod a küldés gombot."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Támogatás"

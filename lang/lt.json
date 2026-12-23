@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Ištrinkite savo {domain} paskyrą arba paprašykite savo duomenų."
   },
+  "orgSteps.fillBody": {
+    "message": "Pasirinkite užklausos tipą ir įrašykite savo vardą."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Užpildykite formą"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Įjunkite išmanų tolesnių veiksmų pagalbininką, ir mes el. paštu pranešime, kada laikas siųsti priminimą arba skundą duomenų apsaugos institucijai."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Pagalba, jei organizacija neatsako"
+  },
+  "orgSteps.sendBody": {
+    "message": "Teisinę užklausą parengsime už jus. Ji atsidarys jūsų el. pašte, paruošta išsiųsti."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Išsiųskite iš savo el. pašto"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Kad užtikrintume, jog organizacija vykdo jūsų užklausą, el. paštu informuosime jus, kada reikėtų imtis tolesnių veiksmų. Tuomet turėsite galimybę išsiųsti organizacijai priminimo laišką arba kreiptis į vietinę duomenų apsaugos instituciją."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Peržiūrėti ir išsiųsti"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Jūsų užklausa atsidarys jūsų el. pašte, adresuota {email}. Niekas nebus išsiųsta, kol nepaspausite siuntimo mygtuko."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Jūsų užklausa atsidarys jūsų el. pašte. Niekas nebus išsiųsta, kol nepaspausite siuntimo mygtuko."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Pagalba"

@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Ștergeți-vă contul {domain} sau solicitați datele dvs."
   },
+  "orgSteps.fillBody": {
+    "message": "Alegeți tipul cererii și adăugați-vă numele."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Completați formularul"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Activați asistența inteligentă de urmărire și vă vom trimite un email când va fi momentul să trimiteți o reamintire sau o plângere la agenția de protecție a datelor."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Primiți ajutor dacă nu răspund"
+  },
+  "orgSteps.sendBody": {
+    "message": "Redactăm noi cererea legală pentru dvs. Se deschide în emailul dvs., gata de trimis."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Trimiteți-o de pe propriul email"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Pentru a vă asigura că organizația respectă cererea dvs., vă vom trimite un email când va fi momentul să luați măsuri suplimentare. Veți avea posibilitatea de a trimite un email de reamintire organizației sau de a escalada situația la agenția locală de protecție a datelor."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Revizuiește și trimite"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Cererea dvs. se deschide în propriul email, adresată către {email}. Nu se trimite nimic până nu apăsați butonul de trimitere."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Cererea dvs. se deschide în propriul email. Nu se trimite nimic până nu apăsați butonul de trimitere."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Asistență"

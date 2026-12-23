@@ -1623,6 +1623,42 @@
       "value": " kontu vai pieprasiet savus datus."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Izvēlieties pieprasījuma veidu un ievadiet savu vārdu."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Aizpildiet veidlapu"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Ieslēdziet viedo turpinājuma palīdzību, un mēs jums nosūtīsim e-pastu, kad būs laiks sūtīt atgādinājumu vai sūdzību datu aizsardzības iestādei."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Palīdzība, ja atbildes nav"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Mēs sagatavosim juridisko pieprasījumu jūsu vietā. Tas atvērsies jūsu e-pastā, gatavs nosūtīšanai."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Nosūtiet no sava e-pasta"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1769,6 +1805,26 @@
     {
       "type": 0,
       "value": "Pārskatīt un Nosūtīt"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Jūsu pieprasījums atvērsies jūsu e-pastā, adresēts "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Nekas netiks nosūtīts, kamēr nenospiedīsiet nosūtīšanas pogu."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Jūsu pieprasījums atvērsies jūsu e-pastā. Nekas netiks nosūtīts, kamēr nenospiedīsiet nosūtīšanas pogu."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

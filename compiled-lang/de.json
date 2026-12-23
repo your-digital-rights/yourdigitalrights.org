@@ -1601,6 +1601,42 @@
       "value": " Konto oder fordern Sie Ihre Daten an."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Wählen Sie eine Art der Anfrage und geben Sie Ihren Namen ein."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Formular ausfüllen"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Aktivieren Sie Smart Follow-up Assistance, und wir benachrichtigen Sie per E-Mail, wenn es Zeit für eine Erinnerung oder eine Beschwerde bei der Datenschutzagentur ist."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Hilfe, wenn keine Antwort kommt"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Wir verfassen die rechtliche Anfrage für Sie. Sie öffnet sich in Ihrem E-Mail-Programm, bereit zum Senden."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Von Ihrer eigenen E-Mail senden"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1747,6 +1783,26 @@
     {
       "type": 0,
       "value": "Überprüfen und senden"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Ihre Anfrage öffnet sich in Ihrem eigenen E-Mail-Programm, adressiert an "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Nichts wird verschickt, bevor Sie auf Senden klicken."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Ihre Anfrage öffnet sich in Ihrem eigenen E-Mail-Programm. Nichts wird verschickt, bevor Sie auf Senden klicken."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

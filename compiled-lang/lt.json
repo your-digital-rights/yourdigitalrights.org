@@ -1623,6 +1623,42 @@
       "value": " paskyrą arba paprašykite savo duomenų."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Pasirinkite užklausos tipą ir įrašykite savo vardą."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Užpildykite formą"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Įjunkite išmanų tolesnių veiksmų pagalbininką, ir mes el. paštu pranešime, kada laikas siųsti priminimą arba skundą duomenų apsaugos institucijai."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Pagalba, jei organizacija neatsako"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Teisinę užklausą parengsime už jus. Ji atsidarys jūsų el. pašte, paruošta išsiųsti."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Išsiųskite iš savo el. pašto"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1769,6 +1805,26 @@
     {
       "type": 0,
       "value": "Peržiūrėti ir išsiųsti"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Jūsų užklausa atsidarys jūsų el. pašte, adresuota "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Niekas nebus išsiųsta, kol nepaspausite siuntimo mygtuko."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Jūsų užklausa atsidarys jūsų el. pašte. Niekas nebus išsiųsta, kol nepaspausite siuntimo mygtuko."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

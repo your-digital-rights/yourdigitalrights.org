@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "删除您的 {domain} 帐户或请求您的数据。"
   },
+  "orgSteps.fillBody": {
+    "message": "选择请求类型并填写您的姓名。"
+  },
+  "orgSteps.fillTitle": {
+    "message": "填写表单"
+  },
+  "orgSteps.followUpBody": {
+    "message": "开启智能跟进帮助后，当需要发送提醒或向数据保护机构投诉时，我们会通过电子邮件通知您。"
+  },
+  "orgSteps.followUpTitle": {
+    "message": "对方未回复时获得帮助"
+  },
+  "orgSteps.sendBody": {
+    "message": "我们为您撰写法律请求。它会在您的邮箱中打开，随时可以发送。"
+  },
+  "orgSteps.sendTitle": {
+    "message": "从您自己的邮箱发送"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "为了确保该组织遵守您的请求，我们将在采取进一步行动的时候给您发送电子邮件。 您将被赋予发送提醒电子邮件或升级到本地数据保护机构的选择。"
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "审核并发送"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "您的请求将在您自己的邮箱中打开，收件人为 {email}。在您点击发送之前，不会发出任何内容。"
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "您的请求将在您自己的邮箱中打开。在您点击发送之前，不会发出任何内容。"
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "支持"

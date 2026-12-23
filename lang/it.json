@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Elimina il tuo account {domain} o richiedi i tuoi dati."
   },
+  "orgSteps.fillBody": {
+    "message": "Scegli un tipo di richiesta e aggiungi il tuo nome."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Compila il modulo"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Attiva l'assistenza di follow-up intelligente e ti invieremo un'email quando sarà il momento di mandare un promemoria o un reclamo all'agenzia di protezione dei dati."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Ricevi aiuto se non rispondono"
+  },
+  "orgSteps.sendBody": {
+    "message": "Scriviamo noi la richiesta legale per te. Si apre nella tua email, pronta da inviare."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Inviala dalla tua email"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Per garantire che l'organizzazione rispetti la tua richiesta, ti invieremo un'email quando sarà il momento di intraprendere ulteriori azioni. Ti verrà data la scelta di inviare all'organizzazione una e-mail di promemoria, o di aumentare all'agenzia di protezione dei dati locale."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Rivedi e Invia"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "La tua richiesta si apre nella tua email, indirizzata a {email}. Non parte nulla finché non premi invia."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "La tua richiesta si apre nella tua email. Non parte nulla finché non premi invia."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Supporto"

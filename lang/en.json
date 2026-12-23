@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Delete your {domain} account or request your data."
   },
+  "orgSteps.fillBody": {
+    "message": "Choose a request type and add your name."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Fill in the form"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Turn on Smart Follow-up and we email you when it is time to send a reminder or a complaint to the regulator."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Get help if they do not reply"
+  },
+  "orgSteps.sendBody": {
+    "message": "We write the legal request for you. It opens in your email, ready to send."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Send it from your own email"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "To ensure that the organization complies with your request, we will email you when it’s time to take further action. You will be given the choice to send the organization a reminder email, or to escalate to the local data protection agency."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Review and Send"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Your request opens in your own email, addressed to {email}. Nothing goes out until you press send."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Your request opens in your own email. Nothing goes out until you press send."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Support"

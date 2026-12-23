@@ -1619,6 +1619,42 @@
       "value": " 帐户或请求您的数据。"
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "选择请求类型并填写您的姓名。"
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "填写表单"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "开启智能跟进帮助后，当需要发送提醒或向数据保护机构投诉时，我们会通过电子邮件通知您。"
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "对方未回复时获得帮助"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "我们为您撰写法律请求。它会在您的邮箱中打开，随时可以发送。"
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "从您自己的邮箱发送"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1765,6 +1801,26 @@
     {
       "type": 0,
       "value": "审核并发送"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "您的请求将在您自己的邮箱中打开，收件人为 "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": "。在您点击发送之前，不会发出任何内容。"
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "您的请求将在您自己的邮箱中打开。在您点击发送之前，不会发出任何内容。"
     }
   ],
   "personalInfoForm.supportButtonCTA": [

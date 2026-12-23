@@ -22,7 +22,7 @@ import {
   AccessRequestLabelText,
   DeletionRequestLabelText,
 } from "./text";
-import { injectIntl } from "react-intl";
+import { injectIntl, FormattedMessage } from "react-intl";
 import React, { Component, Fragment } from "react";
 import fetch from "isomorphic-fetch";
 import tracking from "../../utils/tracking";
@@ -506,6 +506,20 @@ class Form extends Component {
             >
               {SubmitButtonText}
             </EmailSendButton>
+            <p id="send-hint" className="mt-3 max-w-[52ch] text-sm leading-snug text-ink-3">
+              {selectedCompany && selectedCompany.email ? (
+                <FormattedMessage
+                  id="personalInfoForm.sendHint"
+                  defaultMessage="Your request opens in your own email, addressed to {email}. Nothing goes out until you press send."
+                  values={{ email: <span className="font-semibold text-ink-2 [overflow-wrap:anywhere]">{selectedCompany.email}</span> }}
+                />
+              ) : (
+                <FormattedMessage
+                  id="personalInfoForm.sendHintGeneric"
+                  defaultMessage="Your request opens in your own email. Nothing goes out until you press send."
+                />
+              )}
+            </p>
           </div>
         </form>
       </div>

@@ -1619,6 +1619,42 @@
       "value": "-konto eller anmod om dine data."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Vælg en type anmodning, og tilføj dit navn."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Udfyld formularen"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Slå Smart Opfølgning til, så sender vi dig en e-mail, når det er tid til at sende en påmindelse eller en klage til databeskyttelsesmyndigheden."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Få hjælp, hvis de ikke svarer"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Vi skriver den juridiske anmodning for dig. Den åbner i din e-mail, klar til at blive sendt."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Send den fra din egen e-mail"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1765,6 +1801,26 @@
     {
       "type": 0,
       "value": "Gennemse og send"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Din anmodning åbner i din egen e-mail, adresseret til "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Intet bliver sendt, før du trykker send."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Din anmodning åbner i din egen e-mail. Intet bliver sendt, før du trykker send."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

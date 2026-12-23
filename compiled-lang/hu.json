@@ -1639,6 +1639,42 @@
       "value": " fiókját, vagy kérje adatait."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Válaszd ki a kérelem típusát, és add meg a neved."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Töltsd ki az űrlapot"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Kapcsold be az Okos nyomon követést, és e-mailt küldünk, amikor ideje emlékeztetőt vagy panaszt küldeni az adatvédelmi hatóságnak."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Segítség, ha nem válaszolnak"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Megírjuk helyetted a jogi kérelmet. A levelezőprogramodban nyílik meg, küldésre készen."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Küldd el a saját e-mailedből"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1785,6 +1821,26 @@
     {
       "type": 0,
       "value": "Ellenőrzés és küldés"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "A kérelmed a saját levelezőprogramodban nyílik meg, "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": " címzettel. Semmi sem megy el, amíg meg nem nyomod a küldés gombot."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "A kérelmed a saját levelezőprogramodban nyílik meg. Semmi sem megy el, amíg meg nem nyomod a küldés gombot."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

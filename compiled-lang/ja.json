@@ -1585,6 +1585,42 @@
       "value": " アカウントを削除するか、データをリクエストしてください。"
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "リクエストの種類を選び、お名前を入力してください。"
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "フォームに入力する"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "スマートフォローアップアシスタンスを有効にすると、リマインダーやデータ保護機関への苦情を送るべき時期をメールでお知らせします。"
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "返信がない場合もサポート"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "法的なリクエストは私たちが作成します。メールで開くので、そのまま送信できます。"
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "ご自身のメールから送信する"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1731,6 +1767,26 @@
     {
       "type": 0,
       "value": "内容を確認して送信する"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "リクエストは "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": " 宛てに、ご自身のメールで開きます。送信ボタンを押すまで何も送られません。"
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "リクエストはご自身のメールで開きます。送信ボタンを押すまで何も送られません。"
     }
   ],
   "personalInfoForm.supportButtonCTA": [

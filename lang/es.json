@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Elimina tu cuenta {domain} o solicita tus datos."
   },
+  "orgSteps.fillBody": {
+    "message": "Elija un tipo de petición y añada su nombre."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Rellene el formulario"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Active la Asistencia de Seguimiento Inteligente y le enviaremos un correo cuando sea el momento de mandar un recordatorio o una reclamación a la agencia de protección de datos."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Reciba ayuda si no responden"
+  },
+  "orgSteps.sendBody": {
+    "message": "Redactamos la petición legal por usted. Se abre en su correo electrónico, lista para enviar."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Envíela desde su propio correo"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Para asegurarse de que la organización cumple con su petición, le enviaremos un correo electrónico cuando llegue el momento de tomar medidas adicionales. Se le dará la opción de enviar un correo electrónico de recordatorio a la organización o de escalar a la agencia local de protección de datos."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Revisar y enviar"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Su petición se abre en su propio correo electrónico, dirigida a {email}. No se envía nada hasta que pulse enviar."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Su petición se abre en su propio correo electrónico. No se envía nada hasta que pulse enviar."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Soporte"

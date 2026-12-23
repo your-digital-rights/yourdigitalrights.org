@@ -1597,6 +1597,42 @@
       "value": " o solicita tus datos."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Elija un tipo de petición y añada su nombre."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Rellene el formulario"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Active la Asistencia de Seguimiento Inteligente y le enviaremos un correo cuando sea el momento de mandar un recordatorio o una reclamación a la agencia de protección de datos."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Reciba ayuda si no responden"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Redactamos la petición legal por usted. Se abre en su correo electrónico, lista para enviar."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Envíela desde su propio correo"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1743,6 +1779,26 @@
     {
       "type": 0,
       "value": "Revisar y enviar"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Su petición se abre en su propio correo electrónico, dirigida a "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". No se envía nada hasta que pulse enviar."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Su petición se abre en su propio correo electrónico. No se envía nada hasta que pulse enviar."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

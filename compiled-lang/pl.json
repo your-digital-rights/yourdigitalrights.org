@@ -1623,6 +1623,42 @@
       "value": " lub poproś o swoje dane."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Wybierz rodzaj żądania i podaj swoje imię i nazwisko."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Wypełnij formularz"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Włącz inteligentne wsparcie w kontynuacji, a powiadomimy Cię e-mailem, gdy nadejdzie czas na wysłanie przypomnienia lub skargi do organu ds. ochrony danych."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Pomoc, gdy nie odpowiadają"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Napiszemy za Ciebie żądanie prawne. Otworzy się ono w Twojej poczcie, gotowe do wysłania."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Wyślij ze swojej poczty e-mail"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1769,6 +1805,26 @@
     {
       "type": 0,
       "value": "Przejrzyj i wyślij"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Twoje żądanie otworzy się w Twojej poczcie e-mail, zaadresowane do "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Nic nie zostanie wysłane, dopóki nie klikniesz „Wyślij”."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Twoje żądanie otworzy się w Twojej poczcie e-mail. Nic nie zostanie wysłane, dopóki nie klikniesz „Wyślij”."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Slet din {domain}-konto eller anmod om dine data."
   },
+  "orgSteps.fillBody": {
+    "message": "Vælg en type anmodning, og tilføj dit navn."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Udfyld formularen"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Slå Smart Opfølgning til, så sender vi dig en e-mail, når det er tid til at sende en påmindelse eller en klage til databeskyttelsesmyndigheden."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Få hjælp, hvis de ikke svarer"
+  },
+  "orgSteps.sendBody": {
+    "message": "Vi skriver den juridiske anmodning for dig. Den åbner i din e-mail, klar til at blive sendt."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Send den fra din egen e-mail"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "For at sikre, at organisationen efterlever din anmodning, sender vi dig en e-mail, når det er tid til at tage yderligere skridt. Du får valget mellem at sende organisationen en påmindelsesmail eller at eskalere til den lokale databeskyttelsesmyndighed."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Gennemse og send"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Din anmodning åbner i din egen e-mail, adresseret til {email}. Intet bliver sendt, før du trykker send."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Din anmodning åbner i din egen e-mail. Intet bliver sendt, før du trykker send."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Støt"

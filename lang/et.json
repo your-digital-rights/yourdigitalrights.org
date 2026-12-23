@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Kustutage oma {domain} konto või taotlege oma andmeid."
   },
+  "orgSteps.fillBody": {
+    "message": "Valige päringu tüüp ja lisage oma nimi."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Täitke vorm"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Lülitage sisse nutikas järelkontroll ja saadame teile e-kirja, kui on aeg saata meeldetuletus või kaebus andmekaitseasutusele."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Abi, kui nad ei vasta"
+  },
+  "orgSteps.sendBody": {
+    "message": "Koostame juriidilise päringu teie eest. See avaneb teie e-postis saatmiseks valmis."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Saatke see oma e-postist"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Selleks, et tagada organisatsiooni vastavus teie päringule, saadame teile e-kirja, kui on aeg võtta täiendavaid meetmeid. Teil on võimalus saata organisatsioonile meeldetuletav e-kiri või esitada kaebus kohalikule andmekaitseasutusele."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Vaata üle ja saada"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Teie päring avaneb teie enda e-postis, adressaadiks {email}. Midagi ei saadeta enne, kui vajutate saatmisnuppu."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Teie päring avaneb teie enda e-postis. Midagi ei saadeta enne, kui vajutate saatmisnuppu."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Tugi"

@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Poista {domain}-tilisi tai pyydä tietojasi."
   },
+  "orgSteps.fillBody": {
+    "message": "Valitse pyynnön tyyppi ja lisää nimesi."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Täytä lomake"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Ota älykäs jatkoseuranta käyttöön, niin lähetämme sinulle sähköpostia, kun on aika lähettää muistutus tai valitus tietosuojavirastolle."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Apua, jos he eivät vastaa"
+  },
+  "orgSteps.sendBody": {
+    "message": "Kirjoitamme oikeudellisen pyynnön puolestasi. Se avautuu sähköpostiisi valmiina lähetettäväksi."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Lähetä omasta sähköpostistasi"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Varmistaaksemme, että organisaatio noudattaa pyyntöäsi, lähetämme sinulle sähköpostia, kun on aika toimia. Voit tällöin lähettää organisaatiolle muistutusviestin tai ilmoittaa asiasta paikalliselle tietosuojavirastolle."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Tarkista ja lähetä"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Pyyntösi avautuu omaan sähköpostiisi osoitettuna vastaanottajalle {email}. Mitään ei lähetetä ennen kuin painat lähetä."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Pyyntösi avautuu omaan sähköpostiisi. Mitään ei lähetetä ennen kuin painat lähetä."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Tuki"

@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Radera ditt {domain}-konto eller begär dina uppgifter."
   },
+  "orgSteps.fillBody": {
+    "message": "Välj typ av förfrågan och ange ditt namn."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Fyll i formuläret"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Aktivera smart uppföljningsassistans så mejlar vi dig när det är dags att skicka en påminnelse eller ett klagomål till dataskyddsmyndigheten."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Få hjälp om de inte svarar"
+  },
+  "orgSteps.sendBody": {
+    "message": "Vi skriver den juridiska förfrågan åt dig. Den öppnas i din e-post, redo att skickas."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Skicka från din egen e-post"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "För att säkerställa att organisationen uppfyller din förfrågan, kommer vi att skicka e-post när det är dags att vidta ytterligare åtgärder. Du får då välja att skicka en påminnelse via e-post till organisationen eller att eskalera ärendet till den lokala dataskyddsmyndigheten."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Granska och skicka"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Din förfrågan öppnas i din egen e-post, adresserad till {email}. Inget skickas förrän du trycker på skicka."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Din förfrågan öppnas i din egen e-post. Inget skickas förrän du trycker på skicka."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Stöd"

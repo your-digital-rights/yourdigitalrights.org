@@ -1623,6 +1623,42 @@
       "value": " ali zahtevajte svoje podatke."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Izberite vrsto zahteve in dodajte svoje ime."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Izpolnite obrazec"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Vklopite pametno pomoč pri nadaljnjem ukrepanju in po e-pošti vam bomo sporočili, kdaj je čas za pošiljanje opomnika ali pritožbe organu za varstvo podatkov."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Pomoč, če ne odgovorijo"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Pravno zahtevo napišemo namesto vas. Odpre se v vaši e-pošti, pripravljena za pošiljanje."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Pošljite jo s svojega e-poštnega naslova"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1769,6 +1805,26 @@
     {
       "type": 0,
       "value": "Preglej in pošlji"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Vaša zahteva se odpre v vaši e-pošti, naslovljena na "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Nič ne bo poslano, dokler ne pritisnete Pošlji."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Vaša zahteva se odpre v vaši e-pošti. Nič ne bo poslano, dokler ne pritisnete Pošlji."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

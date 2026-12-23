@@ -1595,6 +1595,42 @@
       "value": " खाता हटाएं या अपने डेटा का अनुरोध करें।"
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "अनुरोध का प्रकार चुनें और अपना नाम जोड़ें।"
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "फ़ॉर्म भरें"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "स्मार्ट फॉलो-अप सहायता चालू करें और जब रिमाइंडर या डेटा संरक्षण एजेंसी को शिकायत भेजने का समय होगा, हम आपको ईमेल करेंगे।"
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "जवाब न मिले तो मदद पाएं"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "हम आपके लिए कानूनी अनुरोध लिखते हैं। यह आपके ईमेल में खुलता है, भेजने के लिए तैयार।"
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "इसे अपने ईमेल से भेजें"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1741,6 +1777,26 @@
     {
       "type": 0,
       "value": "समीक्षा करें और भेजें"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "आपका अनुरोध आपके अपने ईमेल में "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": " को संबोधित होकर खुलता है। जब तक आप भेजें नहीं दबाते, कुछ भी नहीं जाता।"
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "आपका अनुरोध आपके अपने ईमेल में खुलता है। जब तक आप भेजें नहीं दबाते, कुछ भी नहीं जाता।"
     }
   ],
   "personalInfoForm.supportButtonCTA": [

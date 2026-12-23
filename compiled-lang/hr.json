@@ -1623,6 +1623,42 @@
       "value": " račun ili zatražite kopiju svojih podataka."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Odaberite vrstu zahtjeva i dodajte svoje ime."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Ispunite obrazac"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Uključite pametnu pomoć pri praćenju i javit ćemo vam e-poštom kada bude vrijeme za podsjetnik ili pritužbu agenciji za zaštitu podataka."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Pomoć ako ne odgovore"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Pravni zahtjev pišemo umjesto vas. Otvara se u vašoj e-pošti, spreman za slanje."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Pošaljite ga sa svoje e-pošte"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1769,6 +1805,26 @@
     {
       "type": 0,
       "value": "Pregledajte i pošaljite"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Vaš se zahtjev otvara u vašoj e-pošti, naslovljen na "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Ništa se ne šalje dok ne pritisnete Pošalji."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Vaš se zahtjev otvara u vašoj e-pošti. Ništa se ne šalje dok ne pritisnete Pošalji."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

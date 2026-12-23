@@ -1623,6 +1623,42 @@
       "value": "-tilisi tai pyydä tietojasi."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Valitse pyynnön tyyppi ja lisää nimesi."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Täytä lomake"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Ota älykäs jatkoseuranta käyttöön, niin lähetämme sinulle sähköpostia, kun on aika lähettää muistutus tai valitus tietosuojavirastolle."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Apua, jos he eivät vastaa"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Kirjoitamme oikeudellisen pyynnön puolestasi. Se avautuu sähköpostiisi valmiina lähetettäväksi."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Lähetä omasta sähköpostistasi"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1769,6 +1805,26 @@
     {
       "type": 0,
       "value": "Tarkista ja lähetä"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Pyyntösi avautuu omaan sähköpostiisi osoitettuna vastaanottajalle "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Mitään ei lähetetä ennen kuin painat lähetä."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Pyyntösi avautuu omaan sähköpostiisi. Mitään ei lähetetä ennen kuin painat lähetä."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

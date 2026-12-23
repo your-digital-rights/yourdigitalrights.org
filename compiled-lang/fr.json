@@ -1623,6 +1623,42 @@
       "value": " ou demandez vos données."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Choisissez un type de demande et indiquez votre nom."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Remplissez le formulaire"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Activez l'assistance de suivi intelligente et nous vous enverrons un courriel lorsqu'il sera temps d'envoyer un rappel ou une plainte à l'agence de protection des données."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "De l'aide s'ils ne répondent pas"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Nous rédigeons la demande juridique pour vous. Elle s'ouvre dans votre messagerie, prête à être envoyée."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Envoyez-la depuis votre propre adresse e-mail"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1768,7 +1804,27 @@
   "personalInfoForm.sendButton": [
     {
       "type": 0,
-      "value": "Personnaliser et envoyer"
+      "value": "Vérifier et envoyer"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Votre demande s'ouvre dans votre propre messagerie, adressée à "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Rien n'est envoyé tant que vous n'appuyez pas sur Envoyer."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Votre demande s'ouvre dans votre propre messagerie. Rien n'est envoyé tant que vous n'appuyez pas sur Envoyer."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

@@ -1623,6 +1623,42 @@
       "value": " konto või taotlege oma andmeid."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Valige päringu tüüp ja lisage oma nimi."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Täitke vorm"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Lülitage sisse nutikas järelkontroll ja saadame teile e-kirja, kui on aeg saata meeldetuletus või kaebus andmekaitseasutusele."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Abi, kui nad ei vasta"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Koostame juriidilise päringu teie eest. See avaneb teie e-postis saatmiseks valmis."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Saatke see oma e-postist"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1769,6 +1805,26 @@
     {
       "type": 0,
       "value": "Vaata üle ja saada"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "Teie päring avaneb teie enda e-postis, adressaadiks "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Midagi ei saadeta enne, kui vajutate saatmisnuppu."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "Teie päring avaneb teie enda e-postis. Midagi ei saadeta enne, kui vajutate saatmisnuppu."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

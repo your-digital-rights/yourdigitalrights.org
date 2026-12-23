@@ -39,6 +39,18 @@ typography:
     fontWeight: 900
     lineHeight: 1.08
     letterSpacing: "-0.01em"
+  headline-sm:
+    fontFamily: "Source Sans Pro, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "2rem"
+    fontWeight: 900
+    lineHeight: 1.08
+    letterSpacing: "-0.01em"
+  step-figure:
+    fontFamily: "Source Sans Pro, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "1.75rem"
+    fontWeight: 900
+    lineHeight: 1
+    fontFeature: "\"tnum\""
   figure:
     fontFamily: "Source Sans Pro, ui-sans-serif, system-ui, sans-serif"
     fontSize: "2.25rem"
@@ -177,6 +189,11 @@ components:
     backgroundColor: "{colors.brand}"
     textColor: "{colors.brand-on}"
     padding: "56px 0"
+  subscription-slip:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.none}"
+    padding: "36px 40px 40px"
 ---
 
 # Design System: YourDigitalRights.org
@@ -202,9 +219,9 @@ The world is pale blue-grey paper, dark ink, and the brand blue doing almost all
 A cool, near-monochrome paper-and-ink palette with one dominant brand blue and two warm-and-fresh accents held on a short leash.
 
 ### Primary
-- **Report Blue** (#005ea5): headings (h1 and section headings), links, the primary button, the site header, brand bands (subscribe, donate closing band), step numbers, figures on the about page, and the deadline seal. Hover state is **Deep Report Blue** (#004a83).
+- **Report Blue** (#005ea5): headings (h1 and section headings), links, the primary button, the site header, the donate closing band, step numbers, figures on the about page, and the deadline seal. Hover state is **Deep Report Blue** (#004a83).
 - **Blue Wash** (#e3eef7): hover fill for outline buttons, ghost buttons, table rows and unselected choice options, and the disabled fill of the primary button.
-- **On Blue** (#ffffff) and **Soft On Blue** (#cfe2f1): text on Report Blue. Soft On Blue carries body text and disclaimers inside brand bands.
+- **On Blue** (#ffffff) and **Soft On Blue** (#cfe2f1): text on Report Blue. Soft On Blue carries body text and disclaimers inside the brand band.
 
 ### Secondary
 - **Seal Orange** (#ea9e13): the selected option in the request-type toggle, and the Donate buttons (header, mobile menu, footer roadmap button, donate page). Always with ink text. **Pressed Orange** (#d98f0a) is the Donate button hover. **Orange Wash** (#fdebc6) is the text-selection highlight and the disabled Donate fill.
@@ -237,7 +254,7 @@ The direction contract limited orange to the selected choice. The build also fil
 ### Hierarchy
 - **Display Hero** (900, 4rem, line-height 1, -0.02em): the home page and thank-you headline only. Drops to 2.75rem on phones.
 - **Display** (900, 3.25rem, line-height 1.02, -0.015em): the h1 on organization pages and content page heads, in Report Blue, measure capped near 22 to 24 characters. Drops to 2.375 to 2.5rem on phones. Request pages and the delete page use 2.875rem.
-- **Headline** (900, 2.25rem, line-height 1.08, -0.01em): section headings in blue on content pages (2rem on phones, 2.5rem for How it works on desktop). Brand band headings (subscribe, donate closing band) use the same weight in white at 2rem to 2.75rem.
+- **Headline** (900, 2.25rem, line-height 1.08, -0.01em): section headings in blue on content pages (2rem on phones, 2.5rem for How it works on desktop). The donate closing band heading uses the same weight in white at 2rem to 2.75rem. The subscription slip heading is blue at 2rem.
 - **Figure** (900, 2.25rem, line-height 1, tabular): impact numbers on the about page. The seal number uses the same treatment at 4.25rem.
 - **Title** (700, 1.25rem): h3 headings inside report sections. Accordion questions use 700 at 1.125rem.
 - **Lead** (400, 1.1875rem): the subtitle under a display heading, in Ink 2, measure about 58 to 60 characters.
@@ -256,7 +273,7 @@ The direction contract limited orange to the selected choice. The build also fil
 
 The page sits on one shared measure: a 1248px container, centred, with 20px side margins on phones, 32px from 640px, and none from 1280px. From the desktop breakpoint (1024px) content uses a 12-column grid with a 24px gutter.
 
-On the organization page the facts (About table, How it works steps, In their own words) take columns 1 to 5, column 6 is left empty as air, and the request form takes columns 7 to 12. On phones the form comes first and the facts follow, so the form starts high on the first screen. The page head uses the 12-column grid from 768px: heading and lead on columns 1 to 9, seal on columns 10 to 12. On phones the seal sits beside the lead.
+On the organization page the facts (How it works steps first, then the About table and In their own words) take columns 1 to 5, so the three steps sit beside the form on the first screen, column 6 is left empty as air, and the request form takes columns 7 to 12. On phones the form comes first and the facts follow, so the form starts high on the first screen. The page head uses the 12-column grid from 768px: heading and lead on columns 1 to 9, seal on columns 10 to 12. On phones the seal sits beside the lead.
 
 Content pages (about, donate) use columns 1 to 7 for prose and columns 9 to 12 for a sticky aside report (impact figures, ways to give). The footer uses columns 1 to 3 for links and 5 to 12 for the disclaimer.
 
@@ -316,10 +333,10 @@ On request pages, each request status is a square chip, at least 44px high, with
 The language menu and the send-options menu open as square Sheet White panels with a one-pixel Rule border, 4px inner padding and the Float shadow. Items are square, and the focused item fills Blue Wash. The selected language carries a blue check.
 
 ### Report section and fact table
-A report section is a three-pixel Ink top rule, then a tracked-caps Report Title, then content. A fact table row is a two-column grid (label at up to 40% width in Ink 3, value in Ink) with a one-pixel Rule above and 10px vertical padding. Numbered steps use the same row with a 900-weight blue number in a narrow left column.
+A report section is a three-pixel Ink top rule, then a tracked-caps Report Title, then content. A fact table row is a two-column grid (label at up to 40% width in Ink 3, value in Ink) with a one-pixel Rule above and 10px vertical padding. Numbered steps use the same row with a 900-weight blue number in a narrow left column. On the organization page the numbers are 1.75rem, each step a bold Ink title over one Ink 2 sentence.
 
 ### Request form panel
-The form sits in a Sheet White panel that opens on the three-pixel Ink rule and closes with one-pixel Rule sides and bottom, 20px padding on phones and 28px from 640px. It opens with a short semibold instruction line, then the fields, a ruled follow-up section with radio options, and the split send button.
+The form sits in a Sheet White panel that opens on the three-pixel Ink rule and closes with one-pixel Rule sides and bottom, 20px padding on phones and 28px from 640px. It opens with a short semibold instruction line, then the fields, a ruled follow-up section with radio options, and the split send button. Under the button a small Ink 3 note says where the request goes, with the organization's address in semibold Ink 2.
 
 ### Navigation
 A 72px Report Blue header with the logo at left, 600-weight white links that grow a 2px white underline from the left on hover (200ms), and the language menu and Donate button at right. Below 1024px the links collapse into a right-side sheet on Report Paper with the Float shadow: full-width rows at least 48px high divided by Rule lines, with the Donate button full width. On organization pages a Sheet White search strip with a bottom Rule sits directly under the header.
@@ -330,8 +347,11 @@ Data tables (stats) use 0.8125rem tracked-caps Ink column heads, one-pixel Rule 
 ### Accordion
 FAQ items are rows divided by Rule lines. The question is 1.125rem bold Ink with a blue chevron at right. Hover and the open state turn the question blue, and the chevron rotates over 300ms.
 
-### Brand bands
-Full-width Report Blue sections (Subscribe to Privacy Alerts, the donate closing band) with a white headline, Soft On Blue body text and white focus outlines.
+### Brand band
+The donate closing band is a full-width Report Blue section with a white headline, Soft On Blue body text and white focus outlines.
+
+### Subscription slip
+Privacy Alerts signup is set as the tear-off subscription slip of a consumer magazine: a Sheet White slip on Report Paper, edged with a two-pixel dashed Ink 3 cut line, with a line-drawn scissors icon sitting on the top edge near the left. The blue headline and Ink 2 pitch take the left half, the email field and Subscribe button the right. On phones they stack.
 
 ### Deadline Seal (signature)
 A Report Blue disc, 120px on phones and 188px from 768px, wrapped in the seal ring. Inside, stacked and centred: a tracked-caps label ("Time to comply"), the number of days in 900 weight (2.5rem on phones, 4.25rem on desktop) with tabular figures, and a short line naming the law. It reads the regulation chosen in the form and re-renders when it changes, fading and scaling the number in over 500ms on the expo ease-out, and announces the change politely to screen readers. It appears on the organization page head and on request pages, at the right of the head on wider screens.

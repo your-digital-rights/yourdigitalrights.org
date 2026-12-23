@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "{domain} アカウントを削除するか、データをリクエストしてください。"
   },
+  "orgSteps.fillBody": {
+    "message": "リクエストの種類を選び、お名前を入力してください。"
+  },
+  "orgSteps.fillTitle": {
+    "message": "フォームに入力する"
+  },
+  "orgSteps.followUpBody": {
+    "message": "スマートフォローアップアシスタンスを有効にすると、リマインダーやデータ保護機関への苦情を送るべき時期をメールでお知らせします。"
+  },
+  "orgSteps.followUpTitle": {
+    "message": "返信がない場合もサポート"
+  },
+  "orgSteps.sendBody": {
+    "message": "法的なリクエストは私たちが作成します。メールで開くので、そのまま送信できます。"
+  },
+  "orgSteps.sendTitle": {
+    "message": "ご自身のメールから送信する"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "企業や団体を確実にあなたのリクエストに従わせるため、アクションが必要となる時点で企業や団体に対してリマインダーメールを送信します。リマインダーメールを送信するか、地域のデータ保護機関にエスカレーションするかは、選択することができます。"
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "内容を確認して送信する"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "リクエストは {email} 宛てに、ご自身のメールで開きます。送信ボタンを押すまで何も送られません。"
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "リクエストはご自身のメールで開きます。送信ボタンを押すまで何も送られません。"
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "サポート"

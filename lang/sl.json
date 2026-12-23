@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Izbrišite svoj račun za {domain} ali zahtevajte svoje podatke."
   },
+  "orgSteps.fillBody": {
+    "message": "Izberite vrsto zahteve in dodajte svoje ime."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Izpolnite obrazec"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Vklopite pametno pomoč pri nadaljnjem ukrepanju in po e-pošti vam bomo sporočili, kdaj je čas za pošiljanje opomnika ali pritožbe organu za varstvo podatkov."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Pomoč, če ne odgovorijo"
+  },
+  "orgSteps.sendBody": {
+    "message": "Pravno zahtevo napišemo namesto vas. Odpre se v vaši e-pošti, pripravljena za pošiljanje."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Pošljite jo s svojega e-poštnega naslova"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Da se prepričamo, da organizacija izpolnjuje vašo zahtevo, vam bomo poslali e-pošto, ko bo čas za dodatno ukrepanje. Takrat boste lahko izbrali, ali boste organizaciji poslali opomnik ali pa zadevo predali lokalnemu organu za varstvo podatkov."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Preglej in pošlji"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Vaša zahteva se odpre v vaši e-pošti, naslovljena na {email}. Nič ne bo poslano, dokler ne pritisnete Pošlji."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Vaša zahteva se odpre v vaši e-pošti. Nič ne bo poslano, dokler ne pritisnete Pošlji."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Podpora"

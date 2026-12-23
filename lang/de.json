@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Löschen Sie Ihr {domain} Konto oder fordern Sie Ihre Daten an."
   },
+  "orgSteps.fillBody": {
+    "message": "Wählen Sie eine Art der Anfrage und geben Sie Ihren Namen ein."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Formular ausfüllen"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Aktivieren Sie Smart Follow-up Assistance, und wir benachrichtigen Sie per E-Mail, wenn es Zeit für eine Erinnerung oder eine Beschwerde bei der Datenschutzagentur ist."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Hilfe, wenn keine Antwort kommt"
+  },
+  "orgSteps.sendBody": {
+    "message": "Wir verfassen die rechtliche Anfrage für Sie. Sie öffnet sich in Ihrem E-Mail-Programm, bereit zum Senden."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Von Ihrer eigenen E-Mail senden"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Um sicherzustellen, dass die Organisation Ihre Anfrage erfüllt, werden wir Ihnen eine E-Mail schicken, sobald es Zeit ist, weitere Maßnahmen zu ergreifen. Sie erhalten die Wahl, der Organisation eine Erinnerungs-E-Mail zu senden oder sich an die örtliche Datenschutzagentur zu wenden."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Überprüfen und senden"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Ihre Anfrage öffnet sich in Ihrem eigenen E-Mail-Programm, adressiert an {email}. Nichts wird verschickt, bevor Sie auf Senden klicken."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Ihre Anfrage öffnet sich in Ihrem eigenen E-Mail-Programm. Nichts wird verschickt, bevor Sie auf Senden klicken."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Unterstützung"

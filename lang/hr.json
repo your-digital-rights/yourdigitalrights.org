@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Izbrišite svoj {domain} račun ili zatražite kopiju svojih podataka."
   },
+  "orgSteps.fillBody": {
+    "message": "Odaberite vrstu zahtjeva i dodajte svoje ime."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Ispunite obrazac"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Uključite pametnu pomoć pri praćenju i javit ćemo vam e-poštom kada bude vrijeme za podsjetnik ili pritužbu agenciji za zaštitu podataka."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Pomoć ako ne odgovore"
+  },
+  "orgSteps.sendBody": {
+    "message": "Pravni zahtjev pišemo umjesto vas. Otvara se u vašoj e-pošti, spreman za slanje."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Pošaljite ga sa svoje e-pošte"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Kako biste bili sigurni da se organizacija pridržava vašeg zahtjeva, obavijestit ćemo vas kada bude vrijeme za daljnje postupanje. Moći ćete odabrati slanje podsjetničke e-pošte organizaciji ili podnošenje pritužbe lokalnoj agenciji za zaštitu podataka."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Pregledajte i pošaljite"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Vaš se zahtjev otvara u vašoj e-pošti, naslovljen na {email}. Ništa se ne šalje dok ne pritisnete Pošalji."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Vaš se zahtjev otvara u vašoj e-pošti. Ništa se ne šalje dok ne pritisnete Pošalji."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Podrška"

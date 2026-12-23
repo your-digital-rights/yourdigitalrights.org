@@ -1597,6 +1597,42 @@
       "value": " o richiedi i tuoi dati."
     }
   ],
+  "orgSteps.fillBody": [
+    {
+      "type": 0,
+      "value": "Scegli un tipo di richiesta e aggiungi il tuo nome."
+    }
+  ],
+  "orgSteps.fillTitle": [
+    {
+      "type": 0,
+      "value": "Compila il modulo"
+    }
+  ],
+  "orgSteps.followUpBody": [
+    {
+      "type": 0,
+      "value": "Attiva l'assistenza di follow-up intelligente e ti invieremo un'email quando sarà il momento di mandare un promemoria o un reclamo all'agenzia di protezione dei dati."
+    }
+  ],
+  "orgSteps.followUpTitle": [
+    {
+      "type": 0,
+      "value": "Ricevi aiuto se non rispondono"
+    }
+  ],
+  "orgSteps.sendBody": [
+    {
+      "type": 0,
+      "value": "Scriviamo noi la richiesta legale per te. Si apre nella tua email, pronta da inviare."
+    }
+  ],
+  "orgSteps.sendTitle": [
+    {
+      "type": 0,
+      "value": "Inviala dalla tua email"
+    }
+  ],
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
@@ -1743,6 +1779,26 @@
     {
       "type": 0,
       "value": "Rivedi e Invia"
+    }
+  ],
+  "personalInfoForm.sendHint": [
+    {
+      "type": 0,
+      "value": "La tua richiesta si apre nella tua email, indirizzata a "
+    },
+    {
+      "type": 1,
+      "value": "email"
+    },
+    {
+      "type": 0,
+      "value": ". Non parte nulla finché non premi invia."
+    }
+  ],
+  "personalInfoForm.sendHintGeneric": [
+    {
+      "type": 0,
+      "value": "La tua richiesta si apre nella tua email. Non parte nulla finché non premi invia."
     }
   ],
   "personalInfoForm.supportButtonCTA": [

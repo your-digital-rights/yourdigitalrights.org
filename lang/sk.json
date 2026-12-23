@@ -605,6 +605,24 @@
   "orgHero.title": {
     "message": "Vymažte svoj účet {domain} alebo požiadajte o Vaše údaje."
   },
+  "orgSteps.fillBody": {
+    "message": "Vyberte typ žiadosti a zadajte svoje meno."
+  },
+  "orgSteps.fillTitle": {
+    "message": "Vyplňte formulár"
+  },
+  "orgSteps.followUpBody": {
+    "message": "Zapnite inteligentnú pomoc s nadväzujúcimi krokmi a pošleme vám e-mail, keď bude čas poslať pripomienkový e-mail alebo sťažnosť úradu na ochranu údajov."
+  },
+  "orgSteps.followUpTitle": {
+    "message": "Pomoc, ak neodpovedia"
+  },
+  "orgSteps.sendBody": {
+    "message": "Právnu žiadosť napíšeme za vás. Otvorí sa vo vašom e-maile, pripravená na odoslanie."
+  },
+  "orgSteps.sendTitle": {
+    "message": "Odošlite ju zo svojho e-mailu"
+  },
   "personalInfoForm.FollowUpDetails": {
     "message": "Aby sme zaistili, že organizácia vyhovie vašej žiadosti, pošleme vám e-mail, keď bude čas podniknúť ďalšie kroky. Budete mať možnosť poslať organizácii pripomienkový e-mail alebo sa obrátiť na miestny úrad na ochranu údajov."
   },
@@ -670,6 +688,12 @@
   },
   "personalInfoForm.sendButton": {
     "message": "Skontrolovať a odoslať"
+  },
+  "personalInfoForm.sendHint": {
+    "message": "Vaša žiadosť sa otvorí vo vašom vlastnom e-maile, adresovaná na {email}. Nič sa neodošle, kým nestlačíte Odoslať."
+  },
+  "personalInfoForm.sendHintGeneric": {
+    "message": "Vaša žiadosť sa otvorí vo vašom vlastnom e-maile. Nič sa neodošle, kým nestlačíte Odoslať."
   },
   "personalInfoForm.supportButtonCTA": {
     "message": "Podpora"
