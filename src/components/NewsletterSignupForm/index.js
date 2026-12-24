@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import * as S from "./styles";
+import { cn } from "cn";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 
 const SUBSTACK_PAID_SUBSCRIBE_URL =
   "https://newsletter.yourdigitalrights.org/subscribe?utm_source=embed&utm_content=consciousdigital";
@@ -111,12 +113,18 @@ const NewsletterSignupForm = ({
     }
   };
 
+  const inverted = tone === "inverted";
+  const disclaimerLink = cn(
+    "underline underline-offset-[3px]",
+    inverted ? "text-brand-on hover:decoration-2" : "text-brand hover:text-brand-hover"
+  );
+
   return (
-    <S.StyledContainer layout={layout} tone={tone} ref={containerRef}>
+    <div ref={containerRef} className={cn("w-full", layout === "compact" ? "max-w-xl" : "max-w-2xl")}>
       {hasEnteredViewport ? (
         <>
-          <S.StyledForm onSubmit={onSubmit} noValidate>
-            <S.StyledInput
+          <form onSubmit={onSubmit} noValidate className="flex flex-col gap-3 sm:flex-row sm:gap-0">
+            <Input
               type="email"
               name="email"
               placeholder={placeholder}
@@ -124,49 +132,58 @@ const NewsletterSignupForm = ({
               onChange={(event) => setEmail(event.target.value)}
               required
               aria-label="Email address"
-              tone={tone}
+              className={cn("sm:flex-1", inverted && "border-brand-on placeholder:text-ink-3")}
             />
-            <S.StyledSubmitButton type="submit" disabled={!canSubmit}>
+            <Button
+              type="submit"
+              variant={inverted ? "donate" : "default"}
+              disabled={!canSubmit}
+              aria-busy={isSubmitting || undefined}
+              className="sm:min-w-[9.5rem]"
+            >
               {buttonText}
-            </S.StyledSubmitButton>
-          </S.StyledForm>
+            </Button>
+          </form>
           {(errorMessage || successMessage) && (
-            <S.StyledStatus
+            <p
               role="status"
-              statusType={errorMessage ? "error" : "success"}
-              tone={tone}
+              className={cn(
+                "mt-3 text-[0.9375rem] font-semibold",
+                inverted ? "text-brand-on" : errorMessage ? "text-danger" : "text-ink"
+              )}
             >
               {errorMessage || successMessage}
-            </S.StyledStatus>
+            </p>
           )}
         </>
       ) : (
-        <S.StyledSkeleton aria-hidden="true">
-          <S.StyledSkeletonInput tone={tone} />
-          <S.StyledSkeletonButton tone={tone} />
-        </S.StyledSkeleton>
+        <div aria-hidden="true" className="flex flex-col gap-3 sm:flex-row sm:gap-0">
+          <div className={cn("h-12 sm:flex-1", inverted ? "bg-brand-on/15" : "bg-rule-soft")} />
+          <div className={cn("h-12 sm:w-[9.5rem]", inverted ? "bg-brand-on/25" : "bg-rule")} />
+        </div>
       )}
-      <S.StyledDisclaimer tone={tone}>
+      <p className={cn("mt-3 text-sm leading-snug", inverted ? "text-brand-on-soft" : "text-ink-3")}>
         By subscribing you agree to{" "}
-        <S.StyledDisclaimerLink href={SUBSTACK_TERMS_OF_USE_URL} target="_blank" rel="noopener noreferrer">
+        <a className={disclaimerLink} href={SUBSTACK_TERMS_OF_USE_URL} target="_blank" rel="noopener noreferrer">
           Substack&apos;s Terms of Use
-        </S.StyledDisclaimerLink>
+        </a>
         ,{" "}
         their{" "}
-        <S.StyledDisclaimerLink href={SUBSTACK_PRIVACY_POLICY_URL} target="_blank" rel="noopener noreferrer">
+        <a className={disclaimerLink} href={SUBSTACK_PRIVACY_POLICY_URL} target="_blank" rel="noopener noreferrer">
           Privacy Policy
-        </S.StyledDisclaimerLink>{" "}
+        </a>{" "}
         and their{" "}
-        <S.StyledDisclaimerLink
+        <a
+          className={disclaimerLink}
           href={SUBSTACK_INFORMATION_COLLECTION_NOTICE_URL}
           target="_blank"
           rel="noopener noreferrer"
         >
           Information collection notice
-        </S.StyledDisclaimerLink>
+        </a>
         .
-      </S.StyledDisclaimer>
-    </S.StyledContainer>
+      </p>
+    </div>
   );
 };
 

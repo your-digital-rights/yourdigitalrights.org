@@ -1,20 +1,13 @@
 import React from "react";
-import CircularProgress from "@mui/material/CircularProgress";
 import { Component } from "react";
 import Downshift from "downshift";
 import { FormattedMessage, injectIntl } from "react-intl";
-import Search from '@mui/icons-material/Search';
-import Input from "@mui/material/Input";
-import InputAdornment from "@mui/material/InputAdornment";
-import ListItemText from "@mui/material/ListItemText";
-import MenuItem from "@mui/material/MenuItem";
-import MenuList from "@mui/material/MenuList";
-import Paper from "@mui/material/Paper";
+import { LoaderCircleIcon, SearchIcon } from "lucide-react";
+import { cn } from "cn";
 import { fetchDomains } from "../../utils/domains";
 import tracker from "../../utils/tracking";
 import Router from "next/router";
 import ImageWithFallback from '../../utils/image';
-import * as S from "./styles";
 
 
 class Form extends Component {
@@ -159,58 +152,52 @@ class Form extends Component {
     });
   }
 
-  renderInput = (InputProps) => {
+  renderInput = (inputProps) => {
+    const { autoFocus = true, size = "lg" } = this.props;
     const label = this.props.intl.formatMessage({
       id: "search.companyPlaceholder",
       defaultMessage: "Search for an organization"
     });
+    const loading = this.state.companyNameSearch && this.state.loadingCompanies;
     return (
-          <div>
-            <Input
-              {...InputProps}
-              id="companyNameSearch"
-              onInput={this.handleInput}
-              value={this.state.companyNameSearch}
-              startAdornment={
-                <InputAdornment position="start" component={S.StyledSearchIcon}>
-                  <Search/>
-                </InputAdornment>
-              }
-              endAdornment={
-                this.state.companyNameSearch && this.state.loadingCompanies ? (
-                  <CircularProgress size={24} />
-                ) : null
-              }
-              disableUnderline={true}
-              placeholder={label}
-              label={label}
-              fullWidth={true}
-              sx={{
-                padding: "6px 16px",
-              }}
-              autoComplete="off"
-              autoFocus
-            />
-          </div>
+      <div className="relative">
+        <SearchIcon
+          aria-hidden="true"
+          className={cn("pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-ink", size === "lg" ? "size-6" : "size-5")}
+        />
+        <input
+          {...inputProps}
+          id="companyNameSearch"
+          type="search"
+          onInput={this.handleInput}
+          value={this.state.companyNameSearch}
+          placeholder={label}
+          aria-label={label}
+          autoComplete="off"
+          autoFocus={autoFocus}
+          className={cn(
+            "w-full appearance-none border border-ink bg-surface pr-12 text-ink outline-none transition-[box-shadow,border-color] duration-150 placeholder:text-ink-3 hover:border-brand focus-visible:border-brand focus-visible:shadow-[inset_0_0_0_1px_var(--brand)] [&::-webkit-search-cancel-button]:hidden",
+            size === "lg" ? "h-14 pl-13 text-lg" : "h-11 pl-11 text-base"
+          )}
+        />
+        {loading ? (
+          <LoaderCircleIcon aria-hidden="true" className="absolute top-1/2 right-4 size-5 -translate-y-1/2 animate-spin text-brand" />
+        ) : null}
+      </div>
     );
   };
 
-  renderSuggestion = ({
-    result,
-    i,
-    highlightedIndex,
-    selectedItem,
-    itemProps,
-  }) => {
+  renderSuggestion = ({ result, i, highlightedIndex, itemProps }) => {
     const isHighlighted = highlightedIndex === i;
-    var src = `https://logo.uplead.com/${result.url}`;
+    const src = `https://logo.uplead.com/${result.url}`;
     return (
-      <MenuItem
-        button="true"
+      <li
         key={result.url}
-        selected={isHighlighted}
-        dense={true}
         {...itemProps}
+        className={cn(
+          "search-result flex min-h-12 cursor-pointer items-center gap-3 border-t border-rule-soft px-4 py-2 text-base text-ink first:border-t-0",
+          isHighlighted && "bg-brand-tint"
+        )}
       >
         <ImageWithFallback
           role="presentation"
@@ -221,74 +208,63 @@ class Form extends Component {
           alt=""
           fallbackSrc="/images/Keep-it-private.png"
         />
-        <ListItemText
-          disableTypography={true}
-          component={S.StyledSearchItem}
-          primary={`${result.name} (${result.url})`}
-          id={`search-result-${result.url}`}
-        />
-      </MenuItem>
+        <span id={`search-result-${result.url}`} className="min-w-0 truncate">
+          {`${result.name} (${result.url})`}
+        </span>
+      </li>
     );
   };
 
   render() {
     return (
-      <S.StyledForm id="searchForm">
+      <form id="searchForm" role="search" onSubmit={(e) => e.preventDefault()} className={cn("w-full", this.props.className)}>
         <Downshift
+          id={this.props.id || "organization-search"}
           onSelect={this.onItemSelected}
           itemToString={(result) => result && result.name}
           defaultHighlightedIndex={0}
         >
-          {({
-            getInputProps,
-            getItemProps,
-            isOpen,
-            inputValue,
-            selectedItem,
-            highlightedIndex,
-          }) => (
-            <div>
-              <Paper component={S.StyledResults} elevation={2} >
-                {this.renderInput(getInputProps())}
-                {isOpen && (
-                  <MenuList component={S.StyledList}>
-                    {!!this.state.searchResults.length &&
-                      this.state.searchResults.map((result, i) =>
-                        this.renderSuggestion({
-                          result,
-                          i,
-                          itemProps: getItemProps({ item: result }),
-                          highlightedIndex,
-                          selectedItem,
-                        })
-                      )}
-                    <MenuItem
-                      button="true"
-                      selected={
-                        highlightedIndex === this.state.searchResults.length
-                      }
-                      {...getItemProps({ item: {} })}
-                    >
-                      <ListItemText>
-                        <strong>
-                          <FormattedMessage
-                            id="search.noResults"
-                            defaultMessage="Can't find an organization?"
-                          />
-                        </strong>{" "}
-                        <FormattedMessage
-                          id="search.noResultsMore"
-                          defaultMessage="Click here to add one"
-                        />
-                      </ListItemText>
-                    </MenuItem>
-                  </MenuList>
+          {({ getInputProps, getItemProps, getMenuProps, isOpen, highlightedIndex }) => (
+            <div className="relative">
+              {this.renderInput(getInputProps())}
+              <ul
+                {...getMenuProps()}
+                className={cn(
+                  "absolute inset-x-0 top-full z-30 border border-t-0 border-ink bg-surface shadow-float",
+                  !isOpen && "hidden"
                 )}
-              </Paper>
+              >
+                {isOpen && (
+                  <>
+                    {this.state.searchResults.map((result, i) =>
+                      this.renderSuggestion({
+                        result,
+                        i,
+                        itemProps: getItemProps({ item: result, index: i }),
+                        highlightedIndex,
+                      })
+                    )}
+                    <li
+                      {...getItemProps({ item: {}, index: this.state.searchResults.length })}
+                      className={cn(
+                        "flex min-h-12 cursor-pointer items-center border-t border-rule px-4 py-2 text-base text-ink-2",
+                        highlightedIndex === this.state.searchResults.length && "bg-brand-tint"
+                      )}
+                    >
+                      <span>
+                        <strong className="text-ink">
+                          <FormattedMessage id="search.noResults" defaultMessage="Can't find it?" />
+                        </strong>{" "}
+                        <FormattedMessage id="search.noResultsMore" defaultMessage="Add the organization yourself" />
+                      </span>
+                    </li>
+                  </>
+                )}
+              </ul>
             </div>
           )}
         </Downshift>
-      </S.StyledForm>
+      </form>
     );
   }
 }

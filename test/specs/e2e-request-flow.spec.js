@@ -13,12 +13,12 @@ test.describe('E2E request flow', () => {
 
     // Fill in the form
     await p.personalInfoForm.fillIn('Full name', 'Rob');
-    await p.personalInfoForm.select('Regulation', 'European Union (GDPR)');
+    await p.personalInfoForm.select('Law', 'European Union (GDPR)');
     await p.personalInfoForm.fillIn(
-      'Additional identifying information',
+      'Other details that identify you',
       '10 Downing Street'
     );
-    await p.personalInfoForm.selectRadio('Yes, email me follow-up instructions');
+    await p.personalInfoForm.selectRadio('Yes, email me when it is time to act');
 
     // Wait for form to update after selecting follow-up option
     await page.waitForTimeout(1000);
@@ -48,7 +48,7 @@ test.describe('E2E request flow', () => {
     for (let i = 0; i < maxRetries; i++) {
       await page.goto(`${baseUrl}/r/${requestId}`);
       const referenceElement = page.locator(
-        '//strong[contains(text(), "Reference:")]/..'
+        '//strong[contains(text(), "Reference")]/..'
       );
 
       try {
@@ -65,7 +65,7 @@ test.describe('E2E request flow', () => {
       }
     }
 
-    const referenceValue = referenceText.split('Reference:')[1].split('\n')[0].trim();
+    const referenceValue = referenceText.split('Reference')[1].split('\n')[0].trim();
     expect(requestId).toContain(referenceValue);
 
     // Go to delete page
@@ -73,7 +73,7 @@ test.describe('E2E request flow', () => {
 
     // Click the delete all button
     const deleteAllButton = page.locator(
-      '//button[contains(text(), "All requests")]'
+      '//button[contains(text(), "All my requests")]'
     );
     await deleteAllButton.waitFor({state: 'visible', timeout: 10_000});
     await deleteAllButton.click();
@@ -83,7 +83,7 @@ test.describe('E2E request flow', () => {
     await successMessage.waitFor({state: 'visible', timeout: 10_000});
     const messageText = await successMessage.textContent();
     expect(messageText).toContain(
-      'We have successfully deleted the personal data associated with all of your requests'
+      'We have deleted the data we held about all your requests'
     );
   });
 });

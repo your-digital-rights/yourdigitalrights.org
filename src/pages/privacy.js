@@ -1,25 +1,11 @@
 import { useIntl, FormattedDate, FormattedMessage } from "react-intl";
 import Footer from "../components/Footer";
 import Nav from "../components/Nav";
-import Paper from "@mui/material/Paper";
-import Typography from "@mui/material/Typography";
-import { container } from "../styles/layout";
-import { styled } from '@mui/material/styles';
+import { Container } from "../components/Report";
 import Donations from "../components/Donations";
 import { NextSeo } from 'next-seo';
 import {generateCanonical, generateLangLinks} from "../utils/langUtils";
 import { withRouter } from "next/router";
-
-const StyledContainer = styled('div')(({ theme }) => ({
-  position: "relative",
-  ...container,
-  paddingTop: "50px",
-  marginTop: "60px",
-}));
-
-const StyledPaper = styled(Paper)(({ theme }) => ({
-  padding: 30,
-}));
 
 const Privacy = ({ router }) => {
   const intl = useIntl();
@@ -38,15 +24,16 @@ const Privacy = ({ router }) => {
         languageAlternates = {generateLangLinks(BaseURL)}
       />    
       <Nav />
-      <StyledContainer>
-        <StyledPaper elevation={2} >
-          <Typography component="h1" variant="h4" gutterBottom={true}>
+      <main className="pb-16 pt-10 md:pb-20 md:pt-14">
+        <Container className="grid lg:grid-cols-12 lg:gap-6">
+        <article className="prose-report lg:col-span-8">
+          <h1 className="mb-6 text-[2.5rem] font-black leading-[1.04] tracking-[-0.015em] text-brand md:text-display">
             <FormattedMessage
               id="privacy.privacyTitle"
               defaultMessage="Privacy Policy"
             />
-          </Typography>
-          <Typography gutterBottom={true}>
+          </h1>
+          <div>
             <FormattedMessage id="privacy.lastUpdated" defaultMessage="Last updated:" />{" "}
             <FormattedDate
               value={new Date(2022, 1, 8)}
@@ -54,25 +41,23 @@ const Privacy = ({ router }) => {
               month="long"
               day="2-digit"
             />
-          </Typography>
-          <br />
-          <Typography gutterBottom={true} variant="body2">
+          </div>
+          <h2>
             <FormattedMessage id="privacy.promise" defaultMessage="Our Promise" />
-          </Typography>
-          <Typography gutterBottom={true}>
+          </h2>
+          <div>
             <FormattedMessage
               id="privacy.promiseBody"
               defaultMessage="You own your data. We exist to help you control who has access to it. We strongly believe in keeping your personal information personal, private and secure. We do not use non essential cookies and limit the Personal Data we collect from you to the absolute minimum required to deliver this Service (YourDigitalRights.org). In some cases you can turn on  optional features which require you to provide additional Personal Data. Such cases require you to explicitly opt-in, and are clearly labeled. We will never sell or rent your personal information to anyone and will not retain it on our servers for more than 120 days. We will only share your personal information when it is required to provide the service or as otherwise outlined in this Policy."
             />
-          </Typography>
-          <br />
-          <Typography gutterBottom={true} variant="body2">
+          </div>
+          <h2>
             <FormattedMessage
               id="privacy.personalData"
               defaultMessage="Sending Requests"
             />
-          </Typography>
-          <Typography gutterBottom={true}>
+          </h2>
+          <div>
             <FormattedMessage
               id="privacy.personalDataBody1"
               defaultMessage='While sending requests (without turning on the optional request follow up feature) we ask that you to provide us with the following personal data:'
@@ -95,15 +80,14 @@ const Privacy = ({ router }) => {
               id="privacy.personalDataBodyOneE"
               defaultMessage="We only use Personal Data collected when you send requests to generate an email, and do not store it on our servers."
             />
-          </Typography>
-          <br />
-          <Typography gutterBottom={true} variant="body2">
+          </div>
+          <h2>
             <FormattedMessage
               id="privacy.additionalPersonalData"
               defaultMessage="Request Follow Ups"
             />
-          </Typography>
-          <Typography gutterBottom={false}>
+          </h2>
+          <div>
             <FormattedMessage
               id="privacy.additionalPersonalDataBody1"
               defaultMessage='While using this Service, following the submission of a data request, you may opt-in to receive further support from us via email. If you choose to use this optional feature we will collect the the following additional personal data:'
@@ -132,32 +116,29 @@ const Privacy = ({ router }) => {
               id="privacy.additionalPersonalDataBodyOneE"
               defaultMessage="We keep Extended Personal Data for a maximum of 120 days."
             />
-          </Typography>
-          <br />
-          <Typography gutterBottom={true}>
+          </div>
+          <div>
             <FormattedMessage
               id="privacy.additionalPersonalDataBodyOneF"
               defaultMessage="By voluntarily providing us with Personal Data, you are consenting to our use of it in accordance with this Privacy Policy. If you provide Personal Data to this website, you acknowledge and agree that such Personal Data may be transferred from your current location to the offices and servers of YourDigitalRights.org and the authorized third parties referred to in this Policy."
             />
-          </Typography>          
-          <br />
-          <Typography gutterBottom={true} variant="body2">
+          </div>          
+          <h2>
             <FormattedMessage
               id="privacy.cookies"
               defaultMessage="Cookies and Tracking"
             />
-          </Typography>
-          <Typography gutterBottom={true}>
+          </h2>
+          <div>
             <FormattedMessage
               id="privacy.cookiesBody"
               defaultMessage='We only use cookies to save the choices you make on the website so that it is easier for you to use the service next time. A cookie is a piece of information that the computer hosting our Service gives to your browser when you access the Service.'
             />
-          </Typography>
-          <br />
-          <Typography gutterBottom={true} variant="body2">
+          </div>
+          <h2>
             <FormattedMessage id="dataProcessors" defaultMessage="Data sharing and processors" />
-          </Typography>
-          <Typography gutterBottom={true}>
+          </h2>
+          <div>
             <FormattedMessage
               id="privacy.usageDataBody"
               defaultMessage='We work with the following third party providers to perform some data processing tasks on our behalf. We engage these providers on terms that ensure the confidentiality and security of your data.'
@@ -190,11 +171,11 @@ const Privacy = ({ router }) => {
                 />
               </li>              
             </ul>
-          </Typography>
-          <Typography gutterBottom={true} variant="body2">
+          </div>
+          <h2>
             <FormattedMessage id="privacy.contact" defaultMessage="Contact" />
-          </Typography>
-          <Typography gutterBottom={true}>
+          </h2>
+          <div>
             <FormattedMessage
               id="privacy.contactBody"
               defaultMessage="If you have questions or concerns about this Privacy Policy, please contact us at {mail}."
@@ -202,9 +183,10 @@ const Privacy = ({ router }) => {
                 mail: <a href="mailto:info@yourdigitalrights.org">info@yourdigitalrights.org</a>,
               }}
             />
-          </Typography>
-        </StyledPaper>
-      </StyledContainer>
+          </div>
+        </article>
+        </Container>
+      </main>
       <Donations />
       <Footer />
     </div>

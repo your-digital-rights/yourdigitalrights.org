@@ -7,14 +7,14 @@ const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
   const timeLimit = regulation.timeLimit;
   const requestType = regulation.requestTypes[requestItem.requestType];
   const companyName = capitalize(selectedCompany.name);
-  let action = <FormattedMessage id="request.next.selectTheOptions1" defaultMessage="Please select from the following options:"/>;
+  let action = <FormattedMessage id="request.next.selectTheOptions1" defaultMessage="Your options:"/>;
   let reply = [];
   if (requestItem.escalationEmailSentAt && status !== "SUCCESS") { // escalation email sent, and status is not success.
     reply.push(       
       <strong>
         <FormattedMessage
           id="request.next.escalatedAndNoSuccess"
-          defaultMessage="You have escalated your request to the {dpaLong} ({dpaShort}), please continue to communicate with them directly. There's nothing else that we can do to help."
+          defaultMessage="Your complaint is with the {dpaLong} ({dpaShort}). From here, deal with them directly. This is as far as we can take it."
             values={{
               dpaLong: regulation.dpa.longName,
               dpaShort: regulation.dpa.shortName,
@@ -22,13 +22,13 @@ const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
         />
       </strong>       
     );    
-    action = <FormattedMessage id="request.next.selectTheOptions2" defaultMessage="If you wish to take further action then please select from the following options:"/>;
+    action = <FormattedMessage id="request.next.selectTheOptions2" defaultMessage="If you want to do more:"/>;
   } else { // escalation email not sent
     if (status === "NO_REPLY") {
       reply.push(              
         <FormattedMessage
           id="request.next.organizationsHaveXDays"
-          defaultMessage="According to the {regulationType} organizations have { timeLimit } days to reply to your request."
+          defaultMessage="Under the {regulationType}, organizations have {timeLimit} days to reply."
             values={{
               regulationType: regulation.displayName,
               timeLimit: timeLimit,
@@ -40,14 +40,14 @@ const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
           <strong>
           <FormattedMessage
             id="request.next.waitUntilXDays"
-            defaultMessage="Recommendation: wait until { timeLimit } days have passed to give the company time to process your request."
+            defaultMessage="We recommend waiting. The organization still has time to reply within its {timeLimit} days."
             values={{
               timeLimit: timeLimit,
             }}
           />
           </strong>
         );
-        action = <FormattedMessage id="request.next.selectTheOptions3" defaultMessage="If you do not wish to wait then please select from the following options:"/>;
+        action = <FormattedMessage id="request.next.selectTheOptions3" defaultMessage="If you would rather not wait:"/>;
       } else { // over first time limit
         if (requestItem.reminderEmailSentAt) { // reminder sent
           if (days.sinceRequest < timeLimit*2) { // under 2nd time limit
@@ -55,20 +55,20 @@ const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
               <strong>
                 <FormattedMessage
                   id="request.next.waitUntilXDaysAfterReminder"
-                  defaultMessage="Recommendation: wait until { timeLimit } days have passed from the date the request was sent to give the organization time to preocess your request, following your reminder email."
+                  defaultMessage="We recommend waiting. Give the organization until {timeLimit} days after your original request to act on your reminder."
                   values={{
                     timeLimit: timeLimit*2,
                   }}
                 />
               </strong>
             );
-            action = <FormattedMessage id="request.next.selectTheOptions3" defaultMessage="If you do not wish to wait then please select from the following options:"/>;
+            action = <FormattedMessage id="request.next.selectTheOptions3" defaultMessage="If you would rather not wait:"/>;
           } else { // reminder sent, over 2nd time limit 
             reply.push( 
               <strong>
                 <FormattedMessage
                   id="request.next.escalateToAuthorityNoReply"
-                  defaultMessage="Recommendation: escalate your request to your { authorityLong } ({authorityShort})."
+                  defaultMessage="We recommend complaining to the regulator, the {authorityLong} ({authorityShort})."
                   values={{
                     authorityLong: regulation.dpa.longName,
                     authorityShort: regulation.dpa.shortName,
@@ -83,7 +83,7 @@ const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
               <strong>
                 <FormattedMessage 
                   id="request.next.sendAReminderEmail" 
-                  defaultMessage="Recommendation: send the organization a reminder email." 
+                  defaultMessage="We recommend sending a reminder. The deadline has passed." 
                 />
               </strong>
             )
@@ -92,7 +92,7 @@ const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
               <strong>
                 <FormattedMessage
                   id="request.next.escalateToAuthorityNoReply"
-                  defaultMessage="Recommendation: escalate your request to your { authorityLong } ({authorityShort})."
+                  defaultMessage="We recommend complaining to the regulator, the {authorityLong} ({authorityShort})."
                   values={{
                     authorityLong: regulation.dpa.longName,
                     authorityShort: regulation.dpa.shortName,
@@ -107,7 +107,7 @@ const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
       reply.push(
         <FormattedMessage 
           id="request.next.circumstancesToDecline" 
-          defaultMessage="There are certain exceptional circumstances when an organization is legally permitted to decline to comply with your request." 
+          defaultMessage="The law allows an organization to refuse in a few cases." 
         />
       )
       if (requestItem.requestType == 'DELETION') {
@@ -117,17 +117,17 @@ const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
         <a href={ requestType.exceptionURL } target="_blank" rel="noreferrer noopener">
           <FormattedMessage 
             id="request.next.findOutMore" 
-            defaultMessage="Find out more about these exceptions" 
+            defaultMessage="Read about these cases" 
           />
         </a>
       )
-      action = <FormattedMessage id="request.next.selectTheOptions2" defaultMessage="If you wish to take further action then please select from the following options:"/>;
+      action = <FormattedMessage id="request.next.selectTheOptions2" defaultMessage="If you want to do more:"/>;
     } else if (status === "PARTIAL") {
       reply.push(
         <strong>
           <FormattedMessage
             id="request.next.escalateToAuthorityPartial"
-            defaultMessage="Recommendation: if you believe { companyName } should have fully complied with your request, then we recommend that you escalate your request to the { authorityLong } ({authorityShort})."
+            defaultMessage="If you think {companyName} should have done everything you asked, we recommend complaining to the {authorityLong} ({authorityShort})."
             values={{
               authorityLong: regulation.dpa.longName,
               authorityShort: regulation.dpa.shortName,
@@ -141,7 +141,7 @@ const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
         <strong>
           <FormattedMessage
             id="request.success"
-            defaultMessage="Congratulations, { companyName } successfully complied with your request. Your personal data will be automatically deleted from this website within 120 days from the date of your original request. Alternatively you can <a>delete your personal data now</a>."
+            defaultMessage="{companyName} did what you asked. We delete the data we hold about this request within 120 days of the day you sent it. You can also <a>delete it now</a>."
             values={{
               companyName: companyName,
               a: txt => (<a href={`/r/${requestItem.id}/delete`}>{txt}</a>),
@@ -153,11 +153,11 @@ const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
     }
   }
   return (
-    <div>
+    <div className="flex max-w-[66ch] flex-col gap-3 text-[1.0625rem] leading-relaxed text-ink-2 [&_strong]:font-bold [&_strong]:text-ink [&_a]:font-bold [&_a]:text-brand [&_a]:underline [&_a]:underline-offset-[3px]">
       {reply.map((r, i) => {
-        return <span key={i}>{r}</span>
+        return <p key={i}>{r}</p>
       })}
-      <p>{action}</p>
+      {action && <p>{action}</p>}
     </div>
   );
 };

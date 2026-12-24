@@ -34,7 +34,9 @@ jobs:
 
       - run: npm run build
 
-      - run: npx playwright test --grep-invert "E2E request"
+      # Tests that need the database (the E2E request flow and anything tagged
+      # @database) run locally only: this job has no database credentials.
+      - run: npx playwright test --grep-invert "E2E request|@database"
 
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}

@@ -1,6 +1,7 @@
-import { DynamoDBClient, DescribeTableCommand } from "@aws-sdk/client-dynamodb";
+import { DynamoDBClient } from "@aws-sdk/client-dynamodb";
 import { DynamoDBDocumentClient, QueryCommand } from "@aws-sdk/lib-dynamodb";
 import { DateTime } from "luxon";
+import { getTotalRequests } from "../../utils/requestTotal";
 
 const client = new DynamoDBClient({
   region: process.env.REGION,
@@ -26,11 +27,9 @@ export default async (req, res) => {
     const year_bucket = date.toFormat('yyyy'); 
     const month_bucket = year_bucket + "-" + date.toFormat('MMMM').toLowerCase(); 
     const week_bucket = year_bucket + "-" + date.toFormat('WW');
-    const requestTableName = 'YDRRequests';
-    const previousYearsRequests = 40545;
 
     try {
-      const [alltime, year, month, week, describe] = await Promise.all([
+      const [alltime, year, month, week, total] = await Promise.all([
         dynamodb.send(new QueryCommand({
           TableName: "YDRAggregateRequests",
           IndexName: "TopOrganizationsIndex",
@@ -83,9 +82,7 @@ export default async (req, res) => {
           Limit: 10,
           ScanIndexForward: false
         })),
-        dynamodb.send(new DescribeTableCommand({
-          TableName: requestTableName
-        }))
+        getTotalRequests()
       ]);
 
       res.statusCode = 200;
@@ -95,7 +92,7 @@ export default async (req, res) => {
         "year": year.Items,
         "month": month.Items,
         "week": week.Items,
-        "total": previousYearsRequests + describe.Table.ItemCount,
+        "total": total,
       });
     } catch (err) {
       res.statusCode = 500;

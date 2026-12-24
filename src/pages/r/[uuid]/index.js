@@ -4,7 +4,6 @@ import { DynamoDBClient } from "@aws-sdk/client-dynamodb";
 import { DynamoDBDocumentClient, GetCommand } from "@aws-sdk/lib-dynamodb";
 import { NextSeo } from 'next-seo';
 import { withRouter } from "next/router";
-import { styled } from '@mui/material/styles';
 import Subscribe from "../../../components/Subscribe";
 import Footer from "../../../components/Footer";
 import Nav from "../../../components/Nav";
@@ -37,13 +36,6 @@ async function getRequest(id) {
   return await dynamodb.send(new GetCommand(params));
 }
 
-const StyledSubscribeContainer = styled('div')(({ theme }) => ({
-  backgroundColor: theme.palette.primary.main,
-  marginTop: "-145px",
-  paddingTop: "150px",
-  paddingBottom: "30px",
-}));
-
 const Uuid = ({data, router, intl}) => {
   const requestItem = data.item;
   const [status, setStatus] = React.useState(requestItem.status || "NO_REPLY");
@@ -52,7 +44,7 @@ const Uuid = ({data, router, intl}) => {
   const Title = intl.formatMessage(
     {
       id: "request.title",
-      defaultMessage: "Details for your {regulationType} request",
+      defaultMessage: "Your {regulationType} request",
     },
     {
       regulationType,
@@ -61,7 +53,7 @@ const Uuid = ({data, router, intl}) => {
   const Description = intl.formatMessage(
     {
       id: "request.description",
-      defaultMessage: "View details about a {regulationType} request submitted with this free service.",
+      defaultMessage: "The status of a {regulationType} request sent with YourDigitalRights.org.",
     },
     {
       regulationType: regulationType,
@@ -93,6 +85,7 @@ const Uuid = ({data, router, intl}) => {
         languageAlternates = {generateLangLinks(BaseURL)}
       />       
       <Nav />
+      <main>
       <RequestHero
         selectedCompany={data.organization}
         requestItem={requestItem}
@@ -121,28 +114,34 @@ const Uuid = ({data, router, intl}) => {
               status={status}
             />
           </RequestWhatsNext>
-          <StyledSubscribeContainer>
-            <Subscribe page="requests"/>
-          </StyledSubscribeContainer>
         </>
       )}
+      </main>
+      { requestItem.requestEmailSentAt && <Subscribe page="requests"/> }
       <Footer showRoadmap={false}/>
     </div>
   )
 };
 
 // Just enough of an organization record for the page to render when the domains
-// API has nothing for this company, or could not be reached.
-function organizationFromUrl(companyUrl) {
+// API has nothing for this company, or could not be reached. Prefer the company
+// name stored with the request; derive one from the domain only when it is absent.
+function organizationFromRequest(item) {
+  const companyUrl = item.companyUrl;
+  const storedName =
+    typeof item.companyName === "string" ? item.companyName.trim() : "";
   const hostname = normalizeDomainInput(companyUrl);
 
   if (!hostname) {
-    return { url: typeof companyUrl === "string" ? companyUrl : "", name: "" };
+    return {
+      url: typeof companyUrl === "string" ? companyUrl : "",
+      name: storedName,
+    };
   }
 
   return {
     url: hostname,
-    name: hostname.split(".")[0],
+    name: storedName || hostname.split(".")[0],
   };
 }
 
@@ -175,7 +174,7 @@ export async function getServerSideProps(context) {
     props: {
       data: {
         item: requestDetails.Item,
-        organization: organization || organizationFromUrl(companyUrl),
+        organization: organization || organizationFromRequest(requestDetails.Item),
       },
       messages,
     },

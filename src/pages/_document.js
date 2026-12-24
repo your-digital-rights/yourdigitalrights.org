@@ -4,24 +4,19 @@ import {
   Main,
   NextScript,
 } from 'next/document';
-import theme from '../styles/theme';
 import React from "react";
 import { DOMAIN } from "../utils/domain";
-import {
-  DocumentHeadTags,
-  documentGetInitialProps,
-} from '@mui/material-nextjs/v16-pagesRouter';
 
 
-export default function MyDocument(props) {
+export default function MyDocument() {
   const isProduction = process.env.NODE_ENV === "production";
 
   return (
-    <Html lang="en">
+    <Html>
       <Head>
         <meta
           name="theme-color"
-          content={theme.palette.primary.main}
+          content="#005ea5"
         />   
         <link rel="shortcut icon" href="/images/favicon.ico" />
         <link rel="me" href="https://twitter.com/ConsciousDigit" />
@@ -97,7 +92,6 @@ export default function MyDocument(props) {
             </noscript>
           </>
         )}
-        <DocumentHeadTags {...props} />
       </Head>
       <body>
         <Main />
@@ -107,8 +101,3 @@ export default function MyDocument(props) {
   );
 }
 
-
-MyDocument.getInitialProps = async (ctx) => {
-  const finalProps = await documentGetInitialProps(ctx);
-  return finalProps;
-};

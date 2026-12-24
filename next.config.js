@@ -1,5 +1,5 @@
 const ALT_LANGUAGES = require("./ydr-config.json").altLanguages;
-const LOCALES = Array(...Object.keys(ALT_LANGUAGES), "az");
+const LOCALES = Object.keys(ALT_LANGUAGES);
 
 module.exports = {
   async redirects() {
@@ -20,7 +20,21 @@ module.exports = {
         source: '/data-brokers',
         destination: 'https://databrokerswatch.org/top-ten',
         permanent: false,
-      },      
+      },
+      // "az" was Crowdin's in-context translation pseudo-locale, now retired.
+      // Unprefixed paths are matched as default-locale paths, hence "/en".
+      {
+        source: '/en/az',
+        destination: '/',
+        permanent: true,
+        locale: false,
+      },
+      {
+        source: '/en/az/:path*',
+        destination: '/:path*',
+        permanent: true,
+        locale: false,
+      },
     ]
   },
 	async rewrites() {

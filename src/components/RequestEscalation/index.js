@@ -1,14 +1,13 @@
 import { useRef, useState, useEffect } from 'react';
 import { FormattedMessage } from "react-intl";
-import * as S from "./styles";
-import Paper from "@mui/material/Paper";
 import Regulations from "../../utils/regulations";
 import {getCountryCode} from "../../utils/geolocation";
-import TextField from "@mui/material/TextField";
 import tracking from "../../utils/tracking";
 import EmailSendButton from "../EmailSendButton";
-import Button from "@mui/material/Button";
-import Typography from "@mui/material/Typography";
+import { Button } from "@/components/ui/button";
+import { Label } from "@/components/ui/label";
+import { NativeSelect } from "@/components/ui/native-select";
+import { Textarea } from "@/components/ui/textarea";
 
 const RequestEscalation = ({ intl, requestItem, status }) => {
   const form = useRef();
@@ -98,176 +97,103 @@ const RequestEscalation = ({ intl, requestItem, status }) => {
     );
   }
 
+  const panel = "mt-6 max-w-[54rem] border border-rule border-t-[3px] border-t-ink bg-surface p-5 sm:p-7";
+  const prose = "max-w-[62ch] text-[1.0625rem] leading-relaxed text-ink-2 [&_a]:font-bold [&_a]:text-brand [&_a]:underline";
+
   return (
-    <S.Root id="escalationForm">
-      <S.Container>
-        { defaultDPAAction === "email" && (
-          <Paper
-            component="form"
-            sx={{ 
-              maxWidth: "860px",
-              padding: "30px",
-              display: "flex",
-              flexDirection: "column",
-            }}
-            onSubmit={handleFormSubmit}
-            elevation={10}
-            ref={form}
-          >
-            <TextField
-              variant="outlined"
+    <div id="escalationForm">
+      { defaultDPAAction === "email" && (
+        <form className={panel} onSubmit={handleFormSubmit} ref={form}>
+          <div>
+            <Label htmlFor="location">
+              {intl.formatMessage({ id: "requestEscalation.geography", defaultMessage: "Where you live" })}
+              <span aria-hidden="true" className="text-ink-3"> *</span>
+            </Label>
+            <NativeSelect
               id="location"
-              select
-              label={intl.formatMessage({
-                id: "requestEscalation.geography",
-                defaultMessage: "Location",
-              })}
               required
               value={geograpghy}
               onChange={e => setGeograpghy(e.target.value)}
-              SelectProps={{
-                native: true,
-              }}
-              helperText={intl.formatMessage({
-                id: "requestEscalation.geographyText ",
-                defaultMessage: "Please select your place of residence",
-              })}
-              margin="normal"
+              aria-describedby="location-helper"
+              wrapperClassName="mt-2"
             >
               {regulation.dpa.geographies.map((geo) => (
                 <option key={geo.countryCode} value={geo.countryCode}>{geo.name}</option>
               ))}
-            </TextField>
-            <TextField
-              variant="outlined"
-              id="complaint"
-              label={intl.formatMessage({
-                id: "requestEscalation.complaint",
-                defaultMessage: "Additional details",
+            </NativeSelect>
+            <p id="location-helper" className="mt-1.5 text-sm text-ink-3">
+              {intl.formatMessage({
+                id: "requestEscalation.geographyText ",
+                defaultMessage: "Select where you live",
               })}
+            </p>
+          </div>
+          <div className="mt-5">
+            <Label htmlFor="complaint">
+              {intl.formatMessage({ id: "requestEscalation.complaint", defaultMessage: "What went wrong" })}
+            </Label>
+            <Textarea
+              id="complaint"
               value={complaintText}
               onChange={e => setcomplaintText(e.target.value)}
-              margin="normal"
-              multiline
               rows={4}
-              helperText={intl.formatMessage({
-                id: "requestEscalation.complaintText",
-                defaultMessage: "Please explain why you are not satisfied with how the organization has dealt with your request",
-              })}
+              aria-describedby="complaint-helper"
+              className="mt-2"
             />
-            <div>
-              <EmailSendButton
-                emailType="ESCALATION"
-                onClick={handleEscalationEmailClick}
-                sx={{
-                  marginTop: "2rem",
-                  borderRadius: "24px 24px 24px 24px",
-                }}
-              >
-                <FormattedMessage id="requestEscalation.submit" defaultMessage="Review and Send" /> 
-              </EmailSendButton>            
-            </div>
-          </Paper>
-        )}
-        { defaultDPAAction === "form" && (
-          <Paper
-            component="form"
-            sx={{ 
-              maxWidth: "860px",
-              padding: "30px",
-              display: "flex",
-              flexDirection: "column",
-            }}
-            onSubmit={handleFormSubmit}
-            elevation={10}
-            ref={form}
-          >
-            <Typography
-                id="orgName"
-                color="inherit"
-                component="p"
-                sx={(theme) => ({
-                  margin: "30px",
-                  [theme.breakpoints.down('md')]: {
-                    marginTop: "10px",
-                    marginLeft: "0px",
-                    marginRight: "0px", 
-                  }, 
-                })}
-            >
-              <FormattedMessage
-                id="requestEscalation.formDisclamer"
-                defaultMessage="In order to escalate your request you will need to complete a form on the {authority} website. Click the button bellow to open the form in a new tab."
-                values={{
-                  authority: authority,
-                }}
-              />
-            </Typography>
-            <Button
-              variant="contained"
-              color="primary"
-              type="submit"
-              sx={(theme) => ({
-                width: "200px",
-                margin: "0 10px 10px 30px",
-                borderRadius: "24px 24px 24px 24px",
-                color: "white",
-                background: theme.palette.primary.main,
-                [theme.breakpoints.down('md')]: {
-                  marginTop: "10px",
-                  marginLeft: "0px",
-                },
+            <p id="complaint-helper" className="mt-1.5 text-sm text-ink-3">
+              {intl.formatMessage({
+                id: "requestEscalation.complaintText",
+                defaultMessage: "Say why you are not satisfied with how the organization handled your request.",
               })}
-              href={regulation.dpa.requestFormURL}
-              onClick={handleEscalationFormClick}
-              target="_blank"
+            </p>
+          </div>
+          <div className="mt-7">
+            <EmailSendButton
+              id="EscalationSendButton"
+              emailType="ESCALATION"
+              onClick={handleEscalationEmailClick}
             >
+              <FormattedMessage id="requestEscalation.submit" defaultMessage="Review and send" />
+            </EmailSendButton>
+          </div>
+        </form>
+      )}
+      { defaultDPAAction === "form" && (
+        <form className={panel} onSubmit={handleFormSubmit} ref={form}>
+          <p className={prose}>
+            <FormattedMessage
+              id="requestEscalation.formDisclamer"
+              defaultMessage="The {authority} takes complaints through a form on its website. The button opens it in a new tab."
+              values={{
+                authority: authority,
+              }}
+            />
+          </p>
+          <Button asChild size="lg" className="mt-6">
+            <a href={regulation.dpa.requestFormURL} onClick={handleEscalationFormClick} target="_blank" rel="noopener noreferrer">
               <FormattedMessage
                 id="requestEscalation.esclateButtonForm"
-                defaultMessage="Open Escalation Form"
+                defaultMessage="Open the complaint form"
               />
-            </Button>
-          </Paper>
-        )}
-        { defaultDPAAction === "phone" && (
-          <Paper
-            component="form"
-            sx={{ 
-              maxWidth: "860px",
-              padding: "30px",
-              display: "flex",
-              flexDirection: "column",
-            }}
-            onSubmit={handleFormSubmit}
-            elevation={10}
-            ref={form}
-          >
-            <Typography
-                id="orgName"
-                color="inherit"
-                component="p"
-                sx={(theme) => ({
-                  margin: "30px",
-                  [theme.breakpoints.down('md')]: {
-                    marginTop: "10px",
-                    marginLeft: "0px",
-                    marginRight: "0px", 
-                  },
-                })}
-            >
-              <FormattedMessage
-                id="requestEscalation.phoneDisclamer"
-                defaultMessage="In order to escalate your request please call the {authority} on {phone}."
-                values={{
-                  authority: authority,
-                  phone: <a href={`tel:${regulation.dpa.phoneNumber}`}>{regulation.dpa.phoneNumber}</a>,
-                }}
-              />
-            </Typography>
-          </Paper>
-        )}        
-      </S.Container>
-    </S.Root>
+            </a>
+          </Button>
+        </form>
+      )}
+      { defaultDPAAction === "phone" && (
+        <div className={panel}>
+          <p className={prose}>
+            <FormattedMessage
+              id="requestEscalation.phoneDisclamer"
+              defaultMessage="The {authority} takes complaints by phone. Call {phone}."
+              values={{
+                authority: authority,
+                phone: <a href={`tel:${regulation.dpa.phoneNumber}`}>{regulation.dpa.phoneNumber}</a>,
+              }}
+            />
+          </p>
+        </div>
+      )}
+    </div>
   );
 };
 export default RequestEscalation;

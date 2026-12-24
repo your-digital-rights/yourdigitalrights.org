@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T19:28:06+00:00",
+  "title": "Design System: YourDigitalRights.org",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Report Paper",
+        "canonical": "#f4f7fa",
+        "cssVariable": "--paper",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232425",
+          "#3e4042",
+          "#5c5e60",
+          "#7e8083",
+          "#a3a5a7",
+          "#c9cbcc",
+          "#edeff0"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Sheet White",
+        "canonical": "#ffffff",
+        "cssVariable": "--surface",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#14212e",
+        "cssVariable": "--ink",
+        "tonalRamp": [
+          "#070c11",
+          "#1d252d",
+          "#36414c",
+          "#525f6d",
+          "#738291",
+          "#9aa6b3",
+          "#c2ccd7",
+          "#e8eff8"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "#2a3949",
+        "cssVariable": "--ink-2",
+        "tonalRamp": [
+          "#070c12",
+          "#1c252e",
+          "#36414d",
+          "#515f6f",
+          "#728293",
+          "#99a6b5",
+          "#c1ccd8",
+          "#e7f0f9"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink 3",
+        "canonical": "#566475",
+        "cssVariable": "--ink-3",
+        "tonalRamp": [
+          "#070c11",
+          "#1d252d",
+          "#37414d",
+          "#525f6e",
+          "#748292",
+          "#9aa6b4",
+          "#c2ccd7",
+          "#e8eff8"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#c5d0db",
+        "cssVariable": "--rule",
+        "tonalRamp": [
+          "#080c0f",
+          "#20252a",
+          "#3a4147",
+          "#565f67",
+          "#78818b",
+          "#9ea6ae",
+          "#c5cbd2",
+          "#eaeff4"
+        ]
+      },
+      "rule-soft": {
+        "role": "neutral",
+        "displayName": "Soft Rule",
+        "canonical": "#dde4eb",
+        "cssVariable": "--rule-soft",
+        "tonalRamp": [
+          "#090b0d",
+          "#212427",
+          "#3c4044",
+          "#595e64",
+          "#7b8187",
+          "#a0a5aa",
+          "#c7cbcf",
+          "#eceff2"
+        ]
+      },
+      "brand": {
+        "role": "primary",
+        "displayName": "Report Blue",
+        "canonical": "#005ea5",
+        "cssVariable": "--brand",
+        "tonalRamp": [
+          "#000a24",
+          "#00244a",
+          "#044173",
+          "#1860a0",
+          "#3e84c9",
+          "#71a9e4",
+          "#a2cfff",
+          "#d0f2ff"
+        ]
+      },
+      "brand-hover": {
+        "role": "primary",
+        "displayName": "Deep Report Blue",
+        "canonical": "#004a83",
+        "cssVariable": "--brand-hover",
+        "tonalRamp": [
+          "#000b20",
+          "#032544",
+          "#15426b",
+          "#296095",
+          "#4b84bd",
+          "#7aa9da",
+          "#a9cff7",
+          "#d5f2ff"
+        ]
+      },
+      "brand-tint": {
+        "role": "primary",
+        "displayName": "Blue Wash",
+        "canonical": "#e3eef7",
+        "cssVariable": "--brand-tint",
+        "tonalRamp": [
+          "#080c0e",
+          "#202529",
+          "#3a4146",
+          "#565f66",
+          "#788289",
+          "#9ea6ac",
+          "#c5cbd1",
+          "#eaeff3"
+        ]
+      },
+      "brand-on": {
+        "role": "primary",
+        "displayName": "On Blue",
+        "canonical": "#ffffff",
+        "cssVariable": "--brand-on",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "brand-on-soft": {
+        "role": "primary",
+        "displayName": "Soft On Blue",
+        "canonical": "#cfe2f1",
+        "cssVariable": "--brand-on-soft",
+        "tonalRamp": [
+          "#070c10",
+          "#1d252c",
+          "#36414a",
+          "#51606b",
+          "#73838f",
+          "#99a7b2",
+          "#c1ccd5",
+          "#e7f0f7"
+        ]
+      },
+      "orange": {
+        "role": "secondary",
+        "displayName": "Seal Orange",
+        "canonical": "#ea9e13",
+        "cssVariable": "--orange",
+        "tonalRamp": [
+          "#1b0400",
+          "#3e1900",
+          "#633200",
+          "#8b4c00",
+          "#b36f00",
+          "#d19845",
+          "#f0c284",
+          "#ffe8ba"
+        ]
+      },
+      "orange-hover": {
+        "role": "secondary",
+        "displayName": "Pressed Orange",
+        "canonical": "#d98f0a",
+        "cssVariable": "--orange-hover",
+        "tonalRamp": [
+          "#1b0400",
+          "#3d1900",
+          "#633200",
+          "#8b4d00",
+          "#b27000",
+          "#d1984c",
+          "#efc188",
+          "#ffe8bd"
+        ]
+      },
+      "orange-tint": {
+        "role": "secondary",
+        "displayName": "Orange Wash",
+        "canonical": "#fdebc6",
+        "cssVariable": "--orange-tint",
+        "tonalRamp": [
+          "#100a02",
+          "#2b2312",
+          "#493e27",
+          "#6a5c3f",
+          "#8e7e5f",
+          "#b0a389",
+          "#d4c9b4",
+          "#f6eedd"
+        ]
+      },
+      "green": {
+        "role": "tertiary",
+        "displayName": "Status Green",
+        "canonical": "#00ae8d",
+        "cssVariable": "--green",
+        "tonalRamp": [
+          "#001209",
+          "#002f20",
+          "#004f3a",
+          "#007257",
+          "#009779",
+          "#5ab99e",
+          "#95dcc5",
+          "#c7fceb"
+        ]
+      },
+      "green-ink": {
+        "role": "tertiary",
+        "displayName": "Green Ink",
+        "canonical": "#06261f",
+        "cssVariable": "--green-ink",
+        "tonalRamp": [
+          "#040e0b",
+          "#172823",
+          "#2f453f",
+          "#48645d",
+          "#6a887f",
+          "#92aba4",
+          "#bbd0ca",
+          "#e3f3ee"
+        ]
+      },
+      "danger": {
+        "role": "error",
+        "displayName": "Danger",
+        "canonical": "#b3261e",
+        "cssVariable": "--danger",
+        "tonalRamp": [
+          "#240000",
+          "#4c0000",
+          "#77130e",
+          "#a52a21",
+          "#d14f42",
+          "#ee8172",
+          "#ffb0a2",
+          "#ffdbd0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-hero": {
+        "displayName": "Display Hero",
+        "purpose": "Home page and thank-you headline only."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "The h1 on organization pages and content page heads, in Report Blue."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings on content pages, the subscription slip and the donate closing band."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Impact numbers. The seal number uses the same treatment at 4.25rem."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "h3 headings inside report sections."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Subtitle under a display heading, in Ink 2."
+      },
+      "body-long": {
+        "displayName": "Body Long",
+        "purpose": "Running prose on content pages and in report sections."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Fact tables, inputs, form copy, table cells. Tabular figures."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form labels, legends, status chips."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Default and large button text."
+      },
+      "report-title": {
+        "displayName": "Report Title",
+        "purpose": "Uppercase tracked title under a report section's three-pixel ink rule."
+      }
+    },
+    "shadows": [
+      {
+        "name": "seal-ring",
+        "value": "0 0 0 5px var(--paper), 0 0 0 7px var(--brand)",
+        "purpose": "Paper gap and thin blue outer ring around the deadline seal only."
+      },
+      {
+        "name": "float",
+        "value": "0 12px 28px rgba(20, 33, 46, 0.14)",
+        "token": "--shadow-float",
+        "purpose": "Every floating layer: search suggestions, dropdown menus (language and send options), the mobile menu sheet."
+      },
+      {
+        "name": "focus-inset",
+        "value": "inset 0 0 0 1px var(--brand)",
+        "purpose": "Thickens a focused input border to two pixels. Danger variant for invalid inputs."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The world's single easing curve for state changes."
+      },
+      {
+        "name": "duration-control",
+        "value": "150ms",
+        "purpose": "Colour and border transitions on buttons, inputs, toggles, chips."
+      },
+      {
+        "name": "duration-nav-underline",
+        "value": "200ms",
+        "purpose": "Header link underline growing from the left."
+      },
+      {
+        "name": "duration-accordion",
+        "value": "300ms",
+        "purpose": "Accordion chevron rotation."
+      },
+      {
+        "name": "duration-seal",
+        "value": "500ms",
+        "purpose": "Deadline seal number fading and scaling in when the regulation changes."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Global prefers-reduced-motion override for animations and transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ],
+    "layout": {
+      "container": "1248px",
+      "gridColumns": 12,
+      "gutter": "24px",
+      "pageMargins": [
+        "20px",
+        "32px from 640px",
+        "0 from 1280px"
+      ]
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action: Report Blue, square, bold.",
+      "html": "<button class=\"ds-btn-primary\">Review and Send</button>",
+      "css": ".ds-btn-primary{font-family:'Source Sans Pro', ui-sans-serif, system-ui, sans-serif;display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 24px;border:0;border-radius:0;background:var(--brand, #005ea5);color:var(--brand-on, #ffffff);font-size:1.0625rem;font-weight:700;cursor:pointer;transition:background-color 150ms cubic-bezier(0.16,1,0.3,1)}.ds-btn-primary:hover{background:var(--brand-hover, #004a83)}.ds-btn-primary:focus-visible{outline:2px solid var(--brand, #005ea5);outline-offset:2px}.ds-btn-primary:active{background:var(--brand-hover, #004a83)}.ds-btn-primary:disabled{background:var(--brand-tint, #e3eef7);color:var(--ink-3, #566475);cursor:default}"
+    },
+    {
+      "name": "Donate Button",
+      "kind": "button",
+      "refersTo": "button-donate",
+      "description": "The only orange button, always with ink text.",
+      "html": "<button class=\"ds-btn-donate\">Make a Donation</button>",
+      "css": ".ds-btn-donate{font-family:'Source Sans Pro', ui-sans-serif, system-ui, sans-serif;display:inline-flex;align-items:center;height:40px;padding:0 16px;border:0;border-radius:0;background:var(--orange, #ea9e13);color:var(--ink, #14212e);font-size:0.9375rem;font-weight:700;cursor:pointer;transition:background-color 150ms cubic-bezier(0.16,1,0.3,1)}.ds-btn-donate:hover,.ds-btn-donate:active{background:var(--orange-hover, #d98f0a)}.ds-btn-donate:focus-visible{outline:2px solid var(--brand, #005ea5);outline-offset:2px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action with a one-pixel ink border.",
+      "html": "<button class=\"ds-btn-outline\">Escalate to the Data Protection Agency</button>",
+      "css": ".ds-btn-outline{font-family:'Source Sans Pro', ui-sans-serif, system-ui, sans-serif;display:inline-flex;align-items:center;height:48px;padding:0 24px;border:1px solid var(--ink, #14212e);border-radius:0;background:var(--surface, #ffffff);color:var(--ink, #14212e);font-size:1.0625rem;font-weight:700;cursor:pointer;transition:background-color 150ms cubic-bezier(0.16,1,0.3,1)}.ds-btn-outline:hover,.ds-btn-outline:active{background:var(--brand-tint, #e3eef7)}.ds-btn-outline:focus-visible{outline:2px solid var(--brand, #005ea5);outline-offset:2px}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Labelled field: square, one-pixel ink border, blue two-pixel focus.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ds-name\">Full name <span class=\"ds-req\">*</span></label><input class=\"ds-input\" id=\"ds-name\" type=\"text\"><p class=\"ds-helper\">This will be used by the organization to identify you.</p></div>",
+      "css": ".ds-field{font-family:'Source Sans Pro', ui-sans-serif, system-ui, sans-serif;max-width:420px}.ds-label{display:block;font-size:0.9375rem;font-weight:700;line-height:1.25;color:var(--ink, #14212e)}.ds-req{color:var(--ink-3, #566475)}.ds-input{box-sizing:border-box;margin-top:8px;width:100%;height:48px;padding:0 14px;border:1px solid var(--ink, #14212e);border-radius:0;background:var(--surface, #ffffff);color:var(--ink, #14212e);font:inherit;font-size:1rem;outline:none;transition:border-color 150ms,box-shadow 150ms}.ds-input:hover{border-color:var(--brand, #005ea5)}.ds-input:focus-visible{border-color:var(--brand, #005ea5);box-shadow:inset 0 0 0 1px var(--brand, #005ea5)}.ds-input:active{border-color:var(--brand, #005ea5)}.ds-helper{margin:6px 0 0;font-size:0.875rem;line-height:1.35;color:var(--ink-3, #566475)}"
+    },
+    {
+      "name": "Request Type Toggle",
+      "kind": "chip",
+      "refersTo": "choice-option-selected",
+      "description": "Two-option segmented control; the selected option fills orange with ink text.",
+      "html": "<div class=\"ds-toggle\" role=\"radiogroup\"><button class=\"ds-toggle-opt\" role=\"radio\" aria-checked=\"true\">Delete my data</button><button class=\"ds-toggle-opt\" role=\"radio\" aria-checked=\"false\">Send me a copy of my data</button></div>",
+      "css": ".ds-toggle{font-family:'Source Sans Pro', ui-sans-serif, system-ui, sans-serif;display:grid;grid-template-columns:1fr 1fr;max-width:560px;border:1px solid var(--ink, #14212e)}.ds-toggle-opt{min-height:48px;padding:10px 12px;border:0;border-left:1px solid var(--ink, #14212e);border-radius:0;background:var(--surface, #ffffff);color:var(--ink, #14212e);font:inherit;font-size:0.9375rem;font-weight:600;text-align:left;cursor:pointer;transition:background-color 150ms}.ds-toggle-opt:first-child{border-left:0}.ds-toggle-opt:hover,.ds-toggle-opt:active{background:var(--brand-tint, #e3eef7)}.ds-toggle-opt:focus-visible{outline:2px solid var(--ink, #14212e);outline-offset:-4px}.ds-toggle-opt[aria-checked=true]{background:var(--orange, #ea9e13);font-weight:700}"
+    },
+    {
+      "name": "Status Chips",
+      "kind": "chip",
+      "refersTo": "status-chip-selected",
+      "description": "Request status choices; the selected status fills ink with white text.",
+      "html": "<ul class=\"ds-chips\"><li><button class=\"ds-chip\">Handled successfully</button></li><li><button class=\"ds-chip\">Declined</button></li><li><button class=\"ds-chip\" aria-pressed=\"true\">No reply</button></li></ul>",
+      "css": ".ds-chips{font-family:'Source Sans Pro', ui-sans-serif, system-ui, sans-serif;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}.ds-chip{min-height:44px;padding:0 16px;border:1px solid var(--ink, #14212e);border-radius:0;background:var(--surface, #ffffff);color:var(--ink, #14212e);font:inherit;font-size:0.9375rem;font-weight:700;cursor:pointer;transition:background-color 150ms}.ds-chip:hover,.ds-chip:active{background:var(--brand-tint, #e3eef7)}.ds-chip:focus-visible{outline:2px solid var(--brand, #005ea5);outline-offset:2px}.ds-chip[aria-pressed=true]{border-color:var(--ink, #14212e);background:var(--ink, #14212e);color:var(--surface, #ffffff)}"
+    },
+    {
+      "name": "Report Section with Fact Table",
+      "kind": "card",
+      "refersTo": "fact-row",
+      "description": "Three-pixel ink head rule, tracked caps title, one-pixel ruled label and value rows.",
+      "html": "<section class=\"ds-report\"><h2 class=\"ds-report-title\">About Slack</h2><dl class=\"ds-facts\"><div class=\"ds-fact\"><dt>Email</dt><dd><a class=\"ds-link\" href=\"#\">feedback@slack.com</a></dd></div><div class=\"ds-fact\"><dt>Industry</dt><dd>Software Development</dd></div><div class=\"ds-fact\"><dt>Founded</dt><dd>2009</dd></div></dl></section>",
+      "css": ".ds-report{font-family:'Source Sans Pro', ui-sans-serif, system-ui, sans-serif;max-width:520px;border-top:3px solid var(--ink, #14212e);font-variant-numeric:tabular-nums}.ds-report-title{margin:0;padding:14px 0 10px;font-size:0.875rem;line-height:1;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink, #14212e)}.ds-facts{margin:0}.ds-fact{display:grid;grid-template-columns:minmax(7.5rem,40%) 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--rule, #c5d0db);font-size:1rem}.ds-fact dt{color:var(--ink-3, #566475)}.ds-fact dd{margin:0;color:var(--ink, #14212e)}.ds-link{font-weight:700;color:var(--brand, #005ea5);text-decoration:underline;text-underline-offset:3px}.ds-link:hover{color:var(--brand-hover, #004a83);text-decoration-thickness:2px}.ds-link:focus-visible{outline:2px solid var(--brand, #005ea5);outline-offset:2px}.ds-link:active{color:var(--brand-hover, #004a83)}"
+    },
+    {
+      "name": "Site Header",
+      "kind": "nav",
+      "refersTo": "site-header",
+      "description": "72px Report Blue bar with white links that grow an underline on hover, and the Donate button.",
+      "html": "<header class=\"ds-header\"><span class=\"ds-logo\">yourdigitalrights.org</span><nav><ul class=\"ds-nav\"><li><a href=\"#\">How it works</a></li><li><a href=\"#\">FAQ</a></li><li><a href=\"#\">About</a></li></ul></nav><button class=\"ds-lang\">English <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></button><a class=\"ds-header-donate\" href=\"#\">Make a Donation</a></header>",
+      "css": ".ds-header{font-family:'Source Sans Pro', ui-sans-serif, system-ui, sans-serif;display:flex;align-items:center;gap:28px;height:72px;padding:0 24px;background:var(--brand, #005ea5);color:var(--brand-on, #ffffff)}.ds-logo{font-weight:700;font-size:1.125rem}.ds-nav{display:flex;gap:28px;margin:0;padding:0;list-style:none}.ds-nav a{position:relative;display:inline-flex;height:40px;align-items:center;color:inherit;font-weight:600;text-decoration:none}.ds-nav a::after{content:'';position:absolute;left:0;right:0;bottom:6px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform 200ms cubic-bezier(0.16,1,0.3,1)}.ds-nav a:hover::after,.ds-nav a:active::after{transform:scaleX(1)}.ds-nav a:focus-visible,.ds-lang:focus-visible,.ds-header-donate:focus-visible{outline:2px solid var(--brand-on, #ffffff);outline-offset:2px}.ds-lang{margin-left:auto;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 8px;border:0;background:transparent;color:inherit;font:inherit;font-weight:600;cursor:pointer}.ds-header-donate{display:inline-flex;align-items:center;height:40px;padding:0 16px;background:var(--orange, #ea9e13);color:var(--ink, #14212e);font-size:0.9375rem;font-weight:700;text-decoration:none}.ds-header-donate:hover{background:var(--orange-hover, #d98f0a)}"
+    },
+    {
+      "name": "Deadline Seal",
+      "kind": "custom",
+      "refersTo": "deadline-seal",
+      "description": "Signature: the blue seal stating how many days the chosen law gives the organization to comply.",
+      "html": "<div class=\"ds-seal\" role=\"group\" aria-live=\"polite\"><span class=\"ds-seal-label\">Time to comply</span><span class=\"ds-seal-num\">30</span><span class=\"ds-seal-unit\">days under the GDPR</span></div>",
+      "css": ".ds-seal{font-family:'Source Sans Pro', ui-sans-serif, system-ui, sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;width:188px;height:188px;border-radius:9999px;background:var(--brand, #005ea5);color:var(--brand-on, #ffffff);text-align:center;box-shadow:0 0 0 5px var(--paper, #f4f7fa),0 0 0 7px var(--brand, #005ea5)}.ds-seal-label{font-size:0.75rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase}.ds-seal-num{margin:2px 0;font-size:4.25rem;font-weight:900;line-height:1;font-variant-numeric:tabular-nums;animation:ds-seal-in 500ms cubic-bezier(0.16,1,0.3,1)}.ds-seal-unit{padding:0 20px;font-size:0.875rem;line-height:1.25}@keyframes ds-seal-in{from{opacity:0;transform:scale(0.9)}to{opacity:1;transform:scale(1)}}@media (prefers-reduced-motion: reduce){.ds-seal-num{animation:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Consumer Test Report",
+    "overview": "Every page reads like a consumer test report: a ruled sheet of facts, a legal deadline stamped in a seal, and the action set beside the evidence. The organization page is the model. It states whose report it is, how many days the law gives the organization to comply, and puts the request form next to the facts, so a visitor arriving from search can act without reading anything else. The rest of the site (home, request pages, about, donate, stats, footer) is laid on the same sheet with the same rules.\n\nThe world is pale blue-grey paper, dark ink, and the brand blue doing almost all of the signalling: headings, links, the primary action, the header, and the one circular seal. Structure comes from rules, not boxes: a three-pixel ink rule opens every report section, and one-pixel rules separate rows. Corners are square. Orange and green are spent sparingly and always carry dark text. The world refuses the category default of a centred hero, a floating rounded form card, soft drop shadows and trust badges. Trust is carried by facts in tables, not by decoration.",
+    "keyCharacteristics": [
+      "Pale paper ground (#f4f7fa) with white surfaces for the form panel and alternating page bands.",
+      "Brand blue headings at weight 900, tight leading, slight negative tracking.",
+      "Sections open on a three-pixel ink rule with a small tracked-caps title.",
+      "Square corners on every control and panel. Circles only where the shape means something.",
+      "Tabular figures everywhere numbers appear.",
+      "Flat: no card shadows, depth from paper versus surface and from rules."
+    ],
+    "rules": [
+      {
+        "name": "The Dark-Text Accent Rule",
+        "body": "Orange and green never carry white text and never appear as text on white. They are fills, and the text on them is Ink or Green Ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Blue Carries Meaning Rule",
+        "body": "Brand blue is the only colour used for headings, links and the primary action. If something is blue, it is a heading, a link, the main action or the seal.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "The body sets `font-variant-numeric: tabular-nums` globally, so every number (deadlines, counts, dates, references) lines up in columns.",
+        "section": "typography"
+      },
+      {
+        "name": "The Weight Not Size Rule",
+        "body": "One family, five weights. A new level of hierarchy is made with weight and colour first, size second.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ruled Sheet Rule",
+        "body": "Every block of content opens on a three-pixel Ink rule (`.report-section`) and divides its rows with one-pixel Rule lines. Blocks are separated by space and rules, never by boxes with backgrounds and shadows.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Paper Rule",
+        "body": "Panels, cards and sections never cast shadows. A layer earns a shadow only when it genuinely floats over the page.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Square Corner Rule",
+        "body": "Every rectangle in the interface has square corners. A circle is reserved for the seal, radios and timeline markers.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** open every content block with the three-pixel Ink rule and a tracked-caps Report Title (0.875rem, 700, 0.08em).",
+      "**Do** set headings in Report Blue (#005ea5) at weight 900 with negative tracking.",
+      "**Do** put Ink (#14212e) text on Seal Orange (#ea9e13) and Green Ink (#06261f) text on Status Green (#00ae8d).",
+      "**Do** keep every corner square (0px radius) and every control at least 44px high, 48px for inputs and primary buttons.",
+      "**Do** separate rows with one-pixel Rule (#c5d0db) lines and separate blocks with space.",
+      "**Do** use the expo ease-out (`cubic-bezier(0.16, 1, 0.3, 1)`) for state changes, 150ms for controls, and keep the reduced-motion override in place.",
+      "**Do** show numbers with tabular figures."
+    ],
+    "donts": [
+      "**Don't** put white text on orange or green, or set orange or green as text on white.",
+      "**Don't** round corners on buttons, inputs, panels or menus, and don't add a second circular element beyond the seal, radios and timeline markers.",
+      "**Don't** give panels or cards drop shadows. Floating layers (suggestions, menus, the mobile sheet) use only the Float shadow (`0 12px 28px rgba(20, 33, 46, 0.14)`).",
+      "**Don't** introduce a centred hero, a floating rounded form card, or trust badges.",
+      "**Don't** use orange for anything except the selected choice and Donate buttons.",
+      "**Don't** add a second typeface. Source Sans Pro carries every role."
+    ]
+  }
+}
