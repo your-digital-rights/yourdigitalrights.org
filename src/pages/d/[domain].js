@@ -17,7 +17,7 @@ import { withRouter } from "next/router";
 const STEPS = [
   {
     title: <FormattedMessage id="orgSteps.fillTitle" defaultMessage="Fill in the form" />,
-    body: <FormattedMessage id="orgSteps.fillBody" defaultMessage="Choose a request type and add your name." />,
+    body: <FormattedMessage id="orgSteps.fillBody" defaultMessage="Choose deletion or a copy of your data, and add your name." />,
   },
   {
     title: <FormattedMessage id="orgSteps.sendTitle" defaultMessage="Send it from your own email" />,
@@ -25,7 +25,7 @@ const STEPS = [
   },
   {
     title: <FormattedMessage id="orgSteps.followUpTitle" defaultMessage="Get help if they do not reply" />,
-    body: <FormattedMessage id="orgSteps.followUpBody" defaultMessage="Turn on Smart Follow-up and we email you when it is time to send a reminder or a complaint to the regulator." />,
+    body: <FormattedMessage id="orgSteps.followUpBody" defaultMessage="Turn on Smart Follow-up and we email you when it is time to send a reminder or complain to the regulator." />,
   },
 ];
 
@@ -60,7 +60,7 @@ const Org = ({ organization, router, newOrg }) => {
     intl.formatMessage({id: "org.titleExistingOrg", defaultMessage: "Delete Your {org} Account or Get a Copy of Your Data"},{org: Capitalize(organization.url)}) :
     intl.formatMessage({id: "org.titleNewOrg", defaultMessage: "Send GDPR, CCPA and LGPD Data Deletion and Access Requests"});
   const Description = organization ?
-    intl.formatMessage({id: "org.descriptionExistingOrg", defaultMessage:"Request account deletion or a copy of your personal data from {org} quickly and easily."},{org: Capitalize(organization.url)}) :
+    intl.formatMessage({id: "org.descriptionExistingOrg", defaultMessage: "Send {org} a legally binding request to delete your account or send you a copy of your data. Free, from a nonprofit."},{org: Capitalize(organization.url)}) :
     intl.formatMessage({id: "org.DescriptionNewOrg", defaultMessage:"Send GDPR, CCPA and LGPD data deletion and access requests to any organization quickly and easily."});
   const BaseURL = organization ?
     "/d/" + organization.url :

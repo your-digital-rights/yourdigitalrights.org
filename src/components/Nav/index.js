@@ -26,7 +26,6 @@ const SORTED_LANGUAGES = Object.keys(ALT_LANGUAGES).sort((a, b) =>
 const PRIMARY_LINKS = [
   { href: "/#howItWorks", text: <FormattedMessage id="nav.howItWorks" defaultMessage="How it works" /> },
   { href: "/#faq", text: <FormattedMessage id="nav.faq" defaultMessage="FAQ" /> },
-  { href: "https://databrokerswatch.org/top-ten", text: <FormattedMessage id="nav.data-brokers" defaultMessage="Data Brokers" /> },
   { href: "https://consciousdigital.org/blog", text: <FormattedMessage id="nav.blog" defaultMessage="Blog" /> },
 ];
 

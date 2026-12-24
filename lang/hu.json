@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "Köszönjük az alábbi szervezeteknek, hogy szolgáltatásaik ingyenes vagy kedvezményes változatával támogatják nyílt forráskódú munkánkat:"
   },
-  "about.stat1Number": {
-    "message": "410 000+"
-  },
-  "about.stat1Text": {
-    "message": "Szervezeteknek küldött adatkérelem világszerte"
-  },
-  "about.stat2Number": {
-    "message": "1 800+"
-  },
-  "about.stat2Text": {
-    "message": "Hatóságokhoz benyújtott panasz"
-  },
   "about.stat3Number": {
     "message": "41 000+"
-  },
-  "about.stat3Text": {
-    "message": "Vállalat az adatbázisunkban"
-  },
-  "about.stat4Number": {
-    "message": "1 000+"
-  },
-  "about.stat4Text": {
-    "message": "A DataBrokersWatch.org által nyomon követett adatbróker"
   },
   "about.supportText": {
     "message": "Az első kérelem elküldésétől a hatósághoz benyújtott panaszig eszközeink minden lépésnél segítik Önt."
@@ -150,25 +129,25 @@
     "message": "A(z) {org}-ról"
   },
   "aboutOrg.email": {
-    "message": "E-mail:"
+    "message": "Adatvédelmi e-mail-cím"
   },
   "aboutOrg.founded": {
-    "message": "Alapítva:"
+    "message": "Alapítva"
   },
   "aboutOrg.headquarters": {
-    "message": "Központ:"
+    "message": "Székhely"
   },
   "aboutOrg.industry": {
-    "message": "Iparág:"
+    "message": "Iparág"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "Tekintse meg a(z) {org} <a>Adatvédelmi szabályzatát</a>"
+    "message": "Olvassa el a(z) {org} <a>adatvédelmi tájékoztatóját</a>"
   },
   "aboutOrg.specialties": {
-    "message": "A vállalat szakterületei:"
+    "message": "Szakterületek"
   },
   "aboutOrg.type": {
-    "message": "A vállalat típusa:"
+    "message": "Típus"
   },
   "contribute.creadit": {
     "message": "Sajnos nem áll módunkban fizetni a munkádért, de örömmel megemlítünk téged a közreműködők között – legyen az ezen a weboldalon, a GitHubon vagy más platformon."
@@ -210,22 +189,22 @@
     "message": "Adatok megosztása és feldolgozók"
   },
   "deletePII.deleteAllPII": {
-    "message": "Minden kérelem"
+    "message": "Minden kérelmem"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "Ez a kérelem"
+    "message": "Csak ez a kérelem"
   },
   "deletePII.doneAll": {
-    "message": "Sikeresen töröltük az összes kéréséhez kapcsolódó személyes adatot."
+    "message": "Kész. Töröltük a kérelmeivel kapcsolatban tárolt adatokat."
   },
   "deletePII.doneRequest": {
-    "message": "Sikeresen töröltük a jelen kéréshez kapcsolódó személyes adatokat."
+    "message": "Kész. Töröltük a kérelemmel kapcsolatban tárolt adatokat."
   },
   "deletePII.heading": {
     "message": "Töröljék az adataimat"
   },
   "deletePII.intro": {
-    "message": "A személyes adataidat a kérelem benyújtásától számított 120 nap elteltével automatikusan töröljük, de most is kérheted az adataid törlését. Szeretnéd törölni az ehhez a kérelemhez (ref: {ref}) kapcsolódó adatokat, vagy az összes kérelmedhez tartozó adatot?"
+    "message": "A kérelem adatait a küldés után 120 nappal töröljük. Most is törölheti őket. Csak ennek a kérelemnek az adatait ({ref}) töröljük, vagy az összes kérelemét?"
   },
   "deletemydata.description": {
     "message": "Töröljék az adataimat"
@@ -339,112 +318,115 @@
     "message": "Szükségünk van a támogatásodra"
   },
   "faq.body.YDR.1": {
-    "message": "A YourDigitalRights.org egy ingyenes szolgáltatás, amely segít visszaszerezni az online adatvédelem feletti ellenőrzést azáltal, hogy egyszerűvé teszi a szervezetek számára, hogy töröljék vagy hozzáférést biztosítsanak az Ön általuk tárolt személyes adataihoz. Ezt azzal érjük el, hogy automatizáljuk azt az eljárást, amelyet a hatékony adatvédelmi törvények írnak elő, és amelyek biztosítják, hogy joga legyen töröltetni vagy hozzáférni az adatokhoz. A kérelmek beküldésén túl segíteni tudunk abban is, hogy a kérelmeket az Ön javára rendezzék."
+    "message": "Ingyenes szolgáltatás, amellyel arra kérheti a szervezeteket, hogy töröljék személyes adatait, vagy küldjenek másolatot róluk. Az adatvédelmi törvények mindkét jogot megadják Önnek. Mi megírjuk a kérelmet, és segíthetünk a nyomon követésben, ha a szervezet nem tesz eleget neki."
   },
   "faq.body.contact.1": {
-    "message": "Kérjük, értse meg, hogy nem tudunk személyes támogatást nyújtani konkrét adatkérelmekkel vagy egy adott szervezettel kapcsolatos tapasztalataival kapcsolatban. Tudjuk, hogy néha szervezetek nagyon bosszantóak tudnak lenni, de sajnos nem tudunk segíteni, és nem fogunk válaszolni az ilyen e-mailekre."
+    "message": "Egyedi kérelmekben vagy egy adott szervezettel kapcsolatban nem tudunk segíteni, és az ilyen e-mailekre nem válaszolunk."
   },
   "faq.body.contact.2": {
-    "message": "Minden egyéb kérdéssel, kérjük, <a>e-mailben</a> keressen minket."
+    "message": "Minden másért <a>írjon nekünk</a>."
   },
   "faq.body.contribute.1": {
-    "message": "Igen, kérem!"
+    "message": "Igen."
   },
   "faq.body.contribute.2": {
-    "message": "Hosszú távú pénzügyi stabilitásunk és függetlenségünk biztosításához <a>adományokra</a> támaszkodunk. Itt tud hozzájárulni."
+    "message": "Az <a>adományok</a> teszik lehetővé, hogy a szolgáltatás ingyenes és független maradjon."
   },
   "faq.body.contribute.3": {
-    "message": "Kérjük, tekintse meg az <a>ezen az oldalon</a> található információkat, ha hibát szeretne jelenteni, vagy segítene a fejlesztésben vagy kutatásban."
+    "message": "Ha hibát jelentene, segítene a fejlesztésben, vagy kutatásra használná a szolgáltatást, nézze meg a <a>Közreműködés oldalt</a>."
   },
   "faq.body.data-protection.1": {
-    "message": "Az adatvédelmi törvények védik az egyéneket, amikor szervezetek kezelik a személyes adataikat. Meghatározzák a szervezetek kötelezettségeit a személyes adatok feldolgozása során, és különböző jogokat biztosítanak az egyéneknek az adataik vonatkozásában. Számos országban léteznek adatvédelmi törvények; némelyik több védelmet nyújt, mint mások."
+    "message": "Olyan törvények, amelyek szabályozzák, hogyan kezelhetik a szervezetek a személyes adatait, és jogokat adnak Önnek felettük, például a törlés vagy a másolatkérés jogát. Sok országban van ilyen. Egyesek jobban védik Önt, mint mások."
   },
   "faq.body.escalate.1": {
-    "message": "Az adatvédelmi törvények különféle eszkalációs lehetőségeket biztosítanak ilyen esetekre, például panasz benyújtását a szervezettel szemben egy állami felügyeleti hatósághoz, vagy bírósági eljárást indíthatnak ellene (ún. polgári jogi igény)."
+    "message": "Panaszt tehet az állami adatvédelmi hatóságnál, egyes helyeken pedig bíróság elé is vihet a szervezetet."
   },
   "faq.body.escalate.2": {
-    "message": "Ha ez bonyolultnak hangzik, ne aggódjon; mi segítünk. Amikor adatkérelmet nyújt be ezen a szolgáltatáson keresztül, kapcsolja be az \"Intelligens nyomon követési segítség\" opciót, hogy személyre szabott útmutatást kapjon, mit tegyen, ha a szervezet nem tett eleget a kérésének. Segítünk a szervezettel való kommunikációban, és ha szükséges, a panasz benyújtásában is a felügyeleti hatóságnál."
+    "message": "Az elsőben tudunk segíteni. Kapcsolja be az Okos nyomon követést a kérelem küldésekor, és e-mailt küldünk, amikor ideje emlékeztetőt küldeni vagy panaszt tenni, és segítünk a panasz benyújtásában."
   },
   "faq.body.how.1": {
-    "message": "Miután kiválasztott egy szervezetet és kitöltött egy rövid űrlapot, létrehozunk egy kérő e-mailt a választott szervezet címére. Az e-mail megnyílik a levelezőprogramjában, ahol áttekintheti és elküldheti. Opcionálisan később is felvesszük Önnel a kapcsolatot, hogy megbizonyosodjunk róla, megoldódott-e a kérése az Ön javára. Ez magában foglalhatja emlékeztető e-mailek küldését a szervezetnek, vagy a felügyeleti hatósághoz fordulást."
+    "message": "Válasszon ki egy szervezetet, és töltsön ki egy rövid űrlapot. Megírjuk a kérelmet tartalmazó e-mailt a szervezetnek címezve, és megnyitjuk az e-mail-alkalmazásában, hogy átnézze és elküldje. Ha bekapcsolja az Okos nyomon követést, e-mailt küldünk, amikor ideje emlékeztetőt küldeni vagy panaszt tenni az adatvédelmi hatóságnál."
   },
   "faq.body.new-regulation.1": {
-    "message": "Szeretnénk támogatni minden olyan adatvédelmi törvényt, amely hozzáférési és törlési jogot biztosít az egyéneknek a személyes adataikra vonatkozóan. Kérjük, <a>lépjen kapcsolatba velünk</a>, ha szeretné, hogy egy adott szabályozást is támogassunk."
+    "message": "Arra törekszünk, hogy minden olyan törvényt támogassunk, amely jogot ad az adatok törlésére vagy másolatuk kérésére. <a>Írjon nekünk</a>, ha valamelyiket szeretné kérni."
   },
   "faq.body.refuse.1": {
-    "message": "Az adatvédelmi törvények bizonyos kivételes esetekben lehetővé teszik a szervezetek számára, hogy megtagadják az Ön személyes adatainak törlését. Íme néhány általános példa, de a részletes információkért olvassa el az Önre vonatkozó konkrét szabályozást:"
+    "message": "Néha. A törvények néhány esetben megengedik, hogy a szervezet elutasítsa az adattörlési kérelmet. Nézze meg az Önre vonatkozó törvényt. Gyakori példák:"
   },
   "faq.body.refuse.1.1": {
-    "message": "Ha a szervezetet törvény kötelezi az adatok megőrzésére (például a pénzintézetek kötelesek megőrizni a tranzakciós naplókat a pénzmosás elleni előírások betartása érdekében)"
+    "message": "A törvény kötelezi őket az adatok megőrzésére, például egy bank tranzakciós nyilvántartásaira."
   },
   "faq.body.refuse.1.2": {
-    "message": "Ha az adatok megőrzése a véleménynyilvánítás vagy a tájékoztatás szabadsága miatt szükséges (ide tartoznak a tudományos, művészi, irodalmi és újságírói célok)"
+    "message": "A véleménynyilvánítás és a tájékozódás szabadsága, beleértve az újságírást, a kutatást, a művészetet és az irodalmat."
   },
   "faq.body.refuse.1.3": {
-    "message": "Ha az adatok megőrzése közegészségügyi okokból szükséges"
+    "message": "A közegészség."
   },
   "faq.body.refuse.1.4": {
-    "message": "Ha az adatok megőrzése szükséges jogi igények megállapításához, érvényesítéséhez vagy védelméhez"
+    "message": "Jogi igény, amelyhez szükségük van az adatokra."
   },
   "faq.body.refuse.1.5": {
-    "message": "Ha az adatok törlése hátrányosan érintené a tudományos vagy történelmi kutatást, vagy a közérdekű archiválást"
+    "message": "Közérdekű kutatás vagy archiválás, amelyet a törlés károsítana."
   },
   "faq.body.regulations.1": {
-    "message": "Kérjük, <a>lépjen kapcsolatba velünk</a>, ha szeretne segíteni abban, hogy további szabályozások támogatását valósítsuk meg."
+    "message": "<a>Írjon nekünk</a>, ha segítene egy újabb törvény felvételében."
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, one {# nap} other {# nap}}"
   },
   "faq.body.regulations.location": {
-    "message": "Hely"
+    "message": "Hol"
   },
   "faq.body.regulations.name": {
-    "message": "Teljes név"
+    "message": "Törvény"
   },
   "faq.body.regulations.short-name": {
-    "message": "Rövidítés"
+    "message": "Rövid név"
   },
   "faq.body.regulations.timelimit": {
     "message": "Válaszadási határidő"
   },
   "faq.body.requests.1": {
-    "message": "Kétféle kérést támogatunk:"
+    "message": "Két dolgot:"
   },
   "faq.body.requests.1.1": {
-    "message": "<b>Adattörlési kérelmek</b> (más néven törlési kérelmek vagy az elfeledtetéshez való jog iránti kérelmek) lehetővé teszik, hogy felkérjen egy szervezetet személyes adatainak törlésére."
+    "message": "Az <b>adattörlési kérelem</b> (más néven törlési kérelem vagy az elfeledtetéshez való jog gyakorlása) arra kéri a szervezetet, hogy törölje a személyes adatait."
   },
   "faq.body.requests.1.2": {
-    "message": "<b>Hozzáférési kérelmek</b> (más néven érintetti hozzáférési kérelmek vagy röviden SAR) lehetővé teszik, hogy kérjen egy szervezettől egy másolatot a személyes adatokról."
+    "message": "A <b>hozzáférési kérelem</b> (más néven érintetti hozzáférési kérelem) a szervezettől kér másolatot a személyes adatairól."
   },
   "faq.body.trust.1": {
-    "message": "Mi egy bejegyzett nonprofit szervezet vagyunk, <a>Conscious Digital</a> néven. Hiszünk az átláthatóságban, ezért a szolgáltatás forráskódja <aa>nyílt forráskódú</aa>. 2022 októberéig több mint 100 000 kérelmet segítettünk benyújtani különböző szervezetekhez"
+    "message": "A <a>Conscious Digital</a>, egy bejegyzett nonprofit szervezet. A kód <aa>nyílt forráskódú</aa>, így bárki ellenőrizheti, mit csinál. Több mint 410 000 kérelmet küldtek már vele."
   },
   "faq.body.trust.2": {
-    "message": "Függetlenek vagyunk, nem értékesítjük a személyes adatait, és nem állunk kapcsolatban egyetlen olyan szervezettel sem, amelynek segítünk elküldeni az adatkérelmeket. Nem nyújtunk semmiféle szolgáltatást ezeknek a szervezeteknek. Végül az Ön <a>adományaiból</a> működünk."
+    "message": "Függetlenek vagyunk: nincs kapcsolatunk azokkal a szervezetekkel, amelyeket megkeres, nem adunk el nekik semmit, és személyes adatot soha nem értékesítünk. <a>Adományokból</a> működünk."
   },
   "faq.body.trust.3": {
-    "message": "Úgy alakítottuk ki ezt a szolgáltatást, hogy alapértelmezés szerint ne legyen szükségünk semmilyen személyes adat begyűjtésére. Amikor bizonyos választható funkciók igénylik személyes adatok megadását, ezeket az adatokat 120 nap elteltével töröljük. További részletekért tekintse meg <a>adatvédelmi irányelveinket</a>."
+    "message": "Alapértelmezés szerint a szolgáltatás nem gyűjt személyes adatot. Ha bekapcsolja az Okos nyomon követést, eltároljuk, ami ehhez kell, és 120 nap után töröljük. Lásd az <a>adatvédelmi tájékoztatónkat</a>."
   },
   "faq.body.verify.1": {
-    "message": "Az adatvédelmi törvények előírják a szervezetek számára, hogy a csalások megelőzése érdekében ellenőrizzék a kérelmet benyújtó személy kilétét. A legtöbb jogszabály azt is kimondja, hogy az ellenőrzés módjának arányosnak kell lennie az érintett adatok jellegével. Például, ha egy szokványos internetes fórumon kéri az üzeneteinek másolatát, elegendő lehet az e-mail cím birtoklásának egyszerű igazolása. Másrészről, ha egy pénzintézettől kéri a tranzakciós előzményeit, jogszerű, hogy fényképes igazolványt és lakcímigazolást kérnek."
+    "message": "Igen. A szervezeteknek ellenőrizniük kell, hogy a kérelem valóban Öntől származik. A legtöbb törvény szerint az ellenőrzésnek illeszkednie kell az adatokhoz: egy fórumfiókhoz elég lehet az e-mail-cím megerősítése, míg egy bank indokoltan kérhet fényképes igazolványt."
   },
   "faq.body.verify.2": {
-    "message": "A legtöbb esetben elegendő, ha egyszerűen igazolja, hogy Ön rendelkezik a fiókjához tartozó e-mail címmel. Amikor ezt a szolgáltatást használja egy kérelem elküldéséhez, a rendszer az e-mail alkalmazásából küldi el a levelet, ami biztosítja ezt az alapvető igazolást."
+    "message": "A kérelmét a saját e-mail-címéről küldi el, ami már magában is megadja ezt az alapvető bizonyítékot."
   },
   "faq.body.verify.3": {
-    "message": "Személyes adatai további védelme érdekében az Ön nevében általunk készített kérelmek kifejezetten megtiltják a szervezeteknek, hogy a kérelemben szereplő személyes adatokat a kérelem teljesítésén kívül bármilyen más célra felhasználják."
+    "message": "Az általunk megírt kérelem azt is megtiltja a szervezetnek, hogy az Öntől kapott adatokat bármi másra használja, mint a kérelem kezelésére."
   },
   "faq.heading.YDR": {
     "message": "Mi az a YourDigitalRights.org?"
   },
   "faq.heading.contact": {
-    "message": "Ha további kérdésem van, hogyan léphetek kapcsolatba Önökkel?"
+    "message": "Hogyan léphetek kapcsolatba Önökkel?"
   },
   "faq.heading.contribute": {
-    "message": "Ez a szolgáltatás fantasztikus. Tudok segíteni valahogy?"
+    "message": "Segíthetek?"
   },
   "faq.heading.data-protection": {
     "message": "Mik azok az adatvédelmi törvények?"
   },
   "faq.heading.escalate": {
-    "message": "Mit tegyek, ha egy szervezet nem teljesíti maradéktalanul a kérésemet?"
+    "message": "Mi van, ha a szervezet figyelmen kívül hagyja vagy elutasítja a kérelmemet?"
   },
   "faq.heading.how": {
     "message": "Hogyan működik a szolgáltatás?"
@@ -456,19 +438,19 @@
     "message": "Mondhatnak-e nemet a szervezetek?"
   },
   "faq.heading.regulations": {
-    "message": "Mely országok, államok vagy jogszabályok támogatottak?"
+    "message": "Mely törvényeket támogatják?"
   },
   "faq.heading.requests": {
-    "message": "Milyen típusú kérelmeket nyújthatok be ezzel a szolgáltatással?"
+    "message": "Mit kérhetek?"
   },
   "faq.heading.trust": {
-    "message": "Ki működteti ezt a szolgáltatást? Bízhatok Önökben?"
+    "message": "Ki üzemelteti, és megbízhatok benne?"
   },
   "faq.heading.verify": {
-    "message": "Egy szervezet arra kért, hogy további személyes adatokat adjak meg a személyazonosságom igazolásához. Ez jogszerű? Felhasználhatják más célokra ezeket az adatokat?"
+    "message": "A szervezet azt kérte, hogy igazoljam a személyazonosságomat. Megengedett ez?"
   },
   "faq.title": {
-    "message": "Gyakran Ismételt Kérdések"
+    "message": "Kérdések és válaszok"
   },
   "footer.disclaimer": {
     "message": "<span>Figyelem:</span> Ezt a szolgáltatást a jelenlegi formájában biztosítjuk, mindenféle garancia nélkül. A szolgáltatás használata teljes mértékben a saját felelősségedre történik. Nem vállalunk felelősséget semmiféle közvetlen vagy közvetett kárért, amely a szolgáltatás használatából ered. A szolgáltatás által nyújtott információk, valamint a weboldalunkon szereplő, jogi témájú tartalmak kizárólag személyes tájékoztatást szolgálnak, és nem minősülnek jogi tanácsadásnak. Ha adott problémához jogi tanácsra van szükséged, kérjük, fordulj hivatalos jogi képviselőhöz."
@@ -486,52 +468,67 @@
     "message": "Tegyél egy kívánságot a fejlesztési ütemtervünkön"
   },
   "hero.headerText": {
-    "message": "Kérje a szervezetektől, hogy töröljék fiókját, vagy adjanak másolatot személyes adatairól."
+    "message": "Töröltesse fiókját, vagy kérjen másolatot az adatairól bármelyik szervezettől."
   },
   "hero.heading": {
     "message": "Birtokold az adataidat"
   },
   "hero.intro": {
-    "message": "Sok szervezet gyűjti és értékesíti az Ön személyes adatait, gyakran az Ön beleegyezése nélkül. Használja ezt az ingyenes szolgáltatást, hogy adattörlési vagy hozzáférési kérelmet küldjön nekik. Kezdje azzal, hogy megkeresi az adott szervezetet az alábbi keresőben."
+    "message": "Ingyenes, és nonprofit szervezet működteti. Keressen meg egy szervezetet, töltsön ki egy rövid űrlapot, és küldjön jogilag kötelező erejű kérelmet a saját e-mail-címéről."
+  },
+  "hero.statComplaints": {
+    "message": "panasz a hatóságoknál"
+  },
+  "hero.statLaws": {
+    "message": "támogatott adatvédelmi törvény"
+  },
+  "hero.statOrgs": {
+    "message": "megkereshető szervezet"
+  },
+  "hero.statRequests": {
+    "message": "szervezeteknek elküldött kérelem"
+  },
+  "hero.statsTitle": {
+    "message": "Számokban"
   },
   "howItWorks.followUp": {
-    "message": "használja az okos utókövető asszisztensünket, hogy segítsen biztosítani, hogy a szervezet eleget tegyen a kérésének, és akár segít abban is, hogy kérelmét továbbítsa az illetékes hatósághoz."
+    "message": "Kapcsolja be az Okos nyomon követést, és e-mailt küldünk, amikor ideje emlékeztetőt küldeni vagy panaszt tenni az adatvédelmi hatóságnál."
   },
   "howItWorks.followUpTitle": {
-    "message": "Nyomon követés"
+    "message": "Kövesse nyomon."
   },
   "howItWorks.imgAlt": {
     "message": "Egy grafika, amely a felhasználói felületet ábrázolja"
   },
   "howItWorks.search": {
-    "message": "egy szervezet számára, a keresőmezőt használva az oldal tetején."
+    "message": "Keresse meg a szervezetet, amelynél az adatai vannak."
   },
   "howItWorks.searchTitle": {
-    "message": "Keresés"
+    "message": "Keressen."
   },
   "howItWorks.send": {
-    "message": "egy kérelem küldése a szervezetnek, amelyben kéri adatainak törlését vagy másolatának biztosítását."
+    "message": "Töltsön ki egy rövid űrlapot. Mi megírjuk a jogi kérelmet, és megnyílik a saját e-mail-alkalmazásában, küldésre készen."
   },
   "howItWorks.sendTitle": {
-    "message": "Küldés"
+    "message": "Küldjön."
   },
   "howItWorks.title": {
     "message": "Hogyan működik"
   },
   "howItWorks.whyBody": {
-    "message": "Bejegyzett jótékonysági szervezet vagyunk <cd>Conscious Digital</cd> néven. Azért hoztuk létre ezt a szolgáltatást, mert hiszünk abban, hogy a magánélet fontos, és hogy a magánélethez való jog érvényesítése egyszerű és ingyenes kell legyen. Nem gyűjtünk és nem adunk el személyes adatokat. A szolgáltatás finanszírozását az alkotói és az Ön <donations>adományai</donations> biztosítják."
+    "message": "A <cd>Conscious Digital</cd>, egy bejegyzett nonprofit szervezet. A szolgáltatás ingyenes és nyílt forráskódú, <donations>adományokból</donations> működik. A kérelme a saját e-mail-címéről megy el, ezért nem látjuk, hacsak be nem kapcsolja az Okos nyomon követést."
   },
   "howItWorks.whyTitle": {
-    "message": "Miért bízhatsz bennünk?"
+    "message": "Ki áll mögötte"
   },
   "howItWorks.yourData": {
-    "message": "Az adatvédelmi törvények előírják a szervezeteknek, hogy kérésére töröljék vagy bocsássák rendelkezésre az adatait. A szervezeteknek rövid határidejük van ennek teljesítésére, különben komoly büntetést kockáztatnak. Küldetésünk, hogy megkönnyítsük Önnek jogai érvényesítését."
+    "message": "Az adatvédelmi törvények előírják, hogy a szervezeteknek törölniük kell az adatait, vagy másolatot kell adniuk, ha kéri. Meghatározott számú napjuk van a teljesítésre, és bírságot kaphatnak, ha nem teszik meg."
   },
   "howItWorks.yourDataTitle": {
-    "message": "Önnek joga van a magánélethez!"
+    "message": "A törvény az Ön oldalán áll"
   },
   "index.description": {
-    "message": "Töröld a fiókodat, vagy kérj hozzáférést a szervezetek által rólad tárolt személyes adatokhoz ezzel az ingyenes szolgáltatással."
+    "message": "Töröltesse fiókját, vagy kérjen másolatot személyes adatairól bármelyik szervezettől. Ingyenes, nonprofit szervezettől."
   },
   "nav.about": {
     "message": "Rólunk"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "Közreműködés"
-  },
-  "nav.data-brokers": {
-    "message": "Adatbrókerek"
   },
   "nav.donate": {
     "message": "Adományozz"
@@ -579,7 +573,7 @@
     "message": "Küldjön GDPR-, CCPA- és LGPD-alapú adat törlési és hozzáférési kérelmeket bármely szervezetnek gyorsan és egyszerűen."
   },
   "org.descriptionExistingOrg": {
-    "message": "Kérjen fióktörlést vagy személyes adatainak másolatát a(z) {org}-től gyorsan és egyszerűen."
+    "message": "Küldjön a(z) {org} szervezetnek jogilag kötelező erejű kérelmet fiókja törlésére vagy adatai másolatának elküldésére. Ingyenes, nonprofit szervezettől."
   },
   "org.titleExistingOrg": {
     "message": "Töröltesse {org}-fiókját, vagy kérjen másolatot adatairól"
@@ -594,25 +588,25 @@
     "message": "nap a(z) {regulation} szerint"
   },
   "orgHero.newOrgTitle": {
-    "message": "Küldjön adat törlési vagy hozzáférési kérelmet."
+    "message": "Küldjön adattörlési vagy hozzáférési kérelmet bármelyik szervezetnek."
   },
   "orgHero.subTitle2": {
-    "message": "Küldjön adattörlési vagy hozzáférési kérelmet a(z) {name} részére ezzel az ingyenes és független szolgáltatással."
+    "message": "Küldjön a(z) {name} szervezetnek jogilag kötelező erejű kérelmet a saját e-mail-címéről. Ingyenes, független, és nonprofit szervezet működteti."
   },
   "orgHero.subTitleNewOrg": {
-    "message": "Kérje a szervezetektől személyes adatai törlését vagy azok másolatának megküldését ezzel az ingyenes és független szolgáltatással."
+    "message": "Adja meg lent a szervezet adatait, és megírjuk a kérelmet. Ingyenes, független, és nonprofit szervezet működteti."
   },
   "orgHero.title": {
     "message": "Töröltesse {domain} fiókját, vagy kérje adatait."
   },
   "orgSteps.fillBody": {
-    "message": "Válaszd ki a kérelem típusát, és add meg a neved."
+    "message": "Válassza az adattörlést vagy az adatai másolatát, és adja meg a nevét."
   },
   "orgSteps.fillTitle": {
     "message": "Töltsd ki az űrlapot"
   },
   "orgSteps.followUpBody": {
-    "message": "Kapcsold be az Okos nyomon követést, és e-mailt küldünk, amikor ideje emlékeztetőt vagy panaszt küldeni az adatvédelmi hatóságnak."
+    "message": "Kapcsolja be az Okos nyomon követést, és e-mailt küldünk, amikor ideje emlékeztetőt küldeni vagy panaszt tenni az adatvédelmi hatóságnál."
   },
   "orgSteps.followUpTitle": {
     "message": "Segítség, ha nem válaszolnak"
@@ -624,64 +618,64 @@
     "message": "Küldd el a saját e-mailedből"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "Annak érdekében, hogy biztosítsuk a szervezet kérelmednek megfelelő teljesítését, e-mailt küldünk neked, ha további lépésekre van szükség. Választhatsz, hogy emlékeztető e-mailt küldesz a szervezetnek, vagy jelented az ügyet a helyi adatvédelmi hatóságnál."
+    "message": "E-mailt küldünk, amikor ideje cselekedni. Ekkor Ön dönti el, hogy emlékeztetőt küld, vagy panaszt tesz az adatvédelmi hatóságnál."
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>Ha ezt a lehetőséget választja, hozzájárul ahhoz, hogy feldolgozzuk és tároljuk a következő személyes adatokat: az e-mail-címe, a neve és a kérésének szövege. Az ezzel kapcsolatos minden személyes adatot automatikusan törlünk a rendszerünkből 120 napon belül, hacsak másképp nem rendelkezik, és mindig lehetősége van kérni az azonnali törlést. Ezt az információt automatikusan begyűjtjük úgy, hogy a kérésnél egy speciális e-mail-címet adunk hozzá a CC mezőhöz.</strong>"
+    "message": "<strong>Ha az igent választja, hozzájárul, hogy eltároljuk az e-mail-címét, a nevét és a kérelem e-mailjeinek szövegét. Azért kapjuk meg őket, mert a kérelem e-mailjét másolatban (CC) elküldjük egy külön erre szolgáló címünkre. Mindezt 120 napon belül töröljük, hacsak mást nem kér, és Ön is bármikor törölheti.</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "Okos nyomon követés bekapcsolása"
+    "message": "Bekapcsolja az Okos nyomon követést?"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "Ha szeretnél, megadhatsz további olyan információkat (pl. felhasználónév, ügyfélazonosító vagy fiókszám), amelyek segítik a szervezetet abban, hogy megtalálja az adataidat a saját rendszerében. <strong>Kérjük, ne add meg a jelszavadat vagy olyan személyes információt, amellyel a szervezet nem rendelkezik.</strong>"
+    "message": "A felhasználónév, az ügyfélazonosító vagy a fiókszám segít a szervezetnek megtalálni az adatait. <strong>Soha ne adja meg a jelszavát, sem olyat, amit a szervezet még nem tud Önről.</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
-    "message": "Nem, megoldom egyedül"
+    "message": "Nem, magam követem nyomon"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "Igen, küldjetek nekem e-mailt az utókövetési teendőkről"
+    "message": "Igen, küldjenek e-mailt, amikor ideje cselekedni"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "Kérem az adataim másolatát"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "Kérjük, add meg a szervezet domainnevét (példa: google.co.uk vagy facebook.com)."
+    "message": "Csak a cím, például facebook.com."
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "A szervezet domainje"
+    "message": "A szervezet weboldala"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "A szervezet e-mail címe"
+    "message": "A szervezet adatvédelmi e-mail-címe"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "Kérjük, írd be annak a szervezetnek a nevét, amellyel kapcsolatba szeretnél lépni."
+    "message": "A szervezet, amelyet meg szeretne keresni."
   },
   "personalInfoForm.companyNameLabel": {
     "message": "A szervezet neve"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "Kérjük, add meg annak a személynek vagy részlegnek az e-mail címét, amely a GDPR-/CCPA-/adatvédelmi-/jogi kérelmek kezeléséért felelős. Ezeket az adatokat általában a szervezet weboldalán, az adatvédelmi tájékoztatóban, a felhasználási feltételekben vagy a kapcsolat menüpontban találhatod."
+    "message": "Az a cím, amely az adatvédelmi vagy jogi kérelmeket kezeli. Általában a szervezet adatvédelmi tájékoztatójában vagy a kapcsolat oldalán található."
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "Töröljék az adataimat"
   },
   "personalInfoForm.headline": {
-    "message": "Töltse ki az űrlapot a kérés e-mailjének létrehozásához, amelyet ezután áttekinthet és elküldhet."
+    "message": "Töltse ki az űrlapot. Az e-mailt átnézheti, mielőtt bármi elmenne."
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "További azonosító információk (nem kötelező)"
+    "message": "Egyéb, azonosítására szolgáló adatok (nem kötelező)"
   },
   "personalInfoForm.nameHelper": {
-    "message": "Ezt a szervezet arra használja majd, hogy azonosítsa személyedet."
+    "message": "A szervezet ez alapján keresi meg a fiókját."
   },
   "personalInfoForm.nameLabel": {
     "message": "Teljes név"
   },
   "personalInfoForm.regulationType": {
-    "message": "Szabályozás"
+    "message": "Törvény"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "Válasszon lakóhelye alapján szabályozást, hacsak nincs más nyomós oka másik szabályozás választására."
+    "message": "Azt válassza, amelyik a lakóhelyére vonatkozik, hacsak nincs oka másikat használni."
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "Kérelem típusa"
@@ -699,13 +693,13 @@
     "message": "Támogatás"
   },
   "personalInfoForm.validDomain": {
-    "message": "Kérjük, csak a domaint adja meg, például example.com"
+    "message": "Csak a weboldal címét adja meg, például example.com"
   },
   "personalInfoForm.validEmail": {
-    "message": "Kérjük, adjon meg érvényes e-mail-címet."
+    "message": "Adjon meg érvényes e-mail-címet."
   },
   "pressIntro.title": {
-    "message": "Megjelent itt"
+    "message": "Írtak rólunk"
   },
   "privacy.additionalPersonalData": {
     "message": "Kéréskövetés"
@@ -810,100 +804,112 @@
     "message": "A Privacy Alerts szolgáltatást a felhasználóinktól kapott visszajelzések alapján hoztuk létre. Ez egy egyszerű módja annak, hogy fokozatosan javítsa online adatvédelmét, ha havonta csak öt percet fordít arra, hogy leiratkozzon a kutatócsapatunk által kiválasztott legrosszabb adatkezelő vállalatokról."
   },
   "request.description": {
-    "message": "Tekintsd meg a részleteket egy {regulationType} kérelemről, amelyet ezen az ingyenes szolgáltatáson keresztül nyújtottak be."
+    "message": "A YourDigitalRights.org segítségével elküldött {regulationType} szerinti kérelem állapota."
   },
   "request.details.date": {
-    "message": "A kérés e-mail dátuma:"
+    "message": "Kérelem elküldve"
   },
   "request.details.escalationDate": {
-    "message": "Eszkalációs e-mail dátuma:"
+    "message": "Panasz elküldve"
   },
   "request.details.header": {
     "message": "Kérés részletei"
   },
   "request.details.hide.escalation": {
-    "message": "Eszkalációs e-mail elrejtése"
+    "message": "A panasz e-mailjének elrejtése"
   },
   "request.details.hide.reminder": {
-    "message": "Emlékeztető e-mail elrejtése"
+    "message": "Az emlékeztető e-mailjének elrejtése"
   },
   "request.details.hide.request": {
-    "message": "Kérő e-mail elrejtése"
+    "message": "A kérelem e-mailjének elrejtése"
   },
   "request.details.name": {
-    "message": "A kérést kezdeményezte:"
+    "message": "Kérelmező"
   },
   "request.details.nowDetails": {
-    "message": "A kérés részletei jelenleg nem érhetők el, kérjük frissítse az oldalt, miután elküldte az e-mailt."
+    "message": "Még nincs mit megjeleníteni. Küldje el a kérelem e-mailjét, majd frissítse az oldalt."
   },
   "request.details.organization": {
-    "message": "Címzett:"
+    "message": "Címzett"
   },
   "request.details.regulation": {
-    "message": "Rendelet:"
+    "message": "Törvény"
   },
   "request.details.reminderDate": {
-    "message": "Emlékeztető e-mail dátuma:"
+    "message": "Emlékeztető elküldve"
   },
   "request.details.sentTo": {
-    "message": "Címzett e-mail címe:"
+    "message": "Címzett (e-mail)"
   },
   "request.details.show.escalation": {
-    "message": "Eszkalációs e-mail megtekintése"
+    "message": "A panasz e-mailjének megjelenítése"
   },
   "request.details.show.reminder": {
-    "message": "Emlékeztető e-mail megtekintése"
+    "message": "Az emlékeztető e-mailjének megjelenítése"
   },
   "request.details.show.request": {
-    "message": "Kérő e-mail megtekintése"
+    "message": "A kérelem e-mailjének megjelenítése"
   },
   "request.details.type": {
-    "message": "Kérés típusa:"
+    "message": "Kérelem típusa"
+  },
+  "request.details.typeAccess": {
+    "message": "Hozzáférés"
+  },
+  "request.details.typeDeletion": {
+    "message": "Adattörlés"
   },
   "request.hero.declined": {
     "message": "Elutasítva"
   },
   "request.hero.declinedRequest": {
-    "message": "{companyName} elutasította a kérését."
+    "message": "A(z) {companyName} elutasította a kérelmét."
   },
   "request.hero.didNotReply": {
-    "message": "{companyName} még nem válaszolt."
+    "message": "A(z) {companyName} még nem válaszolt."
   },
   "request.hero.domainTitle": {
-    "message": "Domain:"
+    "message": "Szervezet"
   },
   "request.hero.handledPartially": {
-    "message": "Részben teljesítésre került"
+    "message": "Részben teljesítve"
   },
   "request.hero.handledRequest": {
-    "message": "A(z) {companyName} sikeresen teljesítette a kérését."
+    "message": "A(z) {companyName} megtette, amit kért."
   },
   "request.hero.handledSuccessfully": {
-    "message": "Sikeresen teljesítve"
+    "message": "Teljesítve"
   },
-  "request.hero.header": {
-    "message": "Az Ön {requestType} adatkérelme a(z) {companyName} számára"
+  "request.hero.headerAccess": {
+    "message": "Az Ön hozzáférési kérelme a(z) {companyName} felé"
+  },
+  "request.hero.headerDeletion": {
+    "message": "Az Ön adattörlési kérelme a(z) {companyName} felé"
   },
   "request.hero.noReply": {
     "message": "Nincs válasz"
   },
   "request.hero.partiallyHandled": {
-    "message": "A(z) {companyName} részben teljesítette a kérését."
+    "message": "A(z) {companyName} a kért dolgok egy részét megtette."
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "Hivatkozás:"
+    "message": "Hivatkozási szám"
   },
   "request.hero.requestNotSent": {
-    "message": "Kérjük, küldje el a kérő e-mailt, majd frissítse ezt az oldalt."
+    "message": "Még nincs elküldve. Küldje el a kérelem e-mailjét, majd frissítse az oldalt."
   },
   "request.hero.requestStatus": {
-    "message": "Kérés állapota:"
+    "message": "Állapot"
+  },
+  "request.hero.statusQuestion": {
+    "message": "Mit tett a(z) {companyName}?"
   },
   "request.next.circumstancesToDecline": {
-    "message": "Bizonyos kivételes körülmények között a szervezet törvényesen megtagadhatja a kérésének teljesítését."
+    "message": "A törvény néhány esetben megengedi a szervezetnek az elutasítást."
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>Bármely személyes adat, amelynek valamely adatbázisban való jelenlétének vagy hiányának ismerete valószínűleg veszélyeztetné az azonosítható személy életét, testi épségét vagy vagyonbiztonságát;</li><li>Bármely személyes adat, amelynek valamely adatbázisban való jelenlétének vagy hiányának ismerete valószínűleg jogellenes tevékenységet vagy helytelen magatartást váltana ki;</li><li>Bármely személyes adat, amelynek valamely adatbázisban való jelenlétének vagy hiányának ismerete valószínűleg aláásná a nemzetbiztonságot, károsítaná a külföldi államokkal vagy nemzetközi szervezetekkel fennálló bizalmi kapcsolatot, vagy hátrányos helyzetbe hozná az országot a más országokkal vagy nemzetközi szervezetekkel folytatott tárgyalások során;</li><li>Bármely személyes adat, amelynek valamely adatbázisban való jelenlétének vagy hiányának ismerete valószínűleg akadályozná a bűnmegelőzést, a bűnüldözést vagy a bűnügyi nyomozást, illetve a közbiztonság és a közrend fenntartását.</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>A HIPAA szerinti védett egészségügyi információk;</li><li>Egészségügyi nyilvántartások a 32.1. cím céljaira;</li><li>A 42 U.S.C. § 290dd-2 szerinti betegazonosító információk;</li><li>A szövetségi, az emberi alanyok védelméről szóló irányelv (45 C.F.R. Part 46) szerinti azonosítható személyes adatok; azonosítható személyes adatok, amelyeket egyébként az emberi alanyok kutatásai során gyűjtenek a The International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use által kiadott jó klinikai gyakorlati irányelvek alapján; a 21 C.F.R. Parts 6, 50 és 56 szerinti emberi alanyok védelme, vagy a kutatás, amely a jelen fejezetben meghatározott követelmények, illetve az alkalmazandó jogszabályok szerint zajlik;</li><li>A szövetségi Health Care Quality Improvement Act of 1986 (42 U.S.C. § 11101 és köv.) céljaira létrehozott információk és dokumentumok;</li><li>A szövetségi Patient Safety and Quality Improvement Act (42 U.S.C. § 299b-21 és köv.) szerinti betegbiztonsági munkatermék;</li><li>Az e bekezdésben felsorolt egészségüggyel kapcsolatos információkból származó, a HIPAA szerinti deidentifikációs követelményeknek megfelelően anonimizált adatok;</li><li>Az olyan információ, amely ezekből a védett adatokból származik, vagy azokkal összemosódik és elkülöníthetetlen, illetve amelyet a HIPAA szerinti covered entity vagy business associate, vagy a 42 U.S.C. § 290dd-2 szerinti program vagy qualified service organization tart fenn;</li><li>Kizárólag a HIPAA által engedélyezett közegészségügyi tevékenységekre és célokra használt információk;</li><li>A fogyasztó hitelképességére, hitelmúltra, fizetőképességére, jellemére, általános hírnevére, személyes jellemzőire vagy életmódjára vonatkozó bármely személyes információ gyűjtése, fenntartása, közzététele, értékesítése, közlése vagy felhasználása fogyasztói jelentéseket készítő ügynökség vagy adatközlő által, amely fogyasztói jelentés készítéséhez ad információt, vagy a fogyasztói jelentés felhasználója által, de csak abban az esetben, ha ezt a tevékenységet a szövetségi Fair Credit Reporting Act (15 U.S.C. § 1681 és köv.) szabályozza és engedélyezi;</li><li>A szövetségi Driver's Privacy Protection Act of 1994 (18 U.S.C. § 2721 és köv.) előírásainak megfelelően gyűjtött, feldolgozott, értékesített vagy közzétett személyes adatok;</li><li>A szövetségi Family Educational Rights and Privacy Act (20 U.S.C. § 1232g és köv.) által szabályozott személyes adatok;</li><li>A szövetségi Farm Credit Act (12 U.S.C. § 2001 és köv.) előírásainak megfelelően gyűjtött, feldolgozott, értékesített vagy közzétett személyes adatok;</li><li>A feldolgozott vagy tárolt adatok (i) akkor, ha az egyén egy adatkezelőnél, adatfeldolgozónál vagy harmadik személynél jelentkezik, alkalmazásban áll, megbízottként vagy független vállalkozóként tevékenykedik, amennyiben ezeket az adatokat az adott szerep összefüggésében gyűjtik és használják; (ii) ha ezeket az információkat e fejezet szerint vészhelyzeti kapcsolattartási célokra alkalmazzák; vagy (iii) ha szükséges ennek megőrzése egy másik személy juttatásainak adminisztrálásához az (i) pontban meghatározott egyén tekintetében, és ezeket a juttatásokat ezen adatok felhasználásával kezelik.</li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "Ajánlás: továbbítsa kérelmét az illetékes {authorityLong} ({authorityShort}) felé."
+    "message": "Azt javasoljuk, hogy tegyen panaszt az adatvédelmi hatóságnál: {authorityLong} ({authorityShort})."
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "Ajánlás: ha úgy gondolja, hogy a {companyName} maradéktalanul eleget kellett volna tegyen a kérésének, javasoljuk, hogy forduljon a {authorityLong} ({authorityShort}) szervezethez."
+    "message": "Ha úgy gondolja, hogy a(z) {companyName} mindent meg kellett volna tennie, amit kért, azt javasoljuk, hogy tegyen panaszt: {authorityLong} ({authorityShort})."
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "A kérelmét továbbította a(z) {dpaLong} ({dpaShort}) részére, kérjük, folytassa közvetlenül velük a kommunikációt. Többet sajnos nem tehetünk az ügyben."
+    "message": "A panasza a következő hatóságnál van: {dpaLong} ({dpaShort}). Innentől velük egyeztessen közvetlenül. Ennél tovább mi nem tudunk segíteni."
   },
   "request.next.esclateButton": {
-    "message": "Eszkalálás a(z) { authority } felé"
+    "message": "Panasz a(z) {authority} felé"
   },
   "request.next.findOutMore": {
-    "message": "Tudjon meg többet ezekről a kivételekről"
+    "message": "Olvasson ezekről az esetekről"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "A(z) {regulationType} szerint a szervezeteknek { timeLimit } nap áll rendelkezésükre, hogy válaszoljanak a kérésére."
+    "message": "A(z) {regulationType} értelmében a szervezeteknek {timeLimit} napjuk van válaszolni."
   },
   "request.next.reminderButton": {
-    "message": "Küldjön emlékeztető e-mailt a szervezetnek"
+    "message": "Emlékeztető küldése"
   },
   "request.next.selectTheOptions1": {
-    "message": "Kérjük, válasszon az alábbi lehetőségek közül:"
+    "message": "Lehetőségei:"
   },
   "request.next.selectTheOptions2": {
-    "message": "Ha további lépéseket kíván tenni, válasszon az alábbi lehetőségek közül:"
+    "message": "Ha többet szeretne tenni:"
   },
   "request.next.selectTheOptions3": {
-    "message": "Ha nem kíván várni, válasszon az alábbi lehetőségek közül:"
+    "message": "Ha nem szeretne várni:"
   },
   "request.next.sendAReminderEmail": {
-    "message": "Ajánlás: küldjön emlékeztető e-mailt a szervezetnek."
+    "message": "Azt javasoljuk, hogy küldjön emlékeztetőt. A határidő lejárt."
   },
   "request.next.waitUntilXDays": {
-    "message": "Ajánlás: várjon, amíg eltelik { timeLimit } nap, hogy a vállalatnak legyen ideje feldolgozni a kérését."
+    "message": "Azt javasoljuk, hogy várjon. A szervezetnek még van ideje válaszolni a {timeLimit} napon belül."
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "Ajánlás: várjon, amíg { timeLimit } nap eltelik a kérés elküldésének dátumától, hogy elegendő időt adjon a szervezetnek a kérés feldolgozására, az emlékeztető e-mail elküldését követően."
+    "message": "Azt javasoljuk, hogy várjon. Adjon a szervezetnek az eredeti kérelem után {timeLimit} napot, hogy eleget tegyen az emlékeztetőnek."
   },
   "request.next.whatsNext": {
-    "message": "Mi a következő lépés"
+    "message": "Mi a teendő most"
   },
   "request.success": {
-    "message": "Gratulálunk, a(z) {companyName} sikeresen eleget tett a kérésének. A személyes adatait 120 napon belül automatikusan töröljük erről a weboldalról, a kérelem eredeti dátumától számítva. Alternatív megoldásként <a>itt azonnal törölheti</a> őket."
+    "message": "A(z) {companyName} megtette, amit kért. A kérelemmel kapcsolatban tárolt adatokat a küldés napjától számított 120 napon belül töröljük. Most is <a>törölheti őket</a>."
   },
   "request.timeline.esclateTo": {
-    "message": "Eszkalálja a kérését"
+    "message": "Panasz az adatvédelmi hatóságnál"
   },
   "request.timeline.reminderSent": {
     "message": "Emlékeztető elküldve"
@@ -1053,10 +1059,10 @@
     "message": "Kérés elküldve"
   },
   "request.timeline.requestTimeline": {
-    "message": "A kérés idővonala"
+    "message": "Idővonal"
   },
   "request.timeline.sendEscalation": {
-    "message": "Eszkalálás elküldve"
+    "message": "Panasz elküldve"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {ma} =1 {holnap} other {# nap múlva}}"
@@ -1077,28 +1083,28 @@
     "message": "{days, plural, =0 {ma} =1 {tegnap} other {# nappal ezelőtt}}"
   },
   "request.title": {
-    "message": "Részletek az Ön {regulationType} kéréséhez"
+    "message": "Az Ön {regulationType} szerinti kérelme"
   },
   "requestEscalation.complaint": {
-    "message": "További részletek"
+    "message": "Mi ment félre"
   },
   "requestEscalation.complaintText": {
-    "message": "Kérjük, magyarázza el, miért nem elégedett azzal, ahogyan a szervezet kezelte a kérését"
+    "message": "Írja le, miért nem elégedett azzal, ahogyan a szervezet kezelte a kérelmét."
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "Eszkalációs űrlap megnyitása"
+    "message": "A panaszűrlap megnyitása"
   },
   "requestEscalation.formDisclamer": {
-    "message": "A kérelem továbbításához ki kell töltenie egy űrlapot a(z) {authority} weboldalán. Kattintson az alábbi gombra az űrlap új lapon való megnyitásához."
+    "message": "A(z) {authority} a weboldalán található űrlapon fogad panaszokat. A gomb új lapon nyitja meg."
   },
   "requestEscalation.geography": {
-    "message": "Hely"
+    "message": "Lakóhelye"
   },
   "requestEscalation.geographyText ": {
-    "message": "Kérjük, válassza ki a lakóhelyét"
+    "message": "Válassza ki a lakóhelyét"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "Kérelme továbbvitele érdekében hívja fel a(z) {authority} szervezetet a(z) {phone} számon."
+    "message": "A(z) {authority} telefonon fogad panaszokat. Hívja a következő számot: {phone}."
   },
   "requestEscalation.submit": {
     "message": "Ellenőrzés és küldés"
@@ -1107,25 +1113,25 @@
     "message": "Keress egy szervezetet"
   },
   "search.noResults": {
-    "message": "Nem találod a szervezetet?"
+    "message": "Nem találja?"
   },
   "search.noResultsMore": {
-    "message": "Kattints ide a hozzáadáshoz"
+    "message": "Adja hozzá Ön a szervezetet"
   },
   "sendEmailButton.choose": {
     "message": "Küldési mód kiválasztása"
   },
   "sendEmailButton.copy": {
-    "message": "E-mail szövegének vágólapra másolása"
+    "message": "Az e-mail szövegének másolása"
   },
   "sendEmailButton.default": {
-    "message": "Megnyitás az alapértelmezett levelezőprogramban"
+    "message": "Az Ön e-mail-alkalmazása"
   },
   "sendEmailButton.gmail": {
-    "message": "Megnyitás Gmailben"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "Megnyitás Yahoo Mailben"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "Töltsd le Chrome-hoz"
@@ -1191,39 +1197,39 @@
     "message": "A statisztikák jelenleg nem érhetők el. Kérjük, próbálja újra később."
   },
   "subscribe.alertsOneLiner1": {
-    "message": "Előzze meg az online fenyegetéseket, és vegye kézbe személyes adatait a Privacy Alerts segítségével! Hírlevelünkben szakértői tanácsokat, tippeket és trükköket kínálunk, hogy megvédhesse magát a digitális világban. Iratkozzon fel most, hogy naprakész és felkészült legyen!"
+    "message": "Hírlevelünk a személyes adatai védelméről: gyakorlati tanácsok, és hogy mit tegyen, ha valami megváltozik."
   },
   "subscribe.title": {
-    "message": "Iratkozzon fel a Privacy Alertsre!"
+    "message": "Iratkozzon fel a Privacy Alertsre"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "a vágólapra lett másolva, csak be kell illesztenie egy e-mailbe, áttekintenie, majd kattintania a Küldés gombra."
+  "thankyou.copyAccess": {
+    "message": "A hozzáférési kérelmét kimásoltuk. Illessze be egy új e-mailbe, olvassa át, és nyomja meg a Küldés gombot."
   },
-  "thankyou.copyPart1Email": {
-    "message": "az e-mailnek meg kellett nyílnia a levelezőprogramjában, csak át kell néznie, és a Küldés gombra kattintania."
+  "thankyou.copyDeletion": {
+    "message": "Az adattörlési kérelmét kimásoltuk. Illessze be egy új e-mailbe, olvassa át, és nyomja meg a Küldés gombot."
   },
   "thankyou.description": {
-    "message": "Köszönjük"
+    "message": "A kérelme készen áll a küldésre."
   },
   "thankyou.donation": {
-    "message": "Segítsen nekünk ingyenesen tartani ezt a szolgáltatást azzal, hogy <a>adományt tesz</a>, ezzel támogatva hosszú távú pénzügyi stabilitásunkat és függetlenségünket."
+    "message": "Köszönjük, hogy a YourDigitalRights.org szolgáltatást használja. Ingyenes, mert az emberek adományoznak. Ha segített, <a>adakozzon</a>."
+  },
+  "thankyou.emailAccess": {
+    "message": "A hozzáférési kérelme megnyílt az e-mail-alkalmazásában. Olvassa át, és nyomja meg a Küldés gombot. Még semmi nem ment el."
+  },
+  "thankyou.emailDeletion": {
+    "message": "Az adattörlési kérelme megnyílt az e-mail-alkalmazásában. Olvassa át, és nyomja meg a Küldés gombot. Még semmi nem ment el."
   },
   "thankyou.findCompany": {
     "message": "Keress egy másik szervezetet"
   },
   "thankyou.howLongToReply": {
-    "message": "A szervezeteknek {days} áll rendelkezésükre a teljesítéshez, és további információkat kérhetnek a személyazonosság igazolása érdekében."
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "Hozzáférési kérelem"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "Törlési kérelem"
+    "message": "A szervezetnek <em>{days, plural, one {# napja} other {# napja}}</em> van a teljesítésre. Előbb kérheti, hogy igazolja a személyazonosságát."
   },
   "thankyou.seotitle": {
-    "message": "Köszönjük"
+    "message": "A kérelme készen áll"
   },
   "thankyou.title": {
-    "message": "Köszönjük!"
+    "message": "Még egy lépés: nyomja meg a Küldés gombot"
   }
 }

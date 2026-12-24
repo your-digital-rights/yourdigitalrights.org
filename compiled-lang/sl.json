@@ -231,52 +231,10 @@
       "value": "Zahvaljujemo se naslednjim organizacijam, ki podpirajo naša odprtokodna prizadevanja z brezplačno ali znižano različico svojih storitev:"
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410.000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "Zahteve za podatke, poslane organizacijam po vsem svetu"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1.800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "Pritožbe, vložene pri nadzornih organih"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41.000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "Podjetja v naši zbirki podatkov"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1.000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "Posredniki podatkov, ki jih spremljamo prek DataBrokersWatch.org"
     }
   ],
   "about.supportText": [
@@ -342,61 +300,61 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "E-pošta:"
+      "value": "E-naslov za zasebnost"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "Ustanovljeno:"
+      "value": "Leto ustanovitve"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "Sedež:"
+      "value": "Sedež"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "Panoga:"
+      "value": "Panoga"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
       "type": 0,
-      "value": "Oglejte si "
-    },
-    {
-      "type": 1,
-      "value": "org"
-    },
-    {
-      "type": 0,
-      "value": "'s "
+      "value": "Preberite "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "politiko zasebnosti"
+          "value": "pravilnik o zasebnosti"
         }
       ],
       "type": 8,
       "value": "a"
+    },
+    {
+      "type": 0,
+      "value": " organizacije "
+    },
+    {
+      "type": 1,
+      "value": "org"
     }
   ],
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "Posebnosti podjetja:"
+      "value": "Specializacije"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "Vrsta podjetja:"
+      "value": "Vrsta"
     }
   ],
   "contribute.creadit": [
@@ -550,25 +508,25 @@
   "deletePII.deleteAllPII": [
     {
       "type": 0,
-      "value": "Vse zahteve"
+      "value": "Vse moje zahteve"
     }
   ],
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "Ta zahteva"
+      "value": "Samo ta zahteva"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "Uspešno smo izbrisali osebne podatke, povezane z vsemi vašimi zahtevami."
+      "value": "Končano. Izbrisali smo podatke, ki smo jih hranili o vseh vaših zahtevah."
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "Uspešno smo izbrisali osebne podatke, povezane s to zahtevo."
+      "value": "Končano. Izbrisali smo podatke, ki smo jih hranili o tej zahtevi."
     }
   ],
   "deletePII.heading": [
@@ -580,7 +538,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "Vaši osebni podatki bodo samodejno izbrisani 120 dni po oddaji zahteve, vendar se lahko odločite, da jih izbrišete že zdaj. Želite izbrisati podatke, ki so povezani s to zahtevo (ref: "
+      "value": "Podatke o zahtevi izbrišemo 120 dni po njenem pošiljanju. Lahko pa jih izbrišete že zdaj. Želite izbrisati podatke samo o tej zahtevi ("
     },
     {
       "type": 1,
@@ -588,7 +546,7 @@
     },
     {
       "type": 0,
-      "value": "), ali z vsemi svojimi zahtevami?"
+      "value": ") ali o vseh svojih zahtevah?"
     }
   ],
   "deletemydata.description": [
@@ -854,25 +812,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "YourDigitalRights.org je brezplačna storitev, ki vam pomaga ponovno pridobiti nadzor nad svojo spletno zasebnostjo. Omogoča vam, da organizacije enostavno prosite za izbris ali kopijo osebnih podatkov, ki jih hranijo o vas. To dosežemo z avtomatizacijo postopka, opisanega v močnih predpisih o varstvu podatkov, ki vam dajejo pravico do izbrisa ali dostopa do svojih podatkov. Poleg pošiljanja zahtevkov organizacijam vam lahko pomagamo zagotoviti, da bodo zahtevki urejeni v vašo korist."
+      "value": "Brezplačna storitev, s katero dosežete, da organizacije izbrišejo vaše osebne podatke ali vam pošljejo njihovo kopijo. Obe pravici vam dajejo zakoni o varstvu podatkov. Zahtevo napišemo namesto vas in vam lahko pomagamo pri nadaljnjih korakih, če je organizacija ne izpolni."
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "Prosimo, razumite, da ne moremo nuditi osebne podpore v zvezi s posebnimi zahtevki za podatke ali vašo izkušnjo z določeno organizacijo. Vemo, da znajo biti nekatere organizacije precej frustrirajoče, vendar vam žal ne moremo pomagati in na takšne e-pošte ne bomo odgovarjali."
+      "value": "Ne moremo pomagati pri posameznih zahtevah ali pri težavah z določeno organizacijo in na taka e-poštna sporočila ne odgovarjamo."
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "Za vse druge zahteve nas prosimo kontaktirajte prek "
+      "value": "Za vse drugo "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "e-pošte"
+          "value": "nam pišite"
         }
       ],
       "type": 8,
@@ -886,19 +844,15 @@
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "Da, prosim!"
+      "value": "Da."
     }
   ],
   "faq.body.contribute.2": [
     {
-      "type": 0,
-      "value": "Za zagotavljanje dolgoročne finančne stabilnosti in neodvisnosti se zanašamo na "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "donacije"
+          "value": "Donacije"
         }
       ],
       "type": 8,
@@ -906,19 +860,19 @@
     },
     {
       "type": 0,
-      "value": ". Tukaj lahko prispevate svoj delež."
+      "value": " ohranjajo storitev brezplačno in neodvisno."
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "Če želite prijaviti napako, sodelovati pri razvoju ali opraviti raziskavo, si prosimo oglejte informacije na "
+      "value": "Če želite prijaviti napako, pomagati pri razvoju storitve ali jo uporabiti za raziskave, obiščite stran "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "tej strani"
+          "value": "Sodelujte"
         }
       ],
       "type": 8,
@@ -932,37 +886,37 @@
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "Predpisi o varstvu podatkov ščitijo posameznike pri obdelavi njihovih osebnih podatkov s strani organizacij. Določajo odgovornosti, ki jih imajo organizacije pri obdelavi osebnih podatkov, in posameznikom podeljujejo določene pravice v zvezi z njihovimi podatki. Številne države imajo predpise o varstvu podatkov; nekateri od njih zagotavljajo večjo raven zaščite kot drugi."
+      "value": "Zakoni, ki določajo, kako organizacije ravnajo z vašimi osebnimi podatki, in vam dajejo pravice do njih, na primer pravico do izbrisa ali do kopije. Imajo jih številne države. Nekateri vas ščitijo bolje kot drugi."
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "Predpisi o varstvu podatkov v takih primerih zagotavljajo različne mehanizme eskalacije, vključno z možnostjo vložitve pritožbe zoper organizacijo pri vladnem nadzornem organu ali tožbe zoper organizacijo (imenovane zasebna tožba)."
+      "value": "Pritožite se lahko organu za varstvo podatkov, na nekaterih območjih pa organizacijo tudi tožite."
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "Če se vam to sliši zapleteno, brez skrbi; lahko vam pomagamo. Ko prek te storitve vložite zahtevo za podatke, vklopite možnost \"Pametna pomoč pri nadaljnjih korakih\", da prejmete osebna priporočila o tem, kaj storiti, če organizacija ni izpolnila vaše zahteve. Pomagali vam bomo pri komunikaciji z organizacijo in po potrebi pri eskalaciji do vladnega nadzornega organa."
+      "value": "Pri prvem vam lahko pomagamo. Ob pošiljanju zahteve vklopite pametno nadaljnje ukrepanje in po e-pošti vam bomo sporočili, kdaj je čas za opomnik ali pritožbo, ter vam pomagali pri pritožbi."
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "Ko izberete organizacijo in izpolnite kratek obrazec, bomo ustvarili e-poštno sporočilo, naslovljeno na izbrano organizacijo. E-pošta se bo odprla v vašem e-poštnem programu, da jo lahko pregledate in pošljete. Po želji lahko naknadno stopimo v stik z vami, da preverimo, ali je bila zahteva rešena v vašo korist. To lahko vključuje pošiljanje opomnikov organizaciji ali eskalacijo pri vladnem nadzornem organu."
+      "value": "Izberite organizacijo in izpolnite kratek obrazec. Napisali bomo e-pošto z zahtevo, naslovljeno na to organizacijo, in odprla se bo v vaši e-poštni aplikaciji, da jo pregledate in pošljete. Če vklopite pametno nadaljnje ukrepanje, vam bomo po e-pošti sporočili, kdaj je čas za opomnik ali pritožbo organu za varstvo podatkov."
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "Radi bi podprli vse predpise o varstvu podatkov, ki posameznikom podeljujejo pravico do dostopa do osebnih podatkov in njihovega izbrisa. Če želite, da dodamo podporo za določen predpis, nas prosimo "
+      "value": "Želimo podpirati vsak zakon, ki ljudem daje pravico do izbrisa ali kopije njihovih podatkov. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "kontaktirajte"
+          "value": "Pišite nam"
         }
       ],
       "type": 8,
@@ -970,55 +924,51 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ", če kakšnega manjka."
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "Predpisi o varstvu podatkov organizacijam dovoljujejo, da zavrnejo izbris vaših osebnih podatkov v določenih izjemnih okoliščinah. Tu je nekaj splošnih primerov, vendar morate za podrobnosti prebrati točen predpis, ki velja za vas:"
+      "value": "Včasih. Zakoni organizaciji v nekaterih primerih dovoljujejo, da zavrne zahtevo za izbris. Preverite zakon, ki velja za vas. Pogosti primeri:"
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "Kadar je organizacija zakonsko zavezana hraniti vaše podatke (na primer finančne institucije morajo voditi evidenco o vaših transakcijah, da izpolnjujejo predpise o preprečevanju pranja denarja)"
+      "value": "Zakon od organizacije zahteva, da podatke hrani, na primer evidenco transakcij v banki."
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "Kadar je hranjenje vaših podatkov potrebno zaradi svobode izražanja in obveščanja (sem sodijo novinarstvo ter akademski, umetniški in literarni nameni)"
+      "value": "Svoboda izražanja in obveščanja, vključno z novinarstvom, raziskovanjem, umetnostjo in književnostjo."
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "Kadar je hranjenje vaših podatkov potrebno iz razlogov javnega zdravja"
+      "value": "Javno zdravje."
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "Kadar je hranjenje vaših podatkov potrebno za uveljavljanje, izvajanje ali obrambo pravnih zahtevkov"
+      "value": "Pravni zahtevek, za katerega organizacija podatke potrebuje."
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "Kadar bi izbris vaših podatkov lahko vplival na znanstvene ali zgodovinske raziskave ali arhiviranje, ki je v javnem interesu"
+      "value": "Raziskovanje ali arhiviranje v javnem interesu, ki bi ga izbris ogrozil."
     }
   ],
   "faq.body.regulations.1": [
     {
-      "type": 0,
-      "value": "Če nam želite pomagati pri izvajanju podpore za dodatne predpise, nas prosimo "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "kontaktirajte"
+          "value": "Pišite nam"
         }
       ],
       "type": 8,
@@ -1026,37 +976,91 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ", če želite pomagati pri dodajanju drugega zakona."
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "few": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dni"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dan"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dni"
+            }
+          ]
+        },
+        "two": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dneva"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
     {
       "type": 0,
-      "value": "Lokacija"
+      "value": "Kje"
     }
   ],
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "Polno ime"
+      "value": "Zakon"
     }
   ],
   "faq.body.regulations.short-name": [
     {
       "type": 0,
-      "value": "Okrajšava"
+      "value": "Kratica"
     }
   ],
   "faq.body.regulations.timelimit": [
     {
       "type": 0,
-      "value": "Čas za odgovor"
+      "value": "Rok za odgovor"
     }
   ],
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "Podpiramo dve vrsti zahtev:"
+      "value": "Dve stvari:"
     }
   ],
   "faq.body.requests.1.1": [
@@ -1064,7 +1068,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Zahteve za izbris podatkov"
+          "value": "Zahteva za izbris"
         }
       ],
       "type": 8,
@@ -1072,7 +1076,7 @@
     },
     {
       "type": 0,
-      "value": " (znane tudi kot zahteve za izbris ali pravica do pozabe) vam omogočajo, da od organizacije zahtevate izbris svojih osebnih podatkov."
+      "value": " (imenovana tudi pravica do pozabe) od organizacije zahteva, naj izbriše vaše osebne podatke."
     }
   ],
   "faq.body.requests.1.2": [
@@ -1080,7 +1084,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Zahteve za dostop"
+          "value": "Zahteva za dostop"
         }
       ],
       "type": 8,
@@ -1088,14 +1092,10 @@
     },
     {
       "type": 0,
-      "value": " (znane tudi kot zahteve za dostop do osebnih podatkov ali SAR) vam omogočajo, da od organizacije zahtevate kopijo svojih osebnih podatkov."
+      "value": " (imenovana tudi zahteva posameznika za dostop do osebnih podatkov) od organizacije zahteva kopijo vaših osebnih podatkov."
     }
   ],
   "faq.body.trust.1": [
-    {
-      "type": 0,
-      "value": "Smo registrirana neprofitna organizacija z imenom "
-    },
     {
       "children": [
         {
@@ -1108,7 +1108,7 @@
     },
     {
       "type": 0,
-      "value": ". Verjamemo v transparentnost, zato je izvorna koda za to storitev "
+      "value": ", registrirana neprofitna organizacija. Koda je "
     },
     {
       "children": [
@@ -1122,13 +1122,13 @@
     },
     {
       "type": 0,
-      "value": ". Do oktobra 2022 smo posameznikom pomagali pri oddaji več kot 100.000 zahtev različnim organizacijam"
+      "value": ", zato lahko vsak preveri, kaj počne. Ljudje so z njo poslali že več kot 410.000 zahtev."
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "Smo neodvisni, ne prodajamo vaših osebnih podatkov in nismo povezani z nobeno od organizacij, ki vam pomagamo poslati zahteve za podatke. Prav tako tem organizacijam ne zagotavljamo nobenih storitev. Nazadnje pa nas financirajo vaše "
+      "value": "Smo neodvisni: nimamo povezav z organizacijami, ki jih kontaktirate, ničesar jim ne prodajamo in osebnih podatkov nikoli ne prodajamo. Financirajo nas "
     },
     {
       "children": [
@@ -1148,13 +1148,13 @@
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "To storitev smo zasnovali tako, da privzeto ne zahteva zbiranja vaših osebnih podatkov. Kadar nekatere izbirne funkcije zahtevajo, da posredujete osebne podatke, te podatke izbrišemo po 120 dneh. Za podrobnosti si oglejte našo "
+      "value": "Storitev privzeto ne zbira nobenih osebnih podatkov. Če vklopite pametno nadaljnje ukrepanje, shranimo, kar je zanj potrebno, in po 120 dneh izbrišemo. Oglejte si naš "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "politiko zasebnosti"
+          "value": "pravilnik o zasebnosti"
         }
       ],
       "type": 8,
@@ -1168,19 +1168,19 @@
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "Zakoni o varstvu podatkov od organizacij zahtevajo, da preverijo identiteto posameznika, ki predloži zahtevo, da preprečijo goljufije. Večina zakonov tudi določa, da mora biti metoda preverjanja sorazmerna z naravo vključenih podatkov. Na primer, če zahtevate kopijo zgodovine sporočil s tipičnega internetnega foruma, bi morala zadostovati preprosta potrditev, da ste lastnik e-poštnega naslova, ki je povezan z vašim računom. Po drugi strani pa, če zahtevate zgodovino transakcij od finančne ustanove, imajo utemeljen razlog, da od vas zahtevajo dodatne informacije, kot so osebni dokument s fotografijo in dokazilo o naslovu."
+      "value": "Da. Organizacije morajo preveriti, ali zahteva res prihaja od vas. Večina zakonov določa, da mora biti preverjanje primerno podatkom: pri računu na forumu bi moralo zadostovati potrdilo e-poštnega naslova, banka pa lahko upravičeno zahteva osebni dokument s fotografijo."
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "V večini primerov zadostuje preprosta potrditev, da ste lastnik e-poštnega naslova, povezanega z vašim računom. Ko uporabite to storitev za pošiljanje zahteve, se iz vaše e-poštne aplikacije pošlje e-poštno sporočilo, ki zagotavlja to osnovno preverjanje."
+      "value": "Vaša zahteva je poslana z vašega lastnega e-poštnega naslova, kar že samo po sebi zagotavlja osnovni dokaz."
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "Za dodatno zaščito vaših osebnih podatkov zahteve, ki jih ustvarimo v vašem imenu, organizacijam izrecno prepovedujejo uporabo osebnih podatkov, vključenih v zahtevo, za kateri koli drug namen kot za izpolnitev zahteve."
+      "value": "Zahteva, ki jo napišemo, organizaciji tudi prepoveduje, da bi to, kar ji pošljete, uporabila za karkoli drugega kot za obravnavo zahteve."
     }
   ],
   "faq.heading.YDR": [
@@ -1192,13 +1192,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "Imam še dodatno vprašanje, kako vas lahko kontaktiram?"
+      "value": "Kako vas lahko kontaktiram?"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "Ta storitev je fantastična. Ali lahko pomagam?"
+      "value": "Ali lahko pomagam?"
     }
   ],
   "faq.heading.data-protection": [
@@ -1210,7 +1210,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "Kaj naj storim, če organizacija v celoti ne izpolni moje zahteve?"
+      "value": "Kaj, če organizacija mojo zahtevo prezre ali zavrne?"
     }
   ],
   "faq.heading.how": [
@@ -1234,31 +1234,31 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "Katere države, zvezne države ali predpisi so podprti?"
+      "value": "Katere zakone podpirate?"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "Kakšne vrste zahtev lahko oddam s to storitvijo?"
+      "value": "Kaj lahko zahtevam?"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "Kdo upravlja to storitev? Ali vam lahko zaupam?"
+      "value": "Kdo stoji za tem in ali mu lahko zaupam?"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "Organizacija me je prosila za dodatne osebne podatke za preverjanje moje identitete. Ali je to zakonito? Ali lahko te podatke uporabijo za druge namene?"
+      "value": "Organizacija me je prosila, naj dokažem svojo identiteto. Ali sme to zahtevati?"
     }
   ],
   "faq.title": [
     {
       "type": 0,
-      "value": "Pogosto zastavljena vprašanja"
+      "value": "Vprašanja in odgovori"
     }
   ],
   "footer.disclaimer": [
@@ -1322,7 +1322,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "Naj organizacije izbrišejo vaš račun ali vam zagotovijo kopijo vaših osebnih podatkov."
+      "value": "Izbrišite svoj račun ali pridobite kopijo svojih podatkov pri kateri koli organizaciji."
     }
   ],
   "hero.heading": [
@@ -1334,19 +1334,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "Veliko organizacij zbira in prodaja vaše osebne podatke, pogosto brez vašega soglasja. Uporabite to brezplačno storitev, da jim pošljete zahtevo za izbris ali zahtevo za dostop do podatkov. Začnite tako, da spodaj poiščete organizacijo."
+      "value": "Brezplačno, od neprofitne organizacije. Poiščite organizacijo, izpolnite kratek obrazec in s svojega e-naslova pošljite pravno zavezujočo zahtevo."
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "pritožb, vloženih pri organih za varstvo podatkov"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "podprtih zakonov o varstvu podatkov"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "organizacij, ki jih lahko kontaktirate"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "zahtev, poslanih organizacijam"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "V številkah"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "z uporabo našega pametnega asistenta za nadaljnje ukrepanje, da zagotovite, da organizacija izpolni vašo zahtevo, in vam celo pomaga vašo zahtevo posredovati ustreznemu vladnemu organu."
+      "value": "Vklopite pametno nadaljnje ukrepanje in po e-pošti vam bomo sporočili, kdaj je čas za opomnik ali pritožbo organu za varstvo podatkov."
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "Nadaljnje ukrepanje"
+      "value": "Nadaljujte."
     }
   ],
   "howItWorks.imgAlt": [
@@ -1358,25 +1388,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "za organizacijo z uporabo iskalnega polja na vrhu te strani."
+      "value": "Poiščite organizacijo, ki hrani vaše podatke."
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "Poišči"
+      "value": "Poiščite."
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "organizaciji zahtevo za izbris ali zagotovitev kopije vaših podatkov."
+      "value": "Izpolnite kratek obrazec. Pravno zahtevo napišemo mi, odpre pa se v vaši e-pošti, pripravljena za pošiljanje."
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "Pošlji"
+      "value": "Pošljite."
     }
   ],
   "howItWorks.title": [
@@ -1386,10 +1416,6 @@
     }
   ],
   "howItWorks.whyBody": [
-    {
-      "type": 0,
-      "value": "Smo registrirana dobrodelna organizacija z imenom "
-    },
     {
       "children": [
         {
@@ -1402,13 +1428,13 @@
     },
     {
       "type": 0,
-      "value": ". To storitev smo ustvarili, ker verjamemo, da je zasebnost pomembna in da mora biti uveljavljanje pravice do zasebnosti preprosto in brezplačno. Ne zbiramo ali prodajamo osebnih podatkov. Storitev financirajo njeni ustvarjalci ter z vašo pomočjo "
+      "value": ", registrirana neprofitna organizacija. Storitev je brezplačna in odprtokodna, financirajo pa jo "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "donacij"
+          "value": "donacije"
         }
       ],
       "type": 8,
@@ -1416,31 +1442,31 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ". Vaša zahteva gre z vašega lastnega e-naslova, zato je nikoli ne vidimo, razen če vklopite pametno nadaljnje ukrepanje."
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "Zakaj nam zaupati?"
+      "value": "Kdo stoji za tem"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "Zakoni o varstvu podatkov od organizacij zahtevajo, da na zahtevo izbrišejo ali vam zagotovijo kopijo vaših podatkov. Organizacije imajo na voljo kratek čas, da zadostijo zahtevi, sicer se lahko soočijo z visokimi globami. Naše poslanstvo je, da vam olajšamo uveljavljanje vaših zakonskih pravic."
+      "value": "Zakoni o varstvu podatkov zahtevajo, da organizacije na vašo zahtevo izbrišejo vaše podatke ali vam dajo njihovo kopijo. Za to imajo določeno število dni, če tega ne storijo, pa jim grozi kazen."
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "Imate pravico do zasebnosti!"
+      "value": "Zakon je na vaši strani"
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "Izbrišite svoj račun ali dostopajte do osebnih podatkov, ki jih imajo organizacije o vas, z uporabo te brezplačne storitve."
+      "value": "Izbrišite svoj račun ali pridobite kopijo svojih osebnih podatkov pri kateri koli organizaciji. Brezplačno, od neprofitne organizacije."
     }
   ],
   "nav.about": [
@@ -1465,12 +1491,6 @@
     {
       "type": 0,
       "value": "Prispevajte"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "Posredniki podatkov"
     }
   ],
   "nav.donate": [
@@ -1536,7 +1556,7 @@
   "org.descriptionExistingOrg": [
     {
       "type": 0,
-      "value": "Zahtevajte izbris računa ali izvod svojih osebnih podatkov od "
+      "value": "Organizaciji "
     },
     {
       "type": 1,
@@ -1544,7 +1564,7 @@
     },
     {
       "type": 0,
-      "value": " hitro in preprosto."
+      "value": " pošljite pravno zavezujočo zahtevo za izbris računa ali za pošiljanje kopije vaših podatkov. Brezplačno, od neprofitne organizacije."
     }
   ],
   "org.titleExistingOrg": [
@@ -1586,13 +1606,13 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "Pošljite zahtevo za izbris ali dostop do podatkov."
+      "value": "Pošljite zahtevo za izbris ali dostop kateri koli organizaciji."
     }
   ],
   "orgHero.subTitle2": [
     {
       "type": 0,
-      "value": "S to brezplačno in neodvisno storitvijo pošljite organizaciji "
+      "value": "Organizaciji "
     },
     {
       "type": 1,
@@ -1600,13 +1620,13 @@
     },
     {
       "type": 0,
-      "value": " zahtevo za izbris ali dostop do podatkov."
+      "value": " pošljite pravno zavezujočo zahtevo s svojega e-naslova. Brezplačno, neodvisno in od neprofitne organizacije."
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "S to brezplačno in neodvisno storitvijo dosezite, da organizacije izbrišejo vaše osebne podatke ali vam pošljejo njihovo kopijo."
+      "value": "Spodaj dodajte podatke o organizaciji, mi pa napišemo zahtevo. Brezplačno, neodvisno in od neprofitne organizacije."
     }
   ],
   "orgHero.title": [
@@ -1626,7 +1646,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "Izberite vrsto zahteve in dodajte svoje ime."
+      "value": "Izberite izbris ali kopijo svojih podatkov in dodajte svoje ime."
     }
   ],
   "orgSteps.fillTitle": [
@@ -1638,7 +1658,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "Vklopite pametno pomoč pri nadaljnjem ukrepanju in po e-pošti vam bomo sporočili, kdaj je čas za pošiljanje opomnika ali pritožbe organu za varstvo podatkov."
+      "value": "Vklopite pametno nadaljnje ukrepanje in po e-pošti vam bomo sporočili, kdaj je čas za opomnik ali pritožbo organu za varstvo podatkov."
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1662,7 +1682,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "Da se prepričamo, da organizacija izpolnjuje vašo zahtevo, vam bomo poslali e-pošto, ko bo čas za dodatno ukrepanje. Takrat boste lahko izbrali, ali boste organizaciji poslali opomnik ali pa zadevo predali lokalnemu organu za varstvo podatkov."
+      "value": "Po e-pošti vam sporočimo, kdaj je čas za ukrepanje. Takrat se sami odločite, ali boste poslali opomnik ali se pritožili organu za varstvo podatkov."
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1670,7 +1690,7 @@
       "children": [
         {
           "type": 0,
-          "value": "S tem, ko izberete to možnost, se strinjate, da lahko obdelujemo in shranjujemo naslednje osebne podatke: vaš e-poštni naslov, ime in besedilo vaših zahtevanih e-poštnih sporočil. Vsi osebni podatki, ki se nanašajo na to zahtevo, bodo samodejno izbrisani iz naših sistemov v 120 dneh, razen če določite drugače, vedno pa imate možnost, da te podatke takoj izbrišete. Te informacije zberemo samodejno, tako da v polje Kp zahtevanega e-poštnega sporočila dodamo poseben e-poštni naslov."
+          "value": "Če izberete da, soglašate, da shranimo vaš e-naslov, vaše ime in besedilo e-poštnih sporočil z zahtevo. Prejmemo jih, ker se e-pošta z zahtevo v kopiji (CC) pošlje na naš poseben naslov. Vse izbrišemo v 120 dneh, razen če nam sporočite drugače, izbrišete pa jih lahko tudi sami, kadar koli."
         }
       ],
       "type": 8,
@@ -1680,19 +1700,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "Vklopi pametno pomoč pri nadaljnjem ukrepanju"
+      "value": "Vklopim pametno nadaljnje ukrepanje?"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "Po želji lahko navedete dodatne informacije, ki bodo organizaciji pomagale odkriti vaše podatke v njihovih informacijskih sistemih, kot so uporabniško ime, ID stranke ali številka računa. "
+      "value": "Uporabniško ime, številka stranke ali številka računa organizaciji pomaga najti vaše podatke. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Prosimo, ne navajajte gesla ali kakršnih koli osebnih podatkov, ki jih organizacija še nima."
+          "value": "Nikoli ne navedite gesla ali česar koli, česar organizacija o vas še ne ve."
         }
       ],
       "type": 8,
@@ -1702,13 +1722,13 @@
   "personalInfoForm.NoFollowUpLabel": [
     {
       "type": 0,
-      "value": "Ne, zmorem sam"
+      "value": "Ne, bom sam spremljal"
     }
   ],
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "Da, pošljite mi navodila za nadaljnje ukrepanje po e-pošti"
+      "value": "Da, pošljite mi e-pošto, ko bo čas za ukrepanje"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1720,25 +1740,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "Vnesite ime domene organizacije (na primer: google.co.uk ali facebook.com)."
+      "value": "Samo naslov, na primer facebook.com."
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "Domena organizacije"
+      "value": "Spletna stran organizacije"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "E-naslov organizacije"
+      "value": "E-naslov organizacije za zasebnost"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "Vnesite ime organizacije, s katero želite stopiti v stik."
+      "value": "Organizacija, ki jo želite kontaktirati."
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1750,7 +1770,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "Vnesite e-naslov osebe ali oddelka, ki je odgovoren za obravnavo zahtevkov GDPR/CCPA/zasebnosti/pravnih zadev. Te podatke običajno najdete na spletni strani organizacije pod razdelkom pravilnika o zasebnosti, splošnih pogojih poslovanja ali na strani za stik."
+      "value": "Naslov, ki obravnava zahteve glede zasebnosti ali pravne zahteve. Običajno je naveden v pravilniku o zasebnosti organizacije ali na njeni strani s kontakti."
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1762,19 +1782,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "Izpolnite obrazec za ustvarjanje e-poštnega zahtevka, ki ga lahko nato pregledate in pošljete."
+      "value": "Izpolnite obrazec. E-pošto pregledate, preden se karkoli pošlje."
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "Dodatne prepoznavne informacije (neobvezno)"
+      "value": "Drugi podatki, ki vas identificirajo (neobvezno)"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "Organizacija bo to uporabila za vašo identifikacijo."
+      "value": "Organizacija z njim poišče vaš račun."
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1786,13 +1806,13 @@
   "personalInfoForm.regulationType": [
     {
       "type": 0,
-      "value": "Uredba"
+      "value": "Zakon"
     }
   ],
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "Izberite uredbo glede na vaše prebivališče, razen če imate poseben razlog, da izberete drugače."
+      "value": "Izberite zakon, ki velja tam, kjer živite, razen če imate razlog za drugega."
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1836,19 +1856,19 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "Prosimo, vnesite samo domeno, na primer example.com"
+      "value": "Vnesite samo naslov spletne strani, na primer example.com"
     }
   ],
   "personalInfoForm.validEmail": [
     {
       "type": 0,
-      "value": "Prosimo, vnesite veljaven e-poštni naslov."
+      "value": "Vnesite veljaven e-poštni naslov."
     }
   ],
   "pressIntro.title": [
     {
       "type": 0,
-      "value": "Kot predstavljeno v"
+      "value": "Pisali so o nas"
     }
   ],
   "privacy.additionalPersonalData": [
@@ -2082,7 +2102,7 @@
   "request.description": [
     {
       "type": 0,
-      "value": "Oglejte si podrobnosti o zahtevi "
+      "value": "Stanje zahteve ("
     },
     {
       "type": 1,
@@ -2090,19 +2110,19 @@
     },
     {
       "type": 0,
-      "value": ", oddani prek te brezplačne storitve."
+      "value": "), poslane prek YourDigitalRights.org."
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "Datum zahteve po e-pošti:"
+      "value": "Zahteva poslana"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "Datum e-pošte o stopnjevanju:"
+      "value": "Pritožba poslana"
     }
   ],
   "request.details.header": [
@@ -2114,101 +2134,117 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "Skrij stopnjevanje e-pošte"
+      "value": "Skrij e-pošto s pritožbo"
     }
   ],
   "request.details.hide.reminder": [
     {
       "type": 0,
-      "value": "Skrij opomnik e-pošte"
+      "value": "Skrij e-pošto z opomnikom"
     }
   ],
   "request.details.hide.request": [
     {
       "type": 0,
-      "value": "Skrij zahtevo e-pošte"
+      "value": "Skrij e-pošto z zahtevo"
     }
   ],
   "request.details.name": [
     {
       "type": 0,
-      "value": "Zahteval/-a:"
+      "value": "Vložnik"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "Podrobnosti zahteve trenutno niso na voljo, prosimo, osvežite stran po pošiljanju e-pošte."
+      "value": "Zaenkrat ni ničesar za prikaz. Pošljite e-pošto z zahtevo in nato osvežite to stran."
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "Prejemnik:"
+      "value": "Prejemnik"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "Uredba:"
+      "value": "Zakon"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "Datum opomnika e-pošte:"
+      "value": "Opomnik poslan"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "E-poštni naslov prejemnika:"
+      "value": "Prejemnik (e-naslov)"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "Poglej e-pošto o stopnjevanju"
+      "value": "Pokaži e-pošto s pritožbo"
     }
   ],
   "request.details.show.reminder": [
     {
       "type": 0,
-      "value": "Poglej opomnik e-pošte"
+      "value": "Pokaži e-pošto z opomnikom"
     }
   ],
   "request.details.show.request": [
     {
       "type": 0,
-      "value": "Poglej e-pošto zahtevka"
+      "value": "Pokaži e-pošto z zahtevo"
     }
   ],
   "request.details.type": [
     {
       "type": 0,
-      "value": "Vrsta zahtevka:"
+      "value": "Vrsta zahteve"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "Dostop"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "Izbris"
     }
   ],
   "request.hero.declined": [
     {
       "type": 0,
-      "value": "Zavrnjen"
+      "value": "Zavrnjeno"
     }
   ],
   "request.hero.declinedRequest": [
+    {
+      "type": 0,
+      "value": "Organizacija "
+    },
     {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " je zavrnilo vašo zahtevo."
+      "value": " je vašo zahtevo zavrnila."
     }
   ],
   "request.hero.didNotReply": [
     {
       "type": 0,
-      "value": "Podjetje "
+      "value": "Organizacija "
     },
     {
       "type": 1,
@@ -2216,25 +2252,25 @@
     },
     {
       "type": 0,
-      "value": " še ni odgovorilo."
+      "value": " še ni odgovorila."
     }
   ],
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "Domena:"
+      "value": "Organizacija"
     }
   ],
   "request.hero.handledPartially": [
     {
       "type": 0,
-      "value": "Obdelano delno"
+      "value": "Delno izpolnjeno"
     }
   ],
   "request.hero.handledRequest": [
     {
       "type": 0,
-      "value": "Podjetje "
+      "value": "Organizacija "
     },
     {
       "type": 1,
@@ -2242,27 +2278,29 @@
     },
     {
       "type": 0,
-      "value": " je uspešno obravnavalo vašo zahtevo."
+      "value": " je storila, kar ste želeli."
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "Uspešno obdelano"
+      "value": "Izpolnjeno"
     }
   ],
-  "request.hero.header": [
+  "request.hero.headerAccess": [
     {
       "type": 0,
-      "value": "Vaša zahteva "
+      "value": "Vaša zahteva za dostop za organizacijo "
     },
     {
       "type": 1,
-      "value": "requestType"
-    },
+      "value": "companyName"
+    }
+  ],
+  "request.hero.headerDeletion": [
     {
       "type": 0,
-      "value": " za "
+      "value": "Vaša zahteva za izbris za organizacijo "
     },
     {
       "type": 1,
@@ -2278,7 +2316,7 @@
   "request.hero.partiallyHandled": [
     {
       "type": 0,
-      "value": "Podjetje "
+      "value": "Organizacija "
     },
     {
       "type": 1,
@@ -2286,7 +2324,7 @@
     },
     {
       "type": 0,
-      "value": " je delno obravnavalo vašo zahtevo."
+      "value": " je storila del tega, kar ste želeli."
     }
   ],
   "request.hero.reference": [
@@ -2298,25 +2336,39 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "Sklic:"
+      "value": "Referenčna številka"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "prosimo, pošljite e-pošto z zahtevo in nato osvežite to stran."
+      "value": "Še ni poslano. Pošljite e-pošto z zahtevo in nato osvežite to stran."
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "Status zahtevka:"
+      "value": "Stanje"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 0,
+      "value": "Kaj je storila organizacija "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": "?"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "Obstajajo določene izjemne okoliščine, v katerih ima organizacija pravno dovoljenje, da zavrne izpolnitev vaše zahteve."
+      "value": "Zakon organizaciji v nekaterih primerih dovoljuje zavrnitev."
     }
   ],
   "request.next.declineAPPI": [
@@ -5160,7 +5212,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "Priporočilo: posredujte svojo zahtevo pri "
+      "value": "Priporočamo pritožbo organu za varstvo podatkov: "
     },
     {
       "type": 1,
@@ -5182,7 +5234,7 @@
   "request.next.escalateToAuthorityPartial": [
     {
       "type": 0,
-      "value": "Priporočilo: če menite, da bi "
+      "value": "Če menite, da bi morala organizacija "
     },
     {
       "type": 1,
@@ -5190,7 +5242,7 @@
     },
     {
       "type": 0,
-      "value": " moral v celoti izpolniti vašo zahtevo, priporočamo, da zahtevo posredujete pri "
+      "value": " izpolniti vse, kar ste zahtevali, priporočamo pritožbo organu: "
     },
     {
       "type": 1,
@@ -5212,7 +5264,7 @@
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "Svojo zahtevo ste posredovali pri "
+      "value": "Vaša pritožba je pri organu: "
     },
     {
       "type": 1,
@@ -5228,13 +5280,13 @@
     },
     {
       "type": 0,
-      "value": "). Prosimo, da neposredno nadaljujete komunikacijo z njimi. Ničesar več ne moremo storiti, da bi pomagali."
+      "value": "). Naprej se obračajte neposredno nanj. Dlje vam ne moremo pomagati."
     }
   ],
   "request.next.esclateButton": [
     {
       "type": 0,
-      "value": "Eskalirajte k "
+      "value": "Pritožite se organu: "
     },
     {
       "type": 1,
@@ -5244,13 +5296,13 @@
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "Izvedite več o teh izjemah"
+      "value": "Preberite o teh primerih"
     }
   ],
   "request.next.organizationsHaveXDays": [
     {
       "type": 0,
-      "value": "V skladu z "
+      "value": "Po zakonu ("
     },
     {
       "type": 1,
@@ -5258,7 +5310,7 @@
     },
     {
       "type": 0,
-      "value": " imajo organizacije "
+      "value": ") imajo organizacije "
     },
     {
       "type": 1,
@@ -5266,43 +5318,43 @@
     },
     {
       "type": 0,
-      "value": " dni, da odgovorijo na vašo zahtevo."
+      "value": " dni za odgovor."
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "Pošljite organizaciji opomnik po e-pošti"
+      "value": "Pošlji opomnik"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "Prosimo, izberite eno od naslednjih možnosti:"
+      "value": "Vaše možnosti:"
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "Če želite nadaljevati z ukrepanjem, prosimo, izberite eno od naslednjih možnosti:"
+      "value": "Če želite storiti več:"
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "Če ne želite čakati, prosimo, izberite eno od naslednjih možnosti:"
+      "value": "Če ne želite čakati:"
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "Priporočilo: pošljite organizaciji opomnik po e-pošti."
+      "value": "Priporočamo pošiljanje opomnika. Rok je potekel."
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "Priporočilo: počakajte, da preteče "
+      "value": "Priporočamo, da počakate. Organizacija ima še čas za odgovor v roku "
     },
     {
       "type": 1,
@@ -5310,13 +5362,13 @@
     },
     {
       "type": 0,
-      "value": " dni, da ima podjetje čas za obdelavo vaše zahteve."
+      "value": " dni."
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "Priporočilo: počakajte, da od datuma pošiljanja zahteve preteče "
+      "value": "Priporočamo, da počakate. Organizaciji dajte čas do "
     },
     {
       "type": 1,
@@ -5324,19 +5376,19 @@
     },
     {
       "type": 0,
-      "value": " dni, da ima organizacija čas za obdelavo vaše zahteve po vašem opomniku."
+      "value": " dni od prvotne zahteve, da se odzove na vaš opomnik."
     }
   ],
   "request.next.whatsNext": [
     {
       "type": 0,
-      "value": "Kaj sledi"
+      "value": "Kaj naprej"
     }
   ],
   "request.success": [
     {
       "type": 0,
-      "value": "Čestitamo, "
+      "value": "Organizacija "
     },
     {
       "type": 1,
@@ -5344,13 +5396,13 @@
     },
     {
       "type": 0,
-      "value": " je uspešno izpolnil vašo zahtevo. Vaši osebni podatki bodo samodejno izbrisani s tega spletnega mesta v 120 dneh od datuma vaše prvotne zahteve. Lahko pa "
+      "value": " je storila, kar ste želeli. Podatke o tej zahtevi izbrišemo v 120 dneh od dneva, ko ste jo poslali. Lahko jih tudi "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "takoj izbrišete svoje osebne podatke"
+          "value": "izbrišete zdaj"
         }
       ],
       "type": 8,
@@ -5364,7 +5416,7 @@
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "Eskalirajte svojo zahtevo"
+      "value": "Pritožite se organu za varstvo podatkov"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5388,13 +5440,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "Časovnica vaše zahteve"
+      "value": "Časovnica"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "Eskalacija poslana"
+      "value": "Pritožba poslana"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5726,35 +5778,39 @@
   "request.title": [
     {
       "type": 0,
-      "value": "Podrobnosti vaše zahteve v skladu z "
+      "value": "Vaša zahteva ("
     },
     {
       "type": 1,
       "value": "regulationType"
+    },
+    {
+      "type": 0,
+      "value": ")"
     }
   ],
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "Dodatne podrobnosti"
+      "value": "Kaj je šlo narobe"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "Prosimo, pojasnite, zakaj niste zadovoljni z načinom, kako je organizacija obravnavala vašo zahtevo"
+      "value": "Napišite, zakaj niste zadovoljni s tem, kako je organizacija obravnavala vašo zahtevo."
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "Odpri obrazec za eskalacijo"
+      "value": "Odpri obrazec za pritožbo"
     }
   ],
   "requestEscalation.formDisclamer": [
     {
       "type": 0,
-      "value": "Če želite nadaljevati z eskalacijo svoje zahteve, morate izpolniti obrazec na spletnem mestu "
+      "value": "Organ ("
     },
     {
       "type": 1,
@@ -5762,25 +5818,25 @@
     },
     {
       "type": 0,
-      "value": ". Kliknite spodnji gumb, da odprete obrazec v novem zavihku."
+      "value": ") sprejema pritožbe prek obrazca na svoji spletni strani. Gumb ga odpre v novem zavihku."
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "Lokacija"
+      "value": "Kje živite"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "Prosimo, izberite kraj vašega prebivališča"
+      "value": "Izberite, kje živite"
     }
   ],
   "requestEscalation.phoneDisclamer": [
     {
       "type": 0,
-      "value": "Če želite svojo zahtevo posredovati naprej, prosimo pokličite "
+      "value": "Organ ("
     },
     {
       "type": 1,
@@ -5788,7 +5844,7 @@
     },
     {
       "type": 0,
-      "value": " na "
+      "value": ") sprejema pritožbe po telefonu. Pokličite na številko "
     },
     {
       "type": 1,
@@ -5814,13 +5870,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "Ne najdete organizacije?"
+      "value": "Je ne najdete?"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "Kliknite tukaj in dodajte novo"
+      "value": "Organizacijo dodajte sami"
     }
   ],
   "sendEmailButton.choose": [
@@ -5832,25 +5888,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "Kopiraj besedilo e-pošte v odložišče"
+      "value": "Kopiraj besedilo e-pošte"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "Odpri v privzetem e-poštnem odjemalcu"
+      "value": "Vaša e-poštna aplikacija"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "Odpri v Gmailu"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "Odpri v Yahoo Mail"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -5987,43 +6043,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "Ne dovolite spletnim grožnjam, da vas presenetijo, in prevzemite nadzor nad svojimi osebnimi podatki s Privacy Alerts! Naš novičnik ponuja najnovejše strokovne nasvete, namige in trike za zaščito vaše zasebnosti v digitalnem svetu. Naročite se zdaj, da boste obveščeni in opolnomočeni!"
+      "value": "Naše novice o zaščiti osebnih podatkov: praktični nasveti in kaj storiti, ko se kaj spremeni."
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "Naročite se na Privacy Alerts!"
+      "value": "Naročite se na Privacy Alerts"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "je bil kopiran v odložišče; vse, kar morate storiti, je, da ga prilepite v e-pošto, jo pregledate in kliknete Pošlji."
+      "value": "Vaša zahteva za dostop je kopirana. Prilepite jo v novo e-pošto, preberite jo in pritisnite Pošlji."
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "E-pošta bi se morala odpreti v vašem e-poštnem odjemalcu. Vse, kar morate storiti, je, da jo pregledate in kliknete Pošlji."
+      "value": "Vaša zahteva za izbris je kopirana. Prilepite jo v novo e-pošto, preberite jo in pritisnite Pošlji."
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "Hvala"
+      "value": "Vaša zahteva je pripravljena za pošiljanje."
     }
   ],
   "thankyou.donation": [
     {
       "type": 0,
-      "value": "Pomagajte nam ohraniti to storitev brezplačno, tako da "
+      "value": "Hvala, ker uporabljate YourDigitalRights.org. Storitev je brezplačna, ker jo podpirajo ljudje z donacijami. Če vam je pomagala, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "prispevate donacijo"
+          "value": "donirajte"
         }
       ],
       "type": 8,
@@ -6031,7 +6087,19 @@
     },
     {
       "type": 0,
-      "value": " in s tem zagotovite našo dolgoročno finančno stabilnost in neodvisnost."
+      "value": "."
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "Vaša zahteva za dostop se je odprla v vaši e-poštni aplikaciji. Preberite jo in pritisnite Pošlji. Še nič ni odšlo."
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "Vaša zahteva za izbris se je odprla v vaši e-poštni aplikaciji. Preberite jo in pritisnite Pošlji. Še nič ni odšlo."
     }
   ],
   "thankyou.findCompany": [
@@ -6043,39 +6111,81 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "Organizacije imajo "
+      "value": "Organizacija ima za izpolnitev zahteve "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "few": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dni"
+                }
+              ]
+            },
+            "one": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dan"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dni"
+                }
+              ]
+            },
+            "two": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dneva"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " časa, da izpolnijo zahtevo, lahko pa zahtevajo dodatne podatke za potrditev vaše identitete."
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "Zahteva za dostop"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "Zahteva za izbris"
+      "value": ". Najprej vas lahko prosi, da potrdite svojo identiteto."
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "Hvala"
+      "value": "Vaša zahteva je pripravljena"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "Hvala!"
+      "value": "Ostaja še en korak: pritisnite Pošlji"
     }
   ]
 }

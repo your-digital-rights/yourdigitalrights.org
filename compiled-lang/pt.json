@@ -231,52 +231,10 @@
       "value": "Gostaríamos de agradecer às seguintes organizações por apoiarem nosso projeto de código aberto, oferecendo uma versão gratuita ou com desconto de seus serviços:"
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410.000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "Solicitações de dados enviadas a organizações no mundo todo"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1.800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "Reclamações apresentadas a órgãos reguladores"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41.000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "Empresas em nosso banco de dados"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1.000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "Corretoras de dados monitoradas pelo DataBrokersWatch.org"
     }
   ],
   "about.supportText": [
@@ -338,43 +296,61 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "E-mail:"
+      "value": "E-mail de privacidade"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "Fundado:"
+      "value": "Fundação"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "Quartel-General:"
+      "value": "Sede"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "Indústria:"
+      "value": "Setor"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
       "type": 0,
-      "value": "Política de Privacidade:"
+      "value": "Leia a "
+    },
+    {
+      "children": [
+        {
+          "type": 0,
+          "value": "política de privacidade"
+        }
+      ],
+      "type": 8,
+      "value": "a"
+    },
+    {
+      "type": 0,
+      "value": " de "
+    },
+    {
+      "type": 1,
+      "value": "org"
     }
   ],
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "Especialidades da empresa:"
+      "value": "Especialidades"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "Tipo de Empresa:"
+      "value": "Tipo"
     }
   ],
   "contribute.creadit": [
@@ -528,25 +504,25 @@
   "deletePII.deleteAllPII": [
     {
       "type": 0,
-      "value": "Todas as solicitações"
+      "value": "Todos os meus pedidos"
     }
   ],
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "Esta solicitação"
+      "value": "Só este pedido"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "Os dados pessoais associados a todas as suas solicitações foram excluídos com sucesso."
+      "value": "Pronto. Excluímos os dados que tínhamos sobre todos os seus pedidos."
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "Os dados pessoais associados a sua solicitação foram excluídos com sucesso."
+      "value": "Pronto. Excluímos os dados que tínhamos sobre este pedido."
     }
   ],
   "deletePII.heading": [
@@ -558,7 +534,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "Seus dados pessoais serão excluídos automaticamente 120 dias após uma solicitação ser feita, porém você pode optar por excluir seus dados imediatamente. Você deseja excluir os dados associados a esta solicitação (ref: "
+      "value": "Excluímos os dados de um pedido 120 dias depois de você enviá-lo. Você pode excluí-los agora. Quer excluir os dados só deste pedido ("
     },
     {
       "type": 1,
@@ -566,7 +542,7 @@
     },
     {
       "type": 0,
-      "value": ") ou a todas as suas solicitações?"
+      "value": ") ou os de todos os seus pedidos?"
     }
   ],
   "deletemydata.description": [
@@ -832,25 +808,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "SeuDigitalrights rg é um serviço gratuito que ajuda você a recuperar o controle de sua privacidade on-line, facilitando o acesso das organizações a excluir ou fornecer uma cópia das informações pessoais que elas têm em você. Fazemos isso automatizando o processo delineado em poderosas leis de proteção de dados que lhe dão o direito de excluir ou acessar seus dados. Além de enviar pedidos para organizações, podemos ajudar a garantir que os pedidos sejam resolvidos a seu favor."
+      "value": "Um serviço gratuito para fazer organizações excluírem seus dados pessoais ou enviarem uma cópia deles para você. As leis de proteção de dados dão a você esses dois direitos. Nós escrevemos o pedido por você e podemos ajudar a acompanhar o caso se a organização não cumprir."
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "Por favor, entenda que não podemos fornecer suporte pessoal em relação a solicitações de dados específicas ou à sua experiência com uma determinada organização. Sabemos que, em alguns casos, as organizações podem ser bastante frustrantes, mas, infelizmente, não podemos ajudar e não vamos responder a esses e-mails."
+      "value": "Não podemos ajudar com pedidos individuais nem com uma organização específica, e não respondemos a esses e-mails."
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "Para todos os outros pedidos, por favor, entre em contato conosco via "
+      "value": "Para qualquer outro assunto, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "e-mail"
+          "value": "escreva para nós"
         }
       ],
       "type": 8,
@@ -864,13 +840,13 @@
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "Sim, por favor!"
+      "value": "Sim."
     }
   ],
   "faq.body.contribute.2": [
     {
       "type": 0,
-      "value": "Confiamos em "
+      "value": "As "
     },
     {
       "children": [
@@ -884,19 +860,19 @@
     },
     {
       "type": 0,
-      "value": " para garantir nossa estabilidade financeira e independência a longo prazo. Você pode fazer uma contribuição aqui."
+      "value": " mantêm o serviço gratuito e independente."
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "Veja as informações "
+      "value": "Se quiser relatar um erro, ajudar a construir o serviço ou usá-lo em pesquisas, veja a "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "nesta página"
+          "value": "página Contribua"
         }
       ],
       "type": 8,
@@ -904,43 +880,43 @@
     },
     {
       "type": 0,
-      "value": " se você quiser relatar um bug, ajudar no desenvolvimento ou fazer pesquisa."
+      "value": "."
     }
   ],
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "As leis de protecção de dados protegem os indivíduos no que diz respeito ao processamento de suas informações pessoais por organizações. Definem as responsabilidades que as organizações têm no tratamento da informação pessoal e concedem aos indivíduos determinados direitos em relação aos seus dados. Muitos países têm leis de protecção de dados; outros vão mais longe em termos da protecção que proporcionam do que outros."
+      "value": "Leis que definem regras sobre como as organizações tratam seus dados pessoais e dão a você direitos sobre eles, como o de pedir a exclusão ou receber uma cópia. Muitos países têm uma. Algumas protegem você mais do que outras."
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "As leis de protecção de dados prevêem diversos mecanismos de escalada para estes casos. incluindo a possibilidade de apresentar uma queixa contra a organização junto de uma agência reguladora governamental ou de levar a organização a tribunal (chamada direito de acção privado)."
+      "value": "Você pode reclamar à autoridade de proteção de dados e, em alguns lugares, levar a organização à Justiça."
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "Se isto parecer complicado, por favor não se preocupe, podemos ajudar. Ao enviar uma solicitação de dados através deste serviço, ative a opção \"Assistência de acompanhamento inteligente\" para obter conselhos personalizados sobre o que fazer caso uma organização não tenha atendido ao seu pedido. Nós ajudaremos você a comunicar com a organização e, se necessário, a escalar até a agência reguladora do governo."
+      "value": "Podemos ajudar com a primeira opção. Ative o Acompanhamento inteligente ao enviar seu pedido. Nós escrevemos para você quando chegar a hora de enviar um lembrete ou apresentar uma reclamação, e ajudamos você a apresentá-la."
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "Após selecionar uma organização e preencher um pequeno formulário, geraremos um e-mail de pedido dirigido à organização que você escolheu. O e-mail será aberto em seu aplicativo de e-mail para você revisar e enviar. Opcionalmente, podemos acompanhar você um pouco depois que um pedido foi enviado para garantir que o pedido seja resolvido a seu favor. Isto pode incluir o envio de e-mails de lembretes da organização ou a escalada na agência reguladora do governo."
+      "value": "Escolha uma organização e preencha um formulário curto. Escrevemos um e-mail de pedido endereçado a essa organização, que abre no seu aplicativo de e-mail para você revisar e enviar. Se você ativar o Acompanhamento inteligente, escrevemos para você quando chegar a hora de enviar um lembrete ou de reclamar à autoridade de proteção de dados."
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "Gostaríamos de apoiar todas as leis de protecção de dados que concedem aos indivíduos o direito de acesso e de exclusão das suas informações pessoais. Por favor, "
+      "value": "Queremos aceitar todas as leis que dão o direito de excluir ou receber uma cópia dos dados. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "entre em contato conosco"
+          "value": "Fale conosco"
         }
       ],
       "type": 8,
@@ -948,55 +924,51 @@
     },
     {
       "type": 0,
-      "value": " se você quiser que adicionemos suporte para uma determinada regulação."
+      "value": " para pedir uma."
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "As leis de proteção de dados permitem que as organizações se recusem a excluir suas informações pessoais em determinadas circunstâncias excepcionais. Aqui estão alguns exemplos gerais, mas é preciso ler o regulamento específico que se aplica a vós, para pormenores:"
+      "value": "Às vezes. As leis permitem que uma organização recuse um pedido de exclusão em poucos casos. Confira a lei que vale para você. Exemplos comuns:"
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "Quando a organização é legalmente obrigada a manter controle de seus dados (por exemplo, As instituições financeiras devem manter os registos das suas transacções a fim de cumprirem os regulamentos anti-branqueamento de capitais)"
+      "value": "A lei obriga a organização a guardar os dados, como os registros de transações de um banco."
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "Ao manter seus dados é necessário por razões de liberdade de expressão e informação (incluindo jornalismo e meios académicos, artísticos e literários)"
+      "value": "Liberdade de expressão e de informação, incluindo jornalismo, pesquisa, arte e literatura."
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "Ao guardar os seus dados, é necessário por motivos de saúde pública"
+      "value": "Saúde pública."
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "Ao manter seus dados é necessário para estabelecer, exercer ou defender reivindicações legais"
+      "value": "Uma ação judicial para a qual ela precisa dos dados."
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "Ao apagar seus dados prejudicaria a pesquisa científica ou histórica ou o arquivamento que é de interesse público"
+      "value": "Pesquisa ou arquivamento de interesse público que a exclusão prejudicaria."
     }
   ],
   "faq.body.regulations.1": [
     {
-      "type": 0,
-      "value": "Por favor, "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "entre em contato conosco"
+          "value": "Fale conosco"
         }
       ],
       "type": 8,
@@ -1004,7 +976,50 @@
     },
     {
       "type": 0,
-      "value": " se quiser nos ajudar a implementar suporte para regulamentações adicionais."
+      "value": " se quiser ajudar a incluir outra lei."
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "many": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " de dias"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dia"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dias"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
@@ -1016,33 +1031,37 @@
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "Nome Completo"
+      "value": "Lei"
     }
   ],
   "faq.body.regulations.short-name": [
     {
       "type": 0,
-      "value": "Abreviação"
+      "value": "Nome curto"
     }
   ],
   "faq.body.regulations.timelimit": [
     {
       "type": 0,
-      "value": "Tempo para responder"
+      "value": "Prazo de resposta"
     }
   ],
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "Suportamos dois tipos de pedidos:"
+      "value": "Duas coisas:"
     }
   ],
   "faq.body.requests.1.1": [
     {
+      "type": 0,
+      "value": "Um "
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "Pedidos de exclusão de dados"
+          "value": "pedido de exclusão"
         }
       ],
       "type": 8,
@@ -1050,15 +1069,19 @@
     },
     {
       "type": 0,
-      "value": " (também conhecido como solicitações de exclusão ou direito de ser esquecido) permitem que você peça a uma organização para excluir suas informações pessoais."
+      "value": " (também chamado de pedido de apagamento ou de direito ao esquecimento) pede a uma organização que exclua seus dados pessoais."
     }
   ],
   "faq.body.requests.1.2": [
     {
+      "type": 0,
+      "value": "Um "
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "Pedidos de acesso"
+          "value": "pedido de acesso"
         }
       ],
       "type": 8,
@@ -1066,13 +1089,13 @@
     },
     {
       "type": 0,
-      "value": " (também conhecidos como Subject Access Requests ou SAR for short) permitem que você peça a uma organização para fornecer uma cópia de suas informações pessoais."
+      "value": " pede a uma organização uma cópia dos seus dados pessoais."
     }
   ],
   "faq.body.trust.1": [
     {
       "type": 0,
-      "value": "Somos uma organização sem fins lucrativos registrada chamada "
+      "value": "A "
     },
     {
       "children": [
@@ -1086,13 +1109,13 @@
     },
     {
       "type": 0,
-      "value": ". Acreditamos na transparência e, portanto, o código-fonte para este serviço é "
+      "value": ", uma organização sem fins lucrativos registrada. O código é "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "open source"
+          "value": "aberto"
         }
       ],
       "type": 8,
@@ -1100,13 +1123,13 @@
     },
     {
       "type": 0,
-      "value": ". Quanto a outubro de 2022, ajudamos os indivíduos a enviar mais de 100.000 pedidos para várias organizações"
+      "value": ", então qualquer pessoa pode conferir o que ele faz. Mais de 410 mil pedidos já foram enviados com ele."
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "Somos independentes, não vendemos suas informações pessoais, não nos associamos a nenhuma das organizações para as quais ajudamos você a enviar solicitações de dados. Também não fornecemos nenhum serviço a essas organizações. Finalmente, somos financiados por suas "
+      "value": "Somos independentes: não temos ligação com as organizações que você contata, não vendemos nada a elas e nunca vendemos dados pessoais. Somos financiados por "
     },
     {
       "children": [
@@ -1126,7 +1149,7 @@
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "Nós projetamos este serviço para que, por padrão, não precisemos coletar nenhuma de suas informações pessoais. Quando certos recursos opcionais exigem que você forneça informações pessoais, nós excluímos estes dados após 120 dias. Consulte nossa "
+      "value": "Por padrão, o serviço não coleta dados pessoais. Se você ativar o Acompanhamento inteligente, guardamos o que ele precisa e excluímos depois de 120 dias. Veja nossa "
     },
     {
       "children": [
@@ -1140,25 +1163,25 @@
     },
     {
       "type": 0,
-      "value": " para mais detalhes."
+      "value": "."
     }
   ],
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "As leis de protecção de dados exigem que as organizações verifiquem a identidade de cada indivíduo que apresenta um pedido para evitar fraudes. A maioria das leis também afirma que o método de verificação deve ser proporcional à natureza dos dados envolvidos. Por exemplo, Se você solicitar uma cópia do seu histórico de mensagens a partir de um fórum comum de internet, basta uma verificação simples de que você possui o endereço de e-mail associado à sua conta. Por outro lado, se você solicitar seu histórico de transações de uma instituição financeira, justifica-se pedir-lhe que forneça informações adicionais, como um documento de identidade com foto e um comprovante de endereço."
+      "value": "Sim. As organizações precisam conferir se o pedido realmente vem de você. A maioria das leis diz que a verificação deve ser proporcional aos dados: para uma conta de fórum, confirmar seu endereço de e-mail deve bastar, enquanto um banco pode pedir com razão um documento de identidade com foto."
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "Na maioria dos casos, uma simples verificação de que você possui o endereço de e-mail associado à sua conta deve ser suficiente. Quando você usa este serviço para enviar um pedido, um e-mail é enviado do seu aplicativo de e-mail, que fornece essa verificação básica."
+      "value": "Seu pedido é enviado do seu próprio e-mail, o que já serve como essa prova básica."
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "Para proteger ainda mais suas informações pessoais, as solicitações que geramos em seu nome proíbem expressamente as organizações de usar as informações pessoais incluídas na solicitação para qualquer finalidade que não seja atender à solicitação."
+      "value": "O pedido que escrevemos também proíbe a organização de usar o que você enviar para qualquer coisa além de tratar o pedido."
     }
   ],
   "faq.heading.YDR": [
@@ -1170,13 +1193,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "Eu tenho mais uma pergunta, como posso entrar em contato com você?"
+      "value": "Como entro em contato com vocês?"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "Este serviço é fantástico. Posso ajudar?"
+      "value": "Posso ajudar?"
     }
   ],
   "faq.heading.data-protection": [
@@ -1188,7 +1211,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "O que devo fazer se uma organização não cumprir na íntegra o meu pedido?"
+      "value": "E se a organização ignorar ou recusar meu pedido?"
     }
   ],
   "faq.heading.how": [
@@ -1212,31 +1235,31 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "Que países, Estados ou regulamentos são apoiados?"
+      "value": "Quais leis vocês aceitam?"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "Que tipo de pedidos posso fazer utilizando este serviço?"
+      "value": "O que posso pedir?"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "Quem está operando este serviço? Posso confiar em você?"
+      "value": "Quem está por trás disto, e posso confiar?"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "Uma organização me pediu para fornecer informações pessoais adicionais para verificar minha identidade. Isto é legal? Eles podem usar essa informação para outros fins?"
+      "value": "A organização pediu que eu provasse quem sou. Isso é permitido?"
     }
   ],
   "faq.title": [
     {
       "type": 0,
-      "value": "Perguntas Frequentes"
+      "value": "Perguntas e respostas"
     }
   ],
   "footer.disclaimer": [
@@ -1300,7 +1323,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "Obtenha organizações para excluir sua conta ou fornecer uma cópia das suas informações pessoais."
+      "value": "Exclua sua conta, ou receba uma cópia dos seus dados, de qualquer organização."
     }
   ],
   "hero.heading": [
@@ -1312,19 +1335,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "Muitas organizações coletam e vendem seus dados pessoais, muitas vezes sem o seu consentimento. Use este serviço gratuito para lhes enviar uma solicitação de exclusão de dados ou de acesso a um pedido. Comece procurando por uma organização abaixo."
+      "value": "Gratuito e mantido por uma organização sem fins lucrativos. Procure uma organização, preencha um formulário curto e envie, do seu próprio e-mail, um pedido com valor legal."
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "reclamações apresentadas a autoridades de proteção de dados"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "leis de proteção de dados aceitas"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "organizações que você pode contatar"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "pedidos enviados a organizações"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "Em números"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "usando nosso assistente de acompanhamento inteligente para ajudar a garantir que a organização atenda ao seu pedido, e até mesmo ajudá-lo a escalar o seu pedido ao regulador do governo relevante."
+      "value": "Ative o Acompanhamento inteligente e escrevemos para você quando chegar a hora de enviar um lembrete ou de reclamar à autoridade de proteção de dados."
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "Acompanhamento"
+      "value": "Acompanhe."
     }
   ],
   "howItWorks.imgAlt": [
@@ -1336,25 +1389,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "para uma organização através da caixa de pesquisa no topo desta página."
+      "value": "Encontre a organização que tem seus dados."
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "Pesquisar"
+      "value": "Procure."
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "a organização uma solicitação para excluir ou fornecer uma cópia dos seus dados."
+      "value": "Preencha um formulário curto. Escrevemos o pedido legal, e ele abre no seu próprio e-mail, pronto para enviar."
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "Enviar"
+      "value": "Envie."
     }
   ],
   "howItWorks.title": [
@@ -1366,13 +1419,13 @@
   "howItWorks.whyBody": [
     {
       "type": 0,
-      "value": "Nós somos uma instituição de caridade registrada chamada "
+      "value": "A "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Consciente Digital"
+          "value": "Conscious Digital"
         }
       ],
       "type": 8,
@@ -1380,7 +1433,7 @@
     },
     {
       "type": 0,
-      "value": ". Criamos este serviço porque acreditamos que a privacidade é importante, e que o exercício do seu direito à privacidade deve ser fácil e gratuito. Não coletamos ou vendemos dados pessoais. O serviço é financiado por seus criadores e com a ajuda de suas "
+      "value": ", uma organização sem fins lucrativos registrada. O serviço é gratuito e de código aberto, e é financiado por "
     },
     {
       "children": [
@@ -1394,31 +1447,31 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ". Seu pedido sai do seu próprio e-mail, então nunca o vemos, a menos que você ative o Acompanhamento inteligente."
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "Por que confiar em nós?"
+      "value": "Quem mantém o serviço"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "As leis de proteção de dados exigem que as organizações excluam ou forneçam uma cópia dos seus dados mediante solicitação. As organizações têm um curto período de tempo para cumprir, caso contrário, poderão ser sujeitas a multas avultadas. Nossa missão é facilitar o exercício dos seus direitos legais."
+      "value": "As leis de proteção de dados obrigam as organizações a excluir seus dados, ou a dar uma cópia a você, quando você pede. Elas têm um número fixo de dias para cumprir e podem ser multadas se não cumprirem."
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "Você tem o direito à privacidade!"
+      "value": "A lei está do seu lado"
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "Exclua sua conta ou acesse os dados pessoais que as organizações têm sobre você ao utilizar o nosso serviço gratuito."
+      "value": "Exclua sua conta ou receba uma cópia dos seus dados pessoais de qualquer organização. Gratuito, de uma organização sem fins lucrativos."
     }
   ],
   "nav.about": [
@@ -1443,12 +1496,6 @@
     {
       "type": 0,
       "value": "Contribuir"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "Data Brokers (Corretoras de dados)"
     }
   ],
   "nav.donate": [
@@ -1514,7 +1561,7 @@
   "org.descriptionExistingOrg": [
     {
       "type": 0,
-      "value": "Solicite a exclusão da conta ou uma cópia dos seus dados pessoais do "
+      "value": "Envie a "
     },
     {
       "type": 1,
@@ -1522,7 +1569,7 @@
     },
     {
       "type": 0,
-      "value": " de forma rápida e fácil."
+      "value": " um pedido com valor legal para excluir sua conta ou enviar uma cópia dos seus dados. Gratuito, de uma organização sem fins lucrativos."
     }
   ],
   "org.titleExistingOrg": [
@@ -1564,13 +1611,13 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "Envie uma solicitação de acesso ou exclusão de dados."
+      "value": "Envie um pedido de exclusão ou de acesso a qualquer organização."
     }
   ],
   "orgHero.subTitle2": [
     {
       "type": 0,
-      "value": "Envie para "
+      "value": "Envie a "
     },
     {
       "type": 1,
@@ -1578,13 +1625,13 @@
     },
     {
       "type": 0,
-      "value": " uma solicitação de exclusão ou de acesso a dados usando este serviço gratuito e independente."
+      "value": " um pedido com valor legal do seu próprio e-mail. Gratuito, independente e mantido por uma organização sem fins lucrativos."
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "Faça com que as organizações excluam ou enviem uma cópia dos seus dados pessoais usando este serviço gratuito e independente."
+      "value": "Adicione abaixo os dados da organização e nós escrevemos o pedido. Gratuito, independente e mantido por uma organização sem fins lucrativos."
     }
   ],
   "orgHero.title": [
@@ -1604,7 +1651,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "Escolha um tipo de solicitação e informe seu nome."
+      "value": "Escolha a exclusão ou uma cópia dos seus dados e informe seu nome."
     }
   ],
   "orgSteps.fillTitle": [
@@ -1616,7 +1663,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "Ative o Assistente de Acompanhamento Inteligente e enviaremos um e-mail quando for hora de mandar um lembrete ou uma reclamação à agência de proteção de dados."
+      "value": "Ative o Acompanhamento inteligente e escrevemos para você quando chegar a hora de enviar um lembrete ou de reclamar à autoridade de proteção de dados."
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1640,7 +1687,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "Para garantir que a organização atenda à sua solicitação, enviaremos um e-mail a você quando mais ações foram necessárias. Você terá a opção de enviar um e-mail de lembrete à organização, ou de recorrer à agência apropriada de proteção de dados."
+      "value": "Escrevemos para você quando chegar a hora de agir. Aí você escolhe se envia um lembrete ou se reclama à autoridade de proteção de dados."
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1648,7 +1695,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Ao selecionar esta opção, você está concordando em deixar-nos processar e armazenar as seguintes informações pessoais: seu endereço de e-mail, nome e o texto de seus e-mails de solicitação. Todas as informações pessoais relacionadas a esta solicitação serão automaticamente excluídas de nossos sistemas dentro de 120 dias, a menos que você especifique de outra forma e sempre tenha a opção de excluir esses dados imediatamente. Nós coletamos essa informação automaticamente adicionando um endereço de e-mail especial no campo CC do e-mail de solicitação."
+          "value": "Se você escolher sim, concorda que guardemos seu endereço de e-mail, seu nome e o texto dos seus e-mails de pedido. Nós os recebemos porque o e-mail de pedido é copiado (CC) para um endereço especial nosso. Excluímos tudo em até 120 dias, a menos que você diga o contrário, e você mesmo pode excluir tudo a qualquer momento."
         }
       ],
       "type": 8,
@@ -1658,19 +1705,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "Ativar Assistente de Acompanhamento Inteligente"
+      "value": "Ativar o Acompanhamento inteligente?"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "Opcionalmente, você pode fornecer qualquer informação adicional que ajude a organização a localizar seus dados em seus sistemas de informação, como Nome de Usuário, ID do Cliente ou Número da Conta. "
+      "value": "Um nome de usuário, número de cliente ou número de conta ajuda a organização a encontrar seus dados. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Não forneça a sua senha ou qualquer informação pessoal que a organização ainda não tenha."
+          "value": "Nunca informe sua senha, nem nada que a organização ainda não saiba sobre você."
         }
       ],
       "type": 8,
@@ -1680,13 +1727,13 @@
   "personalInfoForm.NoFollowUpLabel": [
     {
       "type": 0,
-      "value": "Não, eu posso administrar por conta própria"
+      "value": "Não, eu mesmo acompanho"
     }
   ],
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "Sim, me envie instruções de acompanhamento"
+      "value": "Sim, me escrevam quando chegar a hora de agir"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1698,25 +1745,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "Insira o nome de domínio da organização (exemplo: google.co.uk ou facebook.com)."
+      "value": "Só o endereço, por exemplo facebook.com."
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "Domínio da organização"
+      "value": "Site da organização"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "Endereço de e-mail da organização"
+      "value": "E-mail de privacidade da organização"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "Digite o nome da organização que você gostaria de entrar em contato."
+      "value": "A organização que você quer contatar."
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1728,7 +1775,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "Digite o endereço de e-mail da pessoa ou departamento responsável pela GDPR / CCPA / privacidade / solicitações legais. Geralmente, você pode encontrar essas informações no site da organização, na página sobre política de privacidade, termos e condições ou contato."
+      "value": "O endereço que cuida de pedidos de privacidade ou jurídicos. Em geral, ele está na política de privacidade da organização ou na página de contato."
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1740,19 +1787,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "Preencha o formulário para criar o e-mail da solicitação que você pode revisar e enviar."
+      "value": "Preencha o formulário. Você revisa o e-mail antes de qualquer envio."
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "Informações de identificação adicionais (opcional)"
+      "value": "Outros dados que identificam você (opcional)"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "Isso será usado pela organização para identificar você."
+      "value": "A organização usa o nome para encontrar sua conta."
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1770,7 +1817,7 @@
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "Escolha a lei com base no seu local de residência, a menos que tenha um motivo específico para escolher outra opção."
+      "value": "Escolha a do lugar onde você mora, a menos que tenha um motivo para usar outra."
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1814,19 +1861,19 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "Insira apenas um domínio, por exemplo example.com"
+      "value": "Digite só o endereço do site, por exemplo example.com"
     }
   ],
   "personalInfoForm.validEmail": [
     {
       "type": 0,
-      "value": "Insira um endereço de e-mail válido."
+      "value": "Digite um endereço de e-mail válido."
     }
   ],
   "pressIntro.title": [
     {
       "type": 0,
-      "value": "Conforme apresentado em"
+      "value": "Na imprensa"
     }
   ],
   "privacy.additionalPersonalData": [
@@ -2060,7 +2107,7 @@
   "request.description": [
     {
       "type": 0,
-      "value": "Veja mais detalhes sobre uma solicitação do tipo "
+      "value": "O status de um pedido "
     },
     {
       "type": 1,
@@ -2068,19 +2115,19 @@
     },
     {
       "type": 0,
-      "value": " que é enviada através deste serviço gratuito."
+      "value": " enviado com o YourDigitalRights.org."
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "Data do e-mail de solicitação:"
+      "value": "Pedido enviado"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "Data do e-mail de apelação:"
+      "value": "Reclamação enviada"
     }
   ],
   "request.details.header": [
@@ -2092,85 +2139,97 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "Ocultar e-mail de apelação"
+      "value": "Ocultar o e-mail de reclamação"
     }
   ],
   "request.details.hide.reminder": [
     {
       "type": 0,
-      "value": "Ocultar e-mail de lembrete"
+      "value": "Ocultar o e-mail de lembrete"
     }
   ],
   "request.details.hide.request": [
     {
       "type": 0,
-      "value": "Ocultar e-mail da solicitação"
+      "value": "Ocultar o e-mail de pedido"
     }
   ],
   "request.details.name": [
     {
       "type": 0,
-      "value": "Solicitado por:"
+      "value": "Solicitante"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "Os detalhes da solicitação não estão disponíveis neste momento, atualize a página após enviar o e-mail."
+      "value": "Ainda não há nada para mostrar. Envie o e-mail de pedido e depois atualize esta página."
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "Destinatário:"
+      "value": "Enviado a"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "Lei:"
+      "value": "Lei"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "Data do e-mail de lembrete:"
+      "value": "Lembrete enviado"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "Endereço de e-mail do destinatário:"
+      "value": "Enviado a (e-mail)"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "Ver e-mail de apelação"
+      "value": "Mostrar o e-mail de reclamação"
     }
   ],
   "request.details.show.reminder": [
     {
       "type": 0,
-      "value": "Ver e-mail de lembrete"
+      "value": "Mostrar o e-mail de lembrete"
     }
   ],
   "request.details.show.request": [
     {
       "type": 0,
-      "value": "Ver e-mail de solicitação"
+      "value": "Mostrar o e-mail de pedido"
     }
   ],
   "request.details.type": [
     {
       "type": 0,
-      "value": "Tipo de solicitação:"
+      "value": "Tipo de pedido"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "Acesso"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "Exclusão"
     }
   ],
   "request.hero.declined": [
     {
       "type": 0,
-      "value": "Recusada"
+      "value": "Recusado"
     }
   ],
   "request.hero.declinedRequest": [
@@ -2180,7 +2239,7 @@
     },
     {
       "type": 0,
-      "value": " recusou sua solicitação."
+      "value": " recusou seu pedido."
     }
   ],
   "request.hero.didNotReply": [
@@ -2196,13 +2255,13 @@
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "Domínio:"
+      "value": "Organização"
     }
   ],
   "request.hero.handledPartially": [
     {
       "type": 0,
-      "value": "Administrada parcialmente"
+      "value": "Atendido em parte"
     }
   ],
   "request.hero.handledRequest": [
@@ -2212,27 +2271,29 @@
     },
     {
       "type": 0,
-      "value": " administrou a sua solicitação com sucesso."
+      "value": " fez o que você pediu."
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "Administrado com sucesso"
+      "value": "Atendido"
     }
   ],
-  "request.hero.header": [
+  "request.hero.headerAccess": [
     {
       "type": 0,
-      "value": "Sua solicitação de "
+      "value": "Seu pedido de acesso a "
     },
     {
       "type": 1,
-      "value": "requestType"
-    },
+      "value": "companyName"
+    }
+  ],
+  "request.hero.headerDeletion": [
     {
       "type": 0,
-      "value": " para "
+      "value": "Seu pedido de exclusão a "
     },
     {
       "type": 1,
@@ -2252,7 +2313,7 @@
     },
     {
       "type": 0,
-      "value": " administrou parcialmente a sua solicitação."
+      "value": " fez parte do que você pediu."
     }
   ],
   "request.hero.reference": [
@@ -2264,25 +2325,39 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "Referência:"
+      "value": "Referência"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "envie o e-mail de solicitação e, em seguida, atualize esta página."
+      "value": "Ainda não enviado. Envie o e-mail de pedido e depois atualize esta página."
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "Status da solicitação:"
+      "value": "Status"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 0,
+      "value": "O que "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": " fez?"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "Há determinadas circunstâncias excepcionais em que uma organização tem autorização legal para se recusar a cumprir a sua solicitação."
+      "value": "A lei permite que uma organização recuse em poucos casos."
     }
   ],
   "request.next.declineAPPI": [
@@ -5138,7 +5213,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "Recomendação: aumente sua solicitação para seu "
+      "value": "Recomendamos reclamar à autoridade de proteção de dados: "
     },
     {
       "type": 1,
@@ -5160,7 +5235,7 @@
   "request.next.escalateToAuthorityPartial": [
     {
       "type": 0,
-      "value": "Recomendação: se você acredita que "
+      "value": "Se você acha que "
     },
     {
       "type": 1,
@@ -5168,7 +5243,7 @@
     },
     {
       "type": 0,
-      "value": " deveria ter atendido totalmente o seu pedido então recomendamos que você escale sua solicitação para "
+      "value": " deveria ter feito tudo o que você pediu, recomendamos reclamar à autoridade de proteção de dados: "
     },
     {
       "type": 1,
@@ -5190,7 +5265,7 @@
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "Você aumentou seu pedido para "
+      "value": "Sua reclamação foi apresentada a "
     },
     {
       "type": 1,
@@ -5206,13 +5281,13 @@
     },
     {
       "type": 0,
-      "value": "), por favor, continue a se comunicar diretamente com ele. Não há mais nada que nós possamos fazer para ajudar."
+      "value": "). Daqui em diante, trate diretamente com essa autoridade. Este é o limite do que podemos fazer."
     }
   ],
   "request.next.esclateButton": [
     {
       "type": 0,
-      "value": "Recorrer à "
+      "value": "Apresentar reclamação a "
     },
     {
       "type": 1,
@@ -5222,13 +5297,13 @@
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "Saiba mais sobre as exceções"
+      "value": "Saiba mais sobre esses casos"
     }
   ],
   "request.next.organizationsHaveXDays": [
     {
       "type": 0,
-      "value": "De acordo com "
+      "value": "Segundo "
     },
     {
       "type": 1,
@@ -5236,7 +5311,7 @@
     },
     {
       "type": 0,
-      "value": ", as organizações tem "
+      "value": ", as organizações têm "
     },
     {
       "type": 1,
@@ -5244,43 +5319,43 @@
     },
     {
       "type": 0,
-      "value": " dias para responder a sua solicitação."
+      "value": " dias para responder."
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "Enviar um e-mail de lembrete para a organização"
+      "value": "Enviar um lembrete"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "Selecione uma das seguintes opções:"
+      "value": "Suas opções:"
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "Se você deseja tomar medidas adicionais, selecione uma das seguintes opções:"
+      "value": "Se você quiser fazer mais:"
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "Se você não deseja esperar, então selecione uma das seguintes opções:"
+      "value": "Se você prefere não esperar:"
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "Recomendação: envie um e-mail de lembrete à organização."
+      "value": "Recomendamos enviar um lembrete. O prazo acabou."
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "Recomendação: espere "
+      "value": "Recomendamos esperar. A organização ainda tem tempo para responder dentro dos seus "
     },
     {
       "type": 1,
@@ -5288,13 +5363,13 @@
     },
     {
       "type": 0,
-      "value": " dias para que a empresa tenha o tempo necessário para processar a sua solicitação."
+      "value": " dias."
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "Recomendação: aguarde "
+      "value": "Recomendamos esperar. Dê à organização até "
     },
     {
       "type": 1,
@@ -5302,33 +5377,29 @@
     },
     {
       "type": 0,
-      "value": " dias, contados a partir da data em que a solicitação foi enviada, para que a empresa tenha o tempo necessário para processar a sua solicitação, e depois envie um e-mail de lembrete."
+      "value": " dias depois do seu pedido original para agir com base no seu lembrete."
     }
   ],
   "request.next.whatsNext": [
     {
       "type": 0,
-      "value": "Próximas etapas"
+      "value": "O que fazer agora"
     }
   ],
   "request.success": [
-    {
-      "type": 0,
-      "value": "Parabéns, "
-    },
     {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " cumpriu com sucesso o seu pedido. Seus dados pessoais serão excluídos automaticamente deste site dentro de 120 dias a partir da data da sua solicitação original. Como alternativa, você pode "
+      "value": " fez o que você pediu. Excluímos os dados que temos sobre este pedido em até 120 dias a partir do dia em que você o enviou. Você também pode "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "excluir seus dados pessoais agora"
+          "value": "excluí-los agora"
         }
       ],
       "type": 8,
@@ -5342,7 +5413,7 @@
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "Recorra sobre a decisão da sua solicitação"
+      "value": "Reclamar à autoridade de proteção de dados"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5366,13 +5437,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "Linha do tempo com as suas solicitações"
+      "value": "Linha do tempo"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "Apelação enviada"
+      "value": "Reclamação enviada"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5589,7 +5660,7 @@
   "request.title": [
     {
       "type": 0,
-      "value": "Detalhes sobre a sua solicitação de "
+      "value": "Seu pedido "
     },
     {
       "type": 1,
@@ -5599,59 +5670,51 @@
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "Detalhes adicionais"
+      "value": "O que deu errado"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "Explique por que você não está satisfeito com a forma como a organização lidou com a sua solicitação"
+      "value": "Explique por que você não está satisfeito com a forma como a organização tratou seu pedido."
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "Abrir Formulário de Intensificação"
+      "value": "Abrir o formulário de reclamação"
     }
   ],
   "requestEscalation.formDisclamer": [
-    {
-      "type": 0,
-      "value": "Para aumentar o seu pedido, você precisará preencher um formulário no site "
-    },
     {
       "type": 1,
       "value": "authority"
     },
     {
       "type": 0,
-      "value": " . Clique no botão abaixo para abrir o formulário em uma nova guia."
+      "value": " recebe reclamações por um formulário no seu site. O botão abre o formulário em uma nova aba."
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "Local"
+      "value": "Onde você mora"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "Selecione seu local de residência"
+      "value": "Selecione onde você mora"
     }
   ],
   "requestEscalation.phoneDisclamer": [
-    {
-      "type": 0,
-      "value": "Para escalar o seu pedido, por favor, ligue para "
-    },
     {
       "type": 1,
       "value": "authority"
     },
     {
       "type": 0,
-      "value": " no "
+      "value": " recebe reclamações por telefone. Ligue para "
     },
     {
       "type": 1,
@@ -5677,13 +5740,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "Não conseguiu achar a organização?"
+      "value": "Não encontrou?"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "Clique aqui para adicionar"
+      "value": "Adicione você mesmo a organização"
     }
   ],
   "sendEmailButton.choose": [
@@ -5695,25 +5758,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "Copiar texto do e-mail para área de transferência"
+      "value": "Copiar o texto do e-mail"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "Abra no seu cliente de e-mail padrão"
+      "value": "Seu aplicativo de e-mail"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "Abrir no Gmail"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "Abrir no Yahoo Mail"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -5850,43 +5913,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "Fique à frente das ameaças on-line e assuma o controle de seus dados pessoais com Alertas de Privacidade! Nosso boletim informativo oferece o mais recente conselho, dicas e truques para proteger sua privacidade no mundo digital. Assine agora para ficar informado e fortalecido!"
+      "value": "Nossa newsletter sobre como proteger seus dados pessoais: conselhos práticos e o que fazer quando algo muda."
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "Assine Alertas de Privacidade!"
+      "value": "Receba os Alertas de Privacidade"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "foi copiado para a área de transferência, tudo o que você precisa fazer é colá-lo em um e-mail, reivew e clicar em Enviar."
+      "value": "Seu pedido de acesso foi copiado. Cole em um novo e-mail, leia tudo e aperte Enviar."
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "e-mail deve ter aberto em seu aplicativo de e-mail, tudo o que você precisa fazer é revisá-lo e clicar em Enviar."
+      "value": "Seu pedido de exclusão foi copiado. Cole em um novo e-mail, leia tudo e aperte Enviar."
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "Muito obrigado"
+      "value": "Seu pedido está pronto para enviar."
     }
   ],
   "thankyou.donation": [
     {
       "type": 0,
-      "value": "Ajude-nos a manter este serviço gratuito por "
+      "value": "Obrigado por usar o YourDigitalRights.org. Ele é gratuito porque as pessoas doam. Se ele ajudou você, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "fazer uma doação"
+          "value": "faça uma doação"
         }
       ],
       "type": 8,
@@ -5894,7 +5957,19 @@
     },
     {
       "type": 0,
-      "value": " para ajudar a garantir nossa estabilidade financeira e independência a longo prazo."
+      "value": "."
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "Seu pedido de acesso abriu no seu aplicativo de e-mail. Leia tudo e aperte Enviar. Nada foi enviado ainda."
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "Seu pedido de exclusão abriu no seu aplicativo de e-mail. Leia tudo e aperte Enviar. Nada foi enviado ainda."
     }
   ],
   "thankyou.findCompany": [
@@ -5906,39 +5981,70 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "As organizações têm "
+      "value": "A organização tem "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "many": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " de dias"
+                }
+              ]
+            },
+            "one": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dia"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dias"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " para cumprir, e podem solicitar informações adicionais para verificar sua identidade."
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "Uma solicitação de acesso"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "Um pedido de exclusão"
+      "value": " para cumprir. Ela pode pedir antes que você confirme quem é."
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "Obrigado"
+      "value": "Seu pedido está pronto"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "Obrigado!"
+      "value": "Falta um passo: aperte Enviar"
     }
   ]
 }

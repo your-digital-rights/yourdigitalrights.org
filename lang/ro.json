@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "Dorim să mulțumim următoarelor organizații pentru că ne susțin efortul open-source, oferindu-ne serviciile lor gratuit sau cu reducere:"
   },
-  "about.stat1Number": {
-    "message": "410.000+"
-  },
-  "about.stat1Text": {
-    "message": "Cereri de date trimise organizațiilor din întreaga lume"
-  },
-  "about.stat2Number": {
-    "message": "1.800+"
-  },
-  "about.stat2Text": {
-    "message": "Plângeri depuse la autoritățile de reglementare"
-  },
   "about.stat3Number": {
     "message": "41.000+"
-  },
-  "about.stat3Text": {
-    "message": "Companii în baza noastră de date"
-  },
-  "about.stat4Number": {
-    "message": "1.000+"
-  },
-  "about.stat4Text": {
-    "message": "Brokeri de date monitorizați prin DataBrokersWatch.org"
   },
   "about.supportText": {
     "message": "De la trimiterea primei cereri până la depunerea unei plângeri la o autoritate de reglementare, instrumentele noastre vă ajută la fiecare pas."
@@ -150,25 +129,25 @@
     "message": "Despre {org}"
   },
   "aboutOrg.email": {
-    "message": "E-mail:"
+    "message": "Email pentru confidențialitate"
   },
   "aboutOrg.founded": {
-    "message": "Fondată:"
+    "message": "Fondare"
   },
   "aboutOrg.headquarters": {
-    "message": "Sediul central:"
+    "message": "Sediu central"
   },
   "aboutOrg.industry": {
-    "message": "Industrie:"
+    "message": "Domeniu"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "Vizualizați <a>Politica de confidențialitate</a> a {org}"
+    "message": "Citiți <a>politica de confidențialitate</a> a {org}"
   },
   "aboutOrg.specialties": {
-    "message": "Specializări ale companiei:"
+    "message": "Specializări"
   },
   "aboutOrg.type": {
-    "message": "Tipul companiei:"
+    "message": "Tip"
   },
   "contribute.creadit": {
     "message": "Chiar dacă nu ne permitem să vă plătim pentru munca depusă, suntem bucuroși să vă oferim recunoaștere pentru contribuțiile dvs., fie pe acest site, pe GitHub sau în alte moduri."
@@ -210,22 +189,22 @@
     "message": "Partajarea datelor și împuterniciți"
   },
   "deletePII.deleteAllPII": {
-    "message": "Toate cererile"
+    "message": "Toate cererile mele"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "Această cerere"
+    "message": "Doar această cerere"
   },
   "deletePII.doneAll": {
-    "message": "Am șters cu succes datele personale asociate tuturor solicitărilor dvs."
+    "message": "Gata. Am șters datele pe care le aveam despre toate cererile dvs."
   },
   "deletePII.doneRequest": {
-    "message": "Am șters cu succes datele personale asociate acestei solicitări."
+    "message": "Gata. Am șters datele pe care le aveam despre această cerere."
   },
   "deletePII.heading": {
     "message": "Ștergeți-mi datele"
   },
   "deletePII.intro": {
-    "message": "Datele dvs. personale vor fi șterse automat la 120 de zile după ce a fost făcută o cerere, însă puteți alege să vă ștergeți datele chiar acum. Doriți să ștergeți datele asociate acestei cereri (ref: {ref}) sau tuturor cererilor dvs.?"
+    "message": "Ștergem datele unei cereri la 120 de zile după ce o trimiteți. Le puteți șterge și acum. Ștergeți datele doar pentru această cerere ({ref}) sau pentru toate cererile dvs.?"
   },
   "deletemydata.description": {
     "message": "Ștergeți-mi datele"
@@ -339,112 +318,115 @@
     "message": "Avem nevoie de sprijinul dumneavoastră"
   },
   "faq.body.YDR.1": {
-    "message": "YourDigitalRights.org este un serviciu gratuit care vă ajută să recăpătați controlul asupra confidențialității online, facilitând solicitarea către organizații pentru a șterge sau pentru a vă furniza o copie a informațiilor personale pe care le dețin despre dvs. Facem acest lucru prin automatizarea procesului descris în puternicele legi de protecție a datelor care vă oferă dreptul de a vă șterge sau accesa datele. Pe lângă trimiterea cererilor către organizații, vă putem ajuta să vă asigurați că cererile sunt rezolvate în favoarea dvs."
+    "message": "Un serviciu gratuit prin care organizațiile vă șterg datele personale sau vă trimit o copie a lor. Legile privind protecția datelor vă oferă ambele drepturi. Noi scriem cererea pentru dvs. și vă putem ajuta să o urmăriți dacă organizația nu o respectă."
   },
   "faq.body.contact.1": {
-    "message": "Vă rugăm să înțelegeți că nu putem oferi asistență personală cu privire la cereri de date specifice sau la experiența dvs. cu o anumită organizație. Știm că, în unele cazuri, organizațiile pot fi destul de frustrante, dar, din păcate, nu putem ajuta și nu vom răspunde la astfel de emailuri."
+    "message": "Nu vă putem ajuta cu cereri individuale sau cu o anumită organizație și nu răspundem la aceste emailuri."
   },
   "faq.body.contact.2": {
-    "message": "Pentru toate celelalte solicitări, vă rugăm să ne contactați prin <a>email</a>."
+    "message": "Pentru orice altceva, <a>scrieți-ne</a>."
   },
   "faq.body.contribute.1": {
-    "message": "Da, vă rugăm!"
+    "message": "Da."
   },
   "faq.body.contribute.2": {
-    "message": "Ne bazăm pe <a>donații</a> pentru a ne asigura stabilitatea financiară pe termen lung și independența. Puteți face o contribuție aici."
+    "message": "<a>Donațiile</a> mențin serviciul gratuit și independent."
   },
   "faq.body.contribute.3": {
-    "message": "Vă rugăm să consultați informațiile de pe <a>această pagină</a> dacă doriți să raportați o eroare, să contribuiți la dezvoltare sau să efectuați cercetare."
+    "message": "Dacă doriți să raportați o eroare, să ajutați la dezvoltarea serviciului sau să îl folosiți pentru cercetare, vedeți <a>pagina Contribuie</a>."
   },
   "faq.body.data-protection.1": {
-    "message": "Legile privind protecția datelor protejează persoanele în ceea ce privește prelucrarea informațiilor lor personale de către organizații. Ele definesc responsabilitățile organizațiilor atunci când procesează informații personale și acordă indivizilor anumite drepturi în relație cu datele lor. Multe țări au legi privind protecția datelor; unele merg mai departe în ceea ce privește nivelul de protecție oferit."
+    "message": "Legi care stabilesc cum își tratează organizațiile datele dvs. personale și vă dau drepturi asupra lor, cum ar fi dreptul de a le șterge sau de a primi o copie. Multe țări au o astfel de lege. Unele vă protejează mai mult decât altele."
   },
   "faq.body.escalate.1": {
-    "message": "Legile privind protecția datelor prevăd diverse mecanisme de escaladare pentru astfel de situații, inclusiv posibilitatea de a depune o plângere împotriva organizației la o agenție guvernamentală de reglementare sau de a acționa organizația în instanță (denumit drept privat de acțiune)."
+    "message": "Puteți depune o plângere la autoritatea de protecție a datelor și, în unele locuri, puteți da organizația în judecată."
   },
   "faq.body.escalate.2": {
-    "message": "Dacă vi se pare complicat, nu vă faceți griji; vă putem ajuta. Când trimiteți o cerere de date prin acest serviciu, activați opțiunea \"Asistență inteligentă de urmărire\" pentru a primi sfaturi personalizate cu privire la ce trebuie făcut în cazul în care o organizație nu v-a îndeplinit cererea. Vă vom ajuta să comunicați cu organizația și, dacă este necesar, să escaladăm la agenția guvernamentală de reglementare."
+    "message": "Vă putem ajuta cu prima variantă. Activați Urmărirea inteligentă când trimiteți cererea. Vă scriem când este momentul să trimiteți o reamintire sau să depuneți o plângere și vă ajutăm să o depuneți."
   },
   "faq.body.how.1": {
-    "message": "După ce selectați o organizație și completați un formular scurt, vom genera un email de cerere adresat organizației alese. Emailul se va deschide în aplicația dvs. de email pentru a-l revizui și trimite. Opțional, putem reveni la dvs. la scurt timp după ce a fost trimisă o cerere pentru a ne asigura că cererea este rezolvată în favoarea dvs. Acest lucru poate include trimiterea de emailuri de reamintire către organizație sau escaladarea la agenția guvernamentală de reglementare."
+    "message": "Alegeți o organizație și completați un formular scurt. Scriem un email de cerere adresat acelei organizații, care se deschide în aplicația dvs. de email pentru a-l verifica și a-l trimite. Dacă activați Urmărirea inteligentă, vă scriem când este momentul să trimiteți o reamintire sau să depuneți o plângere la autoritatea de protecție a datelor."
   },
   "faq.body.new-regulation.1": {
-    "message": "Ne-am dori să sprijinim toate legile privind protecția datelor care acordă persoanelor dreptul de a-și accesa și șterge informațiile personale. Vă rugăm să ne <a>contactați</a> dacă doriți să adăugăm suport pentru un anumit regulament."
+    "message": "Ne dorim să includem toate legile care dau dreptul de a șterge datele sau de a primi o copie a lor. <a>Contactați-ne</a> ca să cereți una."
   },
   "faq.body.refuse.1": {
-    "message": "Legile privind protecția datelor permit organizațiilor să refuze ștergerea informațiilor dvs. personale în anumite circumstanțe excepționale. Iată câteva exemple generale, dar ar trebui să citiți reglementarea specifică care vi se aplică pentru detalii:"
+    "message": "Uneori. Legile permit unei organizații să refuze o cerere de ștergere în câteva cazuri. Verificați legea care se aplică în cazul dvs. Exemple frecvente:"
   },
   "faq.body.refuse.1.1": {
-    "message": "Când organizația este obligată prin lege să păstreze datele dvs. (de exemplu, instituțiile financiare trebuie să păstreze evidența tranzacțiilor dvs. pentru a respecta reglementările împotriva spălării banilor)"
+    "message": "Legea o obligă să păstreze datele, cum sunt evidențele tranzacțiilor unei bănci."
   },
   "faq.body.refuse.1.2": {
-    "message": "Când păstrarea datelor dvs. este necesară din motive ce țin de libertatea de exprimare și de informare (acest lucru include jurnalismul și scopuri academice, artistice și literare)"
+    "message": "Libertatea de exprimare și de informare, inclusiv jurnalismul, cercetarea, arta și literatura."
   },
   "faq.body.refuse.1.3": {
-    "message": "Când păstrarea datelor dvs. este necesară din motive de sănătate publică"
+    "message": "Sănătatea publică."
   },
   "faq.body.refuse.1.4": {
-    "message": "Când păstrarea datelor dvs. este necesară pentru stabilirea, exercitarea sau apărarea unor pretenții legale"
+    "message": "O acțiune în justiție pentru care are nevoie de date."
   },
   "faq.body.refuse.1.5": {
-    "message": "Când ștergerea datelor dvs. ar prejudicia cercetarea științifică sau istorică ori arhivarea în interes public"
+    "message": "Cercetarea sau arhivarea în interes public, care ar fi afectate de ștergere."
   },
   "faq.body.regulations.1": {
-    "message": "Vă rugăm să ne <a>contactați</a> dacă doriți să ne ajutați să implementăm suport pentru reglementări suplimentare."
+    "message": "<a>Contactați-ne</a> dacă doriți să ajutați la adăugarea unei alte legi."
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, one {# zi} few {# zile} other {# de zile}}"
   },
   "faq.body.regulations.location": {
     "message": "Locație"
   },
   "faq.body.regulations.name": {
-    "message": "Nume complet"
+    "message": "Lege"
   },
   "faq.body.regulations.short-name": {
-    "message": "Abreviere"
+    "message": "Nume scurt"
   },
   "faq.body.regulations.timelimit": {
-    "message": "Timp de răspuns"
+    "message": "Termen de răspuns"
   },
   "faq.body.requests.1": {
-    "message": "Acceptăm două tipuri de solicitări:"
+    "message": "Două lucruri:"
   },
   "faq.body.requests.1.1": {
-    "message": "<b>Cererile de ștergere a datelor</b> (cunoscute și ca cereri de ștergere sau dreptul de a fi uitat) vă permit să solicitați unei organizații să vă șteargă informațiile personale."
+    "message": "O <b>cerere de ștergere</b> (numită și cerere de ștergere a datelor sau dreptul de a fi uitat) cere unei organizații să vă șteargă datele personale."
   },
   "faq.body.requests.1.2": {
-    "message": "<b>Cererile de acces</b> (cunoscute și ca Cereri de acces la date sau SAR) vă permit să solicitați unei organizații să vă furnizeze o copie a informațiilor dvs. personale."
+    "message": "O <b>cerere de acces</b> cere unei organizații o copie a datelor dvs. personale."
   },
   "faq.body.trust.1": {
-    "message": "Suntem o organizație nonprofit înregistrată, numită <a>Conscious Digital</a>. Credem în transparență, iar prin urmare, codul sursă al acestui serviciu este <aa>open source</aa>. Până în octombrie 2022, am ajutat persoane să trimită peste 100.000 de cereri către diferite organizații"
+    "message": "<a>Conscious Digital</a>, o organizație nonprofit înregistrată. Codul este <aa>open source</aa>, așa că oricine poate verifica ce face. Cu serviciul au fost trimise peste 410.000 de cereri."
   },
   "faq.body.trust.2": {
-    "message": "Suntem independenți, nu vă vindem informațiile personale, nu suntem afiliați cu nicio organizație căreia vă ajutăm să trimiteți cereri de date. De asemenea, nu furnizăm niciun serviciu acestor organizații. În cele din urmă, suntem finanțați prin <a>donațiile</a> dumneavoastră."
+    "message": "Suntem independenți: nu avem legături cu organizațiile pe care le contactați, nu le vindem nimic și nu vindem niciodată date personale. Suntem finanțați din <a>donații</a>."
   },
   "faq.body.trust.3": {
-    "message": "Am conceput acest serviciu astfel încât, în mod implicit, nu necesită colectarea niciunei informații personale. Atunci când anumite funcționalități opționale vă solicită să furnizați informații personale, noi ștergem aceste date după 120 de zile. Vă rugăm să consultați <a>politica noastră de confidențialitate</a> pentru detalii."
+    "message": "Implicit, serviciul nu colectează date personale. Dacă activați Urmărirea inteligentă, păstrăm ce este necesar pentru ea și ștergem totul după 120 de zile. Citiți <a>politica noastră de confidențialitate</a>."
   },
   "faq.body.verify.1": {
-    "message": "Legile privind protecția datelor solicită organizațiilor să verifice identitatea persoanei care trimite o cerere pentru a preveni frauda. Majoritatea legilor prevăd, de asemenea, că metoda de verificare trebuie să fie proporțională cu natura datelor implicate. De exemplu, dacă solicitați o copie a istoricului dvs. de mesaje de la un forum tipic de internet, o verificare simplă că dețineți adresa de e-mail asociată contului ar trebui să fie suficientă. Pe de altă parte, dacă solicitați istoricul tranzacțiilor de la o instituție financiară, aceasta este îndreptățită să vă ceară informații suplimentare, cum ar fi un act de identitate cu fotografie și o dovadă de adresă."
+    "message": "Da. Organizațiile trebuie să verifice că cererea vine într-adevăr de la dvs. Majoritatea legilor spun că verificarea trebuie să fie pe măsura datelor: pentru un cont de forum ar trebui să fie suficient să vă confirmați adresa de email, în timp ce o bancă poate cere pe bună dreptate o copie a unui act de identitate cu fotografie."
   },
   "faq.body.verify.2": {
-    "message": "În majoritatea cazurilor, o verificare simplă că dețineți adresa de e-mail asociată contului ar trebui să fie suficientă. Când utilizați acest serviciu pentru a trimite o cerere, un e-mail este trimis din aplicația dvs. de e-mail, oferind această verificare de bază."
+    "message": "Cererea dvs. pleacă din propriul email, ceea ce oferă deja această dovadă de bază."
   },
   "faq.body.verify.3": {
-    "message": "Pentru a vă proteja și mai bine informațiile personale, cererile pe care le generăm în numele dvs. interzic în mod explicit organizațiilor să folosească informațiile personale incluse în cerere în orice alt scop decât soluționarea cererii."
+    "message": "Cererea pe care o scriem interzice, de asemenea, organizației să folosească ce îi trimiteți în alt scop decât tratarea cererii."
   },
   "faq.heading.YDR": {
     "message": "Ce este YourDigitalRights.org?"
   },
   "faq.heading.contact": {
-    "message": "Am o altă întrebare, cum pot să vă contactez?"
+    "message": "Cum vă contactez?"
   },
   "faq.heading.contribute": {
-    "message": "Acest serviciu este fantastic. Pot să ajut?"
+    "message": "Pot ajuta?"
   },
   "faq.heading.data-protection": {
     "message": "Ce sunt legile privind protecția datelor?"
   },
   "faq.heading.escalate": {
-    "message": "Ce ar trebui să fac dacă o organizație nu respectă pe deplin cererea mea?"
+    "message": "Ce fac dacă organizația îmi ignoră sau îmi refuză cererea?"
   },
   "faq.heading.how": {
     "message": "Cum funcționează acest serviciu?"
@@ -456,19 +438,19 @@
     "message": "Pot organizațiile să refuze?"
   },
   "faq.heading.regulations": {
-    "message": "Ce țări, state sau reglementări sunt acceptate?"
+    "message": "Ce legi susțineți?"
   },
   "faq.heading.requests": {
-    "message": "Ce fel de cereri pot face folosind acest serviciu?"
+    "message": "Ce pot cere?"
   },
   "faq.heading.trust": {
-    "message": "Cine administrează acest serviciu? Pot să am încredere în voi?"
+    "message": "Cine administrează serviciul și pot avea încredere în el?"
   },
   "faq.heading.verify": {
-    "message": "O organizație mi-a cerut să furnizez informații personale suplimentare pentru a-mi verifica identitatea. Este acest lucru legal? Pot folosi aceste informații în alte scopuri?"
+    "message": "Organizația mi-a cerut să dovedesc cine sunt. Este permis?"
   },
   "faq.title": {
-    "message": "Întrebări frecvente"
+    "message": "Întrebări și răspunsuri"
   },
   "footer.disclaimer": {
     "message": "<span>Declinarea răspunderii:</span> Acest serviciu este furnizat ca atare, fără nicio garanție de orice fel. Utilizarea acestui serviciu se face în totalitate pe propriul risc. Nu ne asumăm responsabilitatea pentru eventualele daune directe sau indirecte care rezultă din utilizarea acestui serviciu. Informațiile furnizate de acest serviciu, împreună cu conținutul de pe site-ul nostru referitor la aspecte juridice, sunt oferite pentru uzul dumneavoastră privat și nu constituie consiliere juridică. Dacă aveți nevoie de asistență juridică pentru o problemă specifică, trebuie să consultați un avocat licențiat."
@@ -486,52 +468,67 @@
     "message": "Faceți o dorință în roadmap-ul nostru"
   },
   "hero.headerText": {
-    "message": "Determinați organizațiile să vă șteargă contul sau să vă furnizeze o copie a informațiilor personale."
+    "message": "Ștergeți-vă contul sau obțineți o copie a datelor dvs. de la orice organizație."
   },
   "hero.heading": {
     "message": "Dețineți-vă datele"
   },
   "hero.intro": {
-    "message": "Multe organizații colectează și vând datele dvs. personale, de multe ori fără consimțământul dvs. Folosiți acest serviciu gratuit pentru a le trimite o cerere de ștergere sau de acces la date. Începeți prin a căuta o organizație mai jos."
+    "message": "Gratuit și administrat de o organizație nonprofit. Căutați o organizație, completați un formular scurt și trimiteți din propriul email o cerere cu forță juridică."
+  },
+  "hero.statComplaints": {
+    "message": "plângeri depuse la autoritățile de protecție a datelor"
+  },
+  "hero.statLaws": {
+    "message": "legi privind protecția datelor susținute"
+  },
+  "hero.statOrgs": {
+    "message": "organizații pe care le puteți contacta"
+  },
+  "hero.statRequests": {
+    "message": "cereri trimise către organizații"
+  },
+  "hero.statsTitle": {
+    "message": "În cifre"
   },
   "howItWorks.followUp": {
-    "message": "utilizând asistentul nostru inteligent de urmărire pentru a vă asigura că organizația se conformează cererii dvs. și chiar vă ajută să vă escaladați cererea către autoritatea guvernamentală relevantă."
+    "message": "Activați Urmărirea inteligentă și vă scriem când este momentul să trimiteți o reamintire sau să depuneți o plângere la autoritatea de protecție a datelor."
   },
   "howItWorks.followUpTitle": {
-    "message": "Urmărire"
+    "message": "Urmăriți."
   },
   "howItWorks.imgAlt": {
     "message": "O imagine care reprezintă interfața utilizatorului"
   },
   "howItWorks.search": {
-    "message": "pentru o organizație folosind caseta de căutare din partea de sus a acestei pagini."
+    "message": "Găsiți organizația care vă deține datele."
   },
   "howItWorks.searchTitle": {
-    "message": "Căutare"
+    "message": "Căutați."
   },
   "howItWorks.send": {
-    "message": "organizației o cerere de a șterge sau de a furniza o copie a datelor dvs."
+    "message": "Completați un formular scurt. Scriem cererea legală, iar ea se deschide în propriul dvs. email, gata de trimis."
   },
   "howItWorks.sendTitle": {
-    "message": "Trimiteți"
+    "message": "Trimiteți."
   },
   "howItWorks.title": {
     "message": "Cum funcționează"
   },
   "howItWorks.whyBody": {
-    "message": "Suntem o organizație caritabilă înregistrată, numită <cd>Conscious Digital</cd>. Am creat acest serviciu deoarece credem că confidențialitatea este importantă și că exercitarea dreptului la confidențialitate ar trebui să fie ușoară și gratuită. Nu colectăm sau vindem date personale. Serviciul este finanțat de către creatorii săi și cu ajutorul <donations>donațiilor</donations> dumneavoastră."
+    "message": "<cd>Conscious Digital</cd>, o organizație nonprofit înregistrată. Serviciul este gratuit și open source și este finanțat din <donations>donații</donations>. Cererea dvs. pleacă din propriul email, așa că nu o vedem niciodată, decât dacă activați Urmărirea inteligentă."
   },
   "howItWorks.whyTitle": {
-    "message": "De ce să ne aveți încredere?"
+    "message": "Cine administrează serviciul"
   },
   "howItWorks.yourData": {
-    "message": "Legile privind protecția datelor cer organizațiilor să vă șteargă datele sau să vă furnizeze o copie a datelor la cerere. Organizațiile au la dispoziție un timp scurt pentru a se conforma, în caz contrar riscă amenzi mari. Misiunea noastră este să vă facilităm exercitarea drepturilor legale."
+    "message": "Legile privind protecția datelor obligă organizațiile să vă șteargă datele sau să vă dea o copie a lor atunci când le cereți. Ele au un număr fix de zile ca să respecte cererea și pot fi amendate dacă nu o fac."
   },
   "howItWorks.yourDataTitle": {
-    "message": "Aveți dreptul la confidențialitate!"
+    "message": "Legea este de partea dvs."
   },
   "index.description": {
-    "message": "Ștergeți contul dvs. sau accesați datele personale pe care organizațiile le dețin despre dvs. folosind acest serviciu gratuit."
+    "message": "Ștergeți-vă contul sau obțineți o copie a datelor dvs. personale de la orice organizație. Gratuit, de la o organizație nonprofit."
   },
   "nav.about": {
     "message": "Despre"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "Contribuiți"
-  },
-  "nav.data-brokers": {
-    "message": "Brokeri de date"
   },
   "nav.donate": {
     "message": "Faceți o donație"
@@ -579,7 +573,7 @@
     "message": "Trimiteți cereri de ștergere și acces la date în temeiul GDPR, CCPA și LGPD către orice organizație rapid și ușor."
   },
   "org.descriptionExistingOrg": {
-    "message": "Solicitați ștergerea contului sau o copie a datelor dvs. personale de la {org}, rapid și ușor."
+    "message": "Trimiteți către {org} o cerere cu forță juridică pentru a vă șterge contul sau a vă trimite o copie a datelor. Gratuit, de la o organizație nonprofit."
   },
   "org.titleExistingOrg": {
     "message": "Ștergeți-vă contul {org} sau obțineți o copie a datelor dvs."
@@ -594,25 +588,25 @@
     "message": "zile conform {regulation}"
   },
   "orgHero.newOrgTitle": {
-    "message": "Trimiteți o cerere de ștergere a datelor sau de acces."
+    "message": "Trimiteți o cerere de ștergere sau de acces către orice organizație."
   },
   "orgHero.subTitle2": {
-    "message": "Trimiteți către {name} o cerere de ștergere a datelor sau de acces folosind acest serviciu gratuit și independent."
+    "message": "Trimiteți către {name} o cerere cu forță juridică din propriul email. Gratuit, independent și administrat de o organizație nonprofit."
   },
   "orgHero.subTitleNewOrg": {
-    "message": "Cereți organizațiilor să vă șteargă datele personale sau să vă trimită o copie a acestora folosind acest serviciu gratuit și independent."
+    "message": "Adăugați mai jos datele organizației și scriem noi cererea. Gratuit, independent și administrat de o organizație nonprofit."
   },
   "orgHero.title": {
     "message": "Ștergeți-vă contul {domain} sau solicitați datele dvs."
   },
   "orgSteps.fillBody": {
-    "message": "Alegeți tipul cererii și adăugați-vă numele."
+    "message": "Alegeți ștergerea sau o copie a datelor dvs. și adăugați-vă numele."
   },
   "orgSteps.fillTitle": {
     "message": "Completați formularul"
   },
   "orgSteps.followUpBody": {
-    "message": "Activați asistența inteligentă de urmărire și vă vom trimite un email când va fi momentul să trimiteți o reamintire sau o plângere la agenția de protecție a datelor."
+    "message": "Activați Urmărirea inteligentă și vă scriem când este momentul să trimiteți o reamintire sau să depuneți o plângere la autoritatea de protecție a datelor."
   },
   "orgSteps.followUpTitle": {
     "message": "Primiți ajutor dacă nu răspund"
@@ -624,70 +618,70 @@
     "message": "Trimiteți-o de pe propriul email"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "Pentru a vă asigura că organizația respectă cererea dvs., vă vom trimite un email când va fi momentul să luați măsuri suplimentare. Veți avea posibilitatea de a trimite un email de reamintire organizației sau de a escalada situația la agenția locală de protecție a datelor."
+    "message": "Vă scriem când este momentul să acționați. Apoi alegeți dvs. dacă trimiteți o reamintire sau depuneți o plângere la autoritatea de protecție a datelor."
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>Selectând această opțiune, sunteți de acord să ne permiteți să procesăm și să stocăm următoarele informații personale: adresa de email, numele dvs. și textul emailurilor de solicitare. Toate informațiile personale referitoare la această cerere vor fi șterse automat din sistemele noastre în termen de 120 de zile, cu excepția cazului în care specificați altfel, iar dumneavoastră aveți întotdeauna posibilitatea de a solicita ștergerea imediată a acestor date. Colectăm aceste informații în mod automat prin adăugarea unei adrese de email speciale în câmpul CC al emailului de solicitare.</strong>"
+    "message": "<strong>Dacă alegeți da, sunteți de acord să păstrăm adresa dvs. de email, numele dvs. și textul emailurilor de cerere. Le primim pentru că emailul de cerere este trimis în copie (CC) către o adresă specială a noastră. Ștergem totul în cel mult 120 de zile, dacă nu ne spuneți altceva, și puteți șterge singur totul în orice moment.</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "Activați asistența inteligentă de urmărire"
+    "message": "Activați Urmărirea inteligentă?"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "Furnizați opțional orice informații suplimentare care vor ajuta organizația să vă localizeze datele în sistemele lor de informații, cum ar fi numele de utilizator, ID-ul de client sau numărul de cont. <strong>Vă rugăm să nu furnizați parola sau alte informații personale pe care organizația nu le deține deja.</strong>"
+    "message": "Un nume de utilizator, un cod de client sau un număr de cont ajută organizația să vă găsească datele. <strong>Nu dați niciodată parola, nici altceva ce organizația nu știe deja despre dvs.</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
-    "message": "Nu, mă descurc singur"
+    "message": "Nu, țin evidența singur"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "Da, trimiteți-mi instrucțiuni de urmărire prin email"
+    "message": "Da, scrieți-mi când este momentul să acționez"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "Trimiteți-mi o copie a datelor mele"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "Vă rugăm să introduceți numele de domeniu al organizației (exemplu: google.co.uk sau facebook.com)."
+    "message": "Doar adresa, de exemplu facebook.com."
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "Domeniul organizației"
+    "message": "Site-ul organizației"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "Adresa de email a organizației"
+    "message": "Email pentru confidențialitate al organizației"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "Vă rugăm să introduceți numele organizației cu care doriți să luați legătura."
+    "message": "Organizația pe care doriți să o contactați."
   },
   "personalInfoForm.companyNameLabel": {
     "message": "Numele organizației"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "Vă rugăm să introduceți adresa de email a persoanei sau departamentului responsabil cu gestionarea cererilor GDPR / CCPA / de confidențialitate / juridice. De obicei, puteți găsi aceste informații pe site-ul organizației, în secțiunea dedicată politicii de confidențialitate, termenilor și condițiilor sau pagina de contact."
+    "message": "Adresa care se ocupă de cererile privind confidențialitatea sau de cele juridice. De obicei se găsește în politica de confidențialitate a organizației sau pe pagina ei de contact."
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "Ștergeți-mi datele"
   },
   "personalInfoForm.headline": {
-    "message": "Completați formularul pentru a crea un e-mail de cerere pe care îl puteți apoi revizui și trimite."
+    "message": "Completați formularul. Verificați emailul înainte să se trimită ceva."
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "Informații suplimentare de identificare (opțional)"
+    "message": "Alte date care vă identifică (opțional)"
   },
   "personalInfoForm.nameHelper": {
-    "message": "Acestea vor fi folosite de organizație pentru a vă identifica."
+    "message": "Organizația îl folosește ca să vă găsească contul."
   },
   "personalInfoForm.nameLabel": {
     "message": "Nume complet"
   },
   "personalInfoForm.regulationType": {
-    "message": "Regulament"
+    "message": "Lege"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "Alegeți regulamentul în funcție de locul în care locuiți, cu excepția cazului în care aveți un motiv specific să alegeți altceva."
+    "message": "Alegeți legea locului unde locuiți, dacă nu aveți un motiv să o folosiți pe alta."
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "Tipul cererii"
   },
   "personalInfoForm.sendButton": {
-    "message": "Revizuiește și trimite"
+    "message": "Verificați și trimiteți"
   },
   "personalInfoForm.sendHint": {
     "message": "Cererea dvs. se deschide în propriul email, adresată către {email}. Nu se trimite nimic până nu apăsați butonul de trimitere."
@@ -699,13 +693,13 @@
     "message": "Asistență"
   },
   "personalInfoForm.validDomain": {
-    "message": "Vă rugăm să introduceți doar un domeniu, de exemplu example.com"
+    "message": "Introduceți doar adresa site-ului, de exemplu example.com"
   },
   "personalInfoForm.validEmail": {
-    "message": "Vă rugăm să introduceți o adresă de email validă."
+    "message": "Introduceți o adresă de email validă."
   },
   "pressIntro.title": {
-    "message": "Prezentat în"
+    "message": "Au scris despre noi"
   },
   "privacy.additionalPersonalData": {
     "message": "Urmărirea solicitărilor"
@@ -810,100 +804,112 @@
     "message": "Am conceput Alertele de Confidențialitate pe baza feedback-ului primit de la persoanele care utilizează serviciile noastre. Este o modalitate simplă de a vă îmbunătăți confidențialitatea online, petrecând doar cinci minute pe lună pentru a renunța la companiile cu cele mai grave încălcări, selectate de echipa noastră de cercetare."
   },
   "request.description": {
-    "message": "Vizualizați detalii despre o cerere {regulationType} trimisă prin acest serviciu gratuit."
+    "message": "Starea unei cereri {regulationType} trimise cu YourDigitalRights.org."
   },
   "request.details.date": {
-    "message": "Data emailului de solicitare:"
+    "message": "Cerere trimisă"
   },
   "request.details.escalationDate": {
-    "message": "Data emailului de escaladare:"
+    "message": "Plângere trimisă"
   },
   "request.details.header": {
     "message": "Detalii solicitare"
   },
   "request.details.hide.escalation": {
-    "message": "Ascunde emailul de escaladare"
+    "message": "Ascunde emailul de plângere"
   },
   "request.details.hide.reminder": {
     "message": "Ascunde emailul de reamintire"
   },
   "request.details.hide.request": {
-    "message": "Ascunde emailul de solicitare"
+    "message": "Ascunde emailul de cerere"
   },
   "request.details.name": {
-    "message": "Solicitat de:"
+    "message": "Solicitant"
   },
   "request.details.nowDetails": {
-    "message": "Detaliile solicitării nu sunt disponibile în acest moment, vă rugăm să reîmprospătați pagina după ce ați trimis emailul."
+    "message": "Nu este nimic de afișat încă. Trimiteți emailul de cerere, apoi reîmprospătați această pagină."
   },
   "request.details.organization": {
-    "message": "Destinatar:"
+    "message": "Trimisă către"
   },
   "request.details.regulation": {
-    "message": "Regulament:"
+    "message": "Lege"
   },
   "request.details.reminderDate": {
-    "message": "Data emailului de reamintire:"
+    "message": "Reamintire trimisă"
   },
   "request.details.sentTo": {
-    "message": "Adresa de email a destinatarului:"
+    "message": "Trimisă către (email)"
   },
   "request.details.show.escalation": {
-    "message": "Vizualizați emailul de escaladare"
+    "message": "Arată emailul de plângere"
   },
   "request.details.show.reminder": {
-    "message": "Vizualizați emailul de reamintire"
+    "message": "Arată emailul de reamintire"
   },
   "request.details.show.request": {
-    "message": "Vizualizați emailul de solicitare"
+    "message": "Arată emailul de cerere"
   },
   "request.details.type": {
-    "message": "Tipul solicitării:"
+    "message": "Tipul cererii"
+  },
+  "request.details.typeAccess": {
+    "message": "Acces"
+  },
+  "request.details.typeDeletion": {
+    "message": "Ștergere"
   },
   "request.hero.declined": {
-    "message": "Refuzat"
+    "message": "Refuzată"
   },
   "request.hero.declinedRequest": {
-    "message": "{companyName} a refuzat solicitarea dvs."
+    "message": "{companyName} a refuzat cererea dvs."
   },
   "request.hero.didNotReply": {
     "message": "{companyName} nu a răspuns încă."
   },
   "request.hero.domainTitle": {
-    "message": "Domeniu:"
+    "message": "Organizație"
   },
   "request.hero.handledPartially": {
-    "message": "Procesat parțial"
+    "message": "Respectată parțial"
   },
   "request.hero.handledRequest": {
-    "message": "{companyName} v-a soluționat solicitarea cu succes."
+    "message": "{companyName} a făcut ce ați cerut."
   },
   "request.hero.handledSuccessfully": {
-    "message": "Soluționat cu succes"
+    "message": "Respectată"
   },
-  "request.hero.header": {
-    "message": "Solicitarea dvs. de tip {requestType} către {companyName}"
+  "request.hero.headerAccess": {
+    "message": "Cererea dvs. de acces către {companyName}"
+  },
+  "request.hero.headerDeletion": {
+    "message": "Cererea dvs. de ștergere către {companyName}"
   },
   "request.hero.noReply": {
     "message": "Niciun răspuns"
   },
   "request.hero.partiallyHandled": {
-    "message": "{companyName} v-a soluționat solicitarea parțial."
+    "message": "{companyName} a făcut o parte din ce ați cerut."
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "Referință:"
+    "message": "Referință"
   },
   "request.hero.requestNotSent": {
-    "message": "vă rugăm să trimiteți emailul de solicitare, apoi reîmprospătați această pagină."
+    "message": "Netrimisă încă. Trimiteți emailul de cerere, apoi reîmprospătați această pagină."
   },
   "request.hero.requestStatus": {
-    "message": "Starea solicitării:"
+    "message": "Stare"
+  },
+  "request.hero.statusQuestion": {
+    "message": "Ce a făcut {companyName}?"
   },
   "request.next.circumstancesToDecline": {
-    "message": "Există anumite circumstanțe excepționale când unei organizații i se permite legal să refuze să dea curs solicitării dvs."
+    "message": "Legea permite unei organizații să refuze în câteva cazuri."
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>Orice date personale a căror prezență sau absență cunoscută într-o bază de date ar putea amenința viața, integritatea corporală sau proprietatea persoanei identificabile;</li><li>Orice date personale a căror prezență sau absență cunoscută într-o bază de date ar putea determina sau declanșa o activitate ilegală sau un comportament necorespunzător;</li><li>Orice date personale a căror prezență sau absență cunoscută într-o bază de date ar putea submina securitatea națională, afecta o relație de încredere cu o țară străină sau organizație internațională ori ar putea dezavantaja țara în negocieri cu o altă țară sau o organizație internațională;</li><li>Orice date personale a căror prezență sau absență cunoscută într-o bază de date ar putea interfera cu prevenirea infracțiunilor, controlul infracțiunilor sau investigațiile penale ori cu menținerea ordinii și siguranței publice.</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>Informații medicale protejate în temeiul HIPAA;</li><li>Dosare medicale în scopurile Titlului 32.1;</li><li>Informații de identificare a pacientului în scopurile 42 U.S.C. § 290dd-2;</li><li>Informații private identificabile în scopul politicii federale de protecție a subiecților umani în conformitate cu 45 C.F.R. Partea 46; informații private identificabile care, altfel, sunt colectate ca parte a cercetărilor pe subiecți umani în conformitate cu ghidurile de bună practică clinică emise de Consiliul Internațional pentru Armonizarea Cerințelor Tehnice pentru Produse Farmaceutice de Uz Uman; protecția subiecților umani în temeiul 21 C.F.R. Părțile 6, 50 și 56 sau date personale utilizate sau partajate în cadrul cercetărilor efectuate în conformitate cu cerințele stabilite în acest capitol sau alte cercetări efectuate în conformitate cu legea aplicabilă;</li> <li>Informații și documente create în scopurile Legii federale privind îmbunătățirea calității îngrijirilor medicale din 1986 (42 U.S.C. § 11101 și urm.);</li><li>Rezultatele activităților de siguranță a pacienților în scopurile Legii federale privind siguranța și îmbunătățirea calității pacienților (42 U.S.C. § 299b-21 și urm.);</li><li>Informații derivate din oricare dintre informațiile legate de îngrijirea sănătății enumerate în această subsecțiune, care sunt de-identificate în conformitate cu cerințele de de-identificare în temeiul HIPAA;</li><li>Informații provenite de la și combinate astfel încât să fie indistincte de, sau informații tratate în același mod ca informațiile exceptate în această subsecțiune, deținute de o entitate acoperită sau un asociat de afaceri, așa cum sunt definite de HIPAA sau de un program sau o organizație de servicii calificate definite de 42 U.S.C. § 290dd-2;</li><li>Informații utilizate numai în scopuri și activități de sănătate publică, așa cum sunt autorizate de HIPAA;</li><li>Colectarea, întreținerea, divulgarea, vânzarea, comunicarea sau utilizarea oricărei informații personale legate de bonitatea unui consumator, poziția lui de credit, capacitatea de credit, caracterul, reputația generală, caracteristicile personale sau modul de viață de către o agenție de raportare a creditului sau un furnizor care oferă informații spre utilizare într-un raport de credit, și de către un utilizator al unui raport de credit, dar numai în măsura în care această activitate este reglementată și autorizată în temeiul Legii federale privind raportarea corectă a creditului (15 U.S.C. § 1681 și urm.);</li> <li>Date personale colectate, procesate, vândute sau divulgate în conformitate cu Legea federală privind protecția confidențialității datelor din 1994 pentru șoferi (18 U.S.C. § 2721 și urm.);</li><li>Date personale reglementate de Legea federală privind drepturile și confidențialitatea educației familiei (20 U.S.C. § 1232g și urm.);</li> <li>Date personale colectate, procesate, vândute sau divulgate în conformitate cu Legea federală privind creditele agricole (12 U.S.C. § 2001 și urm.);</li><li>Date procesate sau menținute (i) în timpul solicitării, angajării sau acțiunii în calitate de agent sau contractant independent al unui operator, procesator sau terță parte, în măsura în care datele sunt colectate și utilizate în contextul acelui rol; (ii) ca informații de contact de urgență ale unei persoane în temeiul acestui capitol, utilizate în scopuri de contact de urgență; sau (iii) care sunt necesare pentru a fi păstrate pentru a administra beneficii pentru o altă persoană legate de persoana menționată la punctul (i) și utilizate în scopul administrării acestor beneficii.</li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "Recomandare: escaladați cererea dvs. către { authorityLong } ({authorityShort})."
+    "message": "Vă recomandăm să depuneți o plângere la autoritatea de protecție a datelor: {authorityLong} ({authorityShort})."
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "Recomandare: dacă considerați că { companyName } ar fi trebuit să vă respecte pe deplin cererea, vă recomandăm să escaladați cererea dvs. către { authorityLong } ({authorityShort})."
+    "message": "Dacă credeți că {companyName} ar fi trebuit să facă tot ce ați cerut, vă recomandăm să depuneți o plângere la autoritatea de protecție a datelor: {authorityLong} ({authorityShort})."
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "Ați escaladat cererea dvs. la {dpaLong} ({dpaShort}), vă rugăm să continuați să comunicați direct cu ei. Nu mai există nimic altceva ce putem face pentru a vă ajuta."
+    "message": "Plângerea dvs. a fost depusă la {dpaLong} ({dpaShort}). De aici încolo, discutați direct cu această autoritate. Până aici putem merge noi."
   },
   "request.next.esclateButton": {
-    "message": "Escalați către { authority }"
+    "message": "Depuneți o plângere la {authority}"
   },
   "request.next.findOutMore": {
-    "message": "Aflați mai multe despre aceste excepții"
+    "message": "Aflați mai multe despre aceste cazuri"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "Conform {regulationType}, organizațiile au { timeLimit } zile pentru a răspunde la solicitarea dvs."
+    "message": "Conform {regulationType}, organizațiile au {timeLimit, plural, one {# zi} few {# zile} other {# de zile}} ca să răspundă."
   },
   "request.next.reminderButton": {
-    "message": "Trimiteți organizației un email de reamintire"
+    "message": "Trimiteți o reamintire"
   },
   "request.next.selectTheOptions1": {
-    "message": "Vă rugăm să selectați din următoarele opțiuni:"
+    "message": "Opțiunile dvs.:"
   },
   "request.next.selectTheOptions2": {
-    "message": "Dacă doriți să luați măsuri suplimentare, vă rugăm să selectați din următoarele opțiuni:"
+    "message": "Dacă doriți să faceți mai mult:"
   },
   "request.next.selectTheOptions3": {
-    "message": "Dacă nu doriți să așteptați, vă rugăm să selectați din următoarele opțiuni:"
+    "message": "Dacă preferați să nu așteptați:"
   },
   "request.next.sendAReminderEmail": {
-    "message": "Recomandare: trimiteți organizației un email de reamintire."
+    "message": "Vă recomandăm să trimiteți o reamintire. Termenul a trecut."
   },
   "request.next.waitUntilXDays": {
-    "message": "Recomandare: așteptați până trec { timeLimit } zile pentru a oferi companiei timp să vă proceseze solicitarea."
+    "message": "Vă recomandăm să așteptați. Organizația mai are timp să răspundă în cele {timeLimit, plural, one {# zi} few {# zile} other {# de zile}} ale sale."
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "Recomandare: așteptați până trec { timeLimit } zile de la data trimiterii solicitării pentru a oferi organizației timp să vă proceseze solicitarea, în urma emailului de reamintire."
+    "message": "Vă recomandăm să așteptați. Dați organizației timp până la {timeLimit, plural, one {# zi} few {# zile} other {# de zile}} de la cererea inițială ca să acționeze după reamintirea dvs."
   },
   "request.next.whatsNext": {
     "message": "Ce urmează"
   },
   "request.success": {
-    "message": "Felicitări, { companyName } a respectat cu succes cererea dvs. Datele dvs. personale vor fi șterse automat de pe acest site în termen de 120 de zile de la data cererii inițiale. Alternativ, puteți <a>șterge acum datele dvs. personale</a>."
+    "message": "{companyName} a făcut ce ați cerut. Ștergem datele pe care le avem despre această cerere în cel mult 120 de zile de la ziua în care ați trimis-o. Le puteți și <a>șterge acum</a>."
   },
   "request.timeline.esclateTo": {
-    "message": "Escalați-vă solicitarea"
+    "message": "Depuneți o plângere la autoritatea de protecție a datelor"
   },
   "request.timeline.reminderSent": {
     "message": "Email de reamintire trimis"
@@ -1053,10 +1059,10 @@
     "message": "Solicitare trimisă"
   },
   "request.timeline.requestTimeline": {
-    "message": "Cronologia solicitării dvs."
+    "message": "Cronologie"
   },
   "request.timeline.sendEscalation": {
-    "message": "Escaladare trimisă"
+    "message": "Plângere trimisă"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {astăzi} =1 {mâine} few {peste # zile} other {peste # zile}}"
@@ -1077,55 +1083,55 @@
     "message": "{days, plural, =0 {astăzi} =1 {ieri} few {acum # zile} other {acum # zile}}"
   },
   "request.title": {
-    "message": "Detalii pentru solicitarea dvs. {regulationType}"
+    "message": "Cererea dvs. {regulationType}"
   },
   "requestEscalation.complaint": {
-    "message": "Detalii suplimentare"
+    "message": "Ce a mers prost"
   },
   "requestEscalation.complaintText": {
-    "message": "Vă rugăm să explicați de ce nu sunteți mulțumit de modul în care organizația a tratat solicitarea dvs."
+    "message": "Spuneți de ce nu sunteți mulțumit de felul în care organizația v-a tratat cererea."
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "Deschideți Formularul de Escaladare"
+    "message": "Deschideți formularul de plângere"
   },
   "requestEscalation.formDisclamer": {
-    "message": "Pentru a vă escalada cererea, va trebui să completați un formular pe site-ul {authority}. Faceți clic pe butonul de mai jos pentru a deschide formularul într-o filă nouă."
+    "message": "{authority} primește plângeri printr-un formular de pe site-ul său. Butonul îl deschide într-o filă nouă."
   },
   "requestEscalation.geography": {
-    "message": "Locație"
+    "message": "Unde locuiți"
   },
   "requestEscalation.geographyText ": {
-    "message": "Vă rugăm să selectați locul de reședință"
+    "message": "Selectați unde locuiți"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "Pentru a vă escalada cererea, vă rugăm să apelați {authority} la numărul {phone}."
+    "message": "{authority} primește plângeri prin telefon. Sunați la {phone}."
   },
   "requestEscalation.submit": {
-    "message": "Revizuiește și trimite"
+    "message": "Verificați și trimiteți"
   },
   "search.companyPlaceholder": {
     "message": "Căutați o organizație"
   },
   "search.noResults": {
-    "message": "Nu găsiți o organizație?"
+    "message": "Nu o găsiți?"
   },
   "search.noResultsMore": {
-    "message": "Faceți clic aici pentru a adăuga una"
+    "message": "Adăugați dvs. organizația"
   },
   "sendEmailButton.choose": {
     "message": "Alegeți modul de trimitere"
   },
   "sendEmailButton.copy": {
-    "message": "Copiați textul emailului în clipboard"
+    "message": "Copiați textul emailului"
   },
   "sendEmailButton.default": {
-    "message": "Deschideți în clientul de email implicit"
+    "message": "Aplicația dvs. de email"
   },
   "sendEmailButton.gmail": {
-    "message": "Deschideți în Gmail"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "Deschideți în Yahoo Mail"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "Descărcați-l pentru Chrome"
@@ -1191,39 +1197,39 @@
     "message": "Statisticile nu sunt disponibile momentan. Vă rugăm să încercați din nou mai târziu."
   },
   "subscribe.alertsOneLiner1": {
-    "message": "Fiți cu un pas înaintea amenințărilor online și preluați controlul asupra datelor dvs. personale cu Privacy Alerts! Newsletterul nostru oferă cele mai recente sfaturi și recomandări de la experți, pentru a vă proteja confidențialitatea în lumea digitală. Abonați-vă acum și rămâneți informați și încrezători!"
+    "message": "Newsletterul nostru despre protejarea datelor dvs. personale: sfaturi practice și ce să faceți când se schimbă ceva."
   },
   "subscribe.title": {
-    "message": "Abonați-vă la Privacy Alerts!"
+    "message": "Primiți Privacy Alerts"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "a fost copiat în clipboard, tot ce trebuie să faceți este să îl lipiți într-un email, să îl revizuiți și să faceți clic pe Trimite."
+  "thankyou.copyAccess": {
+    "message": "Cererea dvs. de acces a fost copiată. Lipiți-o într-un email nou, citiți-o și apăsați Trimite."
   },
-  "thankyou.copyPart1Email": {
-    "message": "emailul ar fi trebuit să se deschidă în aplicația dvs. de email, tot ce trebuie să faceți este să îl revizuiți și să faceți clic pe Trimite."
+  "thankyou.copyDeletion": {
+    "message": "Cererea dvs. de ștergere a fost copiată. Lipiți-o într-un email nou, citiți-o și apăsați Trimite."
   },
   "thankyou.description": {
-    "message": "Vă mulțumim"
+    "message": "Cererea dvs. este gata de trimis."
   },
   "thankyou.donation": {
-    "message": "Ajutați-ne să menținem acest serviciu gratuit prin <a>făcând o donație</a>, pentru a ne asigura stabilitatea financiară și independența pe termen lung."
+    "message": "Vă mulțumim că ați folosit YourDigitalRights.org. Este gratuit pentru că oamenii donează. Dacă v-a ajutat, <a>faceți o donație</a>."
+  },
+  "thankyou.emailAccess": {
+    "message": "Cererea dvs. de acces s-a deschis în aplicația de email. Citiți-o și apăsați Trimite. Încă nu a plecat nimic."
+  },
+  "thankyou.emailDeletion": {
+    "message": "Cererea dvs. de ștergere s-a deschis în aplicația de email. Citiți-o și apăsați Trimite. Încă nu a plecat nimic."
   },
   "thankyou.findCompany": {
     "message": "Găsiți o altă organizație"
   },
   "thankyou.howLongToReply": {
-    "message": "Organizațiile au {days} pentru a da curs solicitării și pot cere informații suplimentare pentru a vă verifica identitatea."
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "O cerere de acces"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "O cerere de ștergere"
+    "message": "Organizația are <em>{days, plural, one {# zi} few {# zile} other {# de zile}}</em> ca să respecte cererea. Ea vă poate cere mai întâi să confirmați cine sunteți."
   },
   "thankyou.seotitle": {
-    "message": "Vă mulțumim"
+    "message": "Cererea dvs. este gata"
   },
   "thankyou.title": {
-    "message": "Vă mulțumim!"
+    "message": "Mai e un pas: apăsați Trimite"
   }
 }

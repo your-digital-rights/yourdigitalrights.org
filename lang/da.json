@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "Vi vil gerne takke følgende organisationer for at støtte vores open source-arbejde ved at stille deres tjenester gratis eller med rabat til rådighed:"
   },
-  "about.stat1Number": {
-    "message": "410.000+"
-  },
-  "about.stat1Text": {
-    "message": "Dataanmodninger sendt til organisationer verden over"
-  },
-  "about.stat2Number": {
-    "message": "1.800+"
-  },
-  "about.stat2Text": {
-    "message": "Klager indgivet til tilsynsmyndigheder"
-  },
   "about.stat3Number": {
     "message": "41.000+"
-  },
-  "about.stat3Text": {
-    "message": "Virksomheder i vores database"
-  },
-  "about.stat4Number": {
-    "message": "1.000+"
-  },
-  "about.stat4Text": {
-    "message": "Datamæglere overvåget via DataBrokersWatch.org"
   },
   "about.supportText": {
     "message": "Fra du sender din første anmodning, til du indgiver en klage til en tilsynsmyndighed, hjælper vores værktøjer dig hele vejen."
@@ -150,25 +129,25 @@
     "message": "Om {org}"
   },
   "aboutOrg.email": {
-    "message": "E-mail:"
+    "message": "Privatlivs-e-mail"
   },
   "aboutOrg.founded": {
-    "message": "Grundlagt:"
+    "message": "Grundlagt"
   },
   "aboutOrg.headquarters": {
-    "message": "Hovedkvarter:"
+    "message": "Hovedkontor"
   },
   "aboutOrg.industry": {
-    "message": "Branche:"
+    "message": "Branche"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "Vis {org}s <a>Privatlivspolitik</a>"
+    "message": "Læs {org}s <a>privatlivspolitik</a>"
   },
   "aboutOrg.specialties": {
-    "message": "Virksomhedens specialer:"
+    "message": "Specialer"
   },
   "aboutOrg.type": {
-    "message": "Virksomhedstype:"
+    "message": "Type"
   },
   "contribute.creadit": {
     "message": "Selvom vi ikke har råd til at betale dig for dit arbejde, vil vi meget gerne give dig anerkendelse for dine bidrag, uanset om det er på dette website, på GitHub eller på anden vis."
@@ -210,22 +189,22 @@
     "message": "Datadeling og databehandlere"
   },
   "deletePII.deleteAllPII": {
-    "message": "Alle anmodninger"
+    "message": "Alle mine anmodninger"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "Denne anmodning"
+    "message": "Kun denne anmodning"
   },
   "deletePII.doneAll": {
-    "message": "Vi har med succes slettet de personlige data, der er tilknyttet alle dine anmodninger."
+    "message": "Færdig. Vi har slettet de oplysninger, vi havde om alle dine anmodninger."
   },
   "deletePII.doneRequest": {
-    "message": "Vi har med succes slettet de personlige data, der er tilknyttet denne anmodning."
+    "message": "Færdig. Vi har slettet de oplysninger, vi havde om denne anmodning."
   },
   "deletePII.heading": {
     "message": "Slet mine data"
   },
   "deletePII.intro": {
-    "message": "Dine personlige data vil automatisk blive slettet 120 dage efter, at en anmodning blev foretaget, men du kan vælge at slette dine data nu. Ønsker du at slette de data, der er tilknyttet denne anmodning (ref: {ref}), eller alle dine anmodninger?"
+    "message": "Vi sletter oplysningerne om en anmodning 120 dage efter, at du har sendt den. Du kan slette dem allerede nu. Vil du slette oplysningerne kun for denne anmodning ({ref}) eller for alle dine anmodninger?"
   },
   "deletemydata.description": {
     "message": "Slet mine data"
@@ -339,64 +318,67 @@
     "message": "Vi har brug for din støtte"
   },
   "faq.body.YDR.1": {
-    "message": "YourDigitalRights.org er en gratis tjeneste, der hjælper dig med at genvinde kontrol over dit online-privatliv ved at gøre det nemt for organisationer at slette eller levere en kopi af de personlige oplysninger, de har om dig. Vi gør dette ved at automatisere den proces, der er beskrevet i stærke databeskyttelseslove, som giver dig ret til at slette eller få adgang til dine data. Ud over at sende anmodninger til organisationer kan vi hjælpe med at sikre, at anmodningerne løses til din fordel."
+    "message": "En gratis tjeneste, der får organisationer til at slette dine personlige oplysninger eller sende dig en kopi af dem. Databeskyttelseslovene giver dig begge rettigheder. Vi skriver anmodningen for dig, og vi kan hjælpe dig med at følge op, hvis organisationen ikke efterlever den."
   },
   "faq.body.contact.1": {
-    "message": "Bemærk venligst, at vi ikke kan yde personlig support om specifikke dataanmodninger eller din oplevelse med en bestemt organisation. Vi ved, at organisationer i nogle tilfælde kan være ret frustrerende, men desværre kan vi ikke hjælpe og besvarer ikke sådanne e-mails."
+    "message": "Vi kan ikke hjælpe med enkelte anmodninger eller med en bestemt organisation, og vi svarer ikke på sådanne e-mails."
   },
   "faq.body.contact.2": {
-    "message": "For alle andre henvendelser, kontakt os venligst via <a>e-mail</a>."
+    "message": "Til alt andet kan du <a>sende os en e-mail</a>."
   },
   "faq.body.contribute.1": {
-    "message": "Ja, tak!"
+    "message": "Ja."
   },
   "faq.body.contribute.2": {
-    "message": "Vi er afhængige af <a>donationer</a> for at sikre vores langsigtede økonomiske stabilitet og uafhængighed. Du kan bidrage her."
+    "message": "<a>Donationer</a> holder tjenesten gratis og uafhængig."
   },
   "faq.body.contribute.3": {
-    "message": "Se venligst oplysningerne på <a>denne side</a>, hvis du vil rapportere en fejl, bistå med udvikling eller udføre forskning."
+    "message": "Hvis du vil rapportere en fejl, hjælpe med at bygge tjenesten eller bruge den til forskning, så se siden <a>Bidrag</a>."
   },
   "faq.body.data-protection.1": {
-    "message": "Databeskyttelseslove beskytter enkeltpersoner, når organisationer behandler deres personlige oplysninger. De definerer de forpligtelser, organisationer har ved behandling af personlige oplysninger, og giver enkeltpersoner visse rettigheder i relation til deres data. Mange lande har databeskyttelseslove; nogle går længere i den beskyttelse, de giver, end andre."
+    "message": "Love, der sætter regler for, hvordan organisationer behandler dine personlige oplysninger, og som giver dig rettigheder over dem, for eksempel retten til at få dem slettet eller til at få en kopi. Mange lande har en sådan lov. Nogle beskytter dig bedre end andre."
   },
   "faq.body.escalate.1": {
-    "message": "Databeskyttelseslove giver forskellige eskaleringsmekanismer i sådanne tilfælde, herunder muligheden for at indgive en klage mod organisationen til en offentlig tilsynsmyndighed eller sagsøge organisationen (kaldet et privat søgsmål)."
+    "message": "Du kan klage til tilsynsmyndigheden, og nogle steder kan du føre sag mod organisationen."
   },
   "faq.body.escalate.2": {
-    "message": "Hvis dette lyder kompliceret, skal du ikke bekymre dig; vi kan hjælpe. Når du sender en dataanmodning via denne tjeneste, kan du aktivere \"Smart Opfølgning\" for at få personlig rådgivning om, hvad du skal gøre, hvis en organisation ikke efterkommer din anmodning. Vi hjælper dig med at kommunikere med organisationen og om nødvendigt eskalere til den offentlig tilsynsmyndighed."
+    "message": "Med det første kan vi hjælpe. Slå Smart Opfølgning til, når du sender din anmodning. Så sender vi dig en e-mail, når det er tid til en påmindelse eller en klage, og hjælper dig med at indgive den."
   },
   "faq.body.how.1": {
-    "message": "Når du har valgt en organisation og udfyldt en kort formular, genererer vi en anmodnings-e-mail stilet til den valgte organisation. E-mailen åbnes i dit e-mailprogram, så du kan gennemgå og sende den. Valgfrit kan vi følge op på dig kort tid efter, at en anmodning er blevet sendt, for at sikre, at anmodningen løses til din fordel. Dette kan omfatte at sende påmindelses-e-mails til organisationen eller eskalere til den offentlige tilsynsmyndighed."
+    "message": "Vælg en organisation og udfyld en kort formular. Vi skriver en anmodnings-e-mail til organisationen. Den åbner i din e-mailapp, så du kan gennemgå og sende den. Hvis du slår Smart Opfølgning til, sender vi dig en e-mail, når det er tid til en påmindelse eller en klage til tilsynsmyndigheden."
   },
   "faq.body.new-regulation.1": {
-    "message": "Vi vil gerne understøtte alle databeskyttelseslove, der giver enkeltpersoner ret til at få adgang til og slette deres personlige oplysninger. Kontakt os venligst via <a>e-mail</a>, hvis du ønsker, at vi tilføjer support til en bestemt lovgivning."
+    "message": "Vi vil gerne understøtte alle love, der giver folk ret til at få slettet deres oplysninger eller få en kopi. <a>Kontakt os</a>, hvis du vil foreslå en."
   },
   "faq.body.refuse.1": {
-    "message": "Databeskyttelseslove giver organisationer mulighed for at nægte at slette dine personlige oplysninger under visse ekstraordinære omstændigheder. Her er nogle generelle eksempler, men du bør læse den relevante lovgivning for nærmere detaljer:"
+    "message": "Nogle gange. Lovene tillader en organisation at afvise en sletteanmodning i enkelte tilfælde. Tjek, hvilken lov der gælder for dig. Almindelige eksempler:"
   },
   "faq.body.refuse.1.1": {
-    "message": "Når organisationen er lovligt forpligtet til at opbevare dine data (for eksempel skal finansielle institutioner gemme dine transaktioner for at overholde hvidvaskningsregler)"
+    "message": "Loven kræver, at de gemmer oplysningerne, for eksempel en banks transaktionsoplysninger."
   },
   "faq.body.refuse.1.2": {
-    "message": "Når opbevaring af dine data er nødvendig af hensyn til ytrings- og informationsfriheden (dette omfatter journalistiske, akademiske, kunstneriske og litterære formål)"
+    "message": "Ytrings- og informationsfrihed, blandt andet til journalistik, forskning, kunst og litteratur."
   },
   "faq.body.refuse.1.3": {
-    "message": "Når det er nødvendigt at opbevare dine data af hensyn til folkesundheden"
+    "message": "Folkesundhed."
   },
   "faq.body.refuse.1.4": {
-    "message": "Når opbevaring af dine data er nødvendig for at fastlægge, udøve eller forsvare retskrav"
+    "message": "Et retskrav, som de har brug for oplysningerne til."
   },
   "faq.body.refuse.1.5": {
-    "message": "Når sletning af dine data ville skade videnskabelig eller historisk forskning eller arkivering af offentlig interesse"
+    "message": "Forskning eller arkivering i samfundets interesse, som en sletning ville skade."
   },
   "faq.body.regulations.1": {
-    "message": "Kontakt os venligst via <a>e-mail</a>, hvis du vil hjælpe os med at implementere support til yderligere lovgivning."
+    "message": "<a>Kontakt os</a>, hvis du vil hjælpe med at tilføje en lov mere."
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, one {# dag} other {# dage}}"
   },
   "faq.body.regulations.location": {
-    "message": "Beliggenhed"
+    "message": "Hvor"
   },
   "faq.body.regulations.name": {
-    "message": "Fulde navn"
+    "message": "Lov"
   },
   "faq.body.regulations.short-name": {
     "message": "Forkortelse"
@@ -405,46 +387,46 @@
     "message": "Svarfrist"
   },
   "faq.body.requests.1": {
-    "message": "Vi understøtter to typer anmodninger:"
+    "message": "To ting:"
   },
   "faq.body.requests.1.1": {
-    "message": "<b>Anmodninger om datasletning</b> (også kendt som anmodninger om sletning eller retten til at blive glemt) giver dig mulighed for at bede en organisation om at slette dine personlige oplysninger."
+    "message": "En <b>sletteanmodning</b> (kaldes også retten til at blive glemt) beder en organisation om at slette dine personlige oplysninger."
   },
   "faq.body.requests.1.2": {
-    "message": "<b>Adgangsanmodninger</b> (også kendt som \"Subject Access Requests\" eller SAR) giver dig mulighed for at bede en organisation om at levere en kopi af dine personlige oplysninger."
+    "message": "En <b>indsigtsanmodning</b> (kaldes også aktindsigt i egne data) beder en organisation om en kopi af dine personlige oplysninger."
   },
   "faq.body.trust.1": {
-    "message": "Vi er en registreret nonprofitorganisation kaldet <a>Conscious Digital</a>. Vi mener, at gennemsigtighed er vigtigt, og derfor er kildekoden til denne tjeneste <aa>open source</aa>. Fra og med oktober 2022 har vi hjulpet enkeltpersoner med at indsende mere end 100.000 anmodninger til forskellige organisationer"
+    "message": "<a>Conscious Digital</a>, en registreret nonprofitorganisation. Koden er <aa>open source</aa>, så alle kan tjekke, hvad den gør. Der er sendt mere end 410.000 anmodninger med den."
   },
   "faq.body.trust.2": {
-    "message": "Vi er uafhængige, sælger ikke dine personlige oplysninger og er ikke tilknyttet nogen af de organisationer, som vi hjælper dig med at sende dataanmodninger til. Vi tilbyder heller ikke nogen tjenester til disse organisationer. Endelig er vi finansieret af dine <a>donationer</a>."
+    "message": "Vi er uafhængige: Vi har ingen bånd til de organisationer, du kontakter, vi sælger dem ingenting, og vi sælger aldrig personlige oplysninger. Vi finansieres af <a>donationer</a>."
   },
   "faq.body.trust.3": {
-    "message": "Vi har designet denne tjeneste, så den som standard ikke kræver, at vi indsamler nogen af dine personlige oplysninger. Når visse valgfrie funktioner kræver, at du angiver personlige oplysninger, sletter vi disse data efter 120 dage. Se venligst vores <a>privatlivspolitik</a> for flere detaljer."
+    "message": "Som standard indsamler tjenesten ingen personlige oplysninger. Hvis du slår Smart Opfølgning til, gemmer vi det, der skal til, og sletter det efter 120 dage. Se vores <a>privatlivspolitik</a>."
   },
   "faq.body.verify.1": {
-    "message": "Databeskyttelseslove kræver, at organisationer verificerer identiteten på den person, der indsender en anmodning, for at forhindre svindel. De fleste love angiver også, at bekræftelsesmetoden skal stå i forhold til karakteren af de involverede data. For eksempel, hvis du anmoder om en kopi af din beskedhistorik fra et typisk internetforum, burde det være nok med en simpel bekræftelse af, at du ejer den e-mailadresse, der er knyttet til din konto. Omvendt, hvis du anmoder om din transaktionshistorik fra en finansiel institution, er det rimeligt, at de anmoder om yderligere oplysninger som billed-id og bevis på adresse."
+    "message": "Ja. Organisationer skal kontrollere, at en anmodning virkelig kommer fra dig. De fleste love siger, at kontrollen skal passe til oplysningerne: For en forumkonto bør det række at bekræfte din e-mailadresse, mens en bank med rimelighed kan bede om billed-id."
   },
   "faq.body.verify.2": {
-    "message": "I de fleste tilfælde er en simpel bekræftelse af, at du ejer den e-mailadresse, der er tilknyttet din konto, tilstrækkelig. Når du bruger denne tjeneste til at sende en anmodning, sendes en e-mail fra dit e-mailprogram, hvilket giver denne grundlæggende bekræftelse."
+    "message": "Din anmodning sendes fra din egen e-mailadresse, og det er allerede et grundlæggende bevis."
   },
   "faq.body.verify.3": {
-    "message": "For yderligere at beskytte dine personlige oplysninger forbyder de anmodninger, vi genererer på dine vegne, udtrykkeligt organisationer at bruge de personlige oplysninger i anmodningen til andre formål end at efterkomme anmodningen."
+    "message": "Den anmodning, vi skriver, forbyder desuden organisationen at bruge det, du sender, til andet end at behandle anmodningen."
   },
   "faq.heading.YDR": {
     "message": "Hvad er YourDigitalRights.org?"
   },
   "faq.heading.contact": {
-    "message": "Jeg har et yderligere spørgsmål, hvordan kan jeg kontakte jer?"
+    "message": "Hvordan kontakter jeg jer?"
   },
   "faq.heading.contribute": {
-    "message": "Denne tjeneste er fantastisk. Kan jeg hjælpe?"
+    "message": "Kan jeg hjælpe?"
   },
   "faq.heading.data-protection": {
     "message": "Hvad er databeskyttelseslove?"
   },
   "faq.heading.escalate": {
-    "message": "Hvad skal jeg gøre, hvis en organisation ikke fuldt ud efterkommer min anmodning?"
+    "message": "Hvad hvis organisationen ignorerer eller afviser min anmodning?"
   },
   "faq.heading.how": {
     "message": "Hvordan fungerer tjenesten?"
@@ -456,19 +438,19 @@
     "message": "Kan organisationer sige nej?"
   },
   "faq.heading.regulations": {
-    "message": "Hvilke lande, stater eller lovgivninger understøttes?"
+    "message": "Hvilke love understøtter I?"
   },
   "faq.heading.requests": {
-    "message": "Hvilke typer anmodninger kan jeg foretage med denne tjeneste?"
+    "message": "Hvad kan jeg anmode om?"
   },
   "faq.heading.trust": {
-    "message": "Hvem driver denne tjeneste? Kan jeg have tillid til jer?"
+    "message": "Hvem står bag, og kan jeg stole på det?"
   },
   "faq.heading.verify": {
-    "message": "En organisation har bedt mig om at give yderligere personlige oplysninger for at verificere min identitet. Er det lovligt? Kan de bruge disse oplysninger til andre formål?"
+    "message": "Organisationen bad mig bevise, hvem jeg er. Er det tilladt?"
   },
   "faq.title": {
-    "message": "Ofte Stillede Spørgsmål"
+    "message": "Spørgsmål og svar"
   },
   "footer.disclaimer": {
     "message": "<span>Ansvarsfraskrivelse:</span> Denne tjeneste stilles til rådighed som den er, uden nogen form for garanti. Brug af denne tjeneste sker helt på eget ansvar. Vi kan ikke påtage os ansvar for direkte eller indirekte skader, der måtte opstå ved brug af tjenesten. De oplysninger, der leveres via denne tjeneste, samt indholdet på vores hjemmeside vedrørende juridiske spørgsmål, er kun til privat brug og udgør ikke juridisk rådgivning. Hvis du har brug for juridisk rådgivning i en specifik sag, bør du kontakte en advokat."
@@ -486,52 +468,67 @@
     "message": "Kom med et ønske på vores roadmap"
   },
   "hero.headerText": {
-    "message": "Få organisationer til at slette din konto eller give dig en kopi af dine personlige oplysninger."
+    "message": "Slet din konto, eller få en kopi af dine oplysninger, hos enhver organisation."
   },
   "hero.heading": {
     "message": "Tag ejerskab over dine data"
   },
   "hero.intro": {
-    "message": "Mange organisationer indsamler og sælger dine personlige data, ofte uden dit samtykke. Brug denne gratis tjeneste til at sende dem en anmodning om sletning eller adgang. Start med at søge efter en organisation herunder."
+    "message": "Gratis og drevet af en nonprofitorganisation. Søg efter en organisation, udfyld en kort formular og send en juridisk bindende anmodning fra din egen e-mail."
+  },
+  "hero.statComplaints": {
+    "message": "klager indgivet til tilsynsmyndigheder"
+  },
+  "hero.statLaws": {
+    "message": "databeskyttelseslove understøttet"
+  },
+  "hero.statOrgs": {
+    "message": "organisationer, du kan kontakte"
+  },
+  "hero.statRequests": {
+    "message": "anmodninger sendt til organisationer"
+  },
+  "hero.statsTitle": {
+    "message": "I tal"
   },
   "howItWorks.followUp": {
-    "message": "ved at bruge vores smarte opfølgning for at sikre, at organisationen efterkommer din anmodning, og endda hjælpe dig med at eskalere din anmodning til den relevante myndighed."
+    "message": "Slå Smart Opfølgning til, så sender vi dig en e-mail, når det er tid til at sende en påmindelse eller klage til tilsynsmyndigheden."
   },
   "howItWorks.followUpTitle": {
-    "message": "Opfølgning"
+    "message": "Følg op."
   },
   "howItWorks.imgAlt": {
     "message": "En grafik, der repræsenterer brugergrænsefladen"
   },
   "howItWorks.search": {
-    "message": "til en organisation ved at bruge søgefeltet øverst på denne side."
+    "message": "Find den organisation, der har dine oplysninger."
   },
   "howItWorks.searchTitle": {
-    "message": "Søg"
+    "message": "Søg."
   },
   "howItWorks.send": {
-    "message": "til organisationen om at slette eller give en kopi af dine data."
+    "message": "Udfyld en kort formular. Vi skriver den juridiske anmodning, og den åbner i din egen e-mail, klar til at sende."
   },
   "howItWorks.sendTitle": {
-    "message": "Send"
+    "message": "Send."
   },
   "howItWorks.title": {
     "message": "Sådan fungerer det"
   },
   "howItWorks.whyBody": {
-    "message": "Vi er en registreret velgørende organisation kaldet <cd>Conscious Digital</cd>. Vi skabte denne tjeneste, fordi vi mener, at privatliv betyder noget, og at det skal være nemt og gratis at udøve din ret til privatliv. Vi indsamler eller sælger ikke personlige data. Tjenesten finansieres af dens skabere og ved hjælp af dine <donations>donationer</donations>."
+    "message": "<cd>Conscious Digital</cd>, en registreret nonprofitorganisation. Tjenesten er gratis og open source, og den finansieres af <donations>donationer</donations>. Din anmodning sendes fra din egen e-mail, så vi ser den aldrig, medmindre du slår Smart Opfølgning til."
   },
   "howItWorks.whyTitle": {
-    "message": "Hvorfor stole på os?"
+    "message": "Hvem driver det"
   },
   "howItWorks.yourData": {
-    "message": "Databeskyttelseslove kræver, at organisationer sletter eller giver dig en kopi af dine data på anmodning. Organisationer har en kort periode til at efterkomme, ellers kan de stå over for store bøder. Vores mission er at gøre det nemt for dig at udøve dine lovmæssige rettigheder."
+    "message": "Databeskyttelseslove kræver, at organisationer sletter dine oplysninger eller giver dig en kopi, når du beder om det. De har et fast antal dage til at efterkomme det og kan få bøder, hvis de ikke gør det."
   },
   "howItWorks.yourDataTitle": {
-    "message": "Du har ret til privatliv!"
+    "message": "Loven er på din side"
   },
   "index.description": {
-    "message": "Slet din konto eller få adgang til de personlige data, som organisationer har om dig, ved hjælp af denne gratis tjeneste."
+    "message": "Slet din konto eller få en kopi af dine personlige oplysninger hos enhver organisation. Gratis, fra en nonprofitorganisation."
   },
   "nav.about": {
     "message": "Om"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "Bidrag"
-  },
-  "nav.data-brokers": {
-    "message": "Datamæglere"
   },
   "nav.donate": {
     "message": "Donér"
@@ -579,7 +573,7 @@
     "message": "Send GDPR, CCPA og LGPD dataanmodninger om sletning og adgang til enhver organisation hurtigt og nemt."
   },
   "org.descriptionExistingOrg": {
-    "message": "Anmod om sletning af din {org}-konto eller bed om en kopi af dine data hurtigt og nemt."
+    "message": "Send {org} en juridisk bindende anmodning om at slette din konto eller sende dig en kopi af dine oplysninger. Gratis, fra en nonprofitorganisation."
   },
   "org.titleExistingOrg": {
     "message": "Slet din {org}-konto eller anmod om dine data."
@@ -594,25 +588,25 @@
     "message": "dage ifølge {regulation}"
   },
   "orgHero.newOrgTitle": {
-    "message": "Send en dataanmodning om sletning eller adgang."
+    "message": "Send en slette- eller indsigtsanmodning til enhver organisation."
   },
   "orgHero.subTitle2": {
-    "message": "Send {name} en anmodning om sletning af eller adgang til data via denne gratis og uafhængige tjeneste."
+    "message": "Send {name} en juridisk bindende anmodning fra din egen e-mail. Gratis, uafhængig og drevet af en nonprofitorganisation."
   },
   "orgHero.subTitleNewOrg": {
-    "message": "Få organisationer til at slette eller sende dig en kopi af dine personlige data via denne gratis og uafhængige tjeneste."
+    "message": "Tilføj organisationens oplysninger nedenfor, så skriver vi anmodningen. Gratis, uafhængig og drevet af en nonprofitorganisation."
   },
   "orgHero.title": {
     "message": "Slet din {domain}-konto eller anmod om dine data."
   },
   "orgSteps.fillBody": {
-    "message": "Vælg en type anmodning, og tilføj dit navn."
+    "message": "Vælg sletning eller en kopi af dine oplysninger, og tilføj dit navn."
   },
   "orgSteps.fillTitle": {
     "message": "Udfyld formularen"
   },
   "orgSteps.followUpBody": {
-    "message": "Slå Smart Opfølgning til, så sender vi dig en e-mail, når det er tid til at sende en påmindelse eller en klage til databeskyttelsesmyndigheden."
+    "message": "Slå Smart Opfølgning til, så sender vi dig en e-mail, når det er tid til at sende en påmindelse eller klage til tilsynsmyndigheden."
   },
   "orgSteps.followUpTitle": {
     "message": "Få hjælp, hvis de ikke svarer"
@@ -624,64 +618,64 @@
     "message": "Send den fra din egen e-mail"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "For at sikre, at organisationen efterlever din anmodning, sender vi dig en e-mail, når det er tid til at tage yderligere skridt. Du får valget mellem at sende organisationen en påmindelsesmail eller at eskalere til den lokale databeskyttelsesmyndighed."
+    "message": "Vi sender dig en e-mail, når det er tid til at handle. Så vælger du, om du vil sende en påmindelse eller klage til tilsynsmyndigheden."
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>Ved at vælge denne mulighed accepterer du, at vi behandler og gemmer følgende personlige oplysninger: din e-mailadresse, dit navn og teksten i dine anmodnings-e-mails. Alle personlige oplysninger i forbindelse med denne anmodning vil automatisk blive slettet fra vores systemer inden for 120 dage, medmindre du angiver andet, og du har altid mulighed for at få disse data slettet straks. Vi indsamler disse oplysninger automatisk ved at tilføje en særlig e-mailadresse til feltet CC i anmodnings-e-mailen.</strong>"
+    "message": "<strong>Hvis du vælger ja, accepterer du, at vi gemmer din e-mailadresse, dit navn og teksten i dine anmodnings-e-mails. Vi modtager dem, fordi anmodnings-e-mailen sendes i kopi (CC) til en særlig adresse hos os. Vi sletter alt inden for 120 dage, medmindre du fortæller os andet, og du kan selv slette det når som helst.</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "Aktivér Smart Opfølgning"
+    "message": "Slå Smart Opfølgning til?"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "Angiv eventuelt yderligere oplysninger, der kan hjælpe organisationen med at finde dine data i deres systemer, f.eks. brugernavn, kunde-ID eller kontonummer. <strong>Angiv venligst ikke din adgangskode eller personlige oplysninger, som organisationen ikke allerede har.</strong>"
+    "message": "Et brugernavn, kundenummer eller kontonummer hjælper organisationen med at finde dine oplysninger. <strong>Giv aldrig din adgangskode eller noget, som organisationen ikke allerede ved om dig.</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
-    "message": "Nej, jeg kan klare mig selv"
+    "message": "Nej, jeg holder selv styr på det"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "Ja, send mig opfølgningsinstruktioner via e-mail"
+    "message": "Ja, send mig en e-mail, når det er tid til at handle"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "Send mig en kopi af mine data"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "Indtast venligst organisationens domænenavn (f.eks.: google.co.uk eller facebook.com)."
+    "message": "Kun adressen, for eksempel facebook.com."
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "Organisationens domæne"
+    "message": "Organisationens hjemmeside"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "Organisationens e-mailadresse"
+    "message": "Organisationens e-mail til privatlivsspørgsmål"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "Indtast venligst navnet på den organisation, du gerne vil kontakte."
+    "message": "Den organisation, du vil kontakte."
   },
   "personalInfoForm.companyNameLabel": {
     "message": "Organisationens navn"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "Indtast venligst e-mailadressen på den person eller afdeling, der er ansvarlig for at håndtere GDPR-/CCPA-/privatlivs-/juridiske anmodninger. Du kan normalt finde disse oplysninger på organisationens hjemmeside under privatlivspolitik, vilkår og betingelser eller kontakt-side."
+    "message": "Adressen, der behandler anmodninger om privatliv eller juridiske anmodninger. Den står som regel i organisationens privatlivspolitik eller på dens kontaktside."
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "Slet mine data"
   },
   "personalInfoForm.headline": {
-    "message": "Udfyld formularen for at oprette en anmodnings-e-mail, som du derefter kan gennemgå og sende."
+    "message": "Udfyld formularen. Du gennemser e-mailen, før noget bliver sendt."
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "Yderligere identificerende oplysninger (valgfrit)"
+    "message": "Andre oplysninger, der identificerer dig (valgfrit)"
   },
   "personalInfoForm.nameHelper": {
-    "message": "Dette vil blive brugt af organisationen til at identificere dig."
+    "message": "Organisationen bruger det til at finde din konto."
   },
   "personalInfoForm.nameLabel": {
     "message": "Fulde navn"
   },
   "personalInfoForm.regulationType": {
-    "message": "Lovgivning"
+    "message": "Lov"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "Vælg lovgivning baseret på dit bopælsland, medmindre du har en særlig grund til at vælge noget andet."
+    "message": "Vælg den, der gælder, hvor du bor, medmindre du har en grund til at vælge en anden."
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "Anmodningstype"
@@ -699,13 +693,13 @@
     "message": "Støt"
   },
   "personalInfoForm.validDomain": {
-    "message": "Indtast kun et domæne, for eksempel example.com"
+    "message": "Skriv kun hjemmesidens adresse, for eksempel example.com"
   },
   "personalInfoForm.validEmail": {
-    "message": "Angiv venligst en gyldig e-mailadresse."
+    "message": "Skriv en gyldig e-mailadresse."
   },
   "pressIntro.title": {
-    "message": "Som omtalt i"
+    "message": "Omtalt i"
   },
   "privacy.additionalPersonalData": {
     "message": "Opfølgende anmodninger"
@@ -810,100 +804,112 @@
     "message": "Vi har designet Privacy Alerts baseret på feedback fra de mennesker, der bruger vores tjenester. Det er en enkel måde at forbedre dit online-privatliv over tid ved kun at bruge fem minutter om måneden på at fravælge de værste overtrædere, som vores forskningsteam udvælger."
   },
   "request.description": {
-    "message": "Se detaljer om en {regulationType}-anmodning, der er sendt via denne gratis tjeneste."
+    "message": "Status for en {regulationType}-anmodning sendt med YourDigitalRights.org."
   },
   "request.details.date": {
-    "message": "Dato for anmodnings-e-mail:"
+    "message": "Anmodning sendt"
   },
   "request.details.escalationDate": {
-    "message": "Dato for eskalerings-e-mail:"
+    "message": "Klage sendt"
   },
   "request.details.header": {
     "message": "Anmodningsoplysninger"
   },
   "request.details.hide.escalation": {
-    "message": "Skjul eskalerings-e-mail"
+    "message": "Skjul klage-e-mailen"
   },
   "request.details.hide.reminder": {
-    "message": "Skjul påmindelses-e-mail"
+    "message": "Skjul påmindelses-e-mailen"
   },
   "request.details.hide.request": {
-    "message": "Skjul anmodnings-e-mail"
+    "message": "Skjul anmodnings-e-mailen"
   },
   "request.details.name": {
-    "message": "Anmodet af:"
+    "message": "Anmodet af"
   },
   "request.details.nowDetails": {
-    "message": "Anmodningsoplysninger er ikke tilgængelige i øjeblikket. Opdater siden, når du har sendt e-mailen."
+    "message": "Intet at vise endnu. Send anmodnings-e-mailen, og opdater derefter denne side."
   },
   "request.details.organization": {
-    "message": "Modtager:"
+    "message": "Sendt til"
   },
   "request.details.regulation": {
-    "message": "Lovgivning:"
+    "message": "Lov"
   },
   "request.details.reminderDate": {
-    "message": "Dato for påmindelses-e-mail:"
+    "message": "Påmindelse sendt"
   },
   "request.details.sentTo": {
-    "message": "Modtagers e-mailadresse:"
+    "message": "Sendt til (e-mail)"
   },
   "request.details.show.escalation": {
-    "message": "Vis eskalerings-e-mail"
+    "message": "Vis klage-e-mailen"
   },
   "request.details.show.reminder": {
-    "message": "Vis påmindelses-e-mail"
+    "message": "Vis påmindelses-e-mailen"
   },
   "request.details.show.request": {
-    "message": "Vis anmodnings-e-mail"
+    "message": "Vis anmodnings-e-mailen"
   },
   "request.details.type": {
-    "message": "Anmodningstype:"
+    "message": "Type anmodning"
+  },
+  "request.details.typeAccess": {
+    "message": "Indsigt"
+  },
+  "request.details.typeDeletion": {
+    "message": "Sletning"
   },
   "request.hero.declined": {
     "message": "Afvist"
   },
   "request.hero.declinedRequest": {
-    "message": "{companyName} har afvist din anmodning."
+    "message": "{companyName} afviste din anmodning."
   },
   "request.hero.didNotReply": {
     "message": "{companyName} har endnu ikke svaret."
   },
   "request.hero.domainTitle": {
-    "message": "Domæne:"
+    "message": "Organisation"
   },
   "request.hero.handledPartially": {
-    "message": "Delvist håndteret"
+    "message": "Delvist efterkommet"
   },
   "request.hero.handledRequest": {
-    "message": "{companyName} har behandlet din anmodning med succes."
+    "message": "{companyName} gjorde, som du bad om."
   },
   "request.hero.handledSuccessfully": {
-    "message": "Håndteret med succes"
+    "message": "Efterkommet"
   },
-  "request.hero.header": {
-    "message": "Din {requestType}-anmodning om dine data til {companyName}"
+  "request.hero.headerAccess": {
+    "message": "Din indsigtsanmodning til {companyName}"
+  },
+  "request.hero.headerDeletion": {
+    "message": "Din sletteanmodning til {companyName}"
   },
   "request.hero.noReply": {
     "message": "Intet svar"
   },
   "request.hero.partiallyHandled": {
-    "message": "{companyName} har delvist behandlet din anmodning."
+    "message": "{companyName} gjorde en del af det, du bad om."
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "Reference:"
+    "message": "Reference"
   },
   "request.hero.requestNotSent": {
-    "message": "Send venligst anmodnings-e-mailen, og opdater derefter denne side."
+    "message": "Ikke sendt endnu. Send anmodnings-e-mailen, og opdater derefter denne side."
   },
   "request.hero.requestStatus": {
-    "message": "Anmodningsstatus:"
+    "message": "Status"
+  },
+  "request.hero.statusQuestion": {
+    "message": "Hvad gjorde {companyName}?"
   },
   "request.next.circumstancesToDecline": {
-    "message": "Der er visse ekstraordinære omstændigheder, hvor en organisation er lovligt berettiget til at afvise at efterkomme din anmodning."
+    "message": "Loven tillader en organisation at afvise i enkelte tilfælde."
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>Alle personlige data, hvis kendte tilstedeværelse eller fravær i en database sandsynligvis vil true en identificerbar persons liv, krop eller ejendom;</li><li>Alle personlige data, hvis kendte tilstedeværelse eller fravær i en database sandsynligvis vil tilskynde til eller udløse en ulovlig aktivitet eller et forkert forhold;</li><li>Alle personlige data, hvis kendte tilstedeværelse eller fravær i en database sandsynligvis vil underminere national sikkerhed, skade et tillidsforhold til et fremmed land eller en international organisation eller sætte landet i en ugunstig position i forhandlinger med et andet land eller en international organisation;</li><li>Alle personlige data, hvis kendte tilstedeværelse eller fravær i en database sandsynligvis vil forstyrre forebyggelse af kriminalitet, kriminalitetskontrol eller kriminelle efterforskninger eller på anden måde påvirke opretholdelse af offentlig sikkerhed og orden.</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>Beskyttede sundhedsoplysninger under HIPAA;</li><li>Sundhedsoptegnelser ifølge Title 32.1;</li><li>Patientidentificerende oplysninger for formål i henhold til 42 U.S.C. § 290dd-2;</li><li>Identificerbare private oplysninger for formålene i den føderale politik for beskyttelse af menneskelige forsøgspersoner under 45 C.F.R. Part 46; identificerbare private oplysninger, der ellers indsamles som en del af forskning med menneskelige forsøgspersoner i henhold til de gode kliniske praksisretningslinjer fra The International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use; beskyttelse af menneskelige forsøgspersoner under 21 C.F.R. Parts 6, 50 og 56 eller personlige data brugt eller delt i forskning, der udføres i overensstemmelse med gældende lovgivning;</li><li>Oplysninger og dokumenter oprettet med henblik på den føderale Health Care Quality Improvement Act of 1986 (42 U.S.C. § 11101 ff.);</li><li>Patient safety work product som defineret af den føderale Patient Safety and Quality Improvement Act (42 U.S.C. § 299b-21 ff.);</li><li>Oplysninger, der stammer fra nogen af de sundhedsrelaterede oplysninger, der er nævnt i dette afsnit, og som er anonymiseret i overensstemmelse med kravene i HIPAA;</li><li>Oplysninger, der ikke kan skelnes fra, sammenblandet med eller behandles på samme måde som oplysninger, der er undtaget efter dette afsnit, og som opbevares af en covered entity eller business associate som defineret af HIPAA eller et program eller en kvalificeret serviceorganisation som defineret i 42 U.S.C. § 290dd-2;</li><li>Oplysninger, der kun bruges til folkesundhedsaktiviteter og -formål, som godkendt af HIPAA;</li><li>Indsamling, opbevaring, videregivelse, salg, kommunikation eller brug af personlige oplysninger, der påvirker en forbrugers kreditværdighed, kreditstatus, kreditkapacitet, karakter, generelle omdømme, personlige karakteristika eller levevis af et forbrugerrapporteringsbureau eller en dataindgiver, der leverer oplysninger til brug i en forbrugeroplysning, og af en bruger af en forbrugeroplysning, men kun i det omfang, at en sådan aktivitet er reguleret af og godkendt i henhold til den føderale Fair Credit Reporting Act (15 U.S.C. § 1681 ff.);</li><li>Personlige data indsamlet, behandlet, solgt eller videregivet i overensstemmelse med den føderale Driver's Privacy Protection Act of 1994 (18 U.S.C. § 2721 ff.);</li><li>Personlige data reguleret af den føderale Family Educational Rights and Privacy Act (20 U.S.C. § 1232g ff.);</li><li>Personlige data indsamlet, behandlet, solgt eller videregivet i overensstemmelse med den føderale Farm Credit Act (12 U.S.C. § 2001 ff.);</li><li>Data behandlet eller opbevaret (i) i forbindelse med en persons ansøgning eller ansættelse hos eller virke som agent eller uafhængig entreprenør for en dataansvarlig, databehandler eller tredjepart, i det omfang data indsamles og bruges i forbindelse med den rolle; (ii) som nødkontaktoplysninger for en person i henhold til denne lovgivning, hvis det udelukkende bruges til nødkontaktformål; eller (iii) hvis det er nødvendigt at opbevare for at administrere fordele for en anden person vedrørende personen under pkt. (i) og bruges til at administrere disse fordele.</li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "Anbefaling: eskaler din anmodning til din { authorityLong } ({authorityShort})."
+    "message": "Vi anbefaler, at du klager til tilsynsmyndigheden, {authorityLong} ({authorityShort})."
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "Anbefaling: Hvis du mener, at { companyName } burde have imødekommet din anmodning fuldstændigt, anbefaler vi, at du eskalerer din anmodning til { authorityLong } ({authorityShort})."
+    "message": "Hvis du mener, at {companyName} burde have gjort alt, hvad du bad om, anbefaler vi, at du klager til {authorityLong} ({authorityShort})."
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "Du har eskaleret din anmodning til {dpaLong} ({dpaShort}), fortsæt venligst med at kommunikere direkte med dem. Der er ikke mere, vi kan gøre for at hjælpe."
+    "message": "Din klage ligger hos {dpaLong} ({dpaShort}). Herfra klarer du det direkte med dem. Længere kan vi ikke hjælpe dig."
   },
   "request.next.esclateButton": {
-    "message": "Eskaler til { authority }"
+    "message": "Klag til {authority}"
   },
   "request.next.findOutMore": {
-    "message": "Læs mere om disse undtagelser"
+    "message": "Læs om disse tilfælde"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "Ifølge {regulationType} har organisationer { timeLimit } dage til at svare på din anmodning."
+    "message": "Ifølge {regulationType} har organisationer {timeLimit} dage til at svare."
   },
   "request.next.reminderButton": {
-    "message": "Send organisationen en påmindelses-e-mail"
+    "message": "Send en påmindelse"
   },
   "request.next.selectTheOptions1": {
-    "message": "Vælg venligst blandt følgende muligheder:"
+    "message": "Dine muligheder:"
   },
   "request.next.selectTheOptions2": {
-    "message": "Hvis du ønsker at tage yderligere skridt, så vælg venligst blandt følgende muligheder:"
+    "message": "Hvis du vil gøre mere:"
   },
   "request.next.selectTheOptions3": {
-    "message": "Hvis du ikke ønsker at vente, så vælg venligst blandt følgende muligheder:"
+    "message": "Hvis du hellere vil undgå at vente:"
   },
   "request.next.sendAReminderEmail": {
-    "message": "Anbefaling: Send en påmindelses-e-mail til organisationen."
+    "message": "Vi anbefaler, at du sender en påmindelse. Fristen er udløbet."
   },
   "request.next.waitUntilXDays": {
-    "message": "Anbefaling: vent, indtil der er gået { timeLimit } dage, så virksomheden har tid til at behandle din anmodning."
+    "message": "Vi anbefaler, at du venter. Organisationen har stadig tid til at svare inden for sine {timeLimit} dage."
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "Anbefaling: vent, indtil der er gået { timeLimit } dage fra den dato, anmodningen blev sendt, så organisationen har tid til at behandle din anmodning efter din påmindelses-e-mail."
+    "message": "Vi anbefaler, at du venter. Giv organisationen indtil {timeLimit} dage efter din oprindelige anmodning til at handle på din påmindelse."
   },
   "request.next.whatsNext": {
-    "message": "Hvad nu"
+    "message": "Hvad du kan gøre nu"
   },
   "request.success": {
-    "message": "Tillykke, { companyName } har efterkommet din anmodning med succes. Dine personlige data vil automatisk blive slettet fra dette website inden for 120 dage fra den oprindelige anmodningsdato. Alternativt kan du <a>slette dine personlige data nu</a>."
+    "message": "{companyName} gjorde, som du bad om. Vi sletter de oplysninger, vi har om denne anmodning, inden for 120 dage fra den dag, du sendte den. Du kan også <a>slette dem nu</a>."
   },
   "request.timeline.esclateTo": {
-    "message": "Eskaler din anmodning"
+    "message": "Klag til tilsynsmyndigheden"
   },
   "request.timeline.reminderSent": {
     "message": "Påmindelse sendt"
@@ -1053,10 +1059,10 @@
     "message": "Anmodning sendt"
   },
   "request.timeline.requestTimeline": {
-    "message": "Din anmodnings tidslinje"
+    "message": "Tidslinje"
   },
   "request.timeline.sendEscalation": {
-    "message": "Eskalerings-e-mail sendt"
+    "message": "Klage sendt"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {i dag} =1 {i morgen} other {om # dage}}"
@@ -1077,28 +1083,28 @@
     "message": "{days, plural, =0 {i dag} =1 {i går} other {for # dage siden}}"
   },
   "request.title": {
-    "message": "Detaljer for din {regulationType}-anmodning"
+    "message": "Din {regulationType}-anmodning"
   },
   "requestEscalation.complaint": {
-    "message": "Yderligere detaljer"
+    "message": "Hvad der gik galt"
   },
   "requestEscalation.complaintText": {
-    "message": "Forklar venligst, hvorfor du ikke er tilfreds med, hvordan organisationen har håndteret din anmodning"
+    "message": "Skriv, hvorfor du ikke er tilfreds med, hvordan organisationen har behandlet din anmodning."
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "Åbn eskaleringsformular"
+    "message": "Åbn klageformularen"
   },
   "requestEscalation.formDisclamer": {
-    "message": "For at eskalere din anmodning skal du udfylde en formular på {authority}-websitet. Klik på knappen herunder for at åbne formularen i en ny fane."
+    "message": "{authority} modtager klager via en formular på sin hjemmeside. Knappen åbner den i en ny fane."
   },
   "requestEscalation.geography": {
-    "message": "Beliggenhed"
+    "message": "Hvor du bor"
   },
   "requestEscalation.geographyText ": {
-    "message": "Vælg venligst, hvor du bor"
+    "message": "Vælg, hvor du bor"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "For at eskalere din anmodning skal du ringe til {authority} på {phone}."
+    "message": "{authority} modtager klager pr. telefon. Ring på {phone}."
   },
   "requestEscalation.submit": {
     "message": "Gennemse og send"
@@ -1107,25 +1113,25 @@
     "message": "Søg efter en organisation"
   },
   "search.noResults": {
-    "message": "Kan du ikke finde en organisation?"
+    "message": "Kan du ikke finde den?"
   },
   "search.noResultsMore": {
-    "message": "Klik her for at tilføje en"
+    "message": "Tilføj organisationen selv"
   },
   "sendEmailButton.choose": {
     "message": "Vælg afsendelsesmetode"
   },
   "sendEmailButton.copy": {
-    "message": "Kopiér e-mailtekst til udklipsholderen"
+    "message": "Kopiér e-mailteksten"
   },
   "sendEmailButton.default": {
-    "message": "Åbn i dit standard e-mailprogram"
+    "message": "Din e-mailapp"
   },
   "sendEmailButton.gmail": {
-    "message": "Åbn i Gmail"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "Åbn i Yahoo Mail"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "Download den til Chrome"
@@ -1191,39 +1197,39 @@
     "message": "Statistikken er ikke tilgængelig lige nu. Prøv igen senere."
   },
   "subscribe.alertsOneLiner1": {
-    "message": "Vær på forkant med online trusler og tag kontrol over dine personlige data med Privacy Alerts! Vores nyhedsbrev giver dig de nyeste ekspertråd, tips og tricks til at beskytte dit privatliv i den digitale verden. Abonner nu for at holde dig orienteret og oplyst!"
+    "message": "Vores nyhedsbrev om at beskytte dine personlige oplysninger: praktiske råd og besked om, hvad du skal gøre, når noget ændrer sig."
   },
   "subscribe.title": {
-    "message": "Abonner på Privacy Alerts!"
+    "message": "Få Privacy Alerts"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "er blevet kopieret til udklipsholderen; alt du behøver at gøre er at indsætte det i en e-mail, gennemgå det og klikke på Send."
+  "thankyou.copyAccess": {
+    "message": "Din indsigtsanmodning er kopieret. Indsæt den i en ny e-mail, læs den igennem og tryk på Send."
   },
-  "thankyou.copyPart1Email": {
-    "message": "e-mailen bør være åbnet i dit e-mailprogram, og du skal bare gennemgå den og klikke på Send."
+  "thankyou.copyDeletion": {
+    "message": "Din sletteanmodning er kopieret. Indsæt den i en ny e-mail, læs den igennem og tryk på Send."
   },
   "thankyou.description": {
-    "message": "Tak"
+    "message": "Din anmodning er klar til at blive sendt."
   },
   "thankyou.donation": {
-    "message": "Hjælp os med at holde denne tjeneste gratis ved <a>at give en donation</a> for at sikre vores langsigtede økonomiske stabilitet og uafhængighed."
+    "message": "Tak, fordi du bruger YourDigitalRights.org. Det er gratis, fordi folk donerer. Hvis det hjalp dig, kan du <a>give en donation</a>."
+  },
+  "thankyou.emailAccess": {
+    "message": "Din indsigtsanmodning er åbnet i din e-mailapp. Læs den igennem og tryk på Send. Der er endnu ikke sendt noget."
+  },
+  "thankyou.emailDeletion": {
+    "message": "Din sletteanmodning er åbnet i din e-mailapp. Læs den igennem og tryk på Send. Der er endnu ikke sendt noget."
   },
   "thankyou.findCompany": {
     "message": "Find en anden organisation"
   },
   "thankyou.howLongToReply": {
-    "message": "Organisationer har {days} til at imødekomme anmodningen og kan anmode om yderligere oplysninger for at bekræfte din identitet."
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "En adgangsanmodning"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "En sletningsanmodning"
+    "message": "Organisationen har <em>{days, plural, one {# dag} other {# dage}}</em> til at efterkomme den. Den kan først bede dig bekræfte, hvem du er."
   },
   "thankyou.seotitle": {
-    "message": "Tak"
+    "message": "Din anmodning er klar"
   },
   "thankyou.title": {
-    "message": "Tak!"
+    "message": "Ét skridt tilbage: tryk på Send"
   }
 }

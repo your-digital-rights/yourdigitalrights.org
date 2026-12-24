@@ -40,7 +40,9 @@ const Timeline = ({ intl, requestItem, days, selectedCompany, status }) => {
   const [showReminderEmail, showReminderEmailEmail] = useState(false);
   const [showEscalationEmail, showEscalationEmailEmail] = useState(false);
   const regulationType = Regulations[requestItem.regulationType].longName;
-  const requestType = Regulations[requestItem.regulationType].requestTypes[requestItem.requestType].name;
+  const requestType = requestItem.requestType === "DELETION"
+    ? <FormattedMessage id="request.details.typeDeletion" defaultMessage="Deletion" />
+    : <FormattedMessage id="request.details.typeAccess" defaultMessage="Access" />;
 
   return (
     <ReportSection
@@ -51,25 +53,25 @@ const Timeline = ({ intl, requestItem, days, selectedCompany, status }) => {
       {requestItem.requestEmailTo ? (
         <div className="max-w-[52rem]">
           <dl>
-            <FactRow label={<FormattedMessage id="request.details.type" defaultMessage="Request type:" />}>{ requestType }</FactRow>
-            <FactRow label={<FormattedMessage id="request.details.regulation" defaultMessage="Regulation:" />}>{ regulationType }</FactRow>
-            <FactRow label={<FormattedMessage id="request.details.name" defaultMessage="Requested by:" />}>{ requestItem.name }</FactRow>
-            <FactRow label={<FormattedMessage id="request.details.organization" defaultMessage="Recipient:" />}>{ requestItem.companyName }</FactRow>
-            <FactRow label={<FormattedMessage id="request.details.date" defaultMessage="Request email date:" />}><FormattedDate value={requestItem.requestEmailSentAt} /></FactRow>
-            <FactRow label={<FormattedMessage id="request.details.sentTo" defaultMessage="Recipient email address:" />}>{ requestItem.requestEmailTo }</FactRow>
+            <FactRow label={<FormattedMessage id="request.details.type" defaultMessage="Request type" />}>{ requestType }</FactRow>
+            <FactRow label={<FormattedMessage id="request.details.regulation" defaultMessage="Law" />}>{ regulationType }</FactRow>
+            <FactRow label={<FormattedMessage id="request.details.name" defaultMessage="Requested by" />}>{ requestItem.name }</FactRow>
+            <FactRow label={<FormattedMessage id="request.details.organization" defaultMessage="Sent to" />}>{ requestItem.companyName }</FactRow>
+            <FactRow label={<FormattedMessage id="request.details.date" defaultMessage="Request sent" />}><FormattedDate value={requestItem.requestEmailSentAt} /></FactRow>
+            <FactRow label={<FormattedMessage id="request.details.sentTo" defaultMessage="Sent to (email)" />}>{ requestItem.requestEmailTo }</FactRow>
             {requestItem.reminderEmailSentAt && (
-              <FactRow label={<FormattedMessage id="request.details.reminderDate" defaultMessage="Reminder email date:" />}><FormattedDate value={requestItem.reminderEmailSentAt} /></FactRow>
+              <FactRow label={<FormattedMessage id="request.details.reminderDate" defaultMessage="Reminder sent" />}><FormattedDate value={requestItem.reminderEmailSentAt} /></FactRow>
             )}
             {requestItem.escalationEmailSentAt && (
-              <FactRow label={<FormattedMessage id="request.details.escalationDate" defaultMessage="Escalation email date:" />}><FormattedDate value={requestItem.escalationEmailSentAt} /></FactRow>
+              <FactRow label={<FormattedMessage id="request.details.escalationDate" defaultMessage="Complaint sent" />}><FormattedDate value={requestItem.escalationEmailSentAt} /></FactRow>
             )}
           </dl>
           <EmailRecord
             id="requestEmail"
             open={showRequestEmail}
             onToggle={() => setShowRequestEmail(!showRequestEmail)}
-            showLabel={<FormattedMessage id="request.details.show.request" defaultMessage="View request email" />}
-            hideLabel={<FormattedMessage id="request.details.hide.request" defaultMessage="Hide request email" />}
+            showLabel={<FormattedMessage id="request.details.show.request" defaultMessage="Show the request email" />}
+            hideLabel={<FormattedMessage id="request.details.hide.request" defaultMessage="Hide the request email" />}
             subject={requestItem.requestEmailSubject}
             content={requestItem.requestEmailContent}
           />
@@ -78,8 +80,8 @@ const Timeline = ({ intl, requestItem, days, selectedCompany, status }) => {
               id="reminderEmail"
               open={showReminderEmail}
               onToggle={() => showReminderEmailEmail(!showReminderEmail)}
-              showLabel={<FormattedMessage id="request.details.show.reminder" defaultMessage="View reminder email" />}
-              hideLabel={<FormattedMessage id="request.details.hide.reminder" defaultMessage="Hide reminder email" />}
+              showLabel={<FormattedMessage id="request.details.show.reminder" defaultMessage="Show the reminder email" />}
+              hideLabel={<FormattedMessage id="request.details.hide.reminder" defaultMessage="Hide the reminder email" />}
               subject={requestItem.reminderEmailSubject}
               content={requestItem.reminderEmailContent}
             />
@@ -89,8 +91,8 @@ const Timeline = ({ intl, requestItem, days, selectedCompany, status }) => {
               id="escalationEmail"
               open={showEscalationEmail}
               onToggle={() => showEscalationEmailEmail(!showEscalationEmail)}
-              showLabel={<FormattedMessage id="request.details.show.escalation" defaultMessage="View escalation email" />}
-              hideLabel={<FormattedMessage id="request.details.hide.escalation" defaultMessage="Hide escalation email" />}
+              showLabel={<FormattedMessage id="request.details.show.escalation" defaultMessage="Show the complaint email" />}
+              hideLabel={<FormattedMessage id="request.details.hide.escalation" defaultMessage="Hide the complaint email" />}
               subject={requestItem.escalationEmailSubject}
               content={requestItem.escalationEmailContent}
             />
@@ -98,7 +100,7 @@ const Timeline = ({ intl, requestItem, days, selectedCompany, status }) => {
         </div>
       ) : (
         <p className="pt-2 text-[1.0625rem] text-ink-2">
-          <FormattedMessage id="request.details.nowDetails" defaultMessage="Request details are not avaialble at this time, please refresh the page once you have sent the email." />
+          <FormattedMessage id="request.details.nowDetails" defaultMessage="Nothing to show yet. Send the request email, then refresh this page." />
         </p>
       )}
     </ReportSection>

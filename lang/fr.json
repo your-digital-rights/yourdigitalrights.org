@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "Nous remercions les organisations suivantes de soutenir notre projet open source en nous offrant une version gratuite ou à tarif réduit de leurs services :"
   },
-  "about.stat1Number": {
-    "message": "410 000+"
-  },
-  "about.stat1Text": {
-    "message": "Demandes de données envoyées à des organisations dans le monde entier"
-  },
-  "about.stat2Number": {
-    "message": "1 800+"
-  },
-  "about.stat2Text": {
-    "message": "Plaintes déposées auprès des autorités de contrôle"
-  },
   "about.stat3Number": {
     "message": "41 000+"
-  },
-  "about.stat3Text": {
-    "message": "Entreprises dans notre base de données"
-  },
-  "about.stat4Number": {
-    "message": "1 000+"
-  },
-  "about.stat4Text": {
-    "message": "Courtiers en données suivis par DataBrokersWatch.org"
   },
   "about.supportText": {
     "message": "De l'envoi de votre première demande au dépôt d'une plainte auprès d'une autorité de contrôle, nos outils vous accompagnent à chaque étape."
@@ -150,25 +129,25 @@
     "message": "À propos de {org}"
   },
   "aboutOrg.email": {
-    "message": "Courriel :"
+    "message": "Courriel pour la vie privée"
   },
   "aboutOrg.founded": {
-    "message": "Fondé :"
+    "message": "Fondation"
   },
   "aboutOrg.headquarters": {
-    "message": "Siège :"
+    "message": "Siège social"
   },
   "aboutOrg.industry": {
-    "message": "Industrie :"
+    "message": "Secteur"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "Consulter la <a>politique de confidentialité</a> de {org}"
+    "message": "Lire la <a>politique de confidentialité</a> de {org}"
   },
   "aboutOrg.specialties": {
-    "message": "Spécialités de l'entreprise :"
+    "message": "Spécialités"
   },
   "aboutOrg.type": {
-    "message": "Type de société :"
+    "message": "Type"
   },
   "contribute.creadit": {
     "message": "Bien que nous ne puissions pas nous permettre de vous payer pour votre travail, nous sommes plus qu’heureux de vous accorder du crédit pour vos contributions, que ce soit sur ce site Web, sur GitHub, ou par d'autres moyens."
@@ -210,22 +189,22 @@
     "message": "Partage de données et processeurs"
   },
   "deletePII.deleteAllPII": {
-    "message": "Toutes les demandes"
+    "message": "Toutes mes demandes"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "Cette demande"
+    "message": "Cette demande uniquement"
   },
   "deletePII.doneAll": {
-    "message": "Nous avons supprimé avec succès les données personnelles associées à toutes vos demandes."
+    "message": "C’est fait. Nous avons supprimé les données que nous détenions sur toutes vos demandes."
   },
   "deletePII.doneRequest": {
-    "message": "Nous avons supprimé avec succès les données personnelles associées à cette demande."
+    "message": "C’est fait. Nous avons supprimé les données que nous détenions sur cette demande."
   },
   "deletePII.heading": {
     "message": "Supprimer mes données"
   },
   "deletePII.intro": {
-    "message": "Vos données personnelles seront automatiquement supprimées 120 jours après qu'une demande ait été faite, cependant vous pouvez choisir de supprimer vos données maintenant. Voulez-vous supprimer les données qui sont associées à cette requête (réf : {ref}), ou à toutes vos requêtes ?"
+    "message": "Nous supprimons les données d’une demande 120 jours après son envoi. Vous pouvez aussi les supprimer dès maintenant. Voulez-vous supprimer les données de cette demande uniquement ({ref}) ou celles de toutes vos demandes ?"
   },
   "deletemydata.description": {
     "message": "Supprimer mes données"
@@ -339,112 +318,115 @@
     "message": "Nous avons besoin de votre soutien"
   },
   "faq.body.YDR.1": {
-    "message": "YourDigitalRights.org est un service gratuit qui vous aide à reprendre le contrôle de votre vie privée en ligne en permettant aux organisations de supprimer ou de fournir une copie des renseignements personnels qu'elles ont sur vous. Nous le faisons en automatisant le processus décrit dans de puissantes lois sur la protection des données qui vous donnent le droit de supprimer ou d'accéder à vos données. En plus d'envoyer des demandes à des organisations, nous pouvons vous aider à vous assurer que les demandes sont résolues en votre faveur."
+    "message": "Un service gratuit pour demander à des organisations de supprimer vos données personnelles ou de vous en envoyer une copie. Les lois sur la protection des données vous donnent ces deux droits. Nous rédigeons la demande à votre place, et nous pouvons vous aider à relancer l’organisation si elle ne s’y conforme pas."
   },
   "faq.body.contact.1": {
-    "message": "Veuillez comprendre que nous ne pouvons pas fournir de soutien personnel concernant des demandes de données spécifiques ou votre expérience avec une organisation particulière. Nous savons que, dans certains cas, les organisations peuvent être assez frustrantes, mais malheureusement, nous ne pouvons pas aider et ne répondrons pas à de tels courriels."
+    "message": "Nous ne pouvons pas aider pour des demandes individuelles ni pour une organisation en particulier, et nous ne répondons pas à ces courriels."
   },
   "faq.body.contact.2": {
-    "message": "Pour toute autre demande, veuillez nous contacter par <a>courriel</a>."
+    "message": "Pour toute autre question, <a>écrivez-nous</a>."
   },
   "faq.body.contribute.1": {
-    "message": "Oui, s'il vous plaît !"
+    "message": "Oui."
   },
   "faq.body.contribute.2": {
-    "message": "Nous comptons sur <a>dons</a> pour assurer notre stabilité financière à long terme et notre indépendance. Vous pouvez y contribuer."
+    "message": "Les <a>dons</a> permettent au service de rester gratuit et indépendant."
   },
   "faq.body.contribute.3": {
-    "message": "Veuillez consulter les informations sur <a>cette page</a> si vous souhaitez signaler un bug, aider au développement ou mener des recherches."
+    "message": "Si vous voulez signaler un bogue, aider à développer le service ou l’utiliser pour des recherches, consultez la <a>page Contribuer</a>."
   },
   "faq.body.data-protection.1": {
-    "message": "Les lois sur la protection des données protègent les personnes en ce qui concerne le traitement de leurs renseignements personnels par les organisations. Ils définissent les responsabilités que les organisations ont dans le traitement des renseignements personnels et accordent à des personnes des droits en rapport avec leurs données. De nombreux pays ont des lois sur la protection des données; certains vont plus loin en termes de protection que d'autres."
+    "message": "Des lois qui fixent les règles de traitement de vos données personnelles par les organisations et qui vous donnent des droits sur elles, comme celui de les faire supprimer ou d’en obtenir une copie. De nombreux pays en ont une. Certaines vous protègent mieux que d’autres."
   },
   "faq.body.escalate.1": {
-    "message": "Les lois sur la protection des données fournissent divers mécanismes d'escalade pour de tels cas, y compris la possibilité de déposer une plainte contre l'organisme auprès d'un organisme gouvernemental de réglementation ou de saisir l'organisme en justice (appelé droit d'action privé)."
+    "message": "Vous pouvez porter plainte auprès de l’autorité de protection des données et, dans certains pays, saisir un tribunal contre l’organisation."
   },
   "faq.body.escalate.2": {
-    "message": "Si cela semble compliqué, ne vous inquiétez pas, nous pouvons vous aider. Lors de l'envoi d'une demande de données via ce service, activez l’option « Assistance de suivi intelligente » pour obtenir des conseils personnalisés sur ce qu’il faut faire au cas où une organisation n’aurait pas répondu à votre demande. Nous vous aiderons à communiquer avec l'organisme et, si nécessaire, à passer à l'organisme de réglementation gouvernemental."
+    "message": "Nous pouvons vous aider pour la première option. Activez le Suivi intelligent quand vous envoyez votre demande. Nous vous écrivons quand il est temps d’envoyer un rappel ou de déposer une plainte, et nous vous aidons à la déposer."
   },
   "faq.body.how.1": {
-    "message": "Après avoir sélectionné une organisation et rempli un court formulaire, nous générerons un courriel de demande adressé à l'organisation que vous avez choisie. Le courriel va s'ouvrir dans votre application de messagerie pour que vous puissiez le vérifier et l'envoyer. Optionnellement, nous pouvons suivre avec vous quelques instants après l'envoi d'une demande afin de nous assurer que la demande est résolue en votre faveur. Cela peut inclure l'envoi de courriels de rappel de l'organisation ou l'escalade à l'organisme de réglementation gouvernemental."
+    "message": "Choisissez une organisation et remplissez un court formulaire. Nous rédigeons un courriel de demande adressé à cette organisation. Il s’ouvre dans votre application de messagerie pour que vous le relisiez et l’envoyiez. Si vous activez le Suivi intelligent, nous vous écrivons quand il est temps d’envoyer un rappel ou de porter plainte auprès de l’autorité de protection des données."
   },
   "faq.body.new-regulation.1": {
-    "message": "Nous aimerions soutenir toutes les lois sur la protection des données qui accordent aux personnes le droit d'accéder à leurs renseignements personnels et de les supprimer. Veuillez <a>nous contacter</a> si vous souhaitez que nous ajoutions du support pour un règlement particulier."
+    "message": "Nous voulons prendre en charge toutes les lois qui donnent le droit de supprimer ses données ou d’en obtenir une copie. <a>Contactez-nous</a> pour en demander une."
   },
   "faq.body.refuse.1": {
-    "message": "Les lois sur la protection des données permettent aux organisations de refuser de supprimer vos renseignements personnels dans certaines circonstances exceptionnelles. Voici quelques exemples généraux, mais vous devriez lire le règlement spécifique qui s'applique à vous pour plus de détails:"
+    "message": "Parfois. Les lois permettent à une organisation de refuser une demande de suppression dans quelques cas. Vérifiez la loi qui s’applique à vous. Exemples courants :"
   },
   "faq.body.refuse.1.1": {
-    "message": "Lorsque l'organisation est légalement obligée de conserver vos données (par exemple, les institutions financières doivent tenir des registres de vos transactions afin de se conformer aux règles de lutte contre le blanchiment de capitaux)"
+    "message": "La loi l’oblige à conserver les données, comme les relevés de transactions d’une banque."
   },
   "faq.body.refuse.1.2": {
-    "message": "Lors de la conservation de vos données est nécessaire pour des raisons de liberté d'expression et d'information (cela inclut le journalisme et des fins académiques, artistiques et littéraires)"
+    "message": "La liberté d’expression et d’information, y compris le journalisme, la recherche, l’art et la littérature."
   },
   "faq.body.refuse.1.3": {
-    "message": "La conservation de vos données est nécessaire pour des raisons de santé publique"
+    "message": "La santé publique."
   },
   "faq.body.refuse.1.4": {
-    "message": "Lorsque vous conservez vos données est nécessaire pour créer, exercer ou défendre des réclamations légales"
+    "message": "Une action en justice pour laquelle elle a besoin des données."
   },
   "faq.body.refuse.1.5": {
-    "message": "L'effacement de vos données nuirait à la recherche scientifique ou historique ou à l'archivage dans l'intérêt du public"
+    "message": "La recherche ou l’archivage dans l’intérêt public, que la suppression compromettrait."
   },
   "faq.body.regulations.1": {
-    "message": "Veuillez <a>nous contacter</a> si vous souhaitez nous aider à implémenter le support pour des règlements supplémentaires."
+    "message": "<a>Contactez-nous</a> si vous voulez aider à ajouter une autre loi."
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, one {# jour} many {# de jours} other {# jours}}"
   },
   "faq.body.regulations.location": {
-    "message": "Localisation"
+    "message": "Lieu"
   },
   "faq.body.regulations.name": {
-    "message": "Nom complet"
+    "message": "Loi"
   },
   "faq.body.regulations.short-name": {
-    "message": "Abréviation"
+    "message": "Nom court"
   },
   "faq.body.regulations.timelimit": {
-    "message": "Il est temps de répondre"
+    "message": "Délai de réponse"
   },
   "faq.body.requests.1": {
-    "message": "Nous gérons deux types de demandes :"
+    "message": "Deux choses :"
   },
   "faq.body.requests.1.1": {
-    "message": "<b>Les demandes de suppression de données</b> (également connues sous le nom de demandes d'effacement ou le droit d'être oubliées) vous permettent de demander à une organisation de supprimer vos informations personnelles."
+    "message": "Une <b>demande de suppression</b> (aussi appelée demande d’effacement ou de droit à l’oubli) demande à une organisation de supprimer vos données personnelles."
   },
   "faq.body.requests.1.2": {
-    "message": "<b>Les demandes d'accès</b> (également appelées demandes d'accès au sujet ou SAR pour faire court) vous permettent de demander à une organisation de fournir une copie de vos informations personnelles."
+    "message": "Une <b>demande d’accès</b> demande à une organisation une copie de vos données personnelles."
   },
   "faq.body.trust.1": {
-    "message": "Nous sommes une organisation à but non lucratif enregistrée appelée <a>Conscious Digital</a>. Nous croyons en la transparence, et donc le code source pour ce service est <aa>open source</aa>. En octobre 2022, nous avons aidé les personnes à soumettre plus de 100 000 demandes à diverses organisations"
+    "message": "<a>Conscious Digital</a>, une association à but non lucratif enregistrée. Le code est <aa>open source</aa>, donc chacun peut vérifier ce qu’il fait. Plus de 410 000 demandes ont été envoyées avec ce service."
   },
   "faq.body.trust.2": {
-    "message": "Nous sommes indépendants, ne vendons pas vos informations personnelles, ne sont affiliés à aucune des organisations auxquelles nous vous aidons à envoyer des demandes de données. Nous ne fournissons pas non plus de services à ces organisations. Enfin, nous sommes financés par vos <a>dons</a>."
+    "message": "Nous sommes indépendants : nous n’avons aucun lien avec les organisations que vous contactez, nous ne leur vendons rien et nous ne vendons jamais de données personnelles. Nous sommes financés par des <a>dons</a>."
   },
   "faq.body.trust.3": {
-    "message": "Nous avons conçu ce service de manière à ce que, par défaut, il ne nous oblige pas à recueillir des renseignements personnels vous concernant. Lorsque certaines fonctions optionnelles vous demandent de fournir des informations personnelles, nous supprimons ces données après 120 jours. Veuillez consulter notre <a>politique de confidentialité</a> pour plus de détails."
+    "message": "Par défaut, le service ne collecte aucune donnée personnelle. Si vous activez le Suivi intelligent, nous conservons ce dont il a besoin et nous le supprimons après 120 jours. Consultez notre <a>politique de confidentialité</a>."
   },
   "faq.body.verify.1": {
-    "message": "Les lois sur la protection des données exigent que les organismes vérifient l'identité de la personne qui présente une demande de prévention de la fraude. La plupart des lois prévoient également que la méthode de vérification doit être proportionnelle à la nature des données concernées. Par exemple, si vous demandez une copie de l'historique de vos messages à partir d'un forum internet typique, une simple vérification que vous possédez l'adresse e-mail associée à votre compte devrait suffire. Par contre, si vous demandez votre historique de transaction à une institution financière, il est justifié de vous demander de fournir des renseignements supplémentaires tels qu'une pièce d'identité avec photo et un justificatif de domicile."
+    "message": "Oui. Les organisations doivent vérifier que la demande vient bien de vous. La plupart des lois exigent que la vérification soit adaptée aux données : pour un compte de forum, confirmer votre adresse courriel devrait suffire, alors qu’une banque peut légitimement demander une pièce d’identité avec photo."
   },
   "faq.body.verify.2": {
-    "message": "Dans la plupart des cas, une simple vérification de votre adresse e-mail associée à votre compte devrait suffire. Lorsque vous utilisez ce service pour envoyer une demande, un e-mail est envoyé depuis votre application de messagerie, qui fournit cette vérification de base."
+    "message": "Votre demande part de votre propre messagerie, ce qui constitue déjà cette preuve de base."
   },
   "faq.body.verify.3": {
-    "message": "Pour mieux protéger vos informations personnelles, les demandes que nous générons en votre nom interdisent explicitement aux organisations d'utiliser les informations personnelles figurant dans la demande à toute autre fin que le traitement de celle-ci."
+    "message": "La demande que nous rédigeons interdit aussi à l’organisation d’utiliser ce que vous envoyez à une autre fin que le traitement de la demande."
   },
   "faq.heading.YDR": {
     "message": "Qu'est-ce que votre site DigitalRights.org?"
   },
   "faq.heading.contact": {
-    "message": "J'ai une question supplémentaire, comment puis-je vous contacter ?"
+    "message": "Comment vous contacter ?"
   },
   "faq.heading.contribute": {
-    "message": "Ce service est fantastique. Puis-je m'aider?"
+    "message": "Puis-je aider ?"
   },
   "faq.heading.data-protection": {
     "message": "Que sont les lois sur la protection des données?"
   },
   "faq.heading.escalate": {
-    "message": "Que dois-je faire si une organisation ne répond pas entièrement à ma demande?"
+    "message": "Que faire si l’organisation ignore ou refuse ma demande ?"
   },
   "faq.heading.how": {
     "message": "Comment fonctionne le service?"
@@ -456,19 +438,19 @@
     "message": "Les organisations peuvent-elles dire non?"
   },
   "faq.heading.regulations": {
-    "message": "Quels sont les pays, les États ou les règlements qui sont soutenus?"
+    "message": "Quelles lois prenez-vous en charge ?"
   },
   "faq.heading.requests": {
-    "message": "Quels types de demandes puis-je faire à l'aide de ce service ?"
+    "message": "Que puis-je demander ?"
   },
   "faq.heading.trust": {
-    "message": "Qui gère ce service ? Puis-je vous faire confiance ?"
+    "message": "Qui gère ce service, et puis-je lui faire confiance ?"
   },
   "faq.heading.verify": {
-    "message": "Une organisation m'a demandé de fournir des renseignements personnels supplémentaires pour vérifier mon identité. Est-ce légal? Peuvent-ils utiliser ces renseignements à d'autres fins?"
+    "message": "L’organisation m’a demandé de prouver mon identité. Est-ce permis ?"
   },
   "faq.title": {
-    "message": "Questions fréquemment posées"
+    "message": "Questions et réponses"
   },
   "footer.disclaimer": {
     "message": "<span>Avis de non-responsabilité :</span> Ce service est fourni tel quel, sans garantie d'aucune sorte. L'utilisation de ce service est entièrement à vos propres risques. Nous ne pouvons être tenus responsables des dommages directs ou indirects résultant de l'utilisation de ce service. Les informations fournies par ce service ainsi que le contenu de notre site Web lié à des questions juridiques sont fournis pour votre usage privé et ne constituent pas un avis juridique. Si vous avez besoin de conseils juridiques pour un problème spécifique, vous devriez consulter un avocat agréé."
@@ -486,52 +468,67 @@
     "message": "faire un vœu sur notre feuille de route"
   },
   "hero.headerText": {
-    "message": "Demandez aux organisations de supprimer votre compte ou de fournir une copie de vos renseignements personnels."
+    "message": "Supprimez votre compte, ou obtenez une copie de vos données, auprès de n’importe quelle organisation."
   },
   "hero.heading": {
     "message": "Posséder vos données"
   },
   "hero.intro": {
-    "message": "De nombreuses organisations recueillent et vendent vos données personnelles, souvent sans votre consentement. Utilisez ce service gratuit pour leur envoyer une suppression de données ou une demande d'accès. Commencez par rechercher une organisation ci-dessous."
+    "message": "Gratuit, et géré par une association à but non lucratif. Cherchez une organisation, remplissez un court formulaire et envoyez, depuis votre propre messagerie, une demande juridiquement contraignante."
+  },
+  "hero.statComplaints": {
+    "message": "plaintes déposées auprès des autorités de protection des données"
+  },
+  "hero.statLaws": {
+    "message": "lois sur la protection des données prises en charge"
+  },
+  "hero.statOrgs": {
+    "message": "organisations que vous pouvez contacter"
+  },
+  "hero.statRequests": {
+    "message": "demandes envoyées à des organisations"
+  },
+  "hero.statsTitle": {
+    "message": "En chiffres"
   },
   "howItWorks.followUp": {
-    "message": "en utilisant notre assistant de suivi intelligent pour vous aider à vous assurer que l'organisation respecte votre demande, et même vous aider à augmenter votre demande auprès de l’organisme de réglementation du gouvernement concerné."
+    "message": "Activez le Suivi intelligent et nous vous écrivons quand il est temps d’envoyer un rappel ou de porter plainte auprès de l’autorité de protection des données."
   },
   "howItWorks.followUpTitle": {
-    "message": "Suivi"
+    "message": "Relancez."
   },
   "howItWorks.imgAlt": {
     "message": "Un graphique représentant l'interface utilisateur"
   },
   "howItWorks.search": {
-    "message": "pour une organisation utilisant la boîte de recherche en haut de cette page."
+    "message": "Trouvez l’organisation qui détient vos données."
   },
   "howItWorks.searchTitle": {
-    "message": "Chercher"
+    "message": "Cherchez."
   },
   "howItWorks.send": {
-    "message": "l'organisation demande de supprimer ou de fournir une copie de vos données."
+    "message": "Remplissez un court formulaire. Nous rédigeons la demande juridique, et elle s’ouvre dans votre propre messagerie, prête à être envoyée."
   },
   "howItWorks.sendTitle": {
-    "message": "Envoyer"
+    "message": "Envoyez."
   },
   "howItWorks.title": {
     "message": "Comment ça fonctionne"
   },
   "howItWorks.whyBody": {
-    "message": "Nous sommes un organisme de bienfaisance enregistré appelé <cd>Conscious Digital</cd>. Nous avons créé ce service parce que nous croyons que la protection de la vie privée est importante et que l'exercice de votre droit à la vie privée devrait être facile et gratuit. Nous ne recueillons ni ne vendons de données personnelles. Le service est financé par ses créateurs et avec l'aide de vos <donations>dons</donations>."
+    "message": "<cd>Conscious Digital</cd>, une association à but non lucratif enregistrée. Le service est gratuit et open source, et il est financé par des <donations>dons</donations>. Votre demande part de votre propre messagerie, donc nous ne la voyons jamais, sauf si vous activez le Suivi intelligent."
   },
   "howItWorks.whyTitle": {
-    "message": "Pourquoi nous faire confiance ?"
+    "message": "Qui gère ce service"
   },
   "howItWorks.yourData": {
-    "message": "Les lois sur la protection des données exigent que les organisations vous suppriment ou vous fournissent une copie de vos données sur demande. Les organisations ont peu de temps pour se conformer, faute de quoi elles peuvent faire face à des amendes élevées. Notre mission est de vous faciliter l'exercice de vos droits juridiques."
+    "message": "Les lois sur la protection des données obligent les organisations à supprimer vos données, ou à vous en donner une copie, quand vous le demandez. Elles ont un nombre de jours fixe pour s’y conformer et risquent une amende si elles ne le font pas."
   },
   "howItWorks.yourDataTitle": {
-    "message": "Vous avez le droit à la vie privée !"
+    "message": "La loi est de votre côté"
   },
   "index.description": {
-    "message": "Supprimez votre compte ou accédez aux données personnelles que les organisations possèdent sur vous en utilisant ce service gratuit."
+    "message": "Supprimez votre compte ou obtenez une copie de vos données personnelles auprès de n’importe quelle organisation. Gratuit, par une association à but non lucratif."
   },
   "nav.about": {
     "message": "À propos"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "Contribuer"
-  },
-  "nav.data-brokers": {
-    "message": "Courtiers en données"
   },
   "nav.donate": {
     "message": "Faire un don"
@@ -579,7 +573,7 @@
     "message": "Envoyez des demandes de suppression des données RGPD, CCPA et LGPD à n'importe quelle organisation rapidement et facilement."
   },
   "org.descriptionExistingOrg": {
-    "message": "Demandez la suppression de votre compte ou une copie de vos données personnelles à partir de {org} rapidement et facilement."
+    "message": "Envoyez à {org} une demande juridiquement contraignante pour supprimer votre compte ou vous envoyer une copie de vos données. Gratuit, par une association à but non lucratif."
   },
   "org.titleExistingOrg": {
     "message": "Supprimez votre compte {org} ou obtenez une copie de vos données"
@@ -594,25 +588,25 @@
     "message": "jours selon {regulation}"
   },
   "orgHero.newOrgTitle": {
-    "message": "Envoyer une demande de suppression de données ou d'accès."
+    "message": "Envoyez une demande de suppression ou d’accès à n’importe quelle organisation."
   },
   "orgHero.subTitle2": {
-    "message": "Envoyez à {name} une demande de suppression ou d'accès à vos données grâce à ce service gratuit et indépendant."
+    "message": "Envoyez à {name} une demande juridiquement contraignante depuis votre propre messagerie. Gratuit, indépendant et géré par une association à but non lucratif."
   },
   "orgHero.subTitleNewOrg": {
-    "message": "Obtenez des organisations qu'elles suppriment vos données personnelles ou vous en envoient une copie grâce à ce service gratuit et indépendant."
+    "message": "Ajoutez ci-dessous les coordonnées de l’organisation et nous rédigeons la demande. Gratuit, indépendant et géré par une association à but non lucratif."
   },
   "orgHero.title": {
     "message": "Supprimez votre compte {domain} ou demandez vos données."
   },
   "orgSteps.fillBody": {
-    "message": "Choisissez un type de demande et indiquez votre nom."
+    "message": "Choisissez la suppression ou une copie de vos données, et indiquez votre nom."
   },
   "orgSteps.fillTitle": {
     "message": "Remplissez le formulaire"
   },
   "orgSteps.followUpBody": {
-    "message": "Activez l'assistance de suivi intelligente et nous vous enverrons un courriel lorsqu'il sera temps d'envoyer un rappel ou une plainte à l'agence de protection des données."
+    "message": "Activez le Suivi intelligent et nous vous écrivons quand il est temps d’envoyer un rappel ou de porter plainte auprès de l’autorité de protection des données."
   },
   "orgSteps.followUpTitle": {
     "message": "De l'aide s'ils ne répondent pas"
@@ -624,70 +618,70 @@
     "message": "Envoyez-la depuis votre propre adresse e-mail"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "Pour vous assurer que l'organisation répond à votre demande, nous vous enverrons un courriel dès qu'il sera temps de prendre des mesures supplémentaires. Vous aurez le choix d'envoyer un courriel de rappel à l'organisation ou de passer à l'agence locale de protection des données."
+    "message": "Nous vous écrivons quand il est temps d’agir. Vous choisissez ensuite d’envoyer un rappel ou de porter plainte auprès de l’autorité de protection des données."
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>En sélectionnant cette option, vous acceptez que nous traitions et stockions les informations personnelles suivantes : votre adresse e-mail, votre nom et le texte de vos e-mails de demande. Toutes les informations personnelles relatives à cette demande seront automatiquement supprimées de nos systèmes dans un délai de 120 jours, sauf indication contraire de votre part et vous avez toujours le choix de faire supprimer ces données immédiatement. Nous collectons ces informations automatiquement en ajoutant une adresse e-mail spéciale au champ Copie Carbonne (CC) de l'e-mail de demande.</strong>"
+    "message": "<strong>Si vous répondez oui, vous acceptez que nous conservions votre adresse courriel, votre nom et le texte de vos courriels de demande. Nous les recevons parce que le courriel de demande est copié (CC) à une adresse spéciale qui nous appartient. Nous supprimons tout dans un délai de 120 jours, sauf avis contraire de votre part, et vous pouvez tout supprimer vous-même à tout moment.</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "Activer l'assistance de suivi intelligente"
+    "message": "Activer le Suivi intelligent ?"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "Fournissez éventuellement toute information supplémentaire qui aidera l'organisation à localiser vos données dans ses systèmes d'information, telles que le nom d'utilisateur, l'identifiant client ou le numéro de compte. <strong>Veuillez ne pas fournir votre mot de passe ou toute information personnelle que l'organisation ne possède pas déjà.</strong>"
+    "message": "Un nom d’utilisateur, un numéro de client ou un numéro de compte aide l’organisation à retrouver vos données. <strong>Ne donnez jamais votre mot de passe, ni rien que l’organisation ne sache déjà sur vous.</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
-    "message": "Non, je peux me débrouiller seul"
+    "message": "Non, je m’en occupe moi-même"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "Oui, envoyez-moi des instructions de suivi par courriel"
+    "message": "Oui, écrivez-moi quand il sera temps d’agir"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "M’envoyer une copie de mes données"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "Veuillez saisir le nom de domaine de l'organisation (exemple : google.co.uk ou facebook.com)."
+    "message": "L’adresse uniquement, par exemple facebook.com."
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "Domaine de l'organisation"
+    "message": "Site web de l’organisation"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "Adresse e-mail de l'organisation"
+    "message": "Courriel de l’organisation pour la vie privée"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "Veuillez saisir le nom de l'organisme que vous souhaitez contacter."
+    "message": "L’organisation que vous voulez contacter."
   },
   "personalInfoForm.companyNameLabel": {
     "message": "Nom de l'organisation"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "Veuillez saisir l'adresse e-mail de la personne ou du service responsable du traitement des demandes GDPR / CCPA / confidentialité / juridiques. Vous pouvez généralement trouver ces informations sur le site Web de l'organisation sous la politique de confidentialité, les termes et conditions ou la page Contactez-nous."
+    "message": "L’adresse qui traite les demandes liées à la vie privée ou juridiques. Elle figure généralement dans la politique de confidentialité de l’organisation ou sur sa page de contact."
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "Supprimer mes données"
   },
   "personalInfoForm.headline": {
-    "message": "Remplissez le formulaire pour créer un e-mail de demande que vous pouvez ensuite consulter et envoyer."
+    "message": "Remplissez le formulaire. Vous relisez le courriel avant tout envoi."
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "Informations d'identification supplémentaires (facultatif)"
+    "message": "Autres informations qui vous identifient (facultatif)"
   },
   "personalInfoForm.nameHelper": {
-    "message": "Celui-ci sera utilisé par l'organisation pour vous identifier."
+    "message": "L’organisation s’en sert pour retrouver votre compte."
   },
   "personalInfoForm.nameLabel": {
     "message": "Nom complet"
   },
   "personalInfoForm.regulationType": {
-    "message": "Réglementation"
+    "message": "Loi"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "Choisissez la réglementation en fonction de votre lieu de résidence, à moins que vous ayez une raison spécifique de choisir autrement."
+    "message": "Choisissez celle du lieu où vous vivez, sauf si vous avez une raison d’en utiliser une autre."
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "Type de demande"
   },
   "personalInfoForm.sendButton": {
-    "message": "Vérifier et envoyer"
+    "message": "Relire et envoyer"
   },
   "personalInfoForm.sendHint": {
     "message": "Votre demande s'ouvre dans votre propre messagerie, adressée à {email}. Rien n'est envoyé tant que vous n'appuyez pas sur Envoyer."
@@ -699,13 +693,13 @@
     "message": "Soutien"
   },
   "personalInfoForm.validDomain": {
-    "message": "Veuillez saisir uniquement un domaine, par exemple example.com"
+    "message": "Saisissez uniquement l’adresse du site, par exemple example.com"
   },
   "personalInfoForm.validEmail": {
-    "message": "Veuillez entrer une adresse e-mail valide."
+    "message": "Saisissez une adresse courriel valide."
   },
   "pressIntro.title": {
-    "message": "En vedette sur"
+    "message": "Ils parlent de nous"
   },
   "privacy.additionalPersonalData": {
     "message": "Demander des abonnements"
@@ -810,100 +804,112 @@
     "message": "Nous avons conçu des alertes de confidentialité basées sur les commentaires des personnes qui utilisent nos services. C’est un moyen simple d’améliorer votre vie privée en ligne avec le temps en ne consacrant que cinq minutes par mois pour vous retirer des entreprises les plus offensantes sélectionnées par notre équipe de recherche."
   },
   "request.description": {
-    "message": "Voir les détails sur une demande de {regulationType} soumise avec ce service gratuit."
+    "message": "L’état d’une demande {regulationType} envoyée avec YourDigitalRights.org."
   },
   "request.details.date": {
-    "message": "Date de la demande d'email :"
+    "message": "Demande envoyée"
   },
   "request.details.escalationDate": {
-    "message": "Date de l'escalade :"
+    "message": "Plainte envoyée"
   },
   "request.details.header": {
     "message": "Détails de la demande"
   },
   "request.details.hide.escalation": {
-    "message": "Cacher l'email d'escalade"
+    "message": "Masquer le courriel de plainte"
   },
   "request.details.hide.reminder": {
-    "message": "Masquer l'e-mail de rappel"
+    "message": "Masquer le courriel de rappel"
   },
   "request.details.hide.request": {
-    "message": "Cacher l'e-mail de la demande"
+    "message": "Masquer le courriel de demande"
   },
   "request.details.name": {
-    "message": "Demandé par :"
+    "message": "Demandeur"
   },
   "request.details.nowDetails": {
-    "message": "Les détails de la demande ne sont pas disponibles pour le moment, veuillez actualiser la page une fois que vous avez envoyé l'email."
+    "message": "Rien à afficher pour l’instant. Envoyez le courriel de demande, puis actualisez cette page."
   },
   "request.details.organization": {
-    "message": "Destinataire :"
+    "message": "Envoyée à"
   },
   "request.details.regulation": {
-    "message": "Règlement :"
+    "message": "Loi"
   },
   "request.details.reminderDate": {
-    "message": "Date de rappel de l'email :"
+    "message": "Rappel envoyé"
   },
   "request.details.sentTo": {
-    "message": "Adresse e-mail du destinataire :"
+    "message": "Envoyée à (courriel)"
   },
   "request.details.show.escalation": {
-    "message": "Voir l'email d'escalade"
+    "message": "Afficher le courriel de plainte"
   },
   "request.details.show.reminder": {
-    "message": "Voir l'e-mail de rappel"
+    "message": "Afficher le courriel de rappel"
   },
   "request.details.show.request": {
-    "message": "Voir l'e-mail de demande"
+    "message": "Afficher le courriel de demande"
   },
   "request.details.type": {
-    "message": "Type de requête :"
+    "message": "Type de demande"
+  },
+  "request.details.typeAccess": {
+    "message": "Accès"
+  },
+  "request.details.typeDeletion": {
+    "message": "Suppression"
   },
   "request.hero.declined": {
-    "message": "Refusé"
+    "message": "Refusée"
   },
   "request.hero.declinedRequest": {
     "message": "{companyName} a refusé votre demande."
   },
   "request.hero.didNotReply": {
-    "message": "{companyName} n'a pas encore répondu."
+    "message": "{companyName} n’a pas encore répondu."
   },
   "request.hero.domainTitle": {
-    "message": "Domaine :"
+    "message": "Organisation"
   },
   "request.hero.handledPartially": {
-    "message": "Manipulé partiellement"
+    "message": "Partiellement respectée"
   },
   "request.hero.handledRequest": {
-    "message": "{companyName} a traité votre demande avec succès."
+    "message": "{companyName} a fait ce que vous demandiez."
   },
   "request.hero.handledSuccessfully": {
-    "message": "Manipulé avec succès"
+    "message": "Respectée"
   },
-  "request.hero.header": {
-    "message": "Vos données {requestType} demandent à {companyName}"
+  "request.hero.headerAccess": {
+    "message": "Votre demande d’accès à {companyName}"
+  },
+  "request.hero.headerDeletion": {
+    "message": "Votre demande de suppression à {companyName}"
   },
   "request.hero.noReply": {
     "message": "Pas de réponse"
   },
   "request.hero.partiallyHandled": {
-    "message": "{companyName} a partiellement traité votre demande."
+    "message": "{companyName} a fait une partie de ce que vous demandiez."
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "Référence :"
+    "message": "Référence"
   },
   "request.hero.requestNotSent": {
-    "message": "veuillez envoyer le courriel de la demande, puis actualiser cette page."
+    "message": "Pas encore envoyée. Envoyez le courriel de demande, puis actualisez cette page."
   },
   "request.hero.requestStatus": {
-    "message": "Statut de la requête :"
+    "message": "Statut"
+  },
+  "request.hero.statusQuestion": {
+    "message": "Qu’a fait {companyName} ?"
   },
   "request.next.circumstancesToDecline": {
-    "message": "Il y a certaines circonstances exceptionnelles lorsqu'une organisation est légalement autorisée à refuser de se conformer à votre demande."
+    "message": "La loi permet à une organisation de refuser dans quelques cas."
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>Toute donnée personnelle dont la présence connue ou l'absence d'une base de données risque de menacer la vie, corps, ou propriété de la personne identifiable ;</li><li>Toute donnée à caractère personnel dont la présence connue ou l'absence de base de données est susceptible d'accélérer ou de déclencher une activité illégale ou une conduite injustifiée ;</li><li>Toute donnée à caractère personnel dont la présence connue ou l'absence de base de données est susceptible de nuire à la sécurité nationale. endommager une relation de confiance avec un pays étranger ou une organisation internationale ou mettre le pays en situation de désavantage dans les négociations avec un autre pays ou avec une organisation internationale ;</li><li>Toute donnée à caractère personnel dont la présence ou l'absence de base de données connue est susceptible d'interférer avec la prévention de la criminalité, le contrôle de la criminalité ou les enquêtes criminelles ou avec le maintien de l'ordre et de la sécurité publique.</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>Informations de santé protégées en vertu de l'HIPAA ;</li><li>Dossiers médicaux aux fins du titre 32.1 ;</li><li>Informations d'identification du patient aux fins de l'article 42 U.S.C. § 290dd-2 ;</li><li>Informations privées identifiables aux fins de la politique fédérale de protection des sujets humains en vertu de 45 C.F.R. Part 46 ; informations privées identifiables qui sont par ailleurs des informations collectées dans le cadre de recherches sur des sujets humains conformément aux lignes directrices sur les bonnes pratiques cliniques publiées par le Conseil international pour l'harmonisation des exigences techniques relatives aux produits pharmaceutiques à usage humain ; protection des sujets humains en vertu de 21 C.F.R. Parts 6, 50 et 56, ou données personnelles utilisées ou partagées dans le cadre de recherches menées conformément aux exigences énoncées dans le présent chapitre, ou d'autres recherches menées conformément à la législation applicable ;</li> <li>les informations et documents créés aux fins de la loi fédérale de 1986 sur l'amélioration de la qualité des soins de santé (42 U.S.C. § 11101 et seq.) ;</li><li>le produit du travail sur la sécurité des patients aux fins de la loi fédérale sur la sécurité des patients et l'amélioration de la qualité (42 U.S.C. § 299b-21 et seq.) ;</li><li>les informations dérivées de l'une des informations relatives aux soins de santé énumérées dans la présente sous-section qui sont dépersonnalisées conformément aux exigences de dépersonnalisation prévues par l'HIPAA ;</li><li>les informations provenant d'une entité couverte ou d'un associé commercial au sens de l'HIPAA, d'un programme ou d'un organisme de service qualifié au sens de l'article 42 U.S.C. § 290dd-2, et qui sont mélangées de manière à ne pas pouvoir être distinguées ou traitées de la même manière que les informations exemptées en vertu de ce paragraphe et conservées par une entité couverte ou un associé commercial au sens de l'HIPAA ;</li><li>les informations utilisées uniquement pour les activités et les objectifs de santé publique autorisés par l'HIPAA ;</li><li>La collecte, la maintenance, la divulgation, la vente, la communication ou l'utilisation de toute information personnelle relative à la solvabilité, à la capacité de crédit, au caractère, à la réputation générale, aux caractéristiques personnelles ou au mode de vie d'un consommateur par une agence de renseignements sur les consommateurs ou un fournisseur qui fournit des informations à utiliser dans un rapport sur les consommateurs, et par un utilisateur d'un rapport sur les consommateurs, mais uniquement dans la mesure où une telle activité est réglementée et autorisée par la loi fédérale Fair Credit Reporting Act (15 U.S.C. § 1681 et seq.) ;</li> <li>Données personnelles collectées, traitées, vendues ou divulguées conformément à la loi fédérale de 1994 sur la protection de la vie privée des conducteurs (18 U.S.C. § 2721 et seq.) ;</li><li>les données à caractère personnel régies par la loi fédérale sur les droits et la confidentialité en matière d'éducation familiale (20 U.S.C. § 1232g et seq.) ;</li> <li>Données à caractère personnel collectées, traitées, vendues ou divulguées conformément à la loi fédérale sur le crédit agricole (12 U.S.C. § 2001 et seq.) ;</li><li>Les données traitées ou conservées (i) dans le cadre d'une candidature, d'un emploi ou d'une fonction d'agent ou d'entrepreneur indépendant d'un responsable du traitement, d'un sous-traitant ou d'un tiers, dans la mesure où les données sont collectées et utilisées dans le contexte de ce rôle ; (ii) en tant que coordonnées d'urgence d'une personne en vertu du présent chapitre, utilisées à des fins de contact d'urgence ; ou (iii) qui sont nécessaires à la gestion des prestations pour une autre personne en rapport avec la personne visée à la clause (i) et utilisées à des fins de gestion de ces prestations.</li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "Recommandation : faites remonter votre demande à votre { authorityLong } ({authorityShort})."
+    "message": "Nous vous recommandons de porter plainte auprès de l’autorité de protection des données : {authorityLong} ({authorityShort})."
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "Recommandation : si vous pensez que { companyName } aurait dû répondre entièrement à votre demande, nous vous recommandons de faire remonter votre demande au { authorityLong } ({authorityShort})."
+    "message": "Si vous pensez que {companyName} aurait dû faire tout ce que vous demandiez, nous vous recommandons de porter plainte auprès de l’autorité de protection des données : {authorityLong} ({authorityShort})."
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "Vous avez transmis votre demande au {dpaLong} ({dpaShort}), veuillez continuer à communiquer directement avec eux. Nous ne pouvons rien faire d'autre pour vous aider."
+    "message": "Votre plainte a été déposée auprès de {dpaLong} ({dpaShort}). Vous traitez désormais directement avec cette autorité. Nous ne pouvons pas aller plus loin."
   },
   "request.next.esclateButton": {
-    "message": "Escalade vers le { authority }"
+    "message": "Porter plainte auprès de {authority}"
   },
   "request.next.findOutMore": {
-    "message": "En savoir plus sur ces exceptions"
+    "message": "En savoir plus sur ces cas"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "Selon les organisations {regulationType} ont { timeLimit } jours pour répondre à votre demande."
+    "message": "Selon {regulationType}, les organisations ont {timeLimit} jours pour répondre."
   },
   "request.next.reminderButton": {
-    "message": "Envoyer un e-mail de rappel à l'organisation"
+    "message": "Envoyer un rappel"
   },
   "request.next.selectTheOptions1": {
-    "message": "Veuillez sélectionner parmi les options suivantes :"
+    "message": "Vos options :"
   },
   "request.next.selectTheOptions2": {
-    "message": "Si vous souhaitez prendre des mesures supplémentaires, veuillez sélectionner parmi les options suivantes :"
+    "message": "Si vous voulez aller plus loin :"
   },
   "request.next.selectTheOptions3": {
-    "message": "Si vous ne souhaitez pas attendre, veuillez sélectionner parmi les options suivantes :"
+    "message": "Si vous préférez ne pas attendre :"
   },
   "request.next.sendAReminderEmail": {
-    "message": "Recommandation : envoyer un courriel de rappel à l'organisation."
+    "message": "Nous vous recommandons d’envoyer un rappel. Le délai est dépassé."
   },
   "request.next.waitUntilXDays": {
-    "message": "Recommandation : attendez que { timeLimit } jours se soient écoulés pour donner à l'entreprise le temps de traiter votre demande."
+    "message": "Nous vous recommandons d’attendre. L’organisation a encore du temps pour répondre dans ses {timeLimit} jours."
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "Recommandation : attendez que { timeLimit } jours se soient écoulés depuis la date à laquelle la demande a été envoyée pour donner à l'organisation le temps de préocesser votre demande. suivez votre e-mail de rappel."
+    "message": "Nous vous recommandons d’attendre. Laissez à l’organisation jusqu’à {timeLimit} jours après votre demande initiale pour donner suite à votre rappel."
   },
   "request.next.whatsNext": {
-    "message": "Quoi de neuf"
+    "message": "Que faire ensuite"
   },
   "request.success": {
-    "message": "Félicitations, { companyName } a répondu à votre demande. Vos données personnelles seront automatiquement supprimées du site internet dans un délai de 120 à compter de la date de votre demande initiale. De plus, vous pouvez <a>supprimer vos données personnels maintenant</a>."
+    "message": "{companyName} a fait ce que vous demandiez. Nous supprimons les données que nous détenons sur cette demande dans les 120 jours suivant son envoi. Vous pouvez aussi <a>les supprimer dès maintenant</a>."
   },
   "request.timeline.esclateTo": {
-    "message": "Remonter votre demande"
+    "message": "Porter plainte auprès de l’autorité de protection des données"
   },
   "request.timeline.reminderSent": {
     "message": "Rappel envoyé"
@@ -1053,10 +1059,10 @@
     "message": "Demande envoyée"
   },
   "request.timeline.requestTimeline": {
-    "message": "Le calendrier de votre demande"
+    "message": "Chronologie"
   },
   "request.timeline.sendEscalation": {
-    "message": "Escalade envoyée"
+    "message": "Plainte envoyée"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {aujourd'hui} =1 {tombeau} other {en # jours}}"
@@ -1077,55 +1083,55 @@
     "message": "{days, plural, =0 {aujourd'hui} =1 {hier} other {Il y a # jours}}"
   },
   "request.title": {
-    "message": "Détails de votre demande {regulationType}"
+    "message": "Votre demande {regulationType}"
   },
   "requestEscalation.complaint": {
-    "message": "Détails supplémentaires"
+    "message": "Ce qui s’est mal passé"
   },
   "requestEscalation.complaintText": {
-    "message": "Veuillez expliquer pourquoi vous n'êtes pas satisfait de la façon dont l'organisation a traité votre demande"
+    "message": "Expliquez pourquoi vous n’êtes pas satisfait de la façon dont l’organisation a traité votre demande."
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "Ouvrir la forme d'escalade"
+    "message": "Ouvrir le formulaire de plainte"
   },
   "requestEscalation.formDisclamer": {
-    "message": "Afin d'escalader votre demande, vous devrez remplir un formulaire sur le site web {authority} . Cliquez sur le bouton ci-dessous pour ouvrir le formulaire dans un nouvel onglet."
+    "message": "{authority} reçoit les plaintes via un formulaire sur son site web. Le bouton l’ouvre dans un nouvel onglet."
   },
   "requestEscalation.geography": {
-    "message": "Localisation"
+    "message": "Où vous vivez"
   },
   "requestEscalation.geographyText ": {
-    "message": "Veuillez sélectionner votre lieu de résidence"
+    "message": "Sélectionnez où vous vivez"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "Afin d'escalader votre demande, veuillez appeler le {authority} le {phone}."
+    "message": "{authority} reçoit les plaintes par téléphone. Appelez le {phone}."
   },
   "requestEscalation.submit": {
-    "message": "Personnaliser et envoyer"
+    "message": "Relire et envoyer"
   },
   "search.companyPlaceholder": {
     "message": "Rechercher une organisation"
   },
   "search.noResults": {
-    "message": "Vous ne trouvez pas d'organisation ?"
+    "message": "Introuvable ?"
   },
   "search.noResultsMore": {
-    "message": "Cliquez ici pour en ajouter un"
+    "message": "Ajoutez vous-même l’organisation"
   },
   "sendEmailButton.choose": {
     "message": "Choisir le mode d'envoi"
   },
   "sendEmailButton.copy": {
-    "message": "Copier le texte du courriel dans le presse-papiers"
+    "message": "Copier le texte du courriel"
   },
   "sendEmailButton.default": {
-    "message": "Ouvrir dans votre application de messagerie par défaut"
+    "message": "Votre application de messagerie"
   },
   "sendEmailButton.gmail": {
-    "message": "Ouvrir dans Gmail"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "Ouvrir dans Yahoo Mail"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "Téléchargez-le pour Chrome"
@@ -1191,39 +1197,39 @@
     "message": "Les statistiques ne sont pas disponibles pour le moment. Veuillez réessayer plus tard."
   },
   "subscribe.alertsOneLiner1": {
-    "message": "Restez en avance sur les menaces en ligne et prenez le contrôle de vos données personnelles avec les alertes de confidentialité! Notre lettre d'information fournit les conseils les plus récents d'experts, conseils et astuces pour protéger votre vie privée dans le monde numérique. Abonnez-vous dès maintenant pour rester informé et capable d'agir !"
+    "message": "Notre newsletter sur la protection de vos données personnelles : des conseils pratiques, et quoi faire quand quelque chose change."
   },
   "subscribe.title": {
-    "message": "Abonnez-vous aux alertes de confidentialité !"
+    "message": "Recevez les alertes de confidentialité"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "a été copié(e) dans le presse-papiers, il vous suffit de le coller dans le courriel, de le relire et de cliquer sur Envoyer."
+  "thankyou.copyAccess": {
+    "message": "Votre demande d’accès est copiée. Collez-la dans un nouveau courriel, relisez-la et appuyez sur Envoyer."
   },
-  "thankyou.copyPart1Email": {
-    "message": "dans un courriel devrait être ouverte dans votre application de messagerie, il ne vous reste plus qu'à vérifier et à cliquer sur Envoyer."
+  "thankyou.copyDeletion": {
+    "message": "Votre demande de suppression est copiée. Collez-la dans un nouveau courriel, relisez-la et appuyez sur Envoyer."
   },
   "thankyou.description": {
-    "message": "Merci"
+    "message": "Votre demande est prête à être envoyée."
   },
   "thankyou.donation": {
-    "message": "Aidez-nous à maintenir ce service gratuitement par <a>faisant un don</a> pour nous aider à assurer notre stabilité financière à long terme et notre indépendance."
+    "message": "Merci d’utiliser YourDigitalRights.org. Le service est gratuit grâce aux dons. S’il vous a aidé, <a>faites un don</a>."
+  },
+  "thankyou.emailAccess": {
+    "message": "Votre demande d’accès s’est ouverte dans votre application de messagerie. Relisez-la et appuyez sur Envoyer. Rien n’est encore parti."
+  },
+  "thankyou.emailDeletion": {
+    "message": "Votre demande de suppression s’est ouverte dans votre application de messagerie. Relisez-la et appuyez sur Envoyer. Rien n’est encore parti."
   },
   "thankyou.findCompany": {
     "message": "Trouver une autre organisation"
   },
   "thankyou.howLongToReply": {
-    "message": "Les organisations un délai de {days} à respecter, et peuvent demander des informations supplémentaires afin de vérifier votre identité."
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "Une demande d'accès"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "Une demande de suppression"
+    "message": "L’organisation a <em>{days, plural, one {# jour} many {# de jours} other {# jours}}</em> pour s’y conformer. Elle peut d’abord vous demander de confirmer votre identité."
   },
   "thankyou.seotitle": {
-    "message": "Merci"
+    "message": "Votre demande est prête"
   },
   "thankyou.title": {
-    "message": "Merci !"
+    "message": "Une dernière étape : appuyez sur Envoyer"
   }
 }

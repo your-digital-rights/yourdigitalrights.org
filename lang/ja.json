@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "サービスを無料または割引価格で提供し、私たちのオープンソースの取り組みを支援してくださっている以下の組織に感謝いたします:"
   },
-  "about.stat1Number": {
-    "message": "410,000+"
-  },
-  "about.stat1Text": {
-    "message": "世界中の企業や団体に送信されたデータリクエスト"
-  },
-  "about.stat2Number": {
-    "message": "1,800+"
-  },
-  "about.stat2Text": {
-    "message": "規制当局に申し立てられた苦情"
-  },
   "about.stat3Number": {
     "message": "41,000+"
-  },
-  "about.stat3Text": {
-    "message": "データベースに登録されている企業"
-  },
-  "about.stat4Number": {
-    "message": "1,000+"
-  },
-  "about.stat4Text": {
-    "message": "DataBrokersWatch.orgで追跡しているデータブローカー"
   },
   "about.supportText": {
     "message": "最初のリクエストの送信から規制当局への苦情申し立てまで、私たちのツールがすべてのステップをサポートします。"
@@ -150,25 +129,25 @@
     "message": "追加情報:"
   },
   "aboutOrg.email": {
-    "message": "メール:"
+    "message": "プライバシー担当メール"
   },
   "aboutOrg.founded": {
-    "message": "設立日時:"
+    "message": "設立"
   },
   "aboutOrg.headquarters": {
-    "message": "本社:"
+    "message": "本社所在地"
   },
   "aboutOrg.industry": {
-    "message": "業界:"
+    "message": "業種"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "プライバシーポリシー:"
+    "message": "{org} の<a>プライバシーポリシー</a>を読む"
   },
   "aboutOrg.specialties": {
-    "message": "会社特産品:"
+    "message": "得意分野"
   },
   "aboutOrg.type": {
-    "message": "会社タイプ:"
+    "message": "種類"
   },
   "contribute.creadit": {
     "message": "私たちは金銭で報酬を支払うことはできませんが、あなたの貢献に対してこのウェブサイトやGitHub、その他の方法でクレジット表記することができます。"
@@ -213,19 +192,19 @@
     "message": "すべてのリクエスト"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "このリクエスト"
+    "message": "このリクエストのみ"
   },
   "deletePII.doneAll": {
-    "message": "すべてのリクエストに関連付けられた個人データを正常に削除しました。"
+    "message": "完了しました。すべてのリクエストについて保有していたデータを削除しました。"
   },
   "deletePII.doneRequest": {
-    "message": "このリクエストに関連付けられた個人データを正常に削除しました。"
+    "message": "完了しました。このリクエストについて保有していたデータを削除しました。"
   },
   "deletePII.heading": {
     "message": "データを削除する"
   },
   "deletePII.intro": {
-    "message": "お客様の個人データは、リクエストが行われた120日後に自動的に削除されますが、今すぐデータを削除することができます。 このリクエストに関連付けられているデータを削除しますか（ref: {ref}）、またはすべてのリクエストを削除しますか？"
+    "message": "リクエストに関するデータは、送信から120日後に削除します。今すぐ削除することもできます。このリクエスト（{ref}）のデータだけを削除しますか。それともすべてのリクエストのデータを削除しますか。"
   },
   "deletemydata.description": {
     "message": "データを削除する"
@@ -339,112 +318,115 @@
     "message": "あなたの助けが必要です"
   },
   "faq.body.YDR.1": {
-    "message": "YourDigitalRights.org は、インターネット上でのプライバシーのコントロールをあなたの手に取り戻すことを助ける無料のサービスで、企業や団体に対してあなたに関する個人データの削除や開示を簡単にする機能があります。私たちはこれを、様々なデータ保護関連法令に定められたデータの削除・開示請求の手続きを自動化することで実現しています。企業や団体に対するリクエストの送信に加え、それらのリクエストがあなたの希望に沿うかたちで解決されることを手助けします。"
+    "message": "組織に対して、あなたの個人データの削除や、そのコピーの送付を求めるための無料サービスです。データ保護法は、この2つの権利をあなたに与えています。リクエストは私たちが作成し、組織が応じない場合のフォローアップもお手伝いできます。"
   },
   "faq.body.contact.1": {
-    "message": "個別のデータリクエストや企業・団体との間での出来事について、個人的なサポートを提供することはできないことをご理解ください。私たちは、いくつかの企業や団体が極めて非協力的な対応に終止することを認識していますが、残念ながら、このようなメールへの対応はできず、返信もできません。"
+    "message": "個別のリクエストや特定の組織に関するご相談には対応できず、そのようなメールにも返信しておりません。"
   },
   "faq.body.contact.2": {
-    "message": "その他すべてのリクエストについては、 <a>メールアドレス</a> からお問い合わせください。"
+    "message": "それ以外のご用件は、<a>メールでお問い合わせ</a>ください。"
   },
   "faq.body.contribute.1": {
-    "message": "はい、お願いします！"
+    "message": "はい。"
   },
   "faq.body.contribute.2": {
-    "message": "私たちは、 <a>寄付</a> によって長期的な財政的安定性と独立を確保しています。ここで貢献することができます。"
+    "message": "<a>寄付</a>のおかげで、このサービスは無料で独立した状態を保てています。"
   },
   "faq.body.contribute.3": {
-    "message": "不具合の報告や、開発作業への協力、もしくは研究活動での参加をご希望の方は、 <a>このページ</a> の情報を参照してご連絡ください。"
+    "message": "不具合の報告、サービス開発への協力、研究での利用をご希望の方は、<a>協力のページ</a>をご覧ください。"
   },
   "faq.body.data-protection.1": {
-    "message": "データ保護法は、組織による個人情報の処理に関して個人を保護します。 これらの法律は、個人情報を処理する際に組織が負う責任を定義し、データの主体に対して、自分のデータに関する特定の権利を付与します。 多くの国がデータ保護法を持ち、一部の国はより進んだ保護を提供しています。"
+    "message": "組織があなたの個人データをどう扱うかを定め、データの削除やコピーの取得といった権利をあなたに与える法律です。多くの国にあります。保護の手厚さは法律によって異なります。"
   },
   "faq.body.escalate.1": {
-    "message": "データ保護法は、政府の規制機関に苦情を申し立てたり、組織を訴えること（私的な訴訟権と呼ばれます）ができるようにすることなどを含む、様々なエスカレーションメカニズムを提供します。"
+    "message": "政府のデータ保護機関に苦情を申し立てることができます。地域によっては、組織を提訴することもできます。"
   },
   "faq.body.escalate.2": {
-    "message": "複雑に聞こえても安心してください。私たちが助けになります。このサービスからデータに関するリクエストを送信する際に、「スマートフォローアップアシスタント」のオプションを有効にすると、企業や団体があなたのリクエストを受け付けない場合の最適化されたアドバイスを受け取ることができます。私たちは、あなたが組織と連絡を取り、必要に応じて政府の規制機関にエスカレーションすることを助けます。"
+    "message": "前者は私たちがお手伝いできます。リクエストの送信時にスマートフォローアップをオンにすると、リマインダーを送る時期や苦情を申し立てる時期にメールでお知らせし、申し立てもお手伝いします。"
   },
   "faq.body.how.1": {
-    "message": "組織を選択し、短いフォームに入力した後、選択した組織に宛てたリクエストメールが送信されます。 メールを確認して送信するためのメールアプリが開きます。リクエストがあなたの希望通りに処理されるように、何通かのフォローアップメールを送ることもできます。これには、企業・団体に対してリマインダーのメールを送ったり、政府の規制期間にエスカレーションするメールを送ることも含まれます。"
+    "message": "組織を選び、短いフォームに入力します。その組織宛てのリクエストメールを私たちが作成し、お使いのメールアプリで開きますので、内容を確認して送信してください。スマートフォローアップをオンにすると、リマインダーを送る時期やデータ保護機関に苦情を申し立てる時期にメールでお知らせします。"
   },
   "faq.body.new-regulation.1": {
-    "message": "私たちは、人々が個人情報にアクセスし、削除する権利を付与するすべてのデータ保護法をサポートしたいと考えています。サポートを追加してほしいデータ保護法がある場合は、 <a></a> までお問い合わせください。"
+    "message": "データの削除やコピーを求める権利を与えるすべての法律に対応することを目指しています。追加してほしい法律があれば、<a>お問い合わせ</a>ください。"
   },
   "faq.body.refuse.1": {
-    "message": "データ保護法は、企業や団体に対して、特定の例外的な状況に限定して、個人情報の削除を拒むことを認めています。 ここに一般的な例をいくつか挙げますが、詳細については具体的な法律を参照する必要があります:"
+    "message": "場合によっては可能です。法律では、いくつかのケースで組織が削除リクエストを拒否できるとされています。ご自身に適用される法律を確認してください。よくある例です。"
   },
   "faq.body.refuse.1.1": {
-    "message": "企業や団体が、あなたのデータを保持することが法律によって義務付けられている場合 （例えば、金融機関は、マネーロンダリング防止規制を遵守するために、あなたの取引の記録を保管する必要があります）"
+    "message": "法律でデータの保管が義務付けられている場合。たとえば銀行の取引記録です。"
   },
   "faq.body.refuse.1.2": {
-    "message": "表現と情報の自由を実現するために、あなたのデータを保持することが必要な場合（ジャーナリズムや学術、芸術、文学目的を含みます）"
+    "message": "表現の自由と情報の自由。報道、研究、芸術、文学を含みます。"
   },
   "faq.body.refuse.1.3": {
-    "message": "公衆衛生上の理由であなたのデータを保持することが必要な場合"
+    "message": "公衆衛生。"
   },
   "faq.body.refuse.1.4": {
-    "message": "法的な主張を成立させたり、行使したり、または維持するためにあなたのデータを保持することが必要な場合"
+    "message": "組織が法的請求のためにデータを必要とする場合。"
   },
   "faq.body.refuse.1.5": {
-    "message": "データを消去することにより、科学的・歴史的研究、または公衆の利益になるアーカイブを妨げることになる場合"
+    "message": "公益のための研究や保存で、削除すると支障が出る場合。"
   },
   "faq.body.regulations.1": {
-    "message": "新たなデータ保護法のサポートをご希望の場合は、 <a></a> までお問い合わせください。"
+    "message": "ほかの法律の追加にご協力いただける方は、<a>お問い合わせ</a>ください。"
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, other {#日}}"
   },
   "faq.body.regulations.location": {
-    "message": "居住地"
+    "message": "地域"
   },
   "faq.body.regulations.name": {
-    "message": "フルネーム"
+    "message": "法律"
   },
   "faq.body.regulations.short-name": {
     "message": "略称"
   },
   "faq.body.regulations.timelimit": {
-    "message": "返信までの時間"
+    "message": "返信期限"
   },
   "faq.body.requests.1": {
-    "message": "私たちは2種類のリクエストをサポートしています:"
+    "message": "2種類あります。"
   },
   "faq.body.requests.1.1": {
-    "message": "<b>データ削除リクエスト</b> (消去要求または忘れられる要求としても知られています) により、組織に個人情報の削除を依頼することができます。"
+    "message": "<b>削除リクエスト</b>（消去要求、忘れられる権利に基づくリクエストとも呼ばれます）は、組織にあなたの個人データの削除を求めるものです。"
   },
   "faq.body.requests.1.2": {
-    "message": "<b>開示リクエスト</b> （データ主体によるリクエスト、 SAR とも言われます） により、企業や団体に対して、個人情報のコピーを提供するよう依頼することができます。"
+    "message": "<b>開示リクエスト</b>（データ主体によるアクセス請求とも呼ばれます）は、組織にあなたの個人データのコピーを求めるものです。"
   },
   "faq.body.trust.1": {
-    "message": "私たちは<a>Conscious Digitalという</a>登録非営利団体です。私たちは透明性を信条としており、そのためこのサービスのソースコードは<aa>オープンソースとなって</aa>います。2022年10月現在、私たちは個人が様々な組織に10万件以上の要望を提出する手助けをしてきました。"
+    "message": "<a>Conscious Digital</a>という登録済みの非営利団体です。コードは<aa>オープンソース</aa>なので、誰でも動作を確認できます。これまでに41万件を超えるリクエストが送られています。"
   },
   "faq.body.trust.2": {
-    "message": "当社は独立しており、利用者の個人情報を販売することはなく、データリクエストの送信先として選択できるいずれの組織とも関係を持ちません。また、これらの組織との取引関係もありません。私たちは、皆さまの<a>寄付</a>によって運営されています。"
+    "message": "私たちは独立しています。あなたが連絡する組織とは無関係で、組織に何も販売せず、個人データも決して販売しません。運営資金は<a>寄付</a>でまかなわれています。"
   },
   "faq.body.trust.3": {
-    "message": "私たちは、デフォルトで、利用者のの個人情報を収集する必要がないように、このサービスを設計しました。特定のオプション機能が個人情報の提供を必要とする場合、私たちはこのデータを120日後に削除します。 詳細は <a>プライバシーポリシー</a> をご覧ください。"
+    "message": "既定では、このサービスは個人データを収集しません。スマートフォローアップをオンにした場合は、そのために必要なデータを保存し、120日後に削除します。<a>プライバシーポリシー</a>をご覧ください。"
   },
   "faq.body.verify.1": {
-    "message": "データ保護法は、なりすましを防止するため、データを開示・削除する組織に対し、リクエストを送信した個人の身元を確認することを義務づけています。ほとんどの法律では、検証方法はリクエストの対象となるデータの性質に比例させるよう求めています。例えば、インターネット上のコミュニティサイトでのメッセージ履歴のコピーを要求した場合、アカウントに関連付けられたメールアドレスを所有している簡単な確認で十分であるとされます。 一方、金融機関から取引履歴を要求した場合には、写真付き身分証明書や住所確認などの追加情報の提供を求めることが認められています。"
+    "message": "はい。組織は、リクエストが本当にあなた本人からのものかを確認しなければなりません。多くの法律では、確認の程度はデータに見合ったものとされています。フォーラムのアカウントならメールアドレスの確認で十分なはずですが、銀行が写真付きの身分証明書を求めるのは妥当です。"
   },
   "faq.body.verify.2": {
-    "message": "ほとんどの場合、アカウントに関連付けられたメールアドレスを所有している簡単な確認で十分です。 このサービスを使用してリクエストを送信すると、メールアプリからメールが送信されるため、これによってこの本人確認を完了することができます。"
+    "message": "リクエストはあなた自身のメールから送られるため、基本的な本人確認はすでにできています。"
   },
   "faq.body.verify.3": {
-    "message": "あなたの個人情報をさらに保護するため、私たちがあなたに代わって作成するリクエストでは、リクエストに含まれる個人情報をリクエストへの対応以外の目的で使用することを、企業や団体に対して明示的に禁止しています。"
+    "message": "私たちが作成するリクエストには、送られた情報をリクエストの処理以外の目的に使うことを禁じる内容も含まれています。"
   },
   "faq.heading.YDR": {
     "message": "YourDigitalRights.org とは？"
   },
   "faq.heading.contact": {
-    "message": "さらに質問があります。どのように連絡すればいいですか？"
+    "message": "どうすれば連絡できますか。"
   },
   "faq.heading.contribute": {
-    "message": "素晴らしいサービスだと思うので、お手伝いしたいのですが"
+    "message": "協力できますか。"
   },
   "faq.heading.data-protection": {
     "message": "データ保護法とは何ですか？"
   },
   "faq.heading.escalate": {
-    "message": "企業・団体が私のリクエストを完全に遵守してくれない場合は、どうすればよいですか？"
+    "message": "組織がリクエストを無視したり拒否したりしたらどうなりますか。"
   },
   "faq.heading.how": {
     "message": "このサービスはどのような仕組みですか？"
@@ -456,19 +438,19 @@
     "message": "企業・団体はリクエストを拒絶することもできるのでしょうか？"
   },
   "faq.heading.regulations": {
-    "message": "どの国、州、規制がサポートされていますか？"
+    "message": "どの法律に対応していますか。"
   },
   "faq.heading.requests": {
-    "message": "このサービスを利用して送信できるのはどのようなリクエストですか？"
+    "message": "どんなリクエストができますか。"
   },
   "faq.heading.trust": {
-    "message": "このサービスを運営しているのは誰ですか？　信頼しても良いのでしょうか？"
+    "message": "運営しているのは誰で、信頼できますか。"
   },
   "faq.heading.verify": {
-    "message": "ある企業（団体）から、個人情報の提供を求められています。これは合法ですか？　彼らは、私が提供した個人情報を目的外利用することもできるのでしょうか。"
+    "message": "組織から本人確認を求められました。許されることですか。"
   },
   "faq.title": {
-    "message": "よく寄せられる質問"
+    "message": "よくある質問"
   },
   "footer.disclaimer": {
     "message": "<span>免責事項:</span> 本サービスは、いかなる保証もなく、現状のまま提供されます。 本サービスの利用は利用者ご自身の責任において行ってください。 本サービスの利用により生じたいかなる直接的または間接的な損害についても、私たちは責任を負いません。 法的事項に関連する私たちのウェブサイト上のコンテンツとともに、このサービスによって提供される情報は、利用者の個人的な使用のために提供され、法的助言を構成するものではありません。 特定の問題について法的助言が必要な場合は、弁護士に相談してください。"
@@ -486,52 +468,67 @@
     "message": "ロードマップにあなたの希望を投稿しましょう"
   },
   "hero.headerText": {
-    "message": "企業や団体に、あなたのアカウントを削除させたり、個人情報のコピーを開示させましょう"
+    "message": "どの組織からでも、アカウントの削除やデータのコピーの取得ができます。"
   },
   "hero.heading": {
     "message": "あなたのデータは、あなたのもの"
   },
   "hero.intro": {
-    "message": "多くの企業や団体が、あなたの同意なく、あなたの個人データを収集し、販売しています。 Your Digital Rights を使えば、無料でデータの削除と開示のリクエストを送信できます。まずは以下の企業や団体を検索してください。"
+    "message": "無料で、非営利団体が運営しています。組織を検索し、短いフォームに入力して、法的拘束力のあるリクエストをご自身のメールから送れます。"
+  },
+  "hero.statComplaints": {
+    "message": "件の苦情をデータ保護機関に申し立て"
+  },
+  "hero.statLaws": {
+    "message": "件のデータ保護法に対応"
+  },
+  "hero.statOrgs": {
+    "message": "件の組織に連絡可能"
+  },
+  "hero.statRequests": {
+    "message": "件のリクエストを組織に送信"
+  },
+  "hero.statsTitle": {
+    "message": "数字で見る"
   },
   "howItWorks.followUp": {
-    "message": "我々のスマートフォローアップアシスタントを使って組織があなたの要求に応えられるように 政府の規制当局への要求をエスカレートさせるのにも役立ちます"
+    "message": "スマートフォローアップをオンにすると、リマインダーを送る時期やデータ保護機関に苦情を申し立てる時期にメールでお知らせします。"
   },
   "howItWorks.followUpTitle": {
-    "message": "フォローアップ"
+    "message": "フォローアップ。"
   },
   "howItWorks.imgAlt": {
     "message": "ユーザーインターフェースを表すグラフィック"
   },
   "howItWorks.search": {
-    "message": "このページの上部にある検索ボックスを使用している組織を検索します。"
+    "message": "あなたのデータを持つ組織を探します。"
   },
   "howItWorks.searchTitle": {
-    "message": "検索"
+    "message": "検索。"
   },
   "howItWorks.send": {
-    "message": "データの削除または開示を請求する組織"
+    "message": "短いフォームに入力します。法的なリクエストは私たちが作成し、ご自身のメールで開くので、そのまま送信できます。"
   },
   "howItWorks.sendTitle": {
-    "message": "送信"
+    "message": "送信。"
   },
   "howItWorks.title": {
     "message": "仕組み"
   },
   "howItWorks.whyBody": {
-    "message": "私たちは <cd>Conscious Digital</cd>と呼ばれる登録慈善団体です。このサービスを作成したのは、プライバシーが重要であり、プライバシーに対する権利の行使は簡単かつ無料であるべきだと考えているためです。個人データを収集または販売することはありません。このサービスは、作成者とあなたの <donations>の寄付</donations>によって資金提供されています。"
+    "message": "<cd>Conscious Digital</cd>という登録済みの非営利団体です。サービスは無料でオープンソースであり、運営資金は<donations>寄付</donations>でまかなわれています。リクエストはあなた自身のメールから送られるため、スマートフォローアップをオンにしない限り、私たちが目にすることはありません。"
   },
   "howItWorks.whyTitle": {
-    "message": "私たちを信頼して良い理由は？"
+    "message": "運営者"
   },
   "howItWorks.yourData": {
-    "message": "多くのデータ保護法は、企業や団体に対し、請求に応じて顧客のデータを開示または削除するこをが義務付けています。 請求を受けた企業や団体は、所定の短い期間内に対応する必要があり、これに反した場合には高額な罰金が課せられます。私たちの使命は、あなたがあなたの法的権利を簡単に行使できるようにすることです。"
+    "message": "データ保護法により、組織はあなたから求められたとき、データを削除するか、コピーを提供しなければなりません。対応には決められた日数があり、従わなければ罰金が科されることがあります。"
   },
   "howItWorks.yourDataTitle": {
-    "message": "あなたにはプライバシーの権利があります！"
+    "message": "法律はあなたの味方です"
   },
   "index.description": {
-    "message": "Your Digital Rights を使用して、企業や団体が持つあなたに関するデータの削除や開示をリクエストしましょう。"
+    "message": "どの組織からでも、アカウントの削除や個人データのコピーの取得ができます。非営利団体による無料サービスです。"
   },
   "nav.about": {
     "message": "私たちについて"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "貢献"
-  },
-  "nav.data-brokers": {
-    "message": "データブローカー"
   },
   "nav.donate": {
     "message": "寄付をする"
@@ -579,7 +573,7 @@
     "message": "GDPR、CCPA、LGPDデータの削除を送信し、あらゆる組織への要求に迅速かつ簡単にアクセスできます。"
   },
   "org.descriptionExistingOrg": {
-    "message": "アカウントの削除または {org} からのあなたの個人データのコピーを迅速かつ簡単に要求します。"
+    "message": "{org} に、アカウントの削除やデータのコピーの送付を求める、法的拘束力のあるリクエストを送れます。非営利団体による無料サービスです。"
   },
   "org.titleExistingOrg": {
     "message": "{org} アカウントを削除するか、データのコピーを取得してください"
@@ -594,25 +588,25 @@
     "message": "日（{regulation}に基づく）"
   },
   "orgHero.newOrgTitle": {
-    "message": "データ削除またはアクセスリクエストを送信します。"
+    "message": "どの組織にも削除リクエストや開示リクエストを送れます。"
   },
   "orgHero.subTitle2": {
-    "message": "この無料の独立したサービスを使って、{name}にデータ削除またはアクセスリクエストを送信できます。"
+    "message": "{name} に、法的拘束力のあるリクエストをご自身のメールから送れます。無料で独立した、非営利団体による運営です。"
   },
   "orgHero.subTitleNewOrg": {
-    "message": "この無料の独立したサービスを使って、企業や団体に個人データの削除またはコピーの送付を求めることができます。"
+    "message": "下に組織の情報を入力すると、リクエストを作成します。無料で独立した、非営利団体による運営です。"
   },
   "orgHero.title": {
     "message": "{domain} アカウントを削除するか、データをリクエストしてください。"
   },
   "orgSteps.fillBody": {
-    "message": "リクエストの種類を選び、お名前を入力してください。"
+    "message": "削除かデータのコピーかを選び、お名前を入力します。"
   },
   "orgSteps.fillTitle": {
     "message": "フォームに入力する"
   },
   "orgSteps.followUpBody": {
-    "message": "スマートフォローアップアシスタンスを有効にすると、リマインダーやデータ保護機関への苦情を送るべき時期をメールでお知らせします。"
+    "message": "スマートフォローアップをオンにすると、リマインダーを送る時期やデータ保護機関に苦情を申し立てる時期にメールでお知らせします。"
   },
   "orgSteps.followUpTitle": {
     "message": "返信がない場合もサポート"
@@ -624,70 +618,70 @@
     "message": "ご自身のメールから送信する"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "企業や団体を確実にあなたのリクエストに従わせるため、アクションが必要となる時点で企業や団体に対してリマインダーメールを送信します。リマインダーメールを送信するか、地域のデータ保護機関にエスカレーションするかは、選択することができます。"
+    "message": "対応が必要な時期にメールでお知らせします。そのあと、リマインダーを送るか、データ保護機関に苦情を申し立てるかをお選びいただけます。"
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>このオプションを選択することにより、あなたは私たちに対して、次の個人情報の処理・保存を同意したことになります: 電子メールアドレス、名前、およびリクエストメールの本文。このリクエストに関連するすべての個人情報は、特に指定しない限り、120 日以内に私たちのシステムから自動的に削除されます。データをすぐに削除することも選択できます。これらの情報は、リクエストメールの CC フィールドに特別なメール アドレスを追加することで自動的に収集されます。</strong>"
+    "message": "<strong>「はい」を選ぶと、メールアドレス、お名前、リクエストメールの本文を私たちが保存することに同意したものとみなされます。リクエストメールが私たち専用のアドレスにコピー（CC）されるため、これらを受け取ります。特に指示がない限り、すべて120日以内に削除します。ご自身でいつでも削除することもできます。</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "スマートフォローアップアシスタンスを有効にする"
+    "message": "スマートフォローアップをオンにしますか。"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "必要に応じて、企業や団体が彼らの情報システム上であなたのデータを特定するために使う追加の情報（例えば、顧客IDや口座番号等）を提供することができます。<strong>組織がまだ持っていない個人情報やパスワードを記載しないように注意してください。</strong>"
+    "message": "ユーザー名、顧客ID、アカウント番号があると、組織があなたのデータを見つけやすくなります。<strong>パスワードや、組織がまだ知らないあなたの情報は、決して伝えないでください。</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
     "message": "いいえ、自分で管理します"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "はい、フォローアップの手順をメールしてください"
+    "message": "はい、対応が必要な時期にメールしてください"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "自分のデータのコピーを送信する"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "企業や団体のドメイン名を入力してください (例: google.co.uk または facebook.com)。"
+    "message": "アドレスのみ入力します。例: facebook.com"
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "企業や団体のドメイン"
+    "message": "組織のウェブサイト"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "企業や団体のメールアドレス"
+    "message": "組織のプライバシー担当メール"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "連絡したい企業や団体の名前を入力してください。"
+    "message": "連絡したい組織です。"
   },
   "personalInfoForm.companyNameLabel": {
     "message": "企業や団体の組織名"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "GDPR・CCPA・プライバシー・その他法的リクエストの担当者・担当部署のメールアドレスを入力してください。 通常、この情報は企業や団体のウェブサイト上の、プライバシーポリシー・利用規約・お問い合わせページなどで確認できます。"
+    "message": "プライバシーや法的リクエストを扱うアドレスです。通常は、組織のプライバシーポリシーか連絡先ページに載っています。"
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "データを削除する"
   },
   "personalInfoForm.headline": {
-    "message": "フォームに入力して、確認して送信できるリクエストメールを作成します。"
+    "message": "フォームに入力してください。送信前に、メールの内容を確認できます。"
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "企業・団体があなたを特定するための追加情報（任意）"
+    "message": "あなたを特定できるその他の情報（任意）"
   },
   "personalInfoForm.nameHelper": {
-    "message": "企業や団体が、彼らの情報システム上であなたを特定するために使用する情報です。"
+    "message": "組織はこれを使ってあなたのアカウントを探します。"
   },
   "personalInfoForm.nameLabel": {
     "message": "氏名（フルネーム）"
   },
   "personalInfoForm.regulationType": {
-    "message": "データ保護法の種類"
+    "message": "法律"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "特別な理由がなければ、現在の居住地に基づいてデータ保護法の種類を選択してください。"
+    "message": "特別な理由がなければ、お住まいの地域のものを選んでください。"
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "リクエストタイプ"
   },
   "personalInfoForm.sendButton": {
-    "message": "内容を確認して送信する"
+    "message": "内容を確認して送信"
   },
   "personalInfoForm.sendHint": {
     "message": "リクエストは {email} 宛てに、ご自身のメールで開きます。送信ボタンを押すまで何も送られません。"
@@ -699,7 +693,7 @@
     "message": "サポート"
   },
   "personalInfoForm.validDomain": {
-    "message": "ドメインのみを入力してください（例: example.com）"
+    "message": "ウェブサイトのアドレスのみ入力してください。例: example.com"
   },
   "personalInfoForm.validEmail": {
     "message": "有効なメールアドレスを入力してください。"
@@ -810,46 +804,46 @@
     "message": "私たちは、当社のサービスを使用している人々からのフィードバックに基づいてプライバシーアラートを設計しました。 これは、当社の研究チームによって選ばれた最悪の企業から選ばれることを選ぶことによって、月に5分しか費やすことなく、オンラインプライバシーを向上させる簡単な方法です。"
   },
   "request.description": {
-    "message": "Your Digital Rights で送信した {regulationType} リクエストの詳細を表示します。"
+    "message": "YourDigitalRights.org で送信された {regulationType} リクエストの状況です。"
   },
   "request.details.date": {
-    "message": "リクエストメールの日付:"
+    "message": "リクエスト送信日"
   },
   "request.details.escalationDate": {
-    "message": "エスカレーションメールの送信日:"
+    "message": "苦情送信日"
   },
   "request.details.header": {
     "message": "リクエストの詳細"
   },
   "request.details.hide.escalation": {
-    "message": "エスカレーションメールを隠す"
+    "message": "苦情メールを隠す"
   },
   "request.details.hide.reminder": {
-    "message": "リマインダーメールを非表示"
+    "message": "リマインダーメールを隠す"
   },
   "request.details.hide.request": {
-    "message": "リクエストメールを非表示"
+    "message": "リクエストメールを隠す"
   },
   "request.details.name": {
-    "message": "要求者:"
+    "message": "依頼者"
   },
   "request.details.nowDetails": {
-    "message": "リクエストの詳細は現在ご利用いただけません。メールを送信後、ページを更新してください。"
+    "message": "表示できる内容はまだありません。リクエストメールを送信してから、このページを更新してください。"
   },
   "request.details.organization": {
-    "message": "受信者:"
+    "message": "送信先"
   },
   "request.details.regulation": {
-    "message": "規制:"
+    "message": "法律"
   },
   "request.details.reminderDate": {
-    "message": "リマインダーメールの送信日:"
+    "message": "リマインダー送信日"
   },
   "request.details.sentTo": {
-    "message": "送信先のメールアドレス:"
+    "message": "送信先（メール）"
   },
   "request.details.show.escalation": {
-    "message": "エスカレーションメールを表示"
+    "message": "苦情メールを表示"
   },
   "request.details.show.reminder": {
     "message": "リマインダーメールを表示"
@@ -858,52 +852,64 @@
     "message": "リクエストメールを表示"
   },
   "request.details.type": {
-    "message": "リクエストの種類:"
+    "message": "リクエストの種類"
+  },
+  "request.details.typeAccess": {
+    "message": "開示"
+  },
+  "request.details.typeDeletion": {
+    "message": "削除"
   },
   "request.hero.declined": {
-    "message": "拒否されたリクエスト"
+    "message": "拒否"
   },
   "request.hero.declinedRequest": {
-    "message": "{companyName} はあなたのリクエストを拒否しました。"
+    "message": "{companyName} はリクエストを拒否しました。"
   },
   "request.hero.didNotReply": {
-    "message": "{companyName} はまだ返信していません。"
+    "message": "{companyName} からはまだ返信がありません。"
   },
   "request.hero.domainTitle": {
-    "message": "ドメイン:"
+    "message": "組織"
   },
   "request.hero.handledPartially": {
-    "message": "部分的に処理されたリクエスト"
+    "message": "一部対応"
   },
   "request.hero.handledRequest": {
-    "message": "{companyName} があなたのリクエストを処理しました。"
+    "message": "{companyName} はご依頼どおりに対応しました。"
   },
   "request.hero.handledSuccessfully": {
-    "message": "正常に処理されました"
+    "message": "対応済み"
   },
-  "request.hero.header": {
-    "message": "{requestType} へのデータ {companyName} リクエスト"
+  "request.hero.headerAccess": {
+    "message": "{companyName} への開示リクエスト"
+  },
+  "request.hero.headerDeletion": {
+    "message": "{companyName} への削除リクエスト"
   },
   "request.hero.noReply": {
     "message": "返信なし"
   },
   "request.hero.partiallyHandled": {
-    "message": "{companyName} があなたのリクエストを部分的に処理しました。"
+    "message": "{companyName} はご依頼の一部に対応しました。"
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "リファレンス："
+    "message": "参照番号"
   },
   "request.hero.requestNotSent": {
-    "message": "リクエストメールを送ってページを更新してください"
+    "message": "まだ送信されていません。リクエストメールを送信してから、このページを更新してください。"
   },
   "request.hero.requestStatus": {
-    "message": "リクエストの状況:"
+    "message": "状況"
+  },
+  "request.hero.statusQuestion": {
+    "message": "{companyName} はどう対応しましたか。"
   },
   "request.next.circumstancesToDecline": {
-    "message": "特定の例外的な状況では、企業・団体が適法にあなたのリクエストを拒否することが認められています。"
+    "message": "法律では、いくつかのケースで組織は拒否できます。"
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>当該個人データの存否が明らかになることにより、本人又は第三者の生命、身体又は財産に危害が及ぶおそれがあるもの</li><li>当該個人データの存否が明らかになることにより、違法又は不当な行為を助長し、又は誘発するおそれがあるもの</li><li>当該個人データの存否が明らかになることにより、国の安全が害されるおそれ、他国若しくは国際機関との信頼関係が損なわれるおそれ又は他国若しくは国際機関との交渉上不利益を被るおそれがあるもの</li><li>当該個人データの存否が明らかになることにより、犯罪の予防、鎮圧又は捜査その他の公共の安全と秩序の維持に支障が及ぶおそれがあるもの</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>HIPAAで保護された健康情報</li><li>合衆国法律集32編1章における健康情報</li><li>合衆国法律集42編290dd-2章における患者特定情報</li><li>Identifiable private information for purposes of the federal policy for the protection of human subjects under 45 C.F.R. Part 46; identifiable private information that is otherwise information collected as part of human subjects research pursuant to the good clinical practice guidelines issued by The International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use; the protection of human subjects under 21 C.F.R. Parts 6, 50, and 56, or personal data used or shared in research conducted in accordance with the requirements set forth in this chapter, or other research conducted in accordance with applicable law;</li> <li>the federal Health Care Quality Improvement Act of 1986 (42 U.S.C. § 11101 et seq.)に基づき作成された情報および文書</li><li>the federal Patient Safety and Quality Improvement Act (42 U.S.C. § 299b-21 et seq.)における患者の安全管理のための作業成果物</li><li>本条の各号に記載された医療関連情報から派生した情報で、HIPAAに基づく非識別化の要件に従って非識別化されたもの</li><li>HIPAAの適用対象主体及びその事業協力者または合衆国法律集42編290dd-2章により定められる事業及び適格役務提供組織により管理される情報であって、本項各号により例外指定される情報に由来し、不可分に一体化し、またはこれと同様に扱われる情報</li><li> HIPAAによって認可された公衆衛生活動および目的のためにのみ使用される情報</li><li>消費者報告書で使用するための情報を提供する消費者報告機関および消費者報報告書の使用者による、消費者の信用力、信用状態、信用能力、性格、一般的評判、個人的特徴、または生活様式に関わる個人情報の収集、維持、開示、販売、通信、または使用。ただし、かかる活動が連邦公正信用報告法（15 U.S.C. § 1681 et seq）によって許可されている範囲に限る</li> <li>the federal Driver's Privacy Protection Act of 1994 (18 U.S.C. § 2721 et seq.)に基づき収集、処理、販売、または開示された個人データ</li><li>the federal Family Educational Rights and Privacy Act (20 U.S.C. § 1232g et seq.)の規制を受ける個人データ</li> <li>the federal Farm Credit Act (12 U.S.C. § 2001 et seq.)に基づき収集、処理、譲渡、開示された個人データ</li><li> (i) データ管理者、処理者または第三者の職に応募し、在職し、またはその代理人ないし業務を請け負う間に処理し、維持された情報（ただし、その職務の範囲で収集され、使われた情報に限る）\n(ii)本条各号に定める人物の緊急連絡先として処理され、維持された情報であって、緊急時の連絡に使われる情報\n(iii)本条各号に定める人物に関する別の人物の利益を管理を維持するために必要な情報であって、そのような利益を管理する目的で使われる情報\n </li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "リクエストを { authorityLong } ({authorityShort} ) にエスカレーションすることを推奨します。"
+    "message": "データ保護機関である {authorityLong}（{authorityShort}）への苦情申し立てをおすすめします。"
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "{ companyName } があなたのリクエストに適切に対応していないと考える場合、リクエストを{ authorityLong }（{authorityShort}）にエスカレーションすることを推奨します。"
+    "message": "{companyName} がご依頼のすべてに対応すべきだったとお考えなら、{authorityLong}（{authorityShort}）への苦情申し立てをおすすめします。"
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "リクエストを {dpaLong} ({dpaShort}) をエスカレーションしました。エスカレーション先の機関と直接連絡を取るようお願いします。私たちがお手伝いできるのはここまでとなります。"
+    "message": "苦情は {dpaLong}（{dpaShort}）に届いています。ここからは、直接やり取りしてください。私たちがお手伝いできるのはここまでです。"
   },
   "request.next.esclateButton": {
-    "message": "{ authority } にエスカレーション"
+    "message": "{authority} に苦情を申し立てる"
   },
   "request.next.findOutMore": {
-    "message": "どのような状況が例外として認められるかを確認する"
+    "message": "これらのケースについて読む"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "{regulationType} によれば、企業や団体は { timeLimit } 日の間にリクエストに返信すれば良いことになっています。"
+    "message": "{regulationType} では、組織は {timeLimit} 日以内に返信する必要があります。"
   },
   "request.next.reminderButton": {
-    "message": "企業・団体にリマインダーメールを送信する"
+    "message": "リマインダーを送る"
   },
   "request.next.selectTheOptions1": {
-    "message": "以下のオプションから選択してください："
+    "message": "選択肢:"
   },
   "request.next.selectTheOptions2": {
-    "message": "さらにアクションを起こしたい場合は、以下のオプションから選択してください:"
+    "message": "さらに対応したい場合:"
   },
   "request.next.selectTheOptions3": {
-    "message": "待ちたくない場合は、以下のオプションから選択してください:"
+    "message": "待ちたくない場合:"
   },
   "request.next.sendAReminderEmail": {
-    "message": "企業・団体にリマインダーメールを送信することを推奨します。"
+    "message": "リマインダーの送信をおすすめします。期限が過ぎています。"
   },
   "request.next.waitUntilXDays": {
-    "message": "企業・団体がリクエストを処理するまで、 { timeLimit } 日間お待ちください。"
+    "message": "待つことをおすすめします。組織には、{timeLimit} 日の期限内に返信する時間がまだあります。"
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "リクエストの送信日から { timeLimit } 日が経過するまで待って、リマインダーメールに従って企業・団体がリクエストを処理する時間を与えることを推奨します。"
+    "message": "待つことをおすすめします。リマインダーへの対応のため、最初のリクエストから {timeLimit} 日後まで組織に時間を与えてください。"
   },
   "request.next.whatsNext": {
-    "message": "次にやること"
+    "message": "次にすること"
   },
   "request.success": {
-    "message": "おめでとうございます。 { companyName } さんがあなたのリクエストに成功しました。 お客様の個人データは、元のリクエストから120日以内に自動的に削除されます。 あるいはformat@@0今すぐ個人データを <a>削除</a>することもできます。"
+    "message": "{companyName} はご依頼どおりに対応しました。このリクエストについて保有しているデータは、送信日から120日以内に削除します。<a>今すぐ削除する</a>こともできます。"
   },
   "request.timeline.esclateTo": {
-    "message": "リクエストをエスカレーション"
+    "message": "データ保護機関に苦情を申し立てる"
   },
   "request.timeline.reminderSent": {
     "message": "リマインダーを送信しました"
@@ -1053,10 +1059,10 @@
     "message": "リクエストが送信されました"
   },
   "request.timeline.requestTimeline": {
-    "message": "リクエストのタイムライン"
+    "message": "タイムライン"
   },
   "request.timeline.sendEscalation": {
-    "message": "送信済みのエスカレーション"
+    "message": "苦情送信"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {今日} =1 {明日} other {# 日後には}}"
@@ -1077,55 +1083,55 @@
     "message": "{days, plural, =0 {今日} =1 {昨日} other {#日前}}"
   },
   "request.title": {
-    "message": "{regulationType} リクエストの詳細"
+    "message": "あなたの {regulationType} リクエスト"
   },
   "requestEscalation.complaint": {
-    "message": "追加情報"
+    "message": "問題の内容"
   },
   "requestEscalation.complaintText": {
-    "message": "企業・団体のリクエストに対する理由に不満な理由をお知らせください。"
+    "message": "組織のリクエストへの対応に満足できない理由を書いてください。"
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "エスカレーションの送信フォームを開く"
+    "message": "苦情フォームを開く"
   },
   "requestEscalation.formDisclamer": {
-    "message": "エスカレーションを実行するには、 {authority} のウェブサイトでフォームを入力する必要があります。 下のボタンをクリックして、新しいタブでフォームを開きます。"
+    "message": "{authority} は、ウェブサイト上のフォームで苦情を受け付けています。ボタンを押すと新しいタブで開きます。"
   },
   "requestEscalation.geography": {
-    "message": "居住地"
+    "message": "お住まいの地域"
   },
   "requestEscalation.geographyText ": {
-    "message": "居住地を選択してください"
+    "message": "お住まいの地域を選択"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "リクエストをエスカレーションするには、 {authority} on {phone} に電話してください。"
+    "message": "{authority} は、電話で苦情を受け付けています。{phone} にお電話ください。"
   },
   "requestEscalation.submit": {
-    "message": "内容を確認して送信する"
+    "message": "内容を確認して送信"
   },
   "search.companyPlaceholder": {
     "message": "企業・団体を検索"
   },
   "search.noResults": {
-    "message": "お探しの企業・団体が見つかりませんか？"
+    "message": "見つかりませんか。"
   },
   "search.noResultsMore": {
-    "message": "ここをクリックして追加します"
+    "message": "組織を自分で追加する"
   },
   "sendEmailButton.choose": {
     "message": "送信方法を選択"
   },
   "sendEmailButton.copy": {
-    "message": "メールのテキストをクリップボードにコピー"
+    "message": "メール本文をコピー"
   },
   "sendEmailButton.default": {
-    "message": "デフォルトのメールクライアントで開く"
+    "message": "お使いのメールアプリ"
   },
   "sendEmailButton.gmail": {
-    "message": "Gmailで開く"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "Yahooメールで開く"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "Chrome用にダウンロード"
@@ -1191,39 +1197,39 @@
     "message": "現在、統計情報を表示できません。しばらくしてから再度お試しください。"
   },
   "subscribe.alertsOneLiner1": {
-    "message": "オンラインの脅威に先立って、プライバシーアラートで個人データを管理しましょう！ 当社のニュースレターは、最新の専門家のアドバイス、ヒント、およびデジタル世界のプライバシーを保護するためのトリックを提供します。 今すぐ購読して通知を受け取り、力を与えてください！"
+    "message": "個人データを守るためのニュースレターです。実用的なアドバイスと、状況が変わったときの対処をお届けします。"
   },
   "subscribe.title": {
-    "message": "プライバシー通知を購読しましょう！"
+    "message": "プライバシー通知を受け取る"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "クリップボードにコピーされました。あとはメールに貼り付けて、再び送信をクリックするだけです。"
+  "thankyou.copyAccess": {
+    "message": "開示リクエストをコピーしました。新しいメールに貼り付け、内容を読んで送信を押してください。"
   },
-  "thankyou.copyPart1Email": {
-    "message": "電子メールアプリケーションで開いているはずです。メールを確認し、送信ボタンをクリックするだけです。"
+  "thankyou.copyDeletion": {
+    "message": "削除リクエストをコピーしました。新しいメールに貼り付け、内容を読んで送信を押してください。"
   },
   "thankyou.description": {
-    "message": "ありがとうございます"
+    "message": "リクエストの送信準備ができました。"
   },
   "thankyou.donation": {
-    "message": "<a>寄付</a> により、長期的な金融の安定と独立性を確保するために、このサービスを無料にしてください。"
+    "message": "YourDigitalRights.org をご利用いただきありがとうございます。無料なのは、寄付してくださる方がいるからです。お役に立てたなら、<a>寄付をお願いします</a>。"
+  },
+  "thankyou.emailAccess": {
+    "message": "開示リクエストがメールアプリで開きました。内容を読んで送信を押してください。まだ何も送信されていません。"
+  },
+  "thankyou.emailDeletion": {
+    "message": "削除リクエストがメールアプリで開きました。内容を読んで送信を押してください。まだ何も送信されていません。"
   },
   "thankyou.findCompany": {
     "message": "別の企業・団体を探す"
   },
   "thankyou.howLongToReply": {
-    "message": "組織は {days} に準拠しており、あなたの身元を確認するために追加情報を要求する場合があります。"
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "アクセスリクエスト"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "削除リクエスト"
+    "message": "組織が対応する期限は <em>{days, plural, other {#日}}</em>です。先に本人確認を求められることがあります。"
   },
   "thankyou.seotitle": {
-    "message": "ありがとうございます"
+    "message": "リクエストの準備ができました"
   },
   "thankyou.title": {
-    "message": "ありがとうございます！"
+    "message": "あと1ステップ：送信を押してください"
   }
 }

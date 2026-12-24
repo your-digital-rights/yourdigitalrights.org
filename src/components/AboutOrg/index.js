@@ -17,7 +17,7 @@ const AboutOrg = ({ selectedCompany }) => {
       title={<FormattedMessage id="aboutOrg.details" defaultMessage="About {org}" values={{ org: selectedCompany.name }} />}
     >
       <dl id="about-detail-text">
-        <FactRow label={<FormattedMessage id="aboutOrg.email" defaultMessage="Email:">{noColon}</FormattedMessage>}>
+        <FactRow label={<FormattedMessage id="aboutOrg.email" defaultMessage="Privacy email">{noColon}</FormattedMessage>}>
           <a className={linkClass} target="_blank" rel="noreferrer noopener" href={`mailto:${selectedCompany.email}`}>
             {selectedCompany.email}
           </a>
@@ -26,7 +26,7 @@ const AboutOrg = ({ selectedCompany }) => {
           <FactRow label={<FormattedMessage id="footer.privacyPolicy" defaultMessage="<a>Privacy Policy</a>" values={{ a: (txt) => txt }} />}>
             <FormattedMessage
               id="aboutOrg.privacyPolicy"
-              defaultMessage="View {org}'s <a>Privacy Policy</a>"
+              defaultMessage="Read {org}'s <a>privacy policy</a>"
               values={{
                 org: selectedCompany.name,
                 a: (txt) => (
@@ -45,16 +45,16 @@ const AboutOrg = ({ selectedCompany }) => {
           </FactRow>
         )}
         {has(selectedCompany.industries) && (
-          <FactRow label={<FormattedMessage id="aboutOrg.industry" defaultMessage="Industry:">{noColon}</FormattedMessage>}>{selectedCompany.industries}</FactRow>
+          <FactRow label={<FormattedMessage id="aboutOrg.industry" defaultMessage="Industry">{noColon}</FormattedMessage>}>{selectedCompany.industries}</FactRow>
         )}
         {has(selectedCompany.type) && (
-          <FactRow label={<FormattedMessage id="aboutOrg.type" defaultMessage="Company Type:">{noColon}</FormattedMessage>}>{selectedCompany.type}</FactRow>
+          <FactRow label={<FormattedMessage id="aboutOrg.type" defaultMessage="Type">{noColon}</FormattedMessage>}>{selectedCompany.type}</FactRow>
         )}
         {has(selectedCompany.headquarters) && (
-          <FactRow label={<FormattedMessage id="aboutOrg.headquarters" defaultMessage="Headquarters:">{noColon}</FormattedMessage>}>{selectedCompany.headquarters}</FactRow>
+          <FactRow label={<FormattedMessage id="aboutOrg.headquarters" defaultMessage="Headquarters">{noColon}</FormattedMessage>}>{selectedCompany.headquarters}</FactRow>
         )}
         {has(selectedCompany.founded) && (
-          <FactRow label={<FormattedMessage id="aboutOrg.founded" defaultMessage="Founded:">{noColon}</FormattedMessage>}>{selectedCompany.founded}</FactRow>
+          <FactRow label={<FormattedMessage id="aboutOrg.founded" defaultMessage="Founded">{noColon}</FormattedMessage>}>{selectedCompany.founded}</FactRow>
         )}
       </dl>
     </ReportSection>
@@ -97,7 +97,7 @@ export const OrgProfile = ({ selectedCompany }) => {
         {has(selectedCompany.specialties) && (
           <p>
             <strong className="font-bold text-ink">
-              <FormattedMessage id="aboutOrg.specialties" defaultMessage="Company Specialties:" />
+              <FormattedMessage id="aboutOrg.specialties" defaultMessage="Specialties" />
             </strong>{" "}
             {selectedCompany.specialties}
           </p>

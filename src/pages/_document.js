@@ -12,7 +12,7 @@ export default function MyDocument() {
   const isProduction = process.env.NODE_ENV === "production";
 
   return (
-    <Html lang="en">
+    <Html>
       <Head>
         <meta
           name="theme-color"

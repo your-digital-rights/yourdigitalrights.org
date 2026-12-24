@@ -231,52 +231,10 @@
       "value": "サービスを無料または割引価格で提供し、私たちのオープンソースの取り組みを支援してくださっている以下の組織に感謝いたします:"
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410,000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "世界中の企業や団体に送信されたデータリクエスト"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1,800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "規制当局に申し立てられた苦情"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41,000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "データベースに登録されている企業"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1,000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "DataBrokersWatch.orgで追跡しているデータブローカー"
     }
   ],
   "about.supportText": [
@@ -338,43 +296,61 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "メール:"
+      "value": "プライバシー担当メール"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "設立日時:"
+      "value": "設立"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "本社:"
+      "value": "本社所在地"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "業界:"
+      "value": "業種"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
+      "type": 1,
+      "value": "org"
+    },
+    {
       "type": 0,
-      "value": "プライバシーポリシー:"
+      "value": " の"
+    },
+    {
+      "children": [
+        {
+          "type": 0,
+          "value": "プライバシーポリシー"
+        }
+      ],
+      "type": 8,
+      "value": "a"
+    },
+    {
+      "type": 0,
+      "value": "を読む"
     }
   ],
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "会社特産品:"
+      "value": "得意分野"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "会社タイプ:"
+      "value": "種類"
     }
   ],
   "contribute.creadit": [
@@ -530,19 +506,19 @@
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "このリクエスト"
+      "value": "このリクエストのみ"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "すべてのリクエストに関連付けられた個人データを正常に削除しました。"
+      "value": "完了しました。すべてのリクエストについて保有していたデータを削除しました。"
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "このリクエストに関連付けられた個人データを正常に削除しました。"
+      "value": "完了しました。このリクエストについて保有していたデータを削除しました。"
     }
   ],
   "deletePII.heading": [
@@ -554,7 +530,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "お客様の個人データは、リクエストが行われた120日後に自動的に削除されますが、今すぐデータを削除することができます。 このリクエストに関連付けられているデータを削除しますか（ref: "
+      "value": "リクエストに関するデータは、送信から120日後に削除します。今すぐ削除することもできます。このリクエスト（"
     },
     {
       "type": 1,
@@ -562,7 +538,7 @@
     },
     {
       "type": 0,
-      "value": "）、またはすべてのリクエストを削除しますか？"
+      "value": "）のデータだけを削除しますか。それともすべてのリクエストのデータを削除しますか。"
     }
   ],
   "deletemydata.description": [
@@ -828,25 +804,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "YourDigitalRights.org は、インターネット上でのプライバシーのコントロールをあなたの手に取り戻すことを助ける無料のサービスで、企業や団体に対してあなたに関する個人データの削除や開示を簡単にする機能があります。私たちはこれを、様々なデータ保護関連法令に定められたデータの削除・開示請求の手続きを自動化することで実現しています。企業や団体に対するリクエストの送信に加え、それらのリクエストがあなたの希望に沿うかたちで解決されることを手助けします。"
+      "value": "組織に対して、あなたの個人データの削除や、そのコピーの送付を求めるための無料サービスです。データ保護法は、この2つの権利をあなたに与えています。リクエストは私たちが作成し、組織が応じない場合のフォローアップもお手伝いできます。"
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "個別のデータリクエストや企業・団体との間での出来事について、個人的なサポートを提供することはできないことをご理解ください。私たちは、いくつかの企業や団体が極めて非協力的な対応に終止することを認識していますが、残念ながら、このようなメールへの対応はできず、返信もできません。"
+      "value": "個別のリクエストや特定の組織に関するご相談には対応できず、そのようなメールにも返信しておりません。"
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "その他すべてのリクエストについては、 "
+      "value": "それ以外のご用件は、"
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "メールアドレス"
+          "value": "メールでお問い合わせ"
         }
       ],
       "type": 8,
@@ -854,20 +830,16 @@
     },
     {
       "type": 0,
-      "value": " からお問い合わせください。"
+      "value": "ください。"
     }
   ],
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "はい、お願いします！"
+      "value": "はい。"
     }
   ],
   "faq.body.contribute.2": [
-    {
-      "type": 0,
-      "value": "私たちは、 "
-    },
     {
       "children": [
         {
@@ -880,19 +852,19 @@
     },
     {
       "type": 0,
-      "value": " によって長期的な財政的安定性と独立を確保しています。ここで貢献することができます。"
+      "value": "のおかげで、このサービスは無料で独立した状態を保てています。"
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "不具合の報告や、開発作業への協力、もしくは研究活動での参加をご希望の方は、 "
+      "value": "不具合の報告、サービス開発への協力、研究での利用をご希望の方は、"
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "このページ"
+          "value": "協力のページ"
         }
       ],
       "type": 8,
@@ -900,111 +872,140 @@
     },
     {
       "type": 0,
-      "value": " の情報を参照してご連絡ください。"
+      "value": "をご覧ください。"
     }
   ],
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "データ保護法は、組織による個人情報の処理に関して個人を保護します。 これらの法律は、個人情報を処理する際に組織が負う責任を定義し、データの主体に対して、自分のデータに関する特定の権利を付与します。 多くの国がデータ保護法を持ち、一部の国はより進んだ保護を提供しています。"
+      "value": "組織があなたの個人データをどう扱うかを定め、データの削除やコピーの取得といった権利をあなたに与える法律です。多くの国にあります。保護の手厚さは法律によって異なります。"
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "データ保護法は、政府の規制機関に苦情を申し立てたり、組織を訴えること（私的な訴訟権と呼ばれます）ができるようにすることなどを含む、様々なエスカレーションメカニズムを提供します。"
+      "value": "政府のデータ保護機関に苦情を申し立てることができます。地域によっては、組織を提訴することもできます。"
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "複雑に聞こえても安心してください。私たちが助けになります。このサービスからデータに関するリクエストを送信する際に、「スマートフォローアップアシスタント」のオプションを有効にすると、企業や団体があなたのリクエストを受け付けない場合の最適化されたアドバイスを受け取ることができます。私たちは、あなたが組織と連絡を取り、必要に応じて政府の規制機関にエスカレーションすることを助けます。"
+      "value": "前者は私たちがお手伝いできます。リクエストの送信時にスマートフォローアップをオンにすると、リマインダーを送る時期や苦情を申し立てる時期にメールでお知らせし、申し立てもお手伝いします。"
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "組織を選択し、短いフォームに入力した後、選択した組織に宛てたリクエストメールが送信されます。 メールを確認して送信するためのメールアプリが開きます。リクエストがあなたの希望通りに処理されるように、何通かのフォローアップメールを送ることもできます。これには、企業・団体に対してリマインダーのメールを送ったり、政府の規制期間にエスカレーションするメールを送ることも含まれます。"
+      "value": "組織を選び、短いフォームに入力します。その組織宛てのリクエストメールを私たちが作成し、お使いのメールアプリで開きますので、内容を確認して送信してください。スマートフォローアップをオンにすると、リマインダーを送る時期やデータ保護機関に苦情を申し立てる時期にメールでお知らせします。"
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "私たちは、人々が個人情報にアクセスし、削除する権利を付与するすべてのデータ保護法をサポートしたいと考えています。サポートを追加してほしいデータ保護法がある場合は、 "
+      "value": "データの削除やコピーを求める権利を与えるすべての法律に対応することを目指しています。追加してほしい法律があれば、"
     },
     {
       "children": [
+        {
+          "type": 0,
+          "value": "お問い合わせ"
+        }
       ],
       "type": 8,
       "value": "a"
     },
     {
       "type": 0,
-      "value": " までお問い合わせください。"
+      "value": "ください。"
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "データ保護法は、企業や団体に対して、特定の例外的な状況に限定して、個人情報の削除を拒むことを認めています。 ここに一般的な例をいくつか挙げますが、詳細については具体的な法律を参照する必要があります:"
+      "value": "場合によっては可能です。法律では、いくつかのケースで組織が削除リクエストを拒否できるとされています。ご自身に適用される法律を確認してください。よくある例です。"
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "企業や団体が、あなたのデータを保持することが法律によって義務付けられている場合 （例えば、金融機関は、マネーロンダリング防止規制を遵守するために、あなたの取引の記録を保管する必要があります）"
+      "value": "法律でデータの保管が義務付けられている場合。たとえば銀行の取引記録です。"
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "表現と情報の自由を実現するために、あなたのデータを保持することが必要な場合（ジャーナリズムや学術、芸術、文学目的を含みます）"
+      "value": "表現の自由と情報の自由。報道、研究、芸術、文学を含みます。"
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "公衆衛生上の理由であなたのデータを保持することが必要な場合"
+      "value": "公衆衛生。"
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "法的な主張を成立させたり、行使したり、または維持するためにあなたのデータを保持することが必要な場合"
+      "value": "組織が法的請求のためにデータを必要とする場合。"
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "データを消去することにより、科学的・歴史的研究、または公衆の利益になるアーカイブを妨げることになる場合"
+      "value": "公益のための研究や保存で、削除すると支障が出る場合。"
     }
   ],
   "faq.body.regulations.1": [
     {
       "type": 0,
-      "value": "新たなデータ保護法のサポートをご希望の場合は、 "
+      "value": "ほかの法律の追加にご協力いただける方は、"
     },
     {
       "children": [
+        {
+          "type": 0,
+          "value": "お問い合わせ"
+        }
       ],
       "type": 8,
       "value": "a"
     },
     {
       "type": 0,
-      "value": " までお問い合わせください。"
+      "value": "ください。"
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": "日"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
     {
       "type": 0,
-      "value": "居住地"
+      "value": "地域"
     }
   ],
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "フルネーム"
+      "value": "法律"
     }
   ],
   "faq.body.regulations.short-name": [
@@ -1016,13 +1017,13 @@
   "faq.body.regulations.timelimit": [
     {
       "type": 0,
-      "value": "返信までの時間"
+      "value": "返信期限"
     }
   ],
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "私たちは2種類のリクエストをサポートしています:"
+      "value": "2種類あります。"
     }
   ],
   "faq.body.requests.1.1": [
@@ -1030,7 +1031,7 @@
       "children": [
         {
           "type": 0,
-          "value": "データ削除リクエスト"
+          "value": "削除リクエスト"
         }
       ],
       "type": 8,
@@ -1038,7 +1039,7 @@
     },
     {
       "type": 0,
-      "value": " (消去要求または忘れられる要求としても知られています) により、組織に個人情報の削除を依頼することができます。"
+      "value": "（消去要求、忘れられる権利に基づくリクエストとも呼ばれます）は、組織にあなたの個人データの削除を求めるものです。"
     }
   ],
   "faq.body.requests.1.2": [
@@ -1054,19 +1055,15 @@
     },
     {
       "type": 0,
-      "value": " （データ主体によるリクエスト、 SAR とも言われます） により、企業や団体に対して、個人情報のコピーを提供するよう依頼することができます。"
+      "value": "（データ主体によるアクセス請求とも呼ばれます）は、組織にあなたの個人データのコピーを求めるものです。"
     }
   ],
   "faq.body.trust.1": [
     {
-      "type": 0,
-      "value": "私たちは"
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "Conscious Digitalという"
+          "value": "Conscious Digital"
         }
       ],
       "type": 8,
@@ -1074,13 +1071,13 @@
     },
     {
       "type": 0,
-      "value": "登録非営利団体です。私たちは透明性を信条としており、そのためこのサービスのソースコードは"
+      "value": "という登録済みの非営利団体です。コードは"
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "オープンソースとなって"
+          "value": "オープンソース"
         }
       ],
       "type": 8,
@@ -1088,13 +1085,13 @@
     },
     {
       "type": 0,
-      "value": "います。2022年10月現在、私たちは個人が様々な組織に10万件以上の要望を提出する手助けをしてきました。"
+      "value": "なので、誰でも動作を確認できます。これまでに41万件を超えるリクエストが送られています。"
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "当社は独立しており、利用者の個人情報を販売することはなく、データリクエストの送信先として選択できるいずれの組織とも関係を持ちません。また、これらの組織との取引関係もありません。私たちは、皆さまの"
+      "value": "私たちは独立しています。あなたが連絡する組織とは無関係で、組織に何も販売せず、個人データも決して販売しません。運営資金は"
     },
     {
       "children": [
@@ -1108,13 +1105,13 @@
     },
     {
       "type": 0,
-      "value": "によって運営されています。"
+      "value": "でまかなわれています。"
     }
   ],
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "私たちは、デフォルトで、利用者のの個人情報を収集する必要がないように、このサービスを設計しました。特定のオプション機能が個人情報の提供を必要とする場合、私たちはこのデータを120日後に削除します。 詳細は "
+      "value": "既定では、このサービスは個人データを収集しません。スマートフォローアップをオンにした場合は、そのために必要なデータを保存し、120日後に削除します。"
     },
     {
       "children": [
@@ -1128,25 +1125,25 @@
     },
     {
       "type": 0,
-      "value": " をご覧ください。"
+      "value": "をご覧ください。"
     }
   ],
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "データ保護法は、なりすましを防止するため、データを開示・削除する組織に対し、リクエストを送信した個人の身元を確認することを義務づけています。ほとんどの法律では、検証方法はリクエストの対象となるデータの性質に比例させるよう求めています。例えば、インターネット上のコミュニティサイトでのメッセージ履歴のコピーを要求した場合、アカウントに関連付けられたメールアドレスを所有している簡単な確認で十分であるとされます。 一方、金融機関から取引履歴を要求した場合には、写真付き身分証明書や住所確認などの追加情報の提供を求めることが認められています。"
+      "value": "はい。組織は、リクエストが本当にあなた本人からのものかを確認しなければなりません。多くの法律では、確認の程度はデータに見合ったものとされています。フォーラムのアカウントならメールアドレスの確認で十分なはずですが、銀行が写真付きの身分証明書を求めるのは妥当です。"
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "ほとんどの場合、アカウントに関連付けられたメールアドレスを所有している簡単な確認で十分です。 このサービスを使用してリクエストを送信すると、メールアプリからメールが送信されるため、これによってこの本人確認を完了することができます。"
+      "value": "リクエストはあなた自身のメールから送られるため、基本的な本人確認はすでにできています。"
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "あなたの個人情報をさらに保護するため、私たちがあなたに代わって作成するリクエストでは、リクエストに含まれる個人情報をリクエストへの対応以外の目的で使用することを、企業や団体に対して明示的に禁止しています。"
+      "value": "私たちが作成するリクエストには、送られた情報をリクエストの処理以外の目的に使うことを禁じる内容も含まれています。"
     }
   ],
   "faq.heading.YDR": [
@@ -1158,13 +1155,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "さらに質問があります。どのように連絡すればいいですか？"
+      "value": "どうすれば連絡できますか。"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "素晴らしいサービスだと思うので、お手伝いしたいのですが"
+      "value": "協力できますか。"
     }
   ],
   "faq.heading.data-protection": [
@@ -1176,7 +1173,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "企業・団体が私のリクエストを完全に遵守してくれない場合は、どうすればよいですか？"
+      "value": "組織がリクエストを無視したり拒否したりしたらどうなりますか。"
     }
   ],
   "faq.heading.how": [
@@ -1200,31 +1197,31 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "どの国、州、規制がサポートされていますか？"
+      "value": "どの法律に対応していますか。"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "このサービスを利用して送信できるのはどのようなリクエストですか？"
+      "value": "どんなリクエストができますか。"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "このサービスを運営しているのは誰ですか？　信頼しても良いのでしょうか？"
+      "value": "運営しているのは誰で、信頼できますか。"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "ある企業（団体）から、個人情報の提供を求められています。これは合法ですか？　彼らは、私が提供した個人情報を目的外利用することもできるのでしょうか。"
+      "value": "組織から本人確認を求められました。許されることですか。"
     }
   ],
   "faq.title": [
     {
       "type": 0,
-      "value": "よく寄せられる質問"
+      "value": "よくある質問"
     }
   ],
   "footer.disclaimer": [
@@ -1288,7 +1285,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "企業や団体に、あなたのアカウントを削除させたり、個人情報のコピーを開示させましょう"
+      "value": "どの組織からでも、アカウントの削除やデータのコピーの取得ができます。"
     }
   ],
   "hero.heading": [
@@ -1300,19 +1297,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "多くの企業や団体が、あなたの同意なく、あなたの個人データを収集し、販売しています。 Your Digital Rights を使えば、無料でデータの削除と開示のリクエストを送信できます。まずは以下の企業や団体を検索してください。"
+      "value": "無料で、非営利団体が運営しています。組織を検索し、短いフォームに入力して、法的拘束力のあるリクエストをご自身のメールから送れます。"
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "件の苦情をデータ保護機関に申し立て"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "件のデータ保護法に対応"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "件の組織に連絡可能"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "件のリクエストを組織に送信"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "数字で見る"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "我々のスマートフォローアップアシスタントを使って組織があなたの要求に応えられるように 政府の規制当局への要求をエスカレートさせるのにも役立ちます"
+      "value": "スマートフォローアップをオンにすると、リマインダーを送る時期やデータ保護機関に苦情を申し立てる時期にメールでお知らせします。"
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "フォローアップ"
+      "value": "フォローアップ。"
     }
   ],
   "howItWorks.imgAlt": [
@@ -1324,25 +1351,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "このページの上部にある検索ボックスを使用している組織を検索します。"
+      "value": "あなたのデータを持つ組織を探します。"
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "検索"
+      "value": "検索。"
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "データの削除または開示を請求する組織"
+      "value": "短いフォームに入力します。法的なリクエストは私たちが作成し、ご自身のメールで開くので、そのまま送信できます。"
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "送信"
+      "value": "送信。"
     }
   ],
   "howItWorks.title": [
@@ -1352,10 +1379,6 @@
     }
   ],
   "howItWorks.whyBody": [
-    {
-      "type": 0,
-      "value": "私たちは "
-    },
     {
       "children": [
         {
@@ -1368,13 +1391,13 @@
     },
     {
       "type": 0,
-      "value": "と呼ばれる登録慈善団体です。このサービスを作成したのは、プライバシーが重要であり、プライバシーに対する権利の行使は簡単かつ無料であるべきだと考えているためです。個人データを収集または販売することはありません。このサービスは、作成者とあなたの "
+      "value": "という登録済みの非営利団体です。サービスは無料でオープンソースであり、運営資金は"
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "の寄付"
+          "value": "寄付"
         }
       ],
       "type": 8,
@@ -1382,31 +1405,31 @@
     },
     {
       "type": 0,
-      "value": "によって資金提供されています。"
+      "value": "でまかなわれています。リクエストはあなた自身のメールから送られるため、スマートフォローアップをオンにしない限り、私たちが目にすることはありません。"
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "私たちを信頼して良い理由は？"
+      "value": "運営者"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "多くのデータ保護法は、企業や団体に対し、請求に応じて顧客のデータを開示または削除するこをが義務付けています。 請求を受けた企業や団体は、所定の短い期間内に対応する必要があり、これに反した場合には高額な罰金が課せられます。私たちの使命は、あなたがあなたの法的権利を簡単に行使できるようにすることです。"
+      "value": "データ保護法により、組織はあなたから求められたとき、データを削除するか、コピーを提供しなければなりません。対応には決められた日数があり、従わなければ罰金が科されることがあります。"
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "あなたにはプライバシーの権利があります！"
+      "value": "法律はあなたの味方です"
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "Your Digital Rights を使用して、企業や団体が持つあなたに関するデータの削除や開示をリクエストしましょう。"
+      "value": "どの組織からでも、アカウントの削除や個人データのコピーの取得ができます。非営利団体による無料サービスです。"
     }
   ],
   "nav.about": [
@@ -1431,12 +1454,6 @@
     {
       "type": 0,
       "value": "貢献"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "データブローカー"
     }
   ],
   "nav.donate": [
@@ -1501,16 +1518,12 @@
   ],
   "org.descriptionExistingOrg": [
     {
-      "type": 0,
-      "value": "アカウントの削除または "
-    },
-    {
       "type": 1,
       "value": "org"
     },
     {
       "type": 0,
-      "value": " からのあなたの個人データのコピーを迅速かつ簡単に要求します。"
+      "value": " に、アカウントの削除やデータのコピーの送付を求める、法的拘束力のあるリクエストを送れます。非営利団体による無料サービスです。"
     }
   ],
   "org.titleExistingOrg": [
@@ -1552,27 +1565,23 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "データ削除またはアクセスリクエストを送信します。"
+      "value": "どの組織にも削除リクエストや開示リクエストを送れます。"
     }
   ],
   "orgHero.subTitle2": [
-    {
-      "type": 0,
-      "value": "この無料の独立したサービスを使って、"
-    },
     {
       "type": 1,
       "value": "name"
     },
     {
       "type": 0,
-      "value": "にデータ削除またはアクセスリクエストを送信できます。"
+      "value": " に、法的拘束力のあるリクエストをご自身のメールから送れます。無料で独立した、非営利団体による運営です。"
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "この無料の独立したサービスを使って、企業や団体に個人データの削除またはコピーの送付を求めることができます。"
+      "value": "下に組織の情報を入力すると、リクエストを作成します。無料で独立した、非営利団体による運営です。"
     }
   ],
   "orgHero.title": [
@@ -1588,7 +1597,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "リクエストの種類を選び、お名前を入力してください。"
+      "value": "削除かデータのコピーかを選び、お名前を入力します。"
     }
   ],
   "orgSteps.fillTitle": [
@@ -1600,7 +1609,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "スマートフォローアップアシスタンスを有効にすると、リマインダーやデータ保護機関への苦情を送るべき時期をメールでお知らせします。"
+      "value": "スマートフォローアップをオンにすると、リマインダーを送る時期やデータ保護機関に苦情を申し立てる時期にメールでお知らせします。"
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1624,7 +1633,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "企業や団体を確実にあなたのリクエストに従わせるため、アクションが必要となる時点で企業や団体に対してリマインダーメールを送信します。リマインダーメールを送信するか、地域のデータ保護機関にエスカレーションするかは、選択することができます。"
+      "value": "対応が必要な時期にメールでお知らせします。そのあと、リマインダーを送るか、データ保護機関に苦情を申し立てるかをお選びいただけます。"
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1632,7 +1641,7 @@
       "children": [
         {
           "type": 0,
-          "value": "このオプションを選択することにより、あなたは私たちに対して、次の個人情報の処理・保存を同意したことになります: 電子メールアドレス、名前、およびリクエストメールの本文。このリクエストに関連するすべての個人情報は、特に指定しない限り、120 日以内に私たちのシステムから自動的に削除されます。データをすぐに削除することも選択できます。これらの情報は、リクエストメールの CC フィールドに特別なメール アドレスを追加することで自動的に収集されます。"
+          "value": "「はい」を選ぶと、メールアドレス、お名前、リクエストメールの本文を私たちが保存することに同意したものとみなされます。リクエストメールが私たち専用のアドレスにコピー（CC）されるため、これらを受け取ります。特に指示がない限り、すべて120日以内に削除します。ご自身でいつでも削除することもできます。"
         }
       ],
       "type": 8,
@@ -1642,19 +1651,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "スマートフォローアップアシスタンスを有効にする"
+      "value": "スマートフォローアップをオンにしますか。"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "必要に応じて、企業や団体が彼らの情報システム上であなたのデータを特定するために使う追加の情報（例えば、顧客IDや口座番号等）を提供することができます。"
+      "value": "ユーザー名、顧客ID、アカウント番号があると、組織があなたのデータを見つけやすくなります。"
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "組織がまだ持っていない個人情報やパスワードを記載しないように注意してください。"
+          "value": "パスワードや、組織がまだ知らないあなたの情報は、決して伝えないでください。"
         }
       ],
       "type": 8,
@@ -1670,7 +1679,7 @@
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "はい、フォローアップの手順をメールしてください"
+      "value": "はい、対応が必要な時期にメールしてください"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1682,25 +1691,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "企業や団体のドメイン名を入力してください (例: google.co.uk または facebook.com)。"
+      "value": "アドレスのみ入力します。例: facebook.com"
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "企業や団体のドメイン"
+      "value": "組織のウェブサイト"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "企業や団体のメールアドレス"
+      "value": "組織のプライバシー担当メール"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "連絡したい企業や団体の名前を入力してください。"
+      "value": "連絡したい組織です。"
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1712,7 +1721,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "GDPR・CCPA・プライバシー・その他法的リクエストの担当者・担当部署のメールアドレスを入力してください。 通常、この情報は企業や団体のウェブサイト上の、プライバシーポリシー・利用規約・お問い合わせページなどで確認できます。"
+      "value": "プライバシーや法的リクエストを扱うアドレスです。通常は、組織のプライバシーポリシーか連絡先ページに載っています。"
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1724,19 +1733,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "フォームに入力して、確認して送信できるリクエストメールを作成します。"
+      "value": "フォームに入力してください。送信前に、メールの内容を確認できます。"
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "企業・団体があなたを特定するための追加情報（任意）"
+      "value": "あなたを特定できるその他の情報（任意）"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "企業や団体が、彼らの情報システム上であなたを特定するために使用する情報です。"
+      "value": "組織はこれを使ってあなたのアカウントを探します。"
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1748,13 +1757,13 @@
   "personalInfoForm.regulationType": [
     {
       "type": 0,
-      "value": "データ保護法の種類"
+      "value": "法律"
     }
   ],
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "特別な理由がなければ、現在の居住地に基づいてデータ保護法の種類を選択してください。"
+      "value": "特別な理由がなければ、お住まいの地域のものを選んでください。"
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1766,7 +1775,7 @@
   "personalInfoForm.sendButton": [
     {
       "type": 0,
-      "value": "内容を確認して送信する"
+      "value": "内容を確認して送信"
     }
   ],
   "personalInfoForm.sendHint": [
@@ -1798,7 +1807,7 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "ドメインのみを入力してください（例: example.com）"
+      "value": "ウェブサイトのアドレスのみ入力してください。例: example.com"
     }
   ],
   "personalInfoForm.validEmail": [
@@ -2044,7 +2053,7 @@
   "request.description": [
     {
       "type": 0,
-      "value": "Your Digital Rights で送信した "
+      "value": "YourDigitalRights.org で送信された "
     },
     {
       "type": 1,
@@ -2052,19 +2061,19 @@
     },
     {
       "type": 0,
-      "value": " リクエストの詳細を表示します。"
+      "value": " リクエストの状況です。"
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "リクエストメールの日付:"
+      "value": "リクエスト送信日"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "エスカレーションメールの送信日:"
+      "value": "苦情送信日"
     }
   ],
   "request.details.header": [
@@ -2076,61 +2085,61 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "エスカレーションメールを隠す"
+      "value": "苦情メールを隠す"
     }
   ],
   "request.details.hide.reminder": [
     {
       "type": 0,
-      "value": "リマインダーメールを非表示"
+      "value": "リマインダーメールを隠す"
     }
   ],
   "request.details.hide.request": [
     {
       "type": 0,
-      "value": "リクエストメールを非表示"
+      "value": "リクエストメールを隠す"
     }
   ],
   "request.details.name": [
     {
       "type": 0,
-      "value": "要求者:"
+      "value": "依頼者"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "リクエストの詳細は現在ご利用いただけません。メールを送信後、ページを更新してください。"
+      "value": "表示できる内容はまだありません。リクエストメールを送信してから、このページを更新してください。"
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "受信者:"
+      "value": "送信先"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "規制:"
+      "value": "法律"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "リマインダーメールの送信日:"
+      "value": "リマインダー送信日"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "送信先のメールアドレス:"
+      "value": "送信先（メール）"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "エスカレーションメールを表示"
+      "value": "苦情メールを表示"
     }
   ],
   "request.details.show.reminder": [
@@ -2148,13 +2157,25 @@
   "request.details.type": [
     {
       "type": 0,
-      "value": "リクエストの種類:"
+      "value": "リクエストの種類"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "開示"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "削除"
     }
   ],
   "request.hero.declined": [
     {
       "type": 0,
-      "value": "拒否されたリクエスト"
+      "value": "拒否"
     }
   ],
   "request.hero.declinedRequest": [
@@ -2164,7 +2185,7 @@
     },
     {
       "type": 0,
-      "value": " はあなたのリクエストを拒否しました。"
+      "value": " はリクエストを拒否しました。"
     }
   ],
   "request.hero.didNotReply": [
@@ -2174,19 +2195,19 @@
     },
     {
       "type": 0,
-      "value": " はまだ返信していません。"
+      "value": " からはまだ返信がありません。"
     }
   ],
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "ドメイン:"
+      "value": "組織"
     }
   ],
   "request.hero.handledPartially": [
     {
       "type": 0,
-      "value": "部分的に処理されたリクエスト"
+      "value": "一部対応"
     }
   ],
   "request.hero.handledRequest": [
@@ -2196,31 +2217,33 @@
     },
     {
       "type": 0,
-      "value": " があなたのリクエストを処理しました。"
+      "value": " はご依頼どおりに対応しました。"
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "正常に処理されました"
+      "value": "対応済み"
     }
   ],
-  "request.hero.header": [
-    {
-      "type": 1,
-      "value": "requestType"
-    },
-    {
-      "type": 0,
-      "value": " へのデータ "
-    },
+  "request.hero.headerAccess": [
     {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " リクエスト"
+      "value": " への開示リクエスト"
+    }
+  ],
+  "request.hero.headerDeletion": [
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": " への削除リクエスト"
     }
   ],
   "request.hero.noReply": [
@@ -2236,7 +2259,7 @@
     },
     {
       "type": 0,
-      "value": " があなたのリクエストを部分的に処理しました。"
+      "value": " はご依頼の一部に対応しました。"
     }
   ],
   "request.hero.reference": [
@@ -2248,25 +2271,35 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "リファレンス："
+      "value": "参照番号"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "リクエストメールを送ってページを更新してください"
+      "value": "まだ送信されていません。リクエストメールを送信してから、このページを更新してください。"
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "リクエストの状況:"
+      "value": "状況"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": " はどう対応しましたか。"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "特定の例外的な状況では、企業・団体が適法にあなたのリクエストを拒否することが認められています。"
+      "value": "法律では、いくつかのケースで組織は拒否できます。"
     }
   ],
   "request.next.declineAPPI": [
@@ -5122,33 +5155,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "リクエストを "
-    },
-    {
-      "type": 1,
-      "value": "authorityLong"
-    },
-    {
-      "type": 0,
-      "value": " ("
-    },
-    {
-      "type": 1,
-      "value": "authorityShort"
-    },
-    {
-      "type": 0,
-      "value": " ) にエスカレーションすることを推奨します。"
-    }
-  ],
-  "request.next.escalateToAuthorityPartial": [
-    {
-      "type": 1,
-      "value": "companyName"
-    },
-    {
-      "type": 0,
-      "value": " があなたのリクエストに適切に対応していないと考える場合、リクエストを"
+      "value": "データ保護機関である "
     },
     {
       "type": 1,
@@ -5164,13 +5171,39 @@
     },
     {
       "type": 0,
-      "value": "）にエスカレーションすることを推奨します。"
+      "value": "）への苦情申し立てをおすすめします。"
+    }
+  ],
+  "request.next.escalateToAuthorityPartial": [
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": " がご依頼のすべてに対応すべきだったとお考えなら、"
+    },
+    {
+      "type": 1,
+      "value": "authorityLong"
+    },
+    {
+      "type": 0,
+      "value": "（"
+    },
+    {
+      "type": 1,
+      "value": "authorityShort"
+    },
+    {
+      "type": 0,
+      "value": "）への苦情申し立てをおすすめします。"
     }
   ],
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "リクエストを "
+      "value": "苦情は "
     },
     {
       "type": 1,
@@ -5178,7 +5211,7 @@
     },
     {
       "type": 0,
-      "value": " ("
+      "value": "（"
     },
     {
       "type": 1,
@@ -5186,7 +5219,7 @@
     },
     {
       "type": 0,
-      "value": ") をエスカレーションしました。エスカレーション先の機関と直接連絡を取るようお願いします。私たちがお手伝いできるのはここまでとなります。"
+      "value": "）に届いています。ここからは、直接やり取りしてください。私たちがお手伝いできるのはここまでです。"
     }
   ],
   "request.next.esclateButton": [
@@ -5196,13 +5229,13 @@
     },
     {
       "type": 0,
-      "value": " にエスカレーション"
+      "value": " に苦情を申し立てる"
     }
   ],
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "どのような状況が例外として認められるかを確認する"
+      "value": "これらのケースについて読む"
     }
   ],
   "request.next.organizationsHaveXDays": [
@@ -5212,7 +5245,7 @@
     },
     {
       "type": 0,
-      "value": " によれば、企業や団体は "
+      "value": " では、組織は "
     },
     {
       "type": 1,
@@ -5220,43 +5253,43 @@
     },
     {
       "type": 0,
-      "value": " 日の間にリクエストに返信すれば良いことになっています。"
+      "value": " 日以内に返信する必要があります。"
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "企業・団体にリマインダーメールを送信する"
+      "value": "リマインダーを送る"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "以下のオプションから選択してください："
+      "value": "選択肢:"
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "さらにアクションを起こしたい場合は、以下のオプションから選択してください:"
+      "value": "さらに対応したい場合:"
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "待ちたくない場合は、以下のオプションから選択してください:"
+      "value": "待ちたくない場合:"
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "企業・団体にリマインダーメールを送信することを推奨します。"
+      "value": "リマインダーの送信をおすすめします。期限が過ぎています。"
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "企業・団体がリクエストを処理するまで、 "
+      "value": "待つことをおすすめします。組織には、"
     },
     {
       "type": 1,
@@ -5264,13 +5297,13 @@
     },
     {
       "type": 0,
-      "value": " 日間お待ちください。"
+      "value": " 日の期限内に返信する時間がまだあります。"
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "リクエストの送信日から "
+      "value": "待つことをおすすめします。リマインダーへの対応のため、最初のリクエストから "
     },
     {
       "type": 1,
@@ -5278,33 +5311,29 @@
     },
     {
       "type": 0,
-      "value": " 日が経過するまで待って、リマインダーメールに従って企業・団体がリクエストを処理する時間を与えることを推奨します。"
+      "value": " 日後まで組織に時間を与えてください。"
     }
   ],
   "request.next.whatsNext": [
     {
       "type": 0,
-      "value": "次にやること"
+      "value": "次にすること"
     }
   ],
   "request.success": [
-    {
-      "type": 0,
-      "value": "おめでとうございます。 "
-    },
     {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " さんがあなたのリクエストに成功しました。 お客様の個人データは、元のリクエストから120日以内に自動的に削除されます。 あるいはformat@@0今すぐ個人データを "
+      "value": " はご依頼どおりに対応しました。このリクエストについて保有しているデータは、送信日から120日以内に削除します。"
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "削除"
+          "value": "今すぐ削除する"
         }
       ],
       "type": 8,
@@ -5312,13 +5341,13 @@
     },
     {
       "type": 0,
-      "value": "することもできます。"
+      "value": "こともできます。"
     }
   ],
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "リクエストをエスカレーション"
+      "value": "データ保護機関に苦情を申し立てる"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5342,13 +5371,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "リクエストのタイムライン"
+      "value": "タイムライン"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "送信済みのエスカレーション"
+      "value": "苦情送信"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5544,70 +5573,66 @@
   ],
   "request.title": [
     {
+      "type": 0,
+      "value": "あなたの "
+    },
+    {
       "type": 1,
       "value": "regulationType"
     },
     {
       "type": 0,
-      "value": " リクエストの詳細"
+      "value": " リクエスト"
     }
   ],
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "追加情報"
+      "value": "問題の内容"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "企業・団体のリクエストに対する理由に不満な理由をお知らせください。"
+      "value": "組織のリクエストへの対応に満足できない理由を書いてください。"
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "エスカレーションの送信フォームを開く"
+      "value": "苦情フォームを開く"
     }
   ],
   "requestEscalation.formDisclamer": [
-    {
-      "type": 0,
-      "value": "エスカレーションを実行するには、 "
-    },
     {
       "type": 1,
       "value": "authority"
     },
     {
       "type": 0,
-      "value": " のウェブサイトでフォームを入力する必要があります。 下のボタンをクリックして、新しいタブでフォームを開きます。"
+      "value": " は、ウェブサイト上のフォームで苦情を受け付けています。ボタンを押すと新しいタブで開きます。"
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "居住地"
+      "value": "お住まいの地域"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "居住地を選択してください"
+      "value": "お住まいの地域を選択"
     }
   ],
   "requestEscalation.phoneDisclamer": [
-    {
-      "type": 0,
-      "value": "リクエストをエスカレーションするには、 "
-    },
     {
       "type": 1,
       "value": "authority"
     },
     {
       "type": 0,
-      "value": " on "
+      "value": " は、電話で苦情を受け付けています。"
     },
     {
       "type": 1,
@@ -5615,13 +5640,13 @@
     },
     {
       "type": 0,
-      "value": " に電話してください。"
+      "value": " にお電話ください。"
     }
   ],
   "requestEscalation.submit": [
     {
       "type": 0,
-      "value": "内容を確認して送信する"
+      "value": "内容を確認して送信"
     }
   ],
   "search.companyPlaceholder": [
@@ -5633,13 +5658,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "お探しの企業・団体が見つかりませんか？"
+      "value": "見つかりませんか。"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "ここをクリックして追加します"
+      "value": "組織を自分で追加する"
     }
   ],
   "sendEmailButton.choose": [
@@ -5651,25 +5676,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "メールのテキストをクリップボードにコピー"
+      "value": "メール本文をコピー"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "デフォルトのメールクライアントで開く"
+      "value": "お使いのメールアプリ"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "Gmailで開く"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "Yahooメールで開く"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -5806,39 +5831,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "オンラインの脅威に先立って、プライバシーアラートで個人データを管理しましょう！ 当社のニュースレターは、最新の専門家のアドバイス、ヒント、およびデジタル世界のプライバシーを保護するためのトリックを提供します。 今すぐ購読して通知を受け取り、力を与えてください！"
+      "value": "個人データを守るためのニュースレターです。実用的なアドバイスと、状況が変わったときの対処をお届けします。"
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "プライバシー通知を購読しましょう！"
+      "value": "プライバシー通知を受け取る"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "クリップボードにコピーされました。あとはメールに貼り付けて、再び送信をクリックするだけです。"
+      "value": "開示リクエストをコピーしました。新しいメールに貼り付け、内容を読んで送信を押してください。"
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "電子メールアプリケーションで開いているはずです。メールを確認し、送信ボタンをクリックするだけです。"
+      "value": "削除リクエストをコピーしました。新しいメールに貼り付け、内容を読んで送信を押してください。"
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "ありがとうございます"
+      "value": "リクエストの送信準備ができました。"
     }
   ],
   "thankyou.donation": [
     {
+      "type": 0,
+      "value": "YourDigitalRights.org をご利用いただきありがとうございます。無料なのは、寄付してくださる方がいるからです。お役に立てたなら、"
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "寄付"
+          "value": "寄付をお願いします"
         }
       ],
       "type": 8,
@@ -5846,7 +5875,19 @@
     },
     {
       "type": 0,
-      "value": " により、長期的な金融の安定と独立性を確保するために、このサービスを無料にしてください。"
+      "value": "。"
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "開示リクエストがメールアプリで開きました。内容を読んで送信を押してください。まだ何も送信されていません。"
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "削除リクエストがメールアプリで開きました。内容を読んで送信を押してください。まだ何も送信されていません。"
     }
   ],
   "thankyou.findCompany": [
@@ -5858,39 +5899,48 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "組織は "
+      "value": "組織が対応する期限は "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": "日"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " に準拠しており、あなたの身元を確認するために追加情報を要求する場合があります。"
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "アクセスリクエスト"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "削除リクエスト"
+      "value": "です。先に本人確認を求められることがあります。"
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "ありがとうございます"
+      "value": "リクエストの準備ができました"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "ありがとうございます！"
+      "value": "あと1ステップ：送信を押してください"
     }
   ]
 }

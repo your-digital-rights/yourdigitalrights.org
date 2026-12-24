@@ -253,9 +253,9 @@ class Form extends Component {
                     >
                       <span>
                         <strong className="text-ink">
-                          <FormattedMessage id="search.noResults" defaultMessage="Can't find an organization?" />
+                          <FormattedMessage id="search.noResults" defaultMessage="Can't find it?" />
                         </strong>{" "}
-                        <FormattedMessage id="search.noResultsMore" defaultMessage="Click here to add one" />
+                        <FormattedMessage id="search.noResultsMore" defaultMessage="Add the organization yourself" />
                       </span>
                     </li>
                   </>

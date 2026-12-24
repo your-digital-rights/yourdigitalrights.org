@@ -47,7 +47,7 @@ const Hero = ({ selectedCompany, regulationType }) => {
             </>
           ) : (
             <h1 id="add-org" className={titleClass}>
-              <FormattedMessage id="orgHero.newOrgTitle" defaultMessage="Send a data deletion or access request." />
+              <FormattedMessage id="orgHero.newOrgTitle" defaultMessage="Send a deletion or access request to any organization." />
             </h1>
           )}
         </div>
@@ -55,13 +55,13 @@ const Hero = ({ selectedCompany, regulationType }) => {
           {selectedCompany ? (
             <FormattedMessage
               id="orgHero.subTitle2"
-              defaultMessage="Send {name} a data deletion or access request using this free and independent service."
+              defaultMessage="Send {name} a legally binding request from your own email. Free, independent and run by a nonprofit."
               values={{ name: selectedCompany.name }}
             />
           ) : (
             <FormattedMessage
               id="orgHero.subTitleNewOrg"
-              defaultMessage="Get organizations to delete or send you a copy of your personal data using this free and independent service."
+              defaultMessage="Add the organization's details below and we write the request. Free, independent and run by a nonprofit."
             />
           )}
         </h2>

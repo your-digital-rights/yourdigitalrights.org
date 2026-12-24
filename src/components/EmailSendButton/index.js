@@ -60,22 +60,22 @@ const EmailSendButton = ({ children, emailType, onClick, id = "EmailSendButton",
     const emailOptions = [
         {
             name: 'Default',
-            text: intl.formatMessage({id: "sendEmailButton.default", defaultMessage: "Open in your default email client"}),
+            text: intl.formatMessage({id: "sendEmailButton.default", defaultMessage: "Your email app"}),
             icon: <MailIcon aria-hidden="true" className="size-5 text-brand" />,
             run: defaultAction},
         {
             name: 'Gmail',
-            text: intl.formatMessage({id: "sendEmailButton.gmail", defaultMessage: "Open in Gmail"}),
+            text: intl.formatMessage({id: "sendEmailButton.gmail", defaultMessage: "Gmail"}),
             icon: <Image src="/images/sh/gmail-logo.png" alt="" width={20} height={20} loading="eager" />,
             run: gmailAction},
         {
             name: 'Yahoo mail',
-            text: intl.formatMessage({id: "sendEmailButton.yahoo", defaultMessage: "Open in Yahoo Mail"}),
+            text: intl.formatMessage({id: "sendEmailButton.yahoo", defaultMessage: "Yahoo Mail"}),
             icon: <Image src="/images/sh/yahoo-mail-logo.png" alt="" width={20} height={20} loading="eager" />,
             run: yahooAction},
         {
             name: 'Copy',
-            text: intl.formatMessage({id: "sendEmailButton.copy", defaultMessage: "Copy email text to clipboard"}),
+            text: intl.formatMessage({id: "sendEmailButton.copy", defaultMessage: "Copy the email text"}),
             icon: <ClipboardCopyIcon aria-hidden="true" className="size-5 text-brand" />,
             run: copyAction},
     ];

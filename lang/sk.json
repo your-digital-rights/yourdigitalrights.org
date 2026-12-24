@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "Radi by sme poďakovali nasledujúcim organizáciám, ktoré podporili náš open-source projekt poskytnutím bezplatnej alebo zľavnenej verzie svojich služieb:"
   },
-  "about.stat1Number": {
-    "message": "410 000+"
-  },
-  "about.stat1Text": {
-    "message": "Žiadostí o údaje odoslaných organizáciám po celom svete"
-  },
-  "about.stat2Number": {
-    "message": "1 800+"
-  },
-  "about.stat2Text": {
-    "message": "Sťažností podaných regulačným orgánom"
-  },
   "about.stat3Number": {
     "message": "41 000+"
-  },
-  "about.stat3Text": {
-    "message": "Spoločností v našej databáze"
-  },
-  "about.stat4Number": {
-    "message": "1 000+"
-  },
-  "about.stat4Text": {
-    "message": "Obchodníkov s údajmi sledovaných prostredníctvom DataBrokersWatch.org"
   },
   "about.supportText": {
     "message": "Od odoslania prvej žiadosti až po podanie sťažnosti regulačnému orgánu vám naše nástroje pomôžu na každom kroku."
@@ -150,25 +129,25 @@
     "message": "O spoločnosti {org}"
   },
   "aboutOrg.email": {
-    "message": "E‑mail:"
+    "message": "E-mail pre ochranu súkromia"
   },
   "aboutOrg.founded": {
-    "message": "Založené:"
+    "message": "Rok založenia"
   },
   "aboutOrg.headquarters": {
-    "message": "Sídlo:"
+    "message": "Sídlo"
   },
   "aboutOrg.industry": {
-    "message": "Odvetvie:"
+    "message": "Odvetvie"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "Zobraziť <a>zásady ochrany osobných údajov</a> spoločnosti {org}"
+    "message": "Prečítajte si <a>zásady ochrany osobných údajov</a> organizácie {org}"
   },
   "aboutOrg.specialties": {
-    "message": "Špecializácie spoločnosti:"
+    "message": "Špecializácie"
   },
   "aboutOrg.type": {
-    "message": "Typ spoločnosti:"
+    "message": "Typ"
   },
   "contribute.creadit": {
     "message": "Aj keď si nemôžeme dovoliť zaplatiť vám za vašu prácu, veľmi radi vám vyjadríme uznanie za váš prínos, či už na tejto webovej stránke, na GitHube alebo inými spôsobmi."
@@ -210,22 +189,22 @@
     "message": "Zdieľanie údajov a spracovatelia"
   },
   "deletePII.deleteAllPII": {
-    "message": "Všetky žiadosti"
+    "message": "Všetky moje žiadosti"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "Táto žiadosť"
+    "message": "Len táto žiadosť"
   },
   "deletePII.doneAll": {
-    "message": "Úspešne sme odstránili osobné údaje spojené so všetkými vašimi žiadosťami."
+    "message": "Hotovo. Vymazali sme údaje, ktoré sme o všetkých vašich žiadostiach uchovávali."
   },
   "deletePII.doneRequest": {
-    "message": "Úspešne sme odstránili osobné údaje spojené s touto žiadosťou."
+    "message": "Hotovo. Vymazali sme údaje, ktoré sme o tejto žiadosti uchovávali."
   },
   "deletePII.heading": {
     "message": "Vymazať moje údaje"
   },
   "deletePII.intro": {
-    "message": "Vaše osobné údaje budú automaticky vymazané 120 dní po odoslaní žiadosti, avšak teraz môžete zvoliť možnosť vymazať vaše údaje. Prajete si vymazať údaje spojené s touto žiadosťou (ref: {ref}), alebo so všetkými vašimi žiadosťami?"
+    "message": "Údaje o žiadosti mažeme 120 dní po jej odoslaní. Môžete ich ale vymazať hneď. Chcete vymazať údaje len pri tejto žiadosti ({ref}), alebo pri všetkých svojich žiadostiach?"
   },
   "deletemydata.description": {
     "message": "Vymazať moje údaje"
@@ -339,64 +318,67 @@
     "message": "Potrebujeme vašu podporu"
   },
   "faq.body.YDR.1": {
-    "message": "YourDigitalRights.org je bezplatná služba, ktorá vám pomôže získať späť kontrolu nad vaším online súkromím tým, že uľahčuje dosiahnutie, aby organizácie vymazali alebo poskytli kópiu osobných informácií, ktoré o vás majú. Dosahujeme to automatizáciou procesov načrtnutých v silných zákonoch o ochrane údajov, ktoré vám dávajú právo vymazať alebo získať prístup k vašim údajom. Okrem odosielania žiadostí organizáciám vám môžeme pomôcť zabezpečiť, že budú vyriešené vo váš prospech."
+    "message": "Bezplatná služba, vďaka ktorej organizácie vymažú vaše osobné údaje alebo vám pošlú ich kópiu. Obe tieto práva vám dávajú zákony na ochranu osobných údajov. Žiadosť napíšeme za vás a pomôžeme vám s ďalšími krokmi, ak organizácia nevyhovie."
   },
   "faq.body.contact.1": {
-    "message": "Prosím, pochopte, že nemôžeme poskytnúť osobnú podporu týkajúcu sa konkrétnych žiadostí o údaje alebo vašich skúseností s konkrétnou organizáciou. Vieme, že v niektorých prípadoch môžu byť organizácie dosť nepríjemné, no žiaľ, nemôžeme pomôcť a na takéto e-maily nebudeme reagovať."
+    "message": "Nemôžeme pomáhať s jednotlivými žiadosťami ani s konkrétnou organizáciou a na takéto e-maily neodpovedáme."
   },
   "faq.body.contact.2": {
-    "message": "Pre všetky ostatné žiadosti nás prosím kontaktujte cez <a>e-mail</a>."
+    "message": "S čímkoľvek iným <a>nám napíšte</a>."
   },
   "faq.body.contribute.1": {
-    "message": "Áno, prosím!"
+    "message": "Áno."
   },
   "faq.body.contribute.2": {
-    "message": "Spoliehame sa na <a>dary</a>, aby sme zaistili našu dlhodobú finančnú stabilitu a nezávislosť. Tu môžete prispieť."
+    "message": "Vďaka <a>darom</a> zostáva služba bezplatná a nezávislá."
   },
   "faq.body.contribute.3": {
-    "message": "Ak chcete nahlásiť chybu, podporiť vývoj alebo vykonať výskum, pozrite si informácie na <a>tejto stránke</a>."
+    "message": "Ak chcete nahlásiť chybu, pomôcť s vývojom služby alebo ju využiť na výskum, pozrite si stránku <a>Zapojte sa</a>."
   },
   "faq.body.data-protection.1": {
-    "message": "Zákony o ochrane osobných údajov chránia jednotlivcov pri spracovaní ich osobných informácií organizáciami. Definujú zodpovednosti organizácií pri spracovaní osobných informácií a udeľujú jednotlivcom určité práva vo vzťahu k ich údajom. Mnohé krajiny majú zákony o ochrane osobných údajov; niektoré idú ďalej, pokiaľ ide o rozsah ochrany."
+    "message": "Zákony, ktoré určujú, ako organizácie zaobchádzajú s vašimi osobnými údajmi, a dávajú vám k nim práva, napríklad právo na ich vymazanie alebo na kópiu. Má ich veľa krajín. Niektoré vás chránia lepšie ako iné."
   },
   "faq.body.escalate.1": {
-    "message": "Zákony o ochrane osobných údajov poskytujú rôzne mechanizmy eskalácie pre takéto prípady, vrátane možnosti podať sťažnosť voči organizácii na vládnom regulačnom orgáne alebo zažalovať organizáciu na súde (tzv. súkromné právo na podanie žaloby)."
+    "message": "Môžete podať sťažnosť úradu na ochranu údajov a v niektorých krajinách aj žalovať organizáciu na súde."
   },
   "faq.body.escalate.2": {
-    "message": "Ak to znie komplikovane, nebojte sa; vieme vám pomôcť. Keď podávate žiadosť o údaje prostredníctvom tejto služby, zapnite možnosť \"Smart Follow-up Assistance\", aby ste dostali personalizované rady, čo robiť v prípade, že organizácia nevyhovela vašej žiadosti. Pomôžeme vám komunikovať s organizáciou a v prípade potreby postúpime záležitosť vládnemu regulačnému orgánu."
+    "message": "S prvým vám vieme pomôcť. Zapnite pri odoslaní žiadosti inteligentné nadväzujúce kroky a my vám pošleme e-mail, keď bude čas poslať pripomienku alebo podať sťažnosť, a pomôžeme vám ju podať."
   },
   "faq.body.how.1": {
-    "message": "Po výbere organizácie a vyplnení krátkeho formulára vygenerujeme žiadosť vo forme e-mailu adresovanú vami zvolenej organizácii. Tento e-mail sa otvorí vo vašej e-mailovej aplikácii, aby ste ho mohli skontrolovať a odoslať. Voliteľne vás môžeme po krátkom čase po odoslaní žiadosti kontaktovať, aby sme sa uistili, že bude vybavená vo váš prospech. To môže zahŕňať odoslanie pripomínacích e-mailov organizácii alebo postúpenie žiadosti vládnemu regulačnému orgánu."
+    "message": "Vyberte organizáciu a vyplňte krátky formulár. Napíšeme e-mail so žiadosťou adresovaný tejto organizácii a otvorí sa vo vašej e-mailovej aplikácii, aby ste ho skontrolovali a odoslali. Ak zapnete inteligentné nadväzujúce kroky, pošleme vám e-mail, keď bude čas poslať pripomienku alebo podať sťažnosť úradu na ochranu údajov."
   },
   "faq.body.new-regulation.1": {
-    "message": "Radi by sme podporili všetky zákony o ochrane osobných údajov, ktoré jednotlivcom udeľujú právo na prístup k osobným údajom a ich vymazanie. Prosím, <a>kontaktujte nás</a>, ak by ste chceli, aby sme pridali podporu pre konkrétne nariadenie."
+    "message": "Chceme podporovať každý zákon, ktorý ľuďom dáva právo vymazať svoje údaje alebo získať ich kópiu. <a>Napíšte nám</a>, ak nejaký chýba."
   },
   "faq.body.refuse.1": {
-    "message": "Zákony o ochrane osobných údajov umožňujú organizáciám v určitých výnimočných prípadoch odmietnuť vymazať vaše osobné údaje. Tu je niekoľko všeobecných príkladov, ale pre podrobnosti by ste si mali prečítať konkrétne nariadenie, ktoré sa na vás vzťahuje:"
+    "message": "Niekedy. Zákony umožňujú organizácii odmietnuť žiadosť o vymazanie v niekoľkých prípadoch. Zistite, aký zákon sa vás týka. Bežné príklady:"
   },
   "faq.body.refuse.1.1": {
-    "message": "Keď je organizácia zo zákona povinná uchovávať vaše údaje (napríklad finančné inštitúcie musia viesť záznamy o vašich transakciách, aby vyhoveli predpisom proti praniu špinavých peňazí)"
+    "message": "Zákon organizácii ukladá údaje uchovávať, napríklad záznamy o transakciách v banke."
   },
   "faq.body.refuse.1.2": {
-    "message": "Keď je uchovávanie vašich údajov nevyhnutné z dôvodov slobody prejavu a informácií (vrátane žurnalistiky a akademických, umeleckých a literárnych účelov)"
+    "message": "Sloboda prejavu a informácií vrátane žurnalistiky, výskumu, umenia a literatúry."
   },
   "faq.body.refuse.1.3": {
-    "message": "Keď je uchovávanie vašich údajov nevyhnutné z dôvodov verejného zdravia"
+    "message": "Verejné zdravie."
   },
   "faq.body.refuse.1.4": {
-    "message": "Keď je uchovávanie vašich údajov nevyhnutné na uplatnenie, výkon alebo obhajobu právnych nárokov"
+    "message": "Právny nárok, na ktorý organizácia údaje potrebuje."
   },
   "faq.body.refuse.1.5": {
-    "message": "Keď by vymazanie vašich údajov ohrozilo vedecký alebo historický výskum či archiváciu vo verejnom záujme"
+    "message": "Výskum alebo archivácia vo verejnom záujme, ktoré by vymazanie poškodilo."
   },
   "faq.body.regulations.1": {
-    "message": "Prosím, <a>kontaktujte nás</a>, ak by ste nám chceli pomôcť so zavedením podpory pre ďalšie nariadenia."
+    "message": "<a>Napíšte nám</a>, ak chcete pomôcť pridať ďalší zákon."
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, one {# deň} few {# dni} many {# dňa} other {# dní}}"
   },
   "faq.body.regulations.location": {
-    "message": "Poloha"
+    "message": "Kde"
   },
   "faq.body.regulations.name": {
-    "message": "Celé meno"
+    "message": "Zákon"
   },
   "faq.body.regulations.short-name": {
     "message": "Skratka"
@@ -405,46 +387,46 @@
     "message": "Lehota na odpoveď"
   },
   "faq.body.requests.1": {
-    "message": "Podporujeme dva typy žiadostí:"
+    "message": "Dve veci:"
   },
   "faq.body.requests.1.1": {
-    "message": "Žiadosti o <b>vymazanie údajov</b> (tiež známe ako žiadosti o vymazanie alebo žiadosti o právo byť zabudnutý) vám umožňujú požiadať organizáciu o vymazanie vašich osobných údajov."
+    "message": "<b>Žiadosť o vymazanie</b> (hovorí sa jej aj právo byť zabudnutý) žiada organizáciu, aby vymazala vaše osobné údaje."
   },
   "faq.body.requests.1.2": {
-    "message": "Žiadosti o <b>prístup</b> (tiež známe ako žiadosti o prístup k osobným údajom alebo skrátene SAR) vám umožňujú požiadať organizáciu o poskytnutie kópie vašich osobných údajov."
+    "message": "<b>Žiadosť o prístup</b> (hovorí sa jej aj žiadosť dotknutej osoby o prístup) žiada organizáciu o kópiu vašich osobných údajov."
   },
   "faq.body.trust.1": {
-    "message": "Sme registrovaná nezisková organizácia nazývaná <a>Conscious Digital</a>. Veríme v transparentnosť, a preto je zdrojový kód tejto služby <aa>open source</aa>. Do októbra 2022 sme pomohli jednotlivcom odoslať viac ako 100 000 žiadostí rôznym organizáciám"
+    "message": "<a>Conscious Digital</a>, registrovaná nezisková organizácia. Kód je <aa>open source</aa>, takže každý môže skontrolovať, čo robí. Ľudia s ním odoslali už vyše 410 000 žiadostí."
   },
   "faq.body.trust.2": {
-    "message": "Sme nezávislí, nepredávame vaše osobné údaje a nie sme prepojení so žiadnou z organizácií, ktorým pomáhame odosielať žiadosti o údaje. Taktiež týmto organizáciám neposkytujeme žiadne služby. Nakoniec sme financovaní z vašich <a>darov</a>."
+    "message": "Sme nezávislí: nemáme žiadne väzby na organizácie, ktoré kontaktujete, nič im nepredávame a osobné údaje nikdy nepredávame. Financujú nás <a>dary</a>."
   },
   "faq.body.trust.3": {
-    "message": "Navrhli sme túto službu tak, aby predvolene nevyžadovala zhromažďovanie žiadnych vašich osobných údajov. Keď niektoré voliteľné funkcie vyžadujú, aby ste poskytli osobné údaje, tieto údaje vymažeme po 120 dňoch. Podrobnosti nájdete v našich <a>zásadách ochrany osobných údajov</a>."
+    "message": "Služba v predvolenom nastavení nezhromažďuje žiadne osobné údaje. Ak zapnete inteligentné nadväzujúce kroky, uložíme to, čo na to potrebujeme, a po 120 dňoch to vymažeme. Prečítajte si naše <a>zásady ochrany osobných údajov</a>."
   },
   "faq.body.verify.1": {
-    "message": "Zákony o ochrane osobných údajov vyžadujú, aby organizácie overili totožnosť osoby, ktorá podáva žiadosť, aby predišli podvodom. Väčšina zákonov tiež uvádza, že spôsob overenia by mal byť primeraný povahe dotknutých údajov. Napríklad, ak požadujete kópiu histórie správ z typického internetového fóra, malo by stačiť jednoduché overenie, že vlastníte e‑mailovú adresu priradenú k vášmu účtu. Na druhej strane, ak požadujete svoju históriu transakcií od finančnej inštitúcie, môže byť oprávnená žiadať od vás ďalšie informácie, napríklad doklad totožnosti s fotografiou a dôkaz o adrese."
+    "message": "Áno. Organizácie musia overiť, že žiadosť naozaj pochádza od vás. Väčšina zákonov hovorí, že overenie musí zodpovedať povahe údajov: pri účte na fóre by malo stačiť potvrdenie e-mailovej adresy, zatiaľ čo banka môže oprávnene žiadať doklad s fotografiou."
   },
   "faq.body.verify.2": {
-    "message": "Vo väčšine prípadov postačí jednoduché overenie, že vlastníte e‑mailovú adresu priradenú k vášmu účtu. Keď použijete túto službu na odoslanie žiadosti, e‑mail sa odošle z vašej e‑mailovej aplikácie, čím sa poskytne toto základné overenie."
+    "message": "Vaša žiadosť sa odosiela z vášho vlastného e-mailu, čo už samo o sebe poskytuje základný dôkaz."
   },
   "faq.body.verify.3": {
-    "message": "Na ďalšiu ochranu vašich osobných údajov žiadosti, ktoré za vás generujeme, výslovne zakazujú organizáciám používať osobné údaje uvedené v žiadosti na akýkoľvek iný účel než na jej vybavenie."
+    "message": "Žiadosť, ktorú píšeme, tiež organizácii zakazuje použiť to, čo jej pošlete, na čokoľvek iné než na vybavenie žiadosti."
   },
   "faq.heading.YDR": {
     "message": "Čo je YourDigitalRights.org?"
   },
   "faq.heading.contact": {
-    "message": "Mám ďalšiu otázku, ako vás môžem kontaktovať?"
+    "message": "Ako vás môžem kontaktovať?"
   },
   "faq.heading.contribute": {
-    "message": "Táto služba je fantastická. Môžem pomôcť?"
+    "message": "Môžem pomôcť?"
   },
   "faq.heading.data-protection": {
     "message": "Čo sú to zákony o ochrane osobných údajov?"
   },
   "faq.heading.escalate": {
-    "message": "Čo mám robiť, ak organizácia úplne nevyhovie mojej žiadosti?"
+    "message": "Čo ak organizácia moju žiadosť ignoruje alebo odmietne?"
   },
   "faq.heading.how": {
     "message": "Ako služba funguje?"
@@ -456,19 +438,19 @@
     "message": "Môžu organizácie odmietnuť?"
   },
   "faq.heading.regulations": {
-    "message": "Ktoré krajiny, štáty alebo právne predpisy sú podporované?"
+    "message": "Ktoré zákony podporujete?"
   },
   "faq.heading.requests": {
-    "message": "Aké typy žiadostí môžem pomocou tejto služby podať?"
+    "message": "O čo môžem žiadať?"
   },
   "faq.heading.trust": {
-    "message": "Kto prevádzkuje túto službu? Môžem vám dôverovať?"
+    "message": "Kto za tým stojí a môžem tomu veriť?"
   },
   "faq.heading.verify": {
-    "message": "Organizácia ma požiadala o poskytnutie ďalších osobných údajov na overenie mojej totožnosti. Je to legálne? Môžu tieto informácie použiť na iné účely?"
+    "message": "Organizácia ma požiadala o preukázanie totožnosti. Smie to?"
   },
   "faq.title": {
-    "message": "Často kladené otázky"
+    "message": "Otázky a odpovede"
   },
   "footer.disclaimer": {
     "message": "<span>Disclaimer:</span> Táto služba je poskytovaná „tak ako je“, bez záruky akéhokoľvek druhu. Používanie tejto služby je výhradne na vaše vlastné riziko. Nemôžeme niesť zodpovednosť za žiadne priame alebo nepriame škody vyplývajúce z používania tejto služby. Informácie, ktoré táto služba poskytuje, spolu s obsahom na našej webovej stránke, ktorý sa týka právnych záležitostí, sú poskytované pre vaše súkromné použitie a nepredstavujú právne poradenstvo. Ak potrebujete právne poradenstvo pre konkrétny problém, mali by ste sa obrátiť na licencovaného advokáta."
@@ -486,52 +468,67 @@
     "message": "pridajte želanie do nášho plánu"
   },
   "hero.headerText": {
-    "message": "Prinútte organizácie vymazať váš účet alebo poskytnúť kópiu vašich osobných údajov."
+    "message": "Vymažte svoj účet alebo získajte kópiu svojich údajov od akejkoľvek organizácie."
   },
   "hero.heading": {
     "message": "Vlastnite svoje údaje"
   },
   "hero.intro": {
-    "message": "Mnohé organizácie zhromažďujú a predávajú vaše osobné údaje, často bez vášho súhlasu. Využite túto bezplatnú službu na odoslanie žiadosti o vymazanie alebo prístup k údajom. Začnite vyhľadaním organizácie nižšie."
+    "message": "Zadarmo a od neziskovej organizácie. Vyhľadajte organizáciu, vyplňte krátky formulár a pošlite právne záväznú žiadosť zo svojho e-mailu."
+  },
+  "hero.statComplaints": {
+    "message": "sťažností podaných úradom na ochranu údajov"
+  },
+  "hero.statLaws": {
+    "message": "podporovaných zákonov na ochranu údajov"
+  },
+  "hero.statOrgs": {
+    "message": "organizácií, ktoré môžete kontaktovať"
+  },
+  "hero.statRequests": {
+    "message": "žiadostí odoslaných organizáciám"
+  },
+  "hero.statsTitle": {
+    "message": "V číslach"
   },
   "howItWorks.followUp": {
-    "message": "využiť nášho inteligentného asistenta pre ďalšie kroky, aby ste mali istotu, že organizácia vyhovie vašej žiadosti, a dokonca vám pomôže postúpiť vašu žiadosť príslušnému štátnemu regulačnému orgánu."
+    "message": "Zapnite inteligentné nadväzujúce kroky a my vám pošleme e-mail, keď bude čas poslať pripomienku alebo podať sťažnosť úradu na ochranu údajov."
   },
   "howItWorks.followUpTitle": {
-    "message": "Nadväzujúci krok"
+    "message": "Nadviažte."
   },
   "howItWorks.imgAlt": {
     "message": "Grafika znázorňujúca používateľské rozhranie"
   },
   "howItWorks.search": {
-    "message": "pre organizáciu pomocou vyhľadávacieho poľa v hornej časti tejto stránky."
+    "message": "Nájdite organizáciu, ktorá má vaše údaje."
   },
   "howItWorks.searchTitle": {
-    "message": "Hľadať"
+    "message": "Vyhľadajte."
   },
   "howItWorks.send": {
-    "message": "organizácii žiadosť o vymazanie alebo poskytnutie kópie vašich údajov."
+    "message": "Vyplňte krátky formulár. Právnu žiadosť napíšeme my a otvorí sa vo vašom e-maile, pripravená na odoslanie."
   },
   "howItWorks.sendTitle": {
-    "message": "Odoslať"
+    "message": "Odošlite."
   },
   "howItWorks.title": {
     "message": "Ako to funguje"
   },
   "howItWorks.whyBody": {
-    "message": "Sme registrovaná charitatívna organizácia s názvom <cd>Conscious Digital</cd>. Túto službu sme vytvorili, pretože veríme, že na súkromí záleží a že uplatnenie vášho práva na súkromie by malo byť jednoduché a bezplatné. Nezhromažďujeme ani nepredávame osobné údaje. Táto služba je financovaná jej tvorcami a s pomocou vašich <donations>darov</donations>."
+    "message": "<cd>Conscious Digital</cd>, registrovaná nezisková organizácia. Služba je bezplatná a open source a financujú ju <donations>dary</donations>. Vaša žiadosť odchádza z vášho vlastného e-mailu, takže ju nikdy nevidíme, ak nezapnete inteligentné nadväzujúce kroky."
   },
   "howItWorks.whyTitle": {
-    "message": "Prečo nám veriť?"
+    "message": "Kto za tým stojí"
   },
   "howItWorks.yourData": {
-    "message": "Zákony o ochrane osobných údajov vyžadujú, aby organizácie na požiadanie vymazali vaše údaje alebo vám poskytli ich kópiu. Organizácie majú na splnenie krátku lehotu, inak im hrozia vysoké pokuty. Našou misiou je uľahčiť vám výkon vašich zákonných práv."
+    "message": "Zákony na ochranu údajov vyžadujú, aby organizácie na vašu žiadosť vymazali vaše údaje alebo vám poskytli ich kópiu. Majú na to pevne stanovený počet dní a pri nesplnení im hrozí pokuta."
   },
   "howItWorks.yourDataTitle": {
-    "message": "Máte právo na súkromie!"
+    "message": "Zákon je na vašej strane"
   },
   "index.description": {
-    "message": "Vymažte svoj účet alebo požiadajte o prístup k osobným údajom, ktoré o vás organizácie majú, pomocou tejto bezplatnej služby."
+    "message": "Vymažte svoj účet alebo získajte kópiu svojich osobných údajov od akejkoľvek organizácie. Zadarmo, od neziskovej organizácie."
   },
   "nav.about": {
     "message": "O nás"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "Prispieť"
-  },
-  "nav.data-brokers": {
-    "message": "Obchodníci s údajmi"
   },
   "nav.donate": {
     "message": "Prispejte"
@@ -579,7 +573,7 @@
     "message": "Pošlite žiadosti o vymazanie a sprístupnenie údajov podľa nariadení GDPR, CCPA a LGPD akejkoľvek organizácii rýchlo a jednoducho."
   },
   "org.descriptionExistingOrg": {
-    "message": "Požiadajte o vymazanie účtu alebo kópiu Vašich osobných údajov od spoločnosti {org} rýchlo a jednoducho."
+    "message": "Pošlite organizácii {org} právne záväznú žiadosť o vymazanie účtu alebo o zaslanie kópie vašich údajov. Zadarmo, od neziskovej organizácie."
   },
   "org.titleExistingOrg": {
     "message": "Vymažte Váš účet {org} alebo získajte kópiu Vašich údajov"
@@ -594,25 +588,25 @@
     "message": "dní podľa {regulation}"
   },
   "orgHero.newOrgTitle": {
-    "message": "Pošlite žiadosť o vymazanie alebo sprístupnenie údajov."
+    "message": "Pošlite žiadosť o vymazanie alebo o prístup akejkoľvek organizácii."
   },
   "orgHero.subTitle2": {
-    "message": "Pošlite organizácii {name} žiadosť o vymazanie alebo sprístupnenie údajov pomocou tejto bezplatnej a nezávislej služby."
+    "message": "Pošlite organizácii {name} právne záväznú žiadosť zo svojho e-mailu. Zadarmo, nezávisle a od neziskovej organizácie."
   },
   "orgHero.subTitleNewOrg": {
-    "message": "Požiadajte organizácie, aby vymazali vaše osobné údaje alebo vám poslali ich kópiu, pomocou tejto bezplatnej a nezávislej služby."
+    "message": "Nižšie doplňte údaje o organizácii a my napíšeme žiadosť. Zadarmo, nezávisle a od neziskovej organizácie."
   },
   "orgHero.title": {
     "message": "Vymažte svoj účet {domain} alebo požiadajte o Vaše údaje."
   },
   "orgSteps.fillBody": {
-    "message": "Vyberte typ žiadosti a zadajte svoje meno."
+    "message": "Zvoľte vymazanie alebo kópiu svojich údajov a doplňte svoje meno."
   },
   "orgSteps.fillTitle": {
     "message": "Vyplňte formulár"
   },
   "orgSteps.followUpBody": {
-    "message": "Zapnite inteligentnú pomoc s nadväzujúcimi krokmi a pošleme vám e-mail, keď bude čas poslať pripomienkový e-mail alebo sťažnosť úradu na ochranu údajov."
+    "message": "Zapnite inteligentné nadväzujúce kroky a my vám pošleme e-mail, keď bude čas poslať pripomienku alebo podať sťažnosť úradu na ochranu údajov."
   },
   "orgSteps.followUpTitle": {
     "message": "Pomoc, ak neodpovedia"
@@ -624,64 +618,64 @@
     "message": "Odošlite ju zo svojho e-mailu"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "Aby sme zaistili, že organizácia vyhovie vašej žiadosti, pošleme vám e-mail, keď bude čas podniknúť ďalšie kroky. Budete mať možnosť poslať organizácii pripomienkový e-mail alebo sa obrátiť na miestny úrad na ochranu údajov."
+    "message": "Pošleme vám e-mail, keď bude čas konať. Potom sa sami rozhodnete, či pošlete pripomienku, alebo podáte sťažnosť úradu na ochranu údajov."
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>Výberom tejto možnosti súhlasíte s tým, aby sme spracovali a uložili nasledujúce osobné údaje: vašu e-mailovú adresu, meno a text e-mailov vašich žiadostí. Všetky osobné údaje súvisiace s touto žiadosťou budú automaticky odstránené z našich systémov do 120 dní, pokiaľ nestanovíte inak, a vždy máte možnosť nechať tieto údaje odstrániť okamžite. Tieto informácie zbierame automaticky pridaním špeciálnej e-mailovej adresy do poľa CC v e-maile žiadosti.</strong>"
+    "message": "<strong>Ak zvolíte áno, súhlasíte s tým, že uložíme vašu e-mailovú adresu, vaše meno a text e-mailov so žiadosťou. Dostávame ich preto, že e-mail so žiadosťou sa kopíruje (CC) na našu špeciálnu adresu. Všetko vymažeme do 120 dní, ak nám nepoviete inak, a môžete to kedykoľvek vymazať sami.</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "Zapnúť inteligentnú pomoc s nadväzujúcimi krokmi"
+    "message": "Zapnúť inteligentné nadväzujúce kroky?"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "Voliteľne uveďte ďalšie informácie, ktoré pomôžu organizácii nájsť vaše údaje v ich informačných systémoch, napríklad používateľské meno, zákaznícke ID alebo číslo účtu. <strong>Prosím, neposkytujte heslo ani žiadne osobné údaje, ktoré organizácia už nemá k dispozícii.</strong>"
+    "message": "Používateľské meno, číslo zákazníka alebo číslo účtu pomáha organizácii nájsť vaše údaje. <strong>Nikdy neuvádzajte svoje heslo ani nič, čo o vás organizácia ešte nevie.</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
-    "message": "Nie, zvládnem to sám"
+    "message": "Nie, budem to sledovať sám"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "Áno, pošlite mi pokyny k ďalším krokom"
+    "message": "Áno, pošlite mi e-mail, keď bude čas konať"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "Pošlite mi kópiu mojich údajov"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "Zadajte prosím názov domény organizácie (napríklad: google.co.uk alebo facebook.com)."
+    "message": "Iba adresa, napríklad facebook.com."
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "Doména organizácie"
+    "message": "Web organizácie"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "E-mailová adresa organizácie"
+    "message": "E-mail organizácie pre ochranu súkromia"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "Zadajte prosím názov organizácie, ktorú chcete kontaktovať."
+    "message": "Organizácia, ktorú chcete kontaktovať."
   },
   "personalInfoForm.companyNameLabel": {
     "message": "Názov organizácie"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "Zadajte prosím e-mailovú adresu osoby alebo oddelenia zodpovedného za spracovanie žiadostí podľa GDPR / CCPA / ochrany súkromia / právnych žiadostí. Tieto informácie zvyčajne nájdete na webovej stránke organizácie pod zásadami ochrany osobných údajov, obchodnými podmienkami alebo na kontaktnej stránke."
+    "message": "Adresa, ktorá vybavuje žiadosti o ochranu súkromia alebo právne žiadosti. Obvykle je v zásadách ochrany osobných údajov organizácie alebo na jej kontaktnej stránke."
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "Vymazať moje údaje"
   },
   "personalInfoForm.headline": {
-    "message": "Vyplňte formulár a vytvorte žiadosť v podobe e-mailu, ktorú si následne môžete skontrolovať a odoslať."
+    "message": "Vyplňte formulár. E-mail si skontrolujete skôr, než sa čokoľvek odošle."
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "Dodatočné identifikačné údaje (voliteľné)"
+    "message": "Ďalšie údaje, ktoré vás identifikujú (nepovinné)"
   },
   "personalInfoForm.nameHelper": {
-    "message": "Tieto údaje organizácia použije na vašu identifikáciu."
+    "message": "Organizácia podľa neho nájde váš účet."
   },
   "personalInfoForm.nameLabel": {
     "message": "Celé meno"
   },
   "personalInfoForm.regulationType": {
-    "message": "Nariadenie"
+    "message": "Zákon"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "Vyberte nariadenie podľa miesta vášho bydliska, pokiaľ nemáte konkrétny dôvod zvoliť iné."
+    "message": "Zvoľte ten, ktorý platí tam, kde žijete, ak nemáte dôvod použiť iný."
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "Typ žiadosti"
@@ -699,13 +693,13 @@
     "message": "Podpora"
   },
   "personalInfoForm.validDomain": {
-    "message": "Zadajte iba doménu, napríklad example.com"
+    "message": "Zadajte iba adresu webu, napríklad example.com"
   },
   "personalInfoForm.validEmail": {
     "message": "Zadajte platnú e-mailovú adresu."
   },
   "pressIntro.title": {
-    "message": "Uvádzané v"
+    "message": "Písali o nás"
   },
   "privacy.additionalPersonalData": {
     "message": "Sledovanie žiadostí"
@@ -810,100 +804,112 @@
     "message": "Privacy Alerts sme navrhli na základe spätnej väzby od ľudí, ktorí používajú naše služby. Je to jednoduchý spôsob, ako postupne zlepšiť svoje online súkromie, ak venujete iba päť minút mesačne odhlasovaniu sa z najhoršie sa správajúcich spoločností, ktoré náš výskumný tím starostlivo vybral."
   },
   "request.description": {
-    "message": "Zobraziť podrobnosti o žiadosti {regulationType} podanej prostredníctvom tejto bezplatnej služby."
+    "message": "Stav žiadosti ({regulationType}) odoslanej cez YourDigitalRights.org."
   },
   "request.details.date": {
-    "message": "Dátum žiadosti e-mailom:"
+    "message": "Žiadosť odoslaná"
   },
   "request.details.escalationDate": {
-    "message": "Dátum eskalačného e-mailu:"
+    "message": "Sťažnosť odoslaná"
   },
   "request.details.header": {
     "message": "Podrobnosti žiadosti"
   },
   "request.details.hide.escalation": {
-    "message": "Skryť eskalačný e-mail"
+    "message": "Skryť e-mail so sťažnosťou"
   },
   "request.details.hide.reminder": {
-    "message": "Skryť pripomienkový e-mail"
+    "message": "Skryť e-mail s pripomienkou"
   },
   "request.details.hide.request": {
-    "message": "Skryť e-mail žiadosti"
+    "message": "Skryť e-mail so žiadosťou"
   },
   "request.details.name": {
-    "message": "Žiadosť od:"
+    "message": "Žiadateľ"
   },
   "request.details.nowDetails": {
-    "message": "Podrobnosti žiadosti nie sú momentálne dostupné, prosím obnovte stránku, akonáhle odošlete e-mail."
+    "message": "Zatiaľ nie je čo zobraziť. Odošlite e-mail so žiadosťou a potom túto stránku obnovte."
   },
   "request.details.organization": {
-    "message": "Príjemca:"
+    "message": "Príjemca"
   },
   "request.details.regulation": {
-    "message": "Nariadenie:"
+    "message": "Zákon"
   },
   "request.details.reminderDate": {
-    "message": "Dátum pripomienkového e-mailu:"
+    "message": "Pripomienka odoslaná"
   },
   "request.details.sentTo": {
-    "message": "E-mailová adresa príjemcu:"
+    "message": "Príjemca (e-mail)"
   },
   "request.details.show.escalation": {
-    "message": "Zobraziť eskalačný e-mail"
+    "message": "Zobraziť e-mail so sťažnosťou"
   },
   "request.details.show.reminder": {
-    "message": "Zobraziť pripomienkový e-mail"
+    "message": "Zobraziť e-mail s pripomienkou"
   },
   "request.details.show.request": {
-    "message": "Zobraziť e-mail žiadosti"
+    "message": "Zobraziť e-mail so žiadosťou"
   },
   "request.details.type": {
-    "message": "Typ žiadosti:"
+    "message": "Typ žiadosti"
+  },
+  "request.details.typeAccess": {
+    "message": "Prístup"
+  },
+  "request.details.typeDeletion": {
+    "message": "Vymazanie"
   },
   "request.hero.declined": {
     "message": "Zamietnuté"
   },
   "request.hero.declinedRequest": {
-    "message": "{companyName} zamietla vašu žiadosť."
+    "message": "Organizácia {companyName} vašu žiadosť zamietla."
   },
   "request.hero.didNotReply": {
-    "message": "{companyName} zatiaľ neodpovedala."
+    "message": "Organizácia {companyName} zatiaľ neodpovedala."
   },
   "request.hero.domainTitle": {
-    "message": "Doména:"
+    "message": "Organizácia"
   },
   "request.hero.handledPartially": {
-    "message": "Čiastočne vybavené"
+    "message": "Čiastočne vyhovené"
   },
   "request.hero.handledRequest": {
-    "message": "{companyName} úspešne vybavila vašu žiadosť."
+    "message": "Organizácia {companyName} urobila, čo ste chceli."
   },
   "request.hero.handledSuccessfully": {
-    "message": "Úspešne vybavené"
+    "message": "Vyhovené"
   },
-  "request.hero.header": {
-    "message": "Vaša žiadosť o {requestType} údajov pre {companyName}"
+  "request.hero.headerAccess": {
+    "message": "Vaša žiadosť o prístup pre organizáciu {companyName}"
+  },
+  "request.hero.headerDeletion": {
+    "message": "Vaša žiadosť o vymazanie pre organizáciu {companyName}"
   },
   "request.hero.noReply": {
     "message": "Bez odpovede"
   },
   "request.hero.partiallyHandled": {
-    "message": "{companyName} vašu žiadosť vybavila čiastočne."
+    "message": "Organizácia {companyName} urobila časť toho, čo ste chceli."
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "Referencie:"
+    "message": "Referenčné číslo"
   },
   "request.hero.requestNotSent": {
-    "message": "prosím, odošlite žiadosť e-mailom a potom obnovte túto stránku."
+    "message": "Zatiaľ neodoslané. Odošlite e-mail so žiadosťou a potom túto stránku obnovte."
   },
   "request.hero.requestStatus": {
-    "message": "Stav žiadosti:"
+    "message": "Stav"
+  },
+  "request.hero.statusQuestion": {
+    "message": "Čo urobila organizácia {companyName}?"
   },
   "request.next.circumstancesToDecline": {
-    "message": "Existujú určité výnimočné okolnosti, za ktorých je organizácia zákonne oprávnená zamietnuť vašu žiadosť."
+    "message": "Zákon umožňuje organizácii odmietnuť v niekoľkých prípadoch."
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>Akékoľvek osobné údaje, pri ktorých známa prítomnosť alebo neprítomnosť v databáze pravdepodobne ohrozuje život, telo alebo majetok identifikovanej osoby;</li><li>Akékoľvek osobné údaje, pri ktorých známa prítomnosť alebo neprítomnosť v databáze pravdepodobne vyvolá alebo povzbudí nezákonnú činnosť či nesprávne konanie;</li><li>Akékoľvek osobné údaje, pri ktorých známa prítomnosť alebo neprítomnosť v databáze pravdepodobne naruší národnú bezpečnosť, poškodí vzťah dôvery so zahraničnou krajinou alebo medzinárodnou organizáciou, alebo znevýhodní krajinu pri rokovaniach s inou krajinou alebo s medzinárodnou organizáciou;</li><li>Akékoľvek osobné údaje, pri ktorých známa prítomnosť alebo neprítomnosť v databáze pravdepodobne zasahuje do prevencie trestnej činnosti, jej postihu alebo do trestného konania alebo inak ohrozuje verejnú bezpečnosť a poriadok.</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>Chránené zdravotné informácie podľa HIPAA;</li><li>Zdravotné záznamy na účely zákona Title 32.1;</li><li>Informácie na identifikáciu pacienta na účely 42 U.S.C. § 290dd-2;</li><li>Identifikovateľné súkromné informácie na účely federálnej politiky na ochranu ľudských účastníkov výskumu podľa 45 C.F.R. Part 46; identifikovateľné súkromné informácie, ktoré sa inak zhromažďujú ako súčasť výskumu ľudských účastníkov v súlade so smernicami pre správnu klinickú prax vydanými Medzinárodnou radou pre harmonizáciu technických požiadaviek na farmaceutiká určené na humánne použitie; ochranu ľudských účastníkov podľa 21 C.F.R. Parts 6, 50, and 56, alebo osobné údaje použité alebo zdieľané vo výskume vykonanom v súlade s požiadavkami stanovenými v tejto kapitole, alebo iným výskumom vykonaným v súlade s platnými zákonmi;</li> <li>Informácie a dokumenty vytvorené na účely federálneho zákona o zlepšovaní kvality zdravotnej starostlivosti z roku 1986 (42 U.S.C. § 11101 et seq.);</li><li>Výstupy z práce na zabezpečení bezpečnosti pacientov na účely federálneho zákona o bezpečnosti pacientov a zlepšovaní kvality (42 U.S.C. § 299b-21 et seq.);</li><li>Informácie odvodené z niektorých zdravotných informácií uvedených v tomto oddiele, ktoré sú de-identifikované v súlade s požiadavkami na de-identifikáciu podľa HIPAA;</li><li>Informácie pochádzajúce z alebo nerozoznateľne spojené s informáciami, ktoré sú vyňaté podľa tohto odseku, a ktoré spravuje subjekt pokrytý HIPAA alebo obchodný partner podľa HIPAA, alebo program či kvalifikovaná servisná organizácia podľa 42 U.S.C. § 290dd-2;</li><li>Informácie použité iba na verejné zdravotné činnosti a účely, ktoré sú povolené podľa HIPAA;</li><li>Zhromažďovanie, uchovávanie, zverejňovanie, predaj, komunikácia alebo používanie akýchkoľvek osobných informácií týkajúcich sa bonity spotrebiteľa, jeho úverového postavenia, úverovej spôsobilosti, povahy, všeobecnej povesti, osobnostných charakteristík alebo spôsobu života zo strany agentúry pre spotrebiteľské správy alebo poskytovateľov, ktorí ponúkajú informácie na použitie v správe o spotrebiteľovi, a zo strany užívateľa takejto správy, avšak iba do rozsahu, v akom je táto činnosť regulovaná a povolená federálnym zákonom Fair Credit Reporting Act (15 U.S.C. § 1681 et seq.);</li> <li>Osobné údaje zhromažďované, spracúvané, predávané alebo zverejňované v súlade s federálnym zákonom o ochrane osobných údajov vodičov z roku 1994 (18 U.S.C. § 2721 et seq.);</li><li>Osobné údaje regulované federálnym zákonom Family Educational Rights and Privacy Act (20 U.S.C. § 1232g et seq.);</li> <li>Osobné údaje zhromažďované, spracúvané, predávané alebo zverejňované v súlade s federálnym zákonom o farmárskom úvere (12 U.S.C. § 2001 et seq.);</li><li>Údaje spracúvané alebo uchovávané (i) v rámci procesu, keď jednotlivec žiada o zamestnanie, je zamestnaný alebo pôsobí ako zástupca či nezávislý dodávateľ prevádzkovateľa, spracovateľa alebo tretej strany, a to v rozsahu, v akom sa tieto údaje zhromažďujú a používajú v kontexte danej úlohy; (ii) ako informácie o núdzovom kontakte jednotlivca podľa tejto kapitoly, používané na núdzové účely; alebo (iii) ktoré je potrebné uchovať na účely poskytovania výhod inej osobe, ktorá sa týka jednotlivca podľa bodu (i), a ktoré sa používajú na účely správy týchto výhod.</li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "Odporúčanie: postúpte svoju žiadosť na { authorityLong } ({authorityShort})."
+    "message": "Odporúčame podať sťažnosť úradu na ochranu údajov: {authorityLong} ({authorityShort})."
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "Odporúčanie: ak si myslíte, že spoločnosť { companyName } mala úplne vyhovieť vašej žiadosti, odporúčame vám posunúť ju na { authorityLong } ({authorityShort})."
+    "message": "Ak si myslíte, že organizácia {companyName} mala vyhovieť úplne, odporúčame podať sťažnosť úradu: {authorityLong} ({authorityShort})."
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "Svoju žiadosť ste postúpili na {dpaLong} ({dpaShort}), prosím, pokračujte v komunikácii priamo s nimi. Viac vám pomôcť nemôžeme."
+    "message": "Vaša sťažnosť je u úradu: {dpaLong} ({dpaShort}). Ďalej už konajte priamo s ním. Ďalej vám pomôcť nemôžeme."
   },
   "request.next.esclateButton": {
-    "message": "Posunúť na { authority }"
+    "message": "Podať sťažnosť úradu: {authority}"
   },
   "request.next.findOutMore": {
-    "message": "Zistiť viac o týchto výnimkách"
+    "message": "Prečítajte si o týchto prípadoch"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "Podľa {regulationType} majú organizácie { timeLimit } dní na odpoveď na vašu žiadosť."
+    "message": "Podľa zákona ({regulationType}) majú organizácie {timeLimit} dní na odpoveď."
   },
   "request.next.reminderButton": {
-    "message": "Poslať organizácii pripomienkový e-mail"
+    "message": "Poslať pripomienku"
   },
   "request.next.selectTheOptions1": {
-    "message": "Prosím, vyberte si z nasledujúcich možností:"
+    "message": "Vaše možnosti:"
   },
   "request.next.selectTheOptions2": {
-    "message": "Ak si želáte podniknúť ďalšie kroky, prosím, vyberte si z nasledujúcich možností:"
+    "message": "Ak chcete urobiť viac:"
   },
   "request.next.selectTheOptions3": {
-    "message": "Ak nechcete čakať, prosím, vyberte si z nasledujúcich možností:"
+    "message": "Ak nechcete čakať:"
   },
   "request.next.sendAReminderEmail": {
-    "message": "Odporúčanie: pošlite organizácii pripomienkový e-mail."
+    "message": "Odporúčame poslať pripomienku. Lehota už uplynula."
   },
   "request.next.waitUntilXDays": {
-    "message": "Odporúčanie: počkajte, kým uplynie { timeLimit } dní, aby spoločnosť mala čas spracovať vašu žiadosť."
+    "message": "Odporúčame počkať. Organizácia má ešte čas odpovedať v rámci {timeLimit} dní."
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "Odporúčanie: počkajte, kým od odoslania žiadosti neuplynie { timeLimit } dní, aby organizácia mala dosť času na spracovanie vašej žiadosti po pripomienkovom e-maile."
+    "message": "Odporúčame počkať. Dajte organizácii čas do {timeLimit} dní od pôvodnej žiadosti, aby na vašu pripomienku zareagovala."
   },
   "request.next.whatsNext": {
     "message": "Čo ďalej"
   },
   "request.success": {
-    "message": "Gratulujeme, { companyName } úspešne splnil vašu žiadosť. Vaše osobné údaje budú automaticky vymazané z tejto webovej stránky do 120 dní od dátumu vašej pôvodnej žiadosti. Prípadne môžete <a>vymazať svoje osobné údaje teraz</a>."
+    "message": "Organizácia {companyName} urobila, čo ste chceli. Údaje o tejto žiadosti mažeme do 120 dní odo dňa, keď ste ju odoslali. Môžete ich tiež <a>vymazať hneď</a>."
   },
   "request.timeline.esclateTo": {
-    "message": "Eskalujte svoju žiadosť"
+    "message": "Podať sťažnosť úradu na ochranu údajov"
   },
   "request.timeline.reminderSent": {
     "message": "Pripomienka odoslaná"
@@ -1053,10 +1059,10 @@
     "message": "Žiadosť odoslaná"
   },
   "request.timeline.requestTimeline": {
-    "message": "Časová os vašej žiadosti"
+    "message": "Časová os"
   },
   "request.timeline.sendEscalation": {
-    "message": "Eskalácia odoslaná"
+    "message": "Sťažnosť odoslaná"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {dnes} =1 {zajtra} few {o # dni} many {o # dní} other {o # dní}}"
@@ -1077,28 +1083,28 @@
     "message": "{days, plural, =0 {dnes} =1 {včera} few {pred # dňami} many {pred # dňami} other {pred # dňami}}"
   },
   "request.title": {
-    "message": "Podrobnosti o vašej žiadosti podľa {regulationType}"
+    "message": "Vaša žiadosť ({regulationType})"
   },
   "requestEscalation.complaint": {
-    "message": "Ďalšie podrobnosti"
+    "message": "Čo sa nepodarilo"
   },
   "requestEscalation.complaintText": {
-    "message": "Vysvetlite, prosím, prečo nie ste spokojní s tým, ako organizácia vybavila vašu žiadosť"
+    "message": "Napíšte, prečo nie ste spokojní s tým, ako organizácia vašu žiadosť vybavila."
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "Otvoriť eskalačný formulár"
+    "message": "Otvoriť formulár sťažnosti"
   },
   "requestEscalation.formDisclamer": {
-    "message": "Aby ste mohli svoju žiadosť postúpiť, budete musieť vyplniť formulár na webovej stránke {authority}. Kliknutím na tlačidlo nižšie otvoríte formulár v novom okne."
+    "message": "Úrad ({authority}) prijíma sťažnosti cez formulár na svojom webe. Tlačidlo ho otvorí na novej karte."
   },
   "requestEscalation.geography": {
-    "message": "Poloha"
+    "message": "Kde bývate"
   },
   "requestEscalation.geographyText ": {
-    "message": "Vyberte si, prosím, miesto vášho bydliska"
+    "message": "Vyberte, kde bývate"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "Ak chcete svoju žiadosť posunúť na vyššiu úroveň, zavolajte na {authority} na číslo {phone}."
+    "message": "Úrad ({authority}) prijíma sťažnosti telefonicky. Zavolajte na číslo {phone}."
   },
   "requestEscalation.submit": {
     "message": "Skontrolovať a odoslať"
@@ -1107,25 +1113,25 @@
     "message": "Vyhľadajte organizáciu"
   },
   "search.noResults": {
-    "message": "Nemôžete nájsť organizáciu?"
+    "message": "Nemôžete ju nájsť?"
   },
   "search.noResultsMore": {
-    "message": "Kliknutím sem ju pridáte"
+    "message": "Pridajte organizáciu sami"
   },
   "sendEmailButton.choose": {
     "message": "Vyberte spôsob odoslania"
   },
   "sendEmailButton.copy": {
-    "message": "Skopírovať text e-mailu do schránky"
+    "message": "Skopírovať text e-mailu"
   },
   "sendEmailButton.default": {
-    "message": "Otvoriť vo vašom predvolenom e-mailovom klientovi"
+    "message": "Vaša e-mailová aplikácia"
   },
   "sendEmailButton.gmail": {
-    "message": "Otvoriť v Gmaile"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "Otvoriť v Yahoo Mail"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "Stiahnite si ho pre Chrome"
@@ -1191,39 +1197,39 @@
     "message": "Štatistiky momentálne nie sú k dispozícii. Skúste to prosím neskôr."
   },
   "subscribe.alertsOneLiner1": {
-    "message": "Majte náskok pred online hrozbami a prevezmite kontrolu nad svojimi osobnými údajmi vďaka Privacy Alerts! Náš newsletter Vám prináša najnovšie odborné rady, tipy a triky, ako si v digitálnom svete zachovať súkromie. Prihláste sa teraz a zostaňte informovaní a posilnení!"
+    "message": "Náš newsletter o ochrane osobných údajov: praktické rady a čo robiť, keď sa niečo zmení."
   },
   "subscribe.title": {
-    "message": "Prihlásiť sa na odber Privacy Alerts!"
+    "message": "Odoberajte Privacy Alerts"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "bol skopírovaný do schránky, stačí ho vložiť do e-mailu, skontrolovať a kliknúť na Odoslať."
+  "thankyou.copyAccess": {
+    "message": "Vaša žiadosť o prístup je skopírovaná. Vložte ju do nového e-mailu, prečítajte si ju a stlačte Odoslať."
   },
-  "thankyou.copyPart1Email": {
-    "message": "e-mail by sa mal otvoriť vo vašej e-mailovej aplikácii, stačí ho skontrolovať a kliknúť na Odoslať."
+  "thankyou.copyDeletion": {
+    "message": "Vaša žiadosť o vymazanie je skopírovaná. Vložte ju do nového e-mailu, prečítajte si ju a stlačte Odoslať."
   },
   "thankyou.description": {
-    "message": "Ďakujeme"
+    "message": "Vaša žiadosť je pripravená na odoslanie."
   },
   "thankyou.donation": {
-    "message": "Pomôžte nám udržať túto službu bezplatnú <a>poskytnutím príspevku</a>, aby sme si zaistili dlhodobú finančnú stabilitu a nezávislosť."
+    "message": "Ďakujeme, že používate YourDigitalRights.org. Služba je zadarmo, pretože ju podporujú ľudia svojimi darmi. Ak vám pomohla, <a>prispejte</a>."
+  },
+  "thankyou.emailAccess": {
+    "message": "Vaša žiadosť o prístup sa otvorila vo vašej e-mailovej aplikácii. Prečítajte si ju a stlačte Odoslať. Zatiaľ nič neodišlo."
+  },
+  "thankyou.emailDeletion": {
+    "message": "Vaša žiadosť o vymazanie sa otvorila vo vašej e-mailovej aplikácii. Prečítajte si ju a stlačte Odoslať. Zatiaľ nič neodišlo."
   },
   "thankyou.findCompany": {
     "message": "Nájdite inú organizáciu"
   },
   "thankyou.howLongToReply": {
-    "message": "Organizácie majú na splnenie Vašej žiadosti {days} a môžu požadovať doplňujúce informácie na overenie Vašej totožnosti."
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "Žiadosť o prístup"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "Žiadosť o vymazanie"
+    "message": "Organizácia má na vyhovenie <em>{days, plural, one {# deň} few {# dni} many {# dňa} other {# dní}}</em>. Najprv vás môže požiadať o potvrdenie totožnosti."
   },
   "thankyou.seotitle": {
-    "message": "Ďakujeme"
+    "message": "Vaša žiadosť je pripravená"
   },
   "thankyou.title": {
-    "message": "Ďakujeme!"
+    "message": "Zostáva jeden krok: stlačte Odoslať"
   }
 }

@@ -94,7 +94,7 @@ const Footer = ({ showRoadmap = true }) => {
           <div className="lg:col-span-8 lg:col-start-5">
             <p className="max-w-[80ch] text-sm leading-relaxed text-ink-3">{DisclaimerText}</p>
             {showRoadmap && (
-              <Button asChild variant="donate" size="sm" className="mt-6">
+              <Button asChild variant="donate" size="sm" className="mt-6 h-auto min-h-10 max-w-full shrink py-2 whitespace-normal">
                 <a href="https://wishlist.yourdigitalrights.org/" onClick={() => tracking.trackWishlist()}>
                   <FormattedMessage id="footer.wishList" defaultMessage="make a wish on our roadmap" />
                 </a>

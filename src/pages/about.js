@@ -7,6 +7,7 @@ import { generateCanonical, generateLangLinks } from "../utils/langUtils"
 import { withRouter } from "next/router"
 import Image from "next/image"
 import { Container, PageHead, linkClass } from "../components/Report"
+import { serviceFigures } from "../components/ServiceFigures"
 
 const sectionHeading = "text-[2rem] font-black leading-[1.08] tracking-[-0.01em] text-brand md:text-[2.25rem]"
 const body = "text-[1.0625rem] leading-relaxed text-ink-2"
@@ -163,26 +164,8 @@ const SPONSORS = [
   },
 ]
 
-const STATS = [
-  {
-    number: <FormattedMessage id="about.stat1Number" defaultMessage="410,000+" />,
-    text: <FormattedMessage id="about.stat1Text" defaultMessage="Data requests submitted to organizations worldwide" />,
-  },
-  {
-    number: <FormattedMessage id="about.stat2Number" defaultMessage="1,800+" />,
-    text: <FormattedMessage id="about.stat2Text" defaultMessage="Complaints filed with regulators" />,
-  },
-  {
-    number: <FormattedMessage id="about.stat3Number" defaultMessage="41,000+" />,
-    text: <FormattedMessage id="about.stat3Text" defaultMessage="Companies in our database" />,
-  },
-  {
-    number: <FormattedMessage id="about.stat4Number" defaultMessage="1,000+" />,
-    text: <FormattedMessage id="about.stat4Text" defaultMessage="Data brokers tracked through DataBrokersWatch.org" />,
-  },
-]
 
-const About = ({ router }) => {
+const About = ({ router, totalRequests }) => {
   const intl = useIntl()
   const Description = intl.formatMessage({ id: "about.newDescription", defaultMessage: "YourDigitalRights.org is a free, open-source service that helps people take back control of their online privacy." })
   const BaseURL = "/about"
@@ -273,7 +256,7 @@ const About = ({ router }) => {
                 <FormattedMessage id="about.impactTitle" defaultMessage="Real-World Impact" />
               </h2>
               <dl>
-                {STATS.map((stat, index) => (
+                {serviceFigures(totalRequests).map((stat, index) => (
                   <div key={index} className="border-t border-rule py-4">
                     <dt className="text-[2.25rem] font-black leading-none text-brand">{stat.number}</dt>
                     <dd className="mt-1.5 text-base leading-snug text-ink-2">{stat.text}</dd>
@@ -378,10 +361,15 @@ const About = ({ router }) => {
 
 export async function getStaticProps({ locale }) {
   const { getLocaleMessages } = await import('../utils/localeMessages');
+  // The same figures as the home page, with the live request total.
+  const { getTotalRequestsOrNull } = await import('../utils/requestTotal');
   return {
     props: {
       messages: await getLocaleMessages(locale),
+      totalRequests: await getTotalRequestsOrNull(),
     },
+    // Refresh the figure once a day, as the home page does.
+    revalidate: 24 * 60 * 60,
   };
 }
 

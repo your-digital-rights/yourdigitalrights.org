@@ -11,10 +11,10 @@ import { NextSeo } from 'next-seo';
 import { withRouter } from "next/router";
 import PressCoverage from "../components/PressCoverage";
 
-const Index = ({ router }) => {
+const Index = ({ router, totalRequests }) => {
   const intl = useIntl();
   const BaseURL = "";
-  const Description = intl.formatMessage({id: "index.description", defaultMessage: "Delete your account or access the personal data organizations have on you using this free service."});
+  const Description = intl.formatMessage({id: "index.description", defaultMessage: "Delete your account or get a copy of your personal data from any organization. Free, from a nonprofit."});
 
   return (
     <div>
@@ -28,7 +28,7 @@ const Index = ({ router }) => {
       />
       <Nav />
       <main>
-        <Hero>
+        <Hero totalRequests={totalRequests}>
           <SearchForm />
         </Hero>
         <PressCoverage />
@@ -43,10 +43,18 @@ const Index = ({ router }) => {
 
 export async function getStaticProps({ locale }) {
   const { getLocaleMessages } = await import('../utils/localeMessages');
+
+  // The live total from the database, as on the statistics page.
+  const { getTotalRequestsOrNull } = await import('../utils/requestTotal');
+  const totalRequests = await getTotalRequestsOrNull();
+
   return {
     props: {
       messages: await getLocaleMessages(locale),
+      totalRequests,
     },
+    // Refresh the figure once a day.
+    revalidate: 24 * 60 * 60,
   };
 }
 

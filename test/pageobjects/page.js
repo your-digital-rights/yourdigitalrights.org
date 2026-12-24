@@ -295,7 +295,7 @@ class Form {
 
     await this.page.waitForTimeout(1000);
 
-    const menuItem = this.page.getByRole('menuitem', {name: 'Open in Gmail'});
+    const menuItem = this.page.getByRole('menuitem', {name: 'Gmail'});
     await menuItem.waitFor({state: 'visible', timeout: 60_000});
     await menuItem.click();
   }

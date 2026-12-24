@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "We willen de volgende organisaties bedanken voor hun steun aan ons opensourceproject door een gratis of afgeprijsde versie van hun diensten aan te bieden:"
   },
-  "about.stat1Number": {
-    "message": "410.000+"
-  },
-  "about.stat1Text": {
-    "message": "Gegevensverzoeken ingediend bij organisaties wereldwijd"
-  },
-  "about.stat2Number": {
-    "message": "1.800+"
-  },
-  "about.stat2Text": {
-    "message": "Klachten ingediend bij toezichthouders"
-  },
   "about.stat3Number": {
     "message": "41.000+"
-  },
-  "about.stat3Text": {
-    "message": "Bedrijven in onze database"
-  },
-  "about.stat4Number": {
-    "message": "1.000+"
-  },
-  "about.stat4Text": {
-    "message": "Datamakelaars gevolgd via DataBrokersWatch.org"
   },
   "about.supportText": {
     "message": "Van het versturen van uw eerste verzoek tot het indienen van een klacht bij een toezichthouder: onze tools helpen u bij elke stap."
@@ -150,25 +129,25 @@
     "message": "Over {org}"
   },
   "aboutOrg.email": {
-    "message": "E-mail:"
+    "message": "Privacy-e-mail"
   },
   "aboutOrg.founded": {
-    "message": "Opgericht:"
+    "message": "Opgericht"
   },
   "aboutOrg.headquarters": {
-    "message": "Hoofdkantoor:"
+    "message": "Hoofdkantoor"
   },
   "aboutOrg.industry": {
-    "message": "Industrie:"
+    "message": "Branche"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "Bekijk {org}'s <a>privacybeleid</a>"
+    "message": "Lees het <a>privacybeleid</a> van {org}"
   },
   "aboutOrg.specialties": {
-    "message": "Specialisaties van het bedrijf:"
+    "message": "Specialiteiten"
   },
   "aboutOrg.type": {
-    "message": "Bedrijfstype:"
+    "message": "Type"
   },
   "contribute.creadit": {
     "message": "Hoewel we u niet kunnen betalen voor uw werk, erkennen we uw bijdragen graag, of dat nu op deze website, op GitHub of op andere manieren is."
@@ -210,22 +189,22 @@
     "message": "Gegevensdeling en verwerkers"
   },
   "deletePII.deleteAllPII": {
-    "message": "Alle verzoeken"
+    "message": "Al mijn verzoeken"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "Dit verzoek"
+    "message": "Alleen dit verzoek"
   },
   "deletePII.doneAll": {
-    "message": "We hebben met succes de persoonsgegevens verwijderd die aan al uw verzoeken zijn gekoppeld."
+    "message": "Klaar. Wij hebben de gegevens over al uw verzoeken verwijderd."
   },
   "deletePII.doneRequest": {
-    "message": "We hebben met succes de persoonsgegevens verwijderd die aan dit verzoek zijn gekoppeld."
+    "message": "Klaar. Wij hebben de gegevens over dit verzoek verwijderd."
   },
   "deletePII.heading": {
     "message": "Verwijder mijn gegevens"
   },
   "deletePII.intro": {
-    "message": "Uw persoonlijke gegevens worden automatisch 120 dagen na het indienen van een verzoek verwijderd, maar u kunt er nu voor kiezen om uw gegevens te verwijderen. Wilt u de gegevens verwijderen die gekoppeld zijn aan dit verzoek (ref: {ref}), of aan al uw verzoeken?"
+    "message": "Wij verwijderen de gegevens over een verzoek 120 dagen nadat u het verstuurt. U kunt ze ook nu al verwijderen. Wilt u de gegevens alleen voor dit verzoek ({ref}) verwijderen, of voor al uw verzoeken?"
   },
   "deletemydata.description": {
     "message": "Verwijder mijn gegevens"
@@ -339,112 +318,115 @@
     "message": "Wij hebben je steun nodig"
   },
   "faq.body.YDR.1": {
-    "message": "YourDigitalRights.org is een gratis dienst die u helpt de controle over uw online privacy te herwinnen door het gemakkelijk te maken organisaties te verzoeken uw persoonlijke gegevens te verwijderen of een kopie daarvan te verschaffen. Wij doen dit door het proces te automatiseren dat wordt beschreven in sterke gegevensbeschermingswetten die u het recht geven uw gegevens te verwijderen of te raadplegen. Naast het versturen van verzoeken aan organisaties, kunnen wij ook helpen om ervoor te zorgen dat verzoeken in uw voordeel worden afgehandeld."
+    "message": "Een gratis dienst om organisaties uw persoonsgegevens te laten verwijderen of u een kopie ervan te laten sturen. Beide rechten krijgt u van de wetten voor gegevensbescherming. Wij schrijven het verzoek voor u en helpen u bij de opvolging als de organisatie zich er niet aan houdt."
   },
   "faq.body.contact.1": {
-    "message": "Houd er rekening mee dat wij geen persoonlijke ondersteuning kunnen bieden met betrekking tot specifieke gegevensverzoeken of uw ervaringen met een bepaalde organisatie. We weten dat organisaties in sommige gevallen behoorlijk frustrerend kunnen zijn, maar helaas kunnen we niet helpen en zullen we niet op dergelijke e-mails reageren."
+    "message": "Wij kunnen niet helpen bij individuele verzoeken of bij een bepaalde organisatie, en wij beantwoorden die e-mails niet."
   },
   "faq.body.contact.2": {
-    "message": "Voor alle andere verzoeken kunt u contact met ons opnemen via <a>e-mail</a>."
+    "message": "Voor al het andere kunt u <a>ons mailen</a>."
   },
   "faq.body.contribute.1": {
-    "message": "Ja, graag!"
+    "message": "Ja."
   },
   "faq.body.contribute.2": {
-    "message": "Wij vertrouwen op <a>donaties</a> om onze financiële stabiliteit en onafhankelijkheid op de lange termijn te waarborgen. U kunt hier een bijdrage doen."
+    "message": "<a>Donaties</a> houden de dienst gratis en onafhankelijk."
   },
   "faq.body.contribute.3": {
-    "message": "Raadpleeg de informatie op <a>deze pagina</a> als u een bug wilt melden, wilt helpen met de ontwikkeling of onderzoek wilt doen."
+    "message": "Wilt u een fout melden, meebouwen aan de dienst of die gebruiken voor onderzoek, kijk dan op de <a>pagina Bijdragen</a>."
   },
   "faq.body.data-protection.1": {
-    "message": "Gegevensbeschermingswetten beschermen individuen bij de verwerking van hun persoonlijke gegevens door organisaties. Ze definiëren de verantwoordelijkheden die organisaties hebben bij het verwerken van persoonlijke gegevens en geven individuen bepaalde rechten met betrekking tot hun gegevens. Veel landen hebben gegevensbeschermingswetten; sommige gaan verder in de bescherming die ze bieden dan andere."
+    "message": "Wetten die regels stellen aan hoe organisaties met uw persoonsgegevens omgaan en u rechten geven over die gegevens, zoals het recht om ze te laten verwijderen of een kopie te krijgen. Veel landen hebben zo’n wet. De ene beschermt u beter dan de andere."
   },
   "faq.body.escalate.1": {
-    "message": "Gegevensbeschermingswetten bieden verschillende escalatiemechanismen voor dergelijke gevallen, waaronder de mogelijkheid om een klacht in te dienen tegen de organisatie bij een overheidsinstantie of de organisatie voor de rechter te dagen (een zogenaamd privaat vorderingsrecht)."
+    "message": "U kunt een klacht indienen bij de toezichthouder van de overheid, en op sommige plaatsen kunt u de organisatie voor de rechter dagen."
   },
   "faq.body.escalate.2": {
-    "message": "Als dit ingewikkeld klinkt, hoeft u zich geen zorgen te maken; wij kunnen helpen. Wanneer u via deze dienst een gegevensverzoek indient, schakel dan de optie 'Slimme vervolghulp' in om gepersonaliseerd advies te krijgen over wat te doen als een organisatie niet aan uw verzoek heeft voldaan. Wij helpen u communiceren met de organisatie en indien nodig escaleren we naar de overheidsinstantie."
+    "message": "Met het eerste kunnen wij helpen. Schakel slimme opvolging in wanneer u uw verzoek verstuurt. Dan mailen wij u wanneer het tijd is voor een herinnering of een klacht, en helpen wij u bij het indienen."
   },
   "faq.body.how.1": {
-    "message": "Na het selecteren van een organisatie en het invullen van een kort formulier, genereren wij een verzoek-e-mail gericht aan de organisatie die u hebt gekozen. Deze e-mail wordt geopend in uw e-mailapp, zodat u deze kunt bekijken en verzenden. Desgewenst kunnen we enige tijd nadat een verzoek is verzonden contact met u opnemen om te zorgen dat het verzoek in uw voordeel wordt opgelost. Dit kan onder andere betekenen dat we de organisatie herinneringsmails sturen of de zaak escaleren naar de overheidsinstantie."
+    "message": "Kies een organisatie en vul een kort formulier in. Wij schrijven een verzoek-e-mail aan die organisatie. Die opent in uw e-mailapp, zodat u hem kunt nalezen en versturen. Schakelt u slimme opvolging in, dan mailen wij u wanneer het tijd is voor een herinnering of een klacht bij de toezichthouder."
   },
   "faq.body.new-regulation.1": {
-    "message": "Wij willen alle gegevensbeschermingswetten ondersteunen die individuen het recht geven hun persoonlijke informatie in te zien en te verwijderen. Neem <a>contact met ons op</a> als u wilt dat we ondersteuning toevoegen voor een bepaalde regelgeving."
+    "message": "Wij willen elke wet ondersteunen die mensen het recht geeft hun gegevens te laten verwijderen of een kopie te krijgen. <a>Neem contact met ons op</a> om er een voor te stellen."
   },
   "faq.body.refuse.1": {
-    "message": "Gegevensbeschermingswetten staan organisaties in bepaalde uitzonderlijke omstandigheden toe uw persoonlijke gegevens niet te verwijderen. Hier zijn enkele algemene voorbeelden, maar u moet de specifieke regelgeving die op u van toepassing is raadplegen voor meer informatie:"
+    "message": "Soms. De wetten staan een organisatie toe een verwijderingsverzoek in enkele gevallen te weigeren. Kijk naar de wet die voor u geldt. Veelvoorkomende voorbeelden:"
   },
   "faq.body.refuse.1.1": {
-    "message": "Wanneer de organisatie wettelijk verplicht is uw gegevens te bewaren (bijvoorbeeld, financiële instellingen moeten een administratie van uw transacties bijhouden om te voldoen aan anti-witwasregelgeving)"
+    "message": "De wet verplicht hen de gegevens te bewaren, zoals de transactiegegevens van een bank."
   },
   "faq.body.refuse.1.2": {
-    "message": "Wanneer het bewaren van uw gegevens noodzakelijk is om redenen van vrijheid van meningsuiting en informatie (dit omvat journalistieke en academische, artistieke en literaire doeleinden)"
+    "message": "Vrijheid van meningsuiting en informatie, ook voor journalistiek, onderzoek, kunst en literatuur."
   },
   "faq.body.refuse.1.3": {
-    "message": "Wanneer het bewaren van uw gegevens noodzakelijk is om redenen van volksgezondheid"
+    "message": "Volksgezondheid."
   },
   "faq.body.refuse.1.4": {
-    "message": "Wanneer het bewaren van uw gegevens noodzakelijk is voor het vaststellen, uitoefenen of verdedigen van juridische aanspraken"
+    "message": "Een juridische claim waarvoor zij de gegevens nodig hebben."
   },
   "faq.body.refuse.1.5": {
-    "message": "Wanneer het wissen van uw gegevens nadelig zou zijn voor wetenschappelijk of historisch onderzoek of archivering in het algemeen belang"
+    "message": "Onderzoek of archivering in het algemeen belang die door verwijdering zouden worden geschaad."
   },
   "faq.body.regulations.1": {
-    "message": "Neem <a>contact met ons op</a> als u ons wilt helpen met de implementatie van ondersteuning voor extra regelgeving."
+    "message": "<a>Neem contact met ons op</a> als u wilt helpen een andere wet toe te voegen."
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, one {# dag} other {# dagen}}"
   },
   "faq.body.regulations.location": {
-    "message": "Locatie"
+    "message": "Waar"
   },
   "faq.body.regulations.name": {
-    "message": "Volledige naam"
+    "message": "Wet"
   },
   "faq.body.regulations.short-name": {
     "message": "Afkorting"
   },
   "faq.body.regulations.timelimit": {
-    "message": "Reactietijd"
+    "message": "Reactietermijn"
   },
   "faq.body.requests.1": {
-    "message": "We ondersteunen twee soorten verzoeken:"
+    "message": "Twee dingen:"
   },
   "faq.body.requests.1.1": {
-    "message": "<b>Verwijderingsverzoeken</b> (ook bekend als verwijderingsverzoeken of het recht om te worden vergeten) stellen je in staat een organisatie te vragen je persoonsgegevens te verwijderen."
+    "message": "Met een <b>verwijderingsverzoek</b> (ook wel recht om vergeten te worden genoemd) vraagt u een organisatie uw persoonsgegevens te verwijderen."
   },
   "faq.body.requests.1.2": {
-    "message": "<b>Toegangsverzoeken</b> (ook wel bekend als Subject Access Requests of SAR) stellen je in staat een organisatie te vragen om een kopie van je persoonsgegevens te verstrekken."
+    "message": "Met een <b>inzageverzoek</b> (ook wel toegangsverzoek genoemd) vraagt u een organisatie om een kopie van uw persoonsgegevens."
   },
   "faq.body.trust.1": {
-    "message": "Wij zijn een geregistreerde non-profitorganisatie genaamd <a>Conscious Digital</a>. Wij geloven in transparantie en daarom is de broncode van deze service <aa>open source</aa>. Sinds oktober 2022 hebben wij individuen geholpen meer dan 100.000 verzoeken in te dienen bij diverse organisaties."
+    "message": "<a>Conscious Digital</a>, een geregistreerde non-profitorganisatie. De code is <aa>open source</aa>, zodat iedereen kan nagaan wat die doet. Er zijn al meer dan 410.000 verzoeken mee verstuurd."
   },
   "faq.body.trust.2": {
-    "message": "Wij zijn onafhankelijk, verkopen uw persoonlijke gegevens niet en zijn niet verbonden met de organisaties waaraan wij u helpen dataverzoeken te sturen. We leveren deze organisaties ook geen diensten. Tot slot worden we gefinancierd door uw <a>donaties</a>."
+    "message": "Wij zijn onafhankelijk: wij hebben geen banden met de organisaties die u benadert, wij verkopen hun niets en wij verkopen nooit persoonsgegevens. Wij worden gefinancierd met <a>donaties</a>."
   },
   "faq.body.trust.3": {
-    "message": "We hebben deze dienst zo ontworpen dat we standaard geen persoonlijke gegevens van u hoeven te verzamelen. Wanneer bepaalde optionele functies vereisen dat u persoonlijke gegevens verstrekt, verwijderen wij deze gegevens na 120 dagen. Raadpleeg ons <a>privacybeleid</a> voor meer informatie."
+    "message": "Standaard verzamelt de dienst geen persoonsgegevens. Schakelt u slimme opvolging in, dan bewaren wij wat daarvoor nodig is en verwijderen wij het na 120 dagen. Zie ons <a>privacybeleid</a>."
   },
   "faq.body.verify.1": {
-    "message": "De privacywetgeving vereist dat organisaties de identiteit van de persoon die een verzoek indient verifiëren om fraude te voorkomen. De meeste wetten geven ook aan dat de verificatiemethode in verhouding moet staan tot de aard van de betrokken gegevens. Als u bijvoorbeeld een kopie van uw berichtenhistorie van een typisch internetforum opvraagt, volstaat een eenvoudige verificatie dat u het e-mailadres bezit dat aan uw account is gekoppeld. Vraagt u echter uw transactiegeschiedenis op bij een financiële instelling, dan zijn zij gerechtigd u om extra informatie te vragen, zoals een geldig identiteitsbewijs en een bewijs van adres."
+    "message": "Ja. Organisaties moeten controleren of een verzoek echt van u komt. De meeste wetten zeggen dat de controle bij de gegevens moet passen: bij een forumaccount hoort de bevestiging van uw e-mailadres te volstaan, terwijl een bank redelijkerwijs om een identiteitsbewijs met foto mag vragen."
   },
   "faq.body.verify.2": {
-    "message": "In de meeste gevallen volstaat een eenvoudige verificatie dat u het e-mailadres bezit dat aan uw account is gekoppeld. Wanneer u deze dienst gebruikt om een verzoek te versturen, wordt er een e-mail verstuurd vanuit uw e-mailapp, wat deze basisverificatie levert."
+    "message": "Uw verzoek wordt verstuurd vanaf uw eigen e-mailadres, en dat is al een eerste bewijs."
   },
   "faq.body.verify.3": {
-    "message": "Om uw persoonsgegevens extra te beschermen, verbieden de verzoeken die wij namens u opstellen organisaties uitdrukkelijk om de persoonsgegevens in het verzoek voor een ander doel te gebruiken dan het afhandelen van het verzoek."
+    "message": "Het verzoek dat wij schrijven verbiedt de organisatie bovendien om wat u opstuurt voor iets anders te gebruiken dan voor de afhandeling van het verzoek."
   },
   "faq.heading.YDR": {
     "message": "Wat is YourDigitalRights.org?"
   },
   "faq.heading.contact": {
-    "message": "Ik heb nog een vraag, hoe kan ik contact met u opnemen?"
+    "message": "Hoe neem ik contact met u op?"
   },
   "faq.heading.contribute": {
-    "message": "Deze dienst is fantastisch. Kan ik helpen?"
+    "message": "Kan ik helpen?"
   },
   "faq.heading.data-protection": {
     "message": "Wat zijn privacywetten?"
   },
   "faq.heading.escalate": {
-    "message": "Wat moet ik doen als een organisatie niet volledig aan mijn verzoek voldoet?"
+    "message": "Wat als de organisatie mijn verzoek negeert of weigert?"
   },
   "faq.heading.how": {
     "message": "Hoe werkt de dienst?"
@@ -456,19 +438,19 @@
     "message": "Kunnen organisaties nee zeggen?"
   },
   "faq.heading.regulations": {
-    "message": "Welke landen, staten of regelgevingen worden ondersteund?"
+    "message": "Welke wetten ondersteunt u?"
   },
   "faq.heading.requests": {
-    "message": "Wat voor soort verzoeken kan ik met deze dienst indienen?"
+    "message": "Wat kan ik aanvragen?"
   },
   "faq.heading.trust": {
-    "message": "Wie beheert deze dienst? Kan ik jullie vertrouwen?"
+    "message": "Wie zit hierachter, en kan ik het vertrouwen?"
   },
   "faq.heading.verify": {
-    "message": "Een organisatie heeft me gevraagd om extra persoonlijke informatie te verstrekken om mijn identiteit te verifiëren. Is dit legaal? Kunnen ze deze informatie voor andere doeleinden gebruiken?"
+    "message": "De organisatie vroeg me te bewijzen wie ik ben. Mag dat?"
   },
   "faq.title": {
-    "message": "Veelgestelde vragen"
+    "message": "Vragen en antwoorden"
   },
   "footer.disclaimer": {
     "message": "<span>Disclaimer:</span> Deze dienst wordt geleverd zoals hij is, zonder enige vorm van garantie. Het gebruik van deze dienst is volledig op eigen risico. We kunnen geen verantwoordelijkheid nemen voor directe of indirecte schade die voortvloeit uit het gebruik van deze dienst. De informatie die door deze dienst wordt verstrekt, samen met de inhoud op onze website met betrekking tot juridische kwesties, wordt alleen voor uw eigen gebruik verstrekt en vormt geen juridisch advies. Als u juridisch advies nodig heeft voor een specifiek probleem, dient u een erkende advocaat te raadplegen."
@@ -486,52 +468,67 @@
     "message": "Doe een wens op onze roadmap"
   },
   "hero.headerText": {
-    "message": "Laat organisaties uw account verwijderen of verschaffen u een kopie van uw persoonlijke gegevens."
+    "message": "Verwijder uw account, of vraag een kopie van uw gegevens op, bij elke organisatie."
   },
   "hero.heading": {
     "message": "Beheer je eigen gegevens"
   },
   "hero.intro": {
-    "message": "Veel organisaties verzamelen en verkopen uw persoonlijke gegevens, vaak zonder uw toestemming. Gebruik deze gratis dienst om hen een verzoek tot verwijdering of inzage te sturen. Begin door hieronder naar een organisatie te zoeken."
+    "message": "Gratis en beheerd door een non-profitorganisatie. Zoek een organisatie, vul een kort formulier in en verstuur vanaf uw eigen e-mailadres een juridisch bindend verzoek."
+  },
+  "hero.statComplaints": {
+    "message": "klachten ingediend bij toezichthouders"
+  },
+  "hero.statLaws": {
+    "message": "wetten voor gegevensbescherming ondersteund"
+  },
+  "hero.statOrgs": {
+    "message": "organisaties die u kunt benaderen"
+  },
+  "hero.statRequests": {
+    "message": "verzoeken verstuurd naar organisaties"
+  },
+  "hero.statsTitle": {
+    "message": "In cijfers"
   },
   "howItWorks.followUp": {
-    "message": "met behulp van onze slimme follow-up assistent om ervoor te zorgen dat de organisatie aan uw verzoek voldoet, en u zelfs te helpen uw verzoek te escaleren naar de relevante overheidsinstantie."
+    "message": "Schakel slimme opvolging in en wij mailen u wanneer het tijd is voor een herinnering of een klacht bij de toezichthouder."
   },
   "howItWorks.followUpTitle": {
-    "message": "Opvolging"
+    "message": "Opvolgen."
   },
   "howItWorks.imgAlt": {
     "message": "Een grafische weergave van de gebruikersinterface"
   },
   "howItWorks.search": {
-    "message": "voor een organisatie via het zoekvak bovenaan deze pagina."
+    "message": "Zoek de organisatie die uw gegevens heeft."
   },
   "howItWorks.searchTitle": {
-    "message": "Zoeken"
+    "message": "Zoeken."
   },
   "howItWorks.send": {
-    "message": "bij de organisatie een verzoek in te dienen om uw gegevens te verwijderen of een kopie van uw gegevens te verstrekken."
+    "message": "Vul een kort formulier in. Wij schrijven het juridische verzoek en het opent in uw eigen e-mail, klaar om te versturen."
   },
   "howItWorks.sendTitle": {
-    "message": "Versturen"
+    "message": "Versturen."
   },
   "howItWorks.title": {
     "message": "Hoe het werkt"
   },
   "howItWorks.whyBody": {
-    "message": "Wij zijn een geregistreerde liefdadigheidsinstelling genaamd <cd>Conscious Digital</cd>. Wij hebben deze dienst ontwikkeld omdat we geloven dat privacy ertoe doet en dat het uitoefenen van uw recht op privacy eenvoudig en gratis moet zijn. We verzamelen of verkopen geen persoonlijke gegevens. De dienst wordt gefinancierd door de makers en met de hulp van uw <donations>donaties</donations>."
+    "message": "<cd>Conscious Digital</cd>, een geregistreerde non-profitorganisatie. De dienst is gratis en open source en wordt gefinancierd met <donations>donaties</donations>. Uw verzoek gaat vanaf uw eigen e-mailadres, dus wij zien het nooit, tenzij u slimme opvolging inschakelt."
   },
   "howItWorks.whyTitle": {
-    "message": "Waarom ons vertrouwen?"
+    "message": "Wie zit hierachter"
   },
   "howItWorks.yourData": {
-    "message": "Privacywetten verplichten organisaties om op verzoek uw gegevens te verwijderen of u een kopie ervan te geven. Organisaties hebben een korte termijn om hieraan te voldoen, anders riskeren zij hoge boetes. Onze missie is het u makkelijk te maken om uw wettelijke rechten uit te oefenen."
+    "message": "Wetten voor gegevensbescherming verplichten organisaties uw gegevens te verwijderen, of u een kopie te geven, als u erom vraagt. Zij hebben daarvoor een vast aantal dagen en kunnen een boete krijgen als zij dat niet doen."
   },
   "howItWorks.yourDataTitle": {
-    "message": "U heeft recht op privacy!"
+    "message": "De wet staat aan uw kant"
   },
   "index.description": {
-    "message": "Verwijder je account of vraag toegang tot de persoonlijke gegevens die organisaties over je hebben met deze gratis dienst."
+    "message": "Verwijder uw account of vraag een kopie van uw persoonsgegevens op bij elke organisatie. Gratis, van een non-profitorganisatie."
   },
   "nav.about": {
     "message": "Over"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "Bijdragen"
-  },
-  "nav.data-brokers": {
-    "message": "Datamakelaars"
   },
   "nav.donate": {
     "message": "Doe een donatie"
@@ -579,7 +573,7 @@
     "message": "Dien snel en eenvoudig AVG-, CCPA- en LGPD-verzoeken voor gegevensverwijdering en inzage in bij elke organisatie."
   },
   "org.descriptionExistingOrg": {
-    "message": "Vraag eenvoudig en snel om het verwijderen van uw account of een kopie van uw persoonlijke gegevens bij {org}."
+    "message": "Stuur {org} een juridisch bindend verzoek om uw account te verwijderen of u een kopie van uw gegevens te sturen. Gratis, van een non-profitorganisatie."
   },
   "org.titleExistingOrg": {
     "message": "Verwijder uw {org}-account of ontvang een kopie van uw gegevens"
@@ -594,25 +588,25 @@
     "message": "dagen volgens de {regulation}"
   },
   "orgHero.newOrgTitle": {
-    "message": "Dien een verzoek in tot verwijdering van gegevens of inzageverzoek."
+    "message": "Stuur een verwijderings- of inzageverzoek naar elke organisatie."
   },
   "orgHero.subTitle2": {
-    "message": "Stuur {name} een verzoek tot verwijdering van of inzage in gegevens met deze gratis en onafhankelijke dienst."
+    "message": "Stuur {name} vanaf uw eigen e-mailadres een juridisch bindend verzoek. Gratis, onafhankelijk en beheerd door een non-profitorganisatie."
   },
   "orgHero.subTitleNewOrg": {
-    "message": "Laat organisaties uw persoonsgegevens verwijderen of u er een kopie van sturen met deze gratis en onafhankelijke dienst."
+    "message": "Vul hieronder de gegevens van de organisatie in en wij schrijven het verzoek. Gratis, onafhankelijk en beheerd door een non-profitorganisatie."
   },
   "orgHero.title": {
     "message": "Verwijder uw {domain}-account of vraag uw gegevens op."
   },
   "orgSteps.fillBody": {
-    "message": "Kies een soort verzoek en vul uw naam in."
+    "message": "Kies verwijdering of een kopie van uw gegevens en vul uw naam in."
   },
   "orgSteps.fillTitle": {
     "message": "Vul het formulier in"
   },
   "orgSteps.followUpBody": {
-    "message": "Schakel slimme opvolghulp in en wij mailen u wanneer het tijd is om een herinnering of een klacht naar de gegevensbeschermingsautoriteit te sturen."
+    "message": "Schakel slimme opvolging in en wij mailen u wanneer het tijd is voor een herinnering of een klacht bij de toezichthouder."
   },
   "orgSteps.followUpTitle": {
     "message": "Hulp als ze niet reageren"
@@ -624,64 +618,64 @@
     "message": "Verstuur het vanuit uw eigen e-mail"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "Om ervoor te zorgen dat de organisatie aan uw verzoek voldoet, sturen we u een e-mail wanneer het tijd is om verdere actie te ondernemen. U krijgt dan de keuze om de organisatie een herinneringsmail te sturen of te escaleren naar de lokale gegevensbeschermingsautoriteit."
+    "message": "Wij mailen u wanneer het tijd is om te handelen. U kiest dan of u een herinnering stuurt of een klacht indient bij de toezichthouder."
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>Door deze optie te selecteren, stemt u ermee in dat wij de volgende persoonlijke informatie verwerken en opslaan: uw e-mailadres, naam en de tekst van uw verzoek-e-mails. Alle persoonlijke informatie die op dit verzoek betrekking heeft, wordt binnen 120 dagen automatisch uit onze systemen gewist, tenzij u anders aangeeft en u hebt altijd de mogelijkheid om deze gegevens direct te laten verwijderen. Wij verzamelen deze informatie automatisch door een speciaal e-mailadres aan het CC-veld van de verzoek-e-mail toe te voegen.</strong>"
+    "message": "<strong>Kiest u ja, dan gaat u ermee akkoord dat wij uw e-mailadres, uw naam en de tekst van uw verzoek-e-mails bewaren. Wij ontvangen ze omdat de verzoek-e-mail in kopie (CC) naar een speciaal adres van ons gaat. Wij verwijderen alles binnen 120 dagen, tenzij u anders aangeeft, en u kunt het op elk moment zelf verwijderen.</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "Schakel slimme opvolghulp in"
+    "message": "Slimme opvolging inschakelen?"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "Geef optioneel aanvullende informatie op die de organisatie kan helpen om uw gegevens in hun informatiesystemen te lokaliseren, zoals gebruikersnaam, klant-ID of accountnummer. <strong>Geef alstublieft niet uw wachtwoord of andere persoonlijke informatie die de organisatie nog niet heeft.</strong>"
+    "message": "Een gebruikersnaam, klantnummer of accountnummer helpt de organisatie uw gegevens te vinden. <strong>Geef nooit uw wachtwoord op, of iets wat de organisatie nog niet over u weet.</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
-    "message": "Nee, ik kan het zelf afhandelen"
+    "message": "Nee, ik houd zelf de voortgang bij"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "Ja, e-mail me opvolginstructies"
+    "message": "Ja, mail mij wanneer het tijd is om te handelen"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "Stuur me een kopie van mijn gegevens"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "Voer de domeinnaam van de organisatie in (bijvoorbeeld: google.co.uk of facebook.com)."
+    "message": "Alleen het adres, bijvoorbeeld facebook.com."
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "Domein van de organisatie"
+    "message": "Website van de organisatie"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "E-mailadres van de organisatie"
+    "message": "Privacy-e-mail van de organisatie"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "Voer de naam in van de organisatie waarmee u contact wilt opnemen."
+    "message": "De organisatie die u wilt benaderen."
   },
   "personalInfoForm.companyNameLabel": {
     "message": "Naam van de organisatie"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "Voer het e-mailadres in van de persoon of afdeling die verantwoordelijk is voor het afhandelen van GDPR- / CCPA- / privacy- / juridische verzoeken. U kunt deze informatie meestal vinden op de website van de organisatie onder de privacyverklaring, algemene voorwaarden of contactpagina."
+    "message": "Het adres dat privacy- of juridische verzoeken afhandelt. Het staat meestal in het privacybeleid van de organisatie of op de contactpagina."
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "Verwijder mijn gegevens"
   },
   "personalInfoForm.headline": {
-    "message": "Vul het formulier in om een verzoek-e-mail op te stellen die u vervolgens kunt bekijken en verzenden."
+    "message": "Vul het formulier in. U leest de e-mail na voordat er iets wordt verstuurd."
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "Aanvullende identificerende informatie (optioneel)"
+    "message": "Andere gegevens waarmee u te herkennen bent (optioneel)"
   },
   "personalInfoForm.nameHelper": {
-    "message": "Dit wordt door de organisatie gebruikt om u te identificeren."
+    "message": "De organisatie gebruikt die om uw account te vinden."
   },
   "personalInfoForm.nameLabel": {
     "message": "Volledige naam"
   },
   "personalInfoForm.regulationType": {
-    "message": "Regulering"
+    "message": "Wet"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "Kies de regulering op basis van uw woonplaats, tenzij u een specifieke reden hebt om anders te kiezen."
+    "message": "Kies de wet voor de plaats waar u woont, tenzij u een reden hebt om een andere te gebruiken."
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "Verzoektype"
@@ -699,13 +693,13 @@
     "message": "Ondersteuning"
   },
   "personalInfoForm.validDomain": {
-    "message": "Voer alleen een domein in, bijvoorbeeld example.com"
+    "message": "Vul alleen het websiteadres in, bijvoorbeeld example.com"
   },
   "personalInfoForm.validEmail": {
-    "message": "Voer een geldig e-mailadres in."
+    "message": "Vul een geldig e-mailadres in."
   },
   "pressIntro.title": {
-    "message": "Vermeld in"
+    "message": "Bekend van"
   },
   "privacy.additionalPersonalData": {
     "message": "Opvolging van verzoeken"
@@ -810,100 +804,112 @@
     "message": "We hebben Privacy Alerts ontworpen op basis van feedback van de mensen die onze diensten gebruiken. Het is een eenvoudige manier om uw online privacy in de loop van de tijd te verbeteren door slechts vijf minuten per maand te besteden aan het afmelden bij de ergste overtreders, zorgvuldig geselecteerd door ons onderzoeksteam."
   },
   "request.description": {
-    "message": "Bekijk details over een {regulationType}-verzoek dat is ingediend met deze gratis dienst."
+    "message": "De status van een {regulationType}-verzoek, verstuurd met YourDigitalRights.org."
   },
   "request.details.date": {
-    "message": "Datum van de verzoek-e-mail:"
+    "message": "Verzoek verstuurd"
   },
   "request.details.escalationDate": {
-    "message": "Datum van de escalatie-e-mail:"
+    "message": "Klacht verstuurd"
   },
   "request.details.header": {
     "message": "Verzoekdetails"
   },
   "request.details.hide.escalation": {
-    "message": "Escalatie-e-mail verbergen"
+    "message": "Klacht-e-mail verbergen"
   },
   "request.details.hide.reminder": {
-    "message": "Herinnerings-e-mail verbergen"
+    "message": "Herinneringsmail verbergen"
   },
   "request.details.hide.request": {
     "message": "Verzoek-e-mail verbergen"
   },
   "request.details.name": {
-    "message": "Aangevraagd door:"
+    "message": "Aangevraagd door"
   },
   "request.details.nowDetails": {
-    "message": "Verzoekdetails zijn op dit moment niet beschikbaar, vernieuw de pagina nadat u de e-mail hebt verzonden."
+    "message": "Nog niets te tonen. Verstuur de verzoek-e-mail en vernieuw daarna deze pagina."
   },
   "request.details.organization": {
-    "message": "Ontvanger:"
+    "message": "Verstuurd naar"
   },
   "request.details.regulation": {
-    "message": "Regelgeving:"
+    "message": "Wet"
   },
   "request.details.reminderDate": {
-    "message": "Datum van de herinnerings-e-mail:"
+    "message": "Herinnering verstuurd"
   },
   "request.details.sentTo": {
-    "message": "E-mailadres van de ontvanger:"
+    "message": "Verstuurd naar (e-mail)"
   },
   "request.details.show.escalation": {
-    "message": "Escalatie-e-mail bekijken"
+    "message": "Klacht-e-mail tonen"
   },
   "request.details.show.reminder": {
-    "message": "Herinnerings-e-mail bekijken"
+    "message": "Herinneringsmail tonen"
   },
   "request.details.show.request": {
-    "message": "Verzoek-e-mail bekijken"
+    "message": "Verzoek-e-mail tonen"
   },
   "request.details.type": {
-    "message": "Type verzoek:"
+    "message": "Soort verzoek"
+  },
+  "request.details.typeAccess": {
+    "message": "Inzage"
+  },
+  "request.details.typeDeletion": {
+    "message": "Verwijdering"
   },
   "request.hero.declined": {
-    "message": "Afgewezen"
+    "message": "Geweigerd"
   },
   "request.hero.declinedRequest": {
-    "message": "{companyName} heeft uw verzoek afgewezen."
+    "message": "{companyName} heeft uw verzoek geweigerd."
   },
   "request.hero.didNotReply": {
     "message": "{companyName} heeft nog niet gereageerd."
   },
   "request.hero.domainTitle": {
-    "message": "Domein:"
+    "message": "Organisatie"
   },
   "request.hero.handledPartially": {
-    "message": "Gedeeltelijk behandeld"
+    "message": "Deels voldaan"
   },
   "request.hero.handledRequest": {
-    "message": "{companyName} heeft uw verzoek met succes afgehandeld."
+    "message": "{companyName} heeft gedaan wat u vroeg."
   },
   "request.hero.handledSuccessfully": {
-    "message": "Succesvol afgehandeld"
+    "message": "Voldaan"
   },
-  "request.hero.header": {
-    "message": "Uw gegevens {requestType}-verzoek aan {companyName}"
+  "request.hero.headerAccess": {
+    "message": "Uw inzageverzoek aan {companyName}"
+  },
+  "request.hero.headerDeletion": {
+    "message": "Uw verwijderingsverzoek aan {companyName}"
   },
   "request.hero.noReply": {
     "message": "Geen antwoord"
   },
   "request.hero.partiallyHandled": {
-    "message": "{companyName} heeft uw verzoek gedeeltelijk afgehandeld."
+    "message": "{companyName} heeft een deel gedaan van wat u vroeg."
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "Referentie:"
+    "message": "Referentie"
   },
   "request.hero.requestNotSent": {
-    "message": "Stuur alstublieft de verzoek-e-mail en vernieuw vervolgens deze pagina."
+    "message": "Nog niet verstuurd. Verstuur de verzoek-e-mail en vernieuw daarna deze pagina."
   },
   "request.hero.requestStatus": {
-    "message": "Verzoekstatus:"
+    "message": "Status"
+  },
+  "request.hero.statusQuestion": {
+    "message": "Wat heeft {companyName} gedaan?"
   },
   "request.next.circumstancesToDecline": {
-    "message": "Er zijn bepaalde uitzonderlijke omstandigheden waarin een organisatie wettelijk is toegestaan uw verzoek niet te honoreren."
+    "message": "De wet staat een organisatie toe in enkele gevallen te weigeren."
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>Persoonsgegevens waarvan het bekende al of niet aanwezig zijn in een database waarschijnlijk een bedreiging vormt voor het leven, het lichaam of eigendom van de identificeerbare persoon;</li><li>Persoonsgegevens waarvan het bekende al of niet aanwezig zijn in een database waarschijnlijk een illegale activiteit of verkeerd gedrag uitlokt of veroorzaakt;</li><li>Persoonsgegevens waarvan het bekende al of niet aanwezig zijn in een database waarschijnlijk de nationale veiligheid ondermijnt, het vertrouwen in een buitenlandse staat of internationale organisatie schaadt, of het land benadeelt in onderhandelingen met een ander land of een internationale organisatie;</li><li>Persoonsgegevens waarvan het bekende al of niet aanwezig zijn in een database waarschijnlijk de criminaliteitsbestrijding, criminaliteitscontrole of strafrechtelijke onderzoeken belemmert of anderszins de openbare veiligheid en orde ondermijnt.</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>Beschermde gezondheidsinformatie krachtens HIPAA;</li><li>Medische dossiers voor doeleinden van Titel 32.1;</li><li>Identificerende patiëntinformatie voor doeleinden van 42 U.S.C. § 290dd-2;</li><li>Identificeerbare privé-informatie voor doeleinden van het federale beleid ter bescherming van proefpersonen onder 45 C.F.R. Part 46; identificeerbare privé-informatie die anderszins wordt verzameld als onderdeel van onderzoek met proefpersonen in overeenstemming met de goede klinische praktijkrichtlijnen uitgegeven door The International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use; de bescherming van proefpersonen onder 21 C.F.R. Parts 6, 50, and 56, of persoonsgegevens die worden gebruikt of gedeeld in onderzoek dat wordt uitgevoerd in overeenstemming met de vereisten set forth in dit hoofdstuk, of ander onderzoek dat wordt uitgevoerd in overeenstemming met de toepasselijke wetgeving;</li> <li>Informatie en documenten die zijn gemaakt voor doeleinden van de federale Health Care Quality Improvement Act van 1986 (42 U.S.C. § 11101 et seq.);</li><li>Producten voor patiëntveiligheid voor doeleinden van de federale Patient Safety and Quality Improvement Act (42 U.S.C. § 299b-21 et seq.);</li><li>Informatie die is afgeleid van een van de in dit lid genoemde zorggerelateerde informatie die is geanonimiseerd in overeenstemming met de vereisten voor de-identificatie krachtens HIPAA;</li><li>Informatie die afkomstig is van, en vermengd is tot het niet meer te onderscheiden is van, of informatie die op dezelfde manier wordt behandeld als informatie die is vrijgesteld op grond van dit lid en die wordt bewaard door een covered entity of business associate zoals gedefinieerd door HIPAA of een programma of een gekwalificeerde serviceorganisatie zoals gedefinieerd door 42 U.S.C. § 290dd-2;</li><li>Informatie die alleen wordt gebruikt voor openbare gezondheidsactiviteiten en -doeleinden zoals geautoriseerd door HIPAA;</li><li>Het verzamelen, onderhouden, bekendmaken, verkopen, communiceren, of gebruiken van persoonlijke informatie die betrekking heeft op de kredietwaardigheid, kredietstatus, kredietcapaciteit, karakter, algemene reputatie, persoonlijke kenmerken of leefwijze van een consument door een kredietrapportagebureau of een verstrekker die informatie levert voor gebruik in een consumentrapport, en door een gebruiker van een consumentrapport, maar alleen voor zover die activiteit wordt gereguleerd en toegestaan onder de federale Fair Credit Reporting Act (15 U.S.C. § 1681 et seq.);</li> <li>Persoonsgegevens die worden verzameld, verwerkt, verkocht, of bekendgemaakt in overeenstemming met de federale Driver's Privacy Protection Act van 1994 (18 U.S.C. § 2721 et seq.);</li><li>Persoonsgegevens die worden gereguleerd door de federale Family Educational Rights and Privacy Act (20 U.S.C. § 1232g et seq.);</li> <li>Persoonsgegevens die worden verzameld, verwerkt, verkocht, of bekendgemaakt in overeenstemming met de federale Farm Credit Act (12 U.S.C. § 2001 et seq.);</li><li>Gegevens die worden verwerkt of bewaard (i) in de loop van een individu dat solliciteert bij, in dienst is van, of optreedt als agent of onafhankelijke contractant van een verwerkingsverantwoordelijke, verwerker of derde, voor zover de gegevens worden verzameld en gebruikt in de context van die rol; (ii) als contactgegevens voor noodgevallen van een individu onder dit hoofdstuk en gebruikt voor noodgevallen; of (iii) die noodzakelijk zijn om te bewaren om voordelen te beheren voor een ander individu met betrekking tot het individu onder punt (i) en die worden gebruikt voor het beheren van die voordelen.</li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "Aanbeveling: escaleer uw verzoek naar uw { authorityLong } ({authorityShort})."
+    "message": "Wij raden aan een klacht in te dienen bij de toezichthouder, de {authorityLong} ({authorityShort})."
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "Aanbeveling: als u van mening bent dat { companyName } volledig aan uw verzoek had moeten voldoen, raden we u aan uw verzoek te escaleren naar de { authorityLong } ({authorityShort})."
+    "message": "Vindt u dat {companyName} alles had moeten doen wat u vroeg, dan raden wij aan een klacht in te dienen bij de {authorityLong} ({authorityShort})."
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "U hebt uw verzoek geëscaleerd naar de {dpaLong} ({dpaShort}); blijf alstublieft rechtstreeks met hen communiceren. Er is verder niets wat wij kunnen doen om te helpen."
+    "message": "Uw klacht ligt bij de {dpaLong} ({dpaShort}). Vanaf hier regelt u het rechtstreeks met hen. Verder kunnen wij u niet helpen."
   },
   "request.next.esclateButton": {
-    "message": "Escaleren naar de { authority }"
+    "message": "Klacht indienen bij de {authority}"
   },
   "request.next.findOutMore": {
-    "message": "Meer informatie over deze uitzonderingen"
+    "message": "Lees meer over deze gevallen"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "Volgens de {regulationType} hebben organisaties { timeLimit } dagen om op uw verzoek te reageren."
+    "message": "Volgens de {regulationType} hebben organisaties {timeLimit} dagen om te reageren."
   },
   "request.next.reminderButton": {
-    "message": "Stuur de organisatie een herinnerings-e-mail"
+    "message": "Herinnering sturen"
   },
   "request.next.selectTheOptions1": {
-    "message": "Selecteer alstublieft een van de volgende opties:"
+    "message": "Uw opties:"
   },
   "request.next.selectTheOptions2": {
-    "message": "Als u verdere stappen wilt ondernemen, selecteer dan alstublieft een van de volgende opties:"
+    "message": "Als u meer wilt doen:"
   },
   "request.next.selectTheOptions3": {
-    "message": "Als u niet wilt wachten, selecteer dan alstublieft een van de volgende opties:"
+    "message": "Als u liever niet wacht:"
   },
   "request.next.sendAReminderEmail": {
-    "message": "Aanbeveling: stuur de organisatie een herinnerings-e-mail."
+    "message": "Wij raden aan een herinnering te sturen. De termijn is verstreken."
   },
   "request.next.waitUntilXDays": {
-    "message": "Aanbeveling: wacht totdat { timeLimit } dagen zijn verstreken om het bedrijf de tijd te geven uw verzoek te verwerken."
+    "message": "Wij raden aan te wachten. De organisatie heeft binnen haar {timeLimit} dagen nog tijd om te reageren."
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "Aanbeveling: wacht totdat { timeLimit } dagen zijn verstreken vanaf de datum waarop het verzoek is verzonden, na uw herinnerings-e-mail, om de organisatie de tijd te geven uw verzoek te verwerken."
+    "message": "Wij raden aan te wachten. Geef de organisatie tot {timeLimit} dagen na uw oorspronkelijke verzoek de tijd om op uw herinnering te reageren."
   },
   "request.next.whatsNext": {
-    "message": "Wat nu"
+    "message": "Wat u hierna kunt doen"
   },
   "request.success": {
-    "message": "Gefeliciteerd, { companyName } heeft met succes aan uw verzoek voldaan. Uw persoonlijke gegevens worden automatisch verwijderd van deze website binnen 120 dagen vanaf de datum van uw oorspronkelijke verzoek. U kunt er ook voor kiezen om <a>uw persoonlijke gegevens nu te verwijderen</a>."
+    "message": "{companyName} heeft gedaan wat u vroeg. Wij verwijderen de gegevens over dit verzoek binnen 120 dagen na de dag waarop u het verstuurde. U kunt ze ook <a>nu verwijderen</a>."
   },
   "request.timeline.esclateTo": {
-    "message": "Escaleren van uw verzoek"
+    "message": "Klacht indienen bij de toezichthouder"
   },
   "request.timeline.reminderSent": {
     "message": "Herinnering verzonden"
@@ -1053,10 +1059,10 @@
     "message": "Verzoek verzonden"
   },
   "request.timeline.requestTimeline": {
-    "message": "Tijdlijn van uw verzoek"
+    "message": "Tijdlijn"
   },
   "request.timeline.sendEscalation": {
-    "message": "Escalatie verzonden"
+    "message": "Klacht verstuurd"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {vandaag} =1 {morgen} other {over # dagen}}"
@@ -1077,28 +1083,28 @@
     "message": "{days, plural, =0 {vandaag} =1 {gisteren} other {# dagen geleden}}"
   },
   "request.title": {
-    "message": "Details voor uw {regulationType}-verzoek"
+    "message": "Uw {regulationType}-verzoek"
   },
   "requestEscalation.complaint": {
-    "message": "Aanvullende details"
+    "message": "Wat er misging"
   },
   "requestEscalation.complaintText": {
-    "message": "Leg alstublieft uit waarom u niet tevreden bent met de manier waarop de organisatie uw verzoek heeft behandeld"
+    "message": "Leg uit waarom u niet tevreden bent over hoe de organisatie uw verzoek heeft afgehandeld."
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "Open escalatieformulier"
+    "message": "Klachtformulier openen"
   },
   "requestEscalation.formDisclamer": {
-    "message": "Om uw verzoek te escaleren, moet u een formulier invullen op de website van {authority}. Klik op de onderstaande knop om het formulier in een nieuw tabblad te openen."
+    "message": "De {authority} neemt klachten in behandeling via een formulier op haar website. De knop opent het in een nieuw tabblad."
   },
   "requestEscalation.geography": {
-    "message": "Locatie"
+    "message": "Waar u woont"
   },
   "requestEscalation.geographyText ": {
-    "message": "Selecteer alstublieft uw woonplaats"
+    "message": "Kies waar u woont"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "Om uw verzoek te escaleren kunt u contact opnemen met de {authority} via {phone}."
+    "message": "De {authority} neemt klachten telefonisch in behandeling. Bel {phone}."
   },
   "requestEscalation.submit": {
     "message": "Controleren en verzenden"
@@ -1107,25 +1113,25 @@
     "message": "Zoek naar een organisatie"
   },
   "search.noResults": {
-    "message": "Kan je geen organisatie vinden?"
+    "message": "Niet gevonden?"
   },
   "search.noResultsMore": {
-    "message": "Klik hier om er een toe te voegen"
+    "message": "Voeg de organisatie zelf toe"
   },
   "sendEmailButton.choose": {
     "message": "Kies hoe u wilt verzenden"
   },
   "sendEmailButton.copy": {
-    "message": "Kopieer e-mailtekst naar klembord"
+    "message": "E-mailtekst kopiëren"
   },
   "sendEmailButton.default": {
-    "message": "Open in uw standaard e-mailclient"
+    "message": "Uw e-mailapp"
   },
   "sendEmailButton.gmail": {
-    "message": "Openen in Gmail"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "Openen in Yahoo Mail"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "Download het voor Chrome"
@@ -1191,39 +1197,39 @@
     "message": "Statistieken zijn op dit moment niet beschikbaar. Probeer het later opnieuw."
   },
   "subscribe.alertsOneLiner1": {
-    "message": "Blijf cyberdreigingen een stap voor en houd controle over uw persoonlijke gegevens met Privacy Alerts! Onze nieuwsbrief biedt het nieuwste deskundige advies, tips en trucs om uw privacy in de digitale wereld te beschermen. Schrijf u nu in om op de hoogte te blijven en sterker te staan!"
+    "message": "Onze nieuwsbrief over het beschermen van uw persoonsgegevens: praktisch advies, en wat u doet als er iets verandert."
   },
   "subscribe.title": {
-    "message": "Abonneer u op Privacy Alerts!"
+    "message": "Ontvang Privacy Alerts"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "is gekopieerd naar het klembord, u hoeft het alleen in een e-mail te plakken, te controleren en op Verzenden te klikken."
+  "thankyou.copyAccess": {
+    "message": "Uw inzageverzoek is gekopieerd. Plak het in een nieuwe e-mail, lees het door en druk op Verzenden."
   },
-  "thankyou.copyPart1Email": {
-    "message": "er zou een e-mail zijn geopend in uw e-mailtoepassing, u hoeft deze alleen te controleren en op Verzenden te klikken."
+  "thankyou.copyDeletion": {
+    "message": "Uw verwijderingsverzoek is gekopieerd. Plak het in een nieuwe e-mail, lees het door en druk op Verzenden."
   },
   "thankyou.description": {
-    "message": "Dank u"
+    "message": "Uw verzoek is klaar om te versturen."
   },
   "thankyou.donation": {
-    "message": "Help ons deze service gratis te houden door <a>een donatie te doen</a> om onze financiële stabiliteit en onafhankelijkheid op lange termijn te waarborgen."
+    "message": "Bedankt dat u YourDigitalRights.org gebruikt. Het is gratis omdat mensen doneren. Heeft het u geholpen, <a>doe dan een donatie</a>."
+  },
+  "thankyou.emailAccess": {
+    "message": "Uw inzageverzoek is geopend in uw e-mailapp. Lees het door en druk op Verzenden. Er is nog niets verstuurd."
+  },
+  "thankyou.emailDeletion": {
+    "message": "Uw verwijderingsverzoek is geopend in uw e-mailapp. Lees het door en druk op Verzenden. Er is nog niets verstuurd."
   },
   "thankyou.findCompany": {
     "message": "Zoek een andere organisatie"
   },
   "thankyou.howLongToReply": {
-    "message": "Organisaties hebben {days} de tijd om aan het verzoek te voldoen en kunnen om extra informatie vragen om uw identiteit te verifiëren."
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "Een toegangsverzoek"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "Een verwijderingsverzoek"
+    "message": "De organisatie heeft <em>{days, plural, one {# dag} other {# dagen}}</em> om eraan te voldoen. Zij kan u eerst vragen te bevestigen wie u bent."
   },
   "thankyou.seotitle": {
-    "message": "Dank u"
+    "message": "Uw verzoek is klaar"
   },
   "thankyou.title": {
-    "message": "Dank u!"
+    "message": "Nog één stap: druk op Verzenden"
   }
 }

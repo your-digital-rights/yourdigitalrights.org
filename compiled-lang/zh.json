@@ -231,52 +231,10 @@
       "value": "我们要感谢以下组织以免费或优惠的方式提供服务，支持我们的开源工作："
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410,000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "向全球各组织提交的数据请求"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1,800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "向监管机构提交的投诉"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41,000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "数据库中收录的公司"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1,000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "通过 DataBrokersWatch.org 追踪的数据经纪商"
     }
   ],
   "about.supportText": [
@@ -342,31 +300,31 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "电子邮件："
+      "value": "隐私邮箱"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "已填写："
+      "value": "成立时间"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "总部："
+      "value": "总部"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "行业："
+      "value": "行业"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
       "type": 0,
-      "value": "查看 "
+      "value": "阅读 "
     },
     {
       "type": 1,
@@ -374,7 +332,7 @@
     },
     {
       "type": 0,
-      "value": "的 "
+      "value": " 的"
     },
     {
       "children": [
@@ -390,13 +348,13 @@
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "公司专业："
+      "value": "专长"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "公司类型："
+      "value": "类型"
     }
   ],
   "contribute.creadit": [
@@ -550,25 +508,25 @@
   "deletePII.deleteAllPII": [
     {
       "type": 0,
-      "value": "所有请求"
+      "value": "我的所有请求"
     }
   ],
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "此请求"
+      "value": "仅此请求"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "我们已成功删除与您所有请求相关联的个人数据。"
+      "value": "已完成。我们已删除所持有的与您全部请求相关的数据。"
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "我们已成功删除与此请求相关的个人数据。"
+      "value": "已完成。我们已删除所持有的与此请求相关的数据。"
     }
   ],
   "deletePII.heading": [
@@ -580,7 +538,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "您的个人数据将在请求发出 120 天后自动删除，但您可以选择立即删除数据。您希望删除与此请求相关的数据（参考： "
+      "value": "请求发送 120 天后，我们会删除所持有的相关数据。您也可以现在就删除。是只删除此请求（"
     },
     {
       "type": 1,
@@ -588,7 +546,7 @@
     },
     {
       "type": 0,
-      "value": "），还是删除所有请求相关的数据？"
+      "value": "）的数据，还是删除您所有请求的数据？"
     }
   ],
   "deletemydata.description": [
@@ -854,25 +812,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "YourDigitalRights. rg 是一种免费服务，通过让组织很容易删除或提供他们在您身上拥有的个人信息副本，帮助您重新控制您的在线隐私。 我们这样做的方法是实现强大的数据保护法中概述的过程自动化，使您有权删除或访问您的数据。 除了向各组织发出请求外，我们还可以帮助确保这些请求在你们最喜欢的地方得到解决。"
+      "value": "一项免费服务，帮助您让组织删除您的个人数据，或把数据副本发给您。数据保护法律赋予您这两项权利。我们为您撰写请求，如果组织不予配合，还可以帮助您跟进。"
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "请了解我们无法提供个人支持的特定数据请求或您在特定组织中的经验。 我们知道，在某些情况下，各组织可能非常令人沮丧，但不幸的是，我们不能也不会回复这种电子邮件。"
+      "value": "我们无法协助处理个人请求或某个具体组织的问题，也不会回复这类邮件。"
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "对于所有其他请求，请通过 "
+      "value": "其他任何事宜，请"
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "电子邮件"
+          "value": "给我们发邮件"
         }
       ],
       "type": 8,
@@ -880,20 +838,16 @@
     },
     {
       "type": 0,
-      "value": "联系我们。"
+      "value": "。"
     }
   ],
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "是的，请！"
+      "value": "可以。"
     }
   ],
   "faq.body.contribute.2": [
-    {
-      "type": 0,
-      "value": "我们依靠 "
-    },
     {
       "children": [
         {
@@ -906,19 +860,19 @@
     },
     {
       "type": 0,
-      "value": " 来确保我们的长期财务稳定和独立。您可以在此处捐款。"
+      "value": "让这项服务保持免费和独立。"
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "如果您想报告错误、协助开发或开展研究，请查看"
+      "value": "如果您想报告错误、参与开发服务或将其用于研究，请查看"
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "此页面"
+          "value": "参与页面"
         }
       ],
       "type": 8,
@@ -926,37 +880,37 @@
     },
     {
       "type": 0,
-      "value": "上的信息。"
+      "value": "。"
     }
   ],
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "数据保护法在组织处理个人资料方面保护个人。 它们界定了各组织在处理个人信息时所承担的责任，并授予个人对其数据的某些权利。 许多国家有数据保护法；有些国家比其他国家更多地提供保护。"
+      "value": "规定组织如何处理您的个人数据，并赋予您相关权利的法律，例如要求删除数据或获取副本的权利。很多国家都有这样的法律，有些提供的保护比另一些更充分。"
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "数据保护法为这类案件提供了各种升级机制。 包括向政府管理机构提出控告或将该组织送交法院的可能性（被称为私人诉讼权）。"
+      "value": "您可以向政府的数据保护机构投诉，在一些地方还可以起诉该组织。"
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "如果听起来很复杂，请不要担心；我们可以帮助。 通过此服务提交数据请求时， 开启“智能后续援助”选项，在组织未遵守您的请求时获得个性化的建议。 我们将帮助你与该组织沟通，并在必要时向政府管理机构升级。"
+      "value": "前一种我们可以帮您。发送请求时开启智能跟进，到了该发送提醒或提出投诉的时候，我们会给您发邮件，并帮助您提出投诉。"
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "在选择一个组织并填写一个短表格后，我们将生成一个请求电子邮件给您选择的组织。 电子邮件将在您的电子邮件应用程序中打开，供您审阅和发送。 可选的 我们可以在发送请求后的短时间内与您进行跟踪，以确保请求在您的喜好中得到解决。 这可以包括向政府监管机构发送提醒邮件或升级提醒邮件。"
+      "value": "选择一个组织，填写一份简短的表格。我们会写好发给该组织的请求邮件，并在您的邮件应用中打开，供您检查后发送。如果开启智能跟进，到了该发送提醒或向数据保护机构投诉的时候，我们会给您发邮件。"
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "我们支持所有数据保护法，这些法律赋予个人获取和删除个人信息的权利。 如果您想要我们添加对特定规则的支持，请 "
+      "value": "我们的目标是支持所有赋予人们删除或获取数据副本权利的法律。想要我们增加某部法律，请"
     },
     {
       "children": [
@@ -967,48 +921,52 @@
       ],
       "type": 8,
       "value": "a"
+    },
+    {
+      "type": 0,
+      "value": "。"
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "数据保护法允许各组织在某些特殊情况下拒绝删除您的个人信息。 这里有一些一般的例子，但你应该阅读适用于你的具体条例："
+      "value": "有时可以。法律允许组织在少数情况下拒绝删除请求。请查看适用于您的法律。常见的例子："
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "当组织在法律上有义务保存您的数据时(例如) 金融机构必须保存贵国交易的记录，以便遵守反洗钱条例）"
+      "value": "法律要求组织保留数据，例如银行的交易记录。"
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "为了言论自由和信息自由，有必要保存您的数据(包括新闻和学术、艺术和文学目的)"
+      "value": "言论自由和信息自由，包括新闻、研究、艺术和文学。"
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "当保存您的数据是出于公共健康原因所必需的"
+      "value": "公共卫生。"
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "当保存数据是建立、行使或维护法律要求所必需的"
+      "value": "组织为法律主张需要使用这些数据。"
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "当删除您的数据会损害符合公众利益的科学或历史研究或存档"
+      "value": "为公共利益进行的研究或存档，删除数据会对其造成损害。"
     }
   ],
   "faq.body.regulations.1": [
     {
       "type": 0,
-      "value": "如果您想要帮助我们实现对附加规则的支持，请 "
+      "value": "如果您想帮助增加其他法律，请"
     },
     {
       "children": [
@@ -1019,36 +977,61 @@
       ],
       "type": 8,
       "value": "a"
+    },
+    {
+      "type": 0,
+      "value": "。"
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " 天"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
     {
       "type": 0,
-      "value": "地点"
+      "value": "地区"
     }
   ],
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "全名"
+      "value": "法律"
     }
   ],
   "faq.body.regulations.short-name": [
     {
       "type": 0,
-      "value": "缩写"
+      "value": "简称"
     }
   ],
   "faq.body.regulations.timelimit": [
     {
       "type": 0,
-      "value": "回复时间"
+      "value": "答复时限"
     }
   ],
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "我们支持两类请求："
+      "value": "有两种："
     }
   ],
   "faq.body.requests.1.1": [
@@ -1056,7 +1039,7 @@
       "children": [
         {
           "type": 0,
-          "value": "数据删除请求"
+          "value": "删除请求"
         }
       ],
       "type": 8,
@@ -1064,7 +1047,7 @@
     },
     {
       "type": 0,
-      "value": " (也称为删除请求或被遗忘请求权) 允许您请求组织删除您的个人信息。"
+      "value": "（也称为擦除请求或被遗忘权请求）要求组织删除您的个人数据。"
     }
   ],
   "faq.body.requests.1.2": [
@@ -1080,14 +1063,10 @@
     },
     {
       "type": 0,
-      "value": " (也称为主题访问请求或短暂搜索条件)允许您要求组织提供您的个人信息副本。"
+      "value": "（也称为数据主体访问请求）要求组织提供您的个人数据副本。"
     }
   ],
   "faq.body.trust.1": [
-    {
-      "type": 0,
-      "value": "我们是一家注册的非营利组织，名为 "
-    },
     {
       "children": [
         {
@@ -1100,7 +1079,7 @@
     },
     {
       "type": 0,
-      "value": "。我们相信透明度，因此这项服务的源代码是 "
+      "value": "，一家已注册的非营利组织。代码是"
     },
     {
       "children": [
@@ -1114,13 +1093,13 @@
     },
     {
       "type": 0,
-      "value": "。截至 2022 年 10 月，我们已帮助个人向各种组织提交了超过 100,000 个请求"
+      "value": "的，任何人都可以检查它的作用。人们已通过它发送了超过 410,000 份请求。"
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "我们是独立的，不会出售您的个人信息，也不隶属于我们帮助您发送数据请求的任何组织。我们也不向这些组织提供任何服务。最后，我们的资金来自您的 "
+      "value": "我们是独立的：与您联系的组织没有任何关联，不向它们出售任何东西，也绝不出售个人数据。我们的资金来自"
     },
     {
       "children": [
@@ -1140,7 +1119,7 @@
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "我们设计此服务是为了默认不要求我们收集您的任何个人信息。 当某些可选功能要求您提供个人信息时，我们在 120 天后删除此数据。 详情请查看我们的 "
+      "value": "默认情况下，本服务不收集任何个人数据。如果您开启智能跟进，我们只保存所需的数据，并在 120 天后删除。请参阅我们的"
     },
     {
       "children": [
@@ -1160,19 +1139,19 @@
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "数据保护法要求各组织核实提出预防欺诈请求的个人的身份。 大多数法律还规定，核查方法应与所涉数据的性质相称。 例如， 如果您要求从一个典型的互联网论坛上复制您的消息历史，那么您拥有与您的帐户相关联的电子邮件地址的简单验证就足够了。 另一方面，如果您向金融机构请求您的交易历史， 他们有正当理由要求您提供额外信息，例如照片身份证件和地址证明。"
+      "value": "可以。组织必须核实请求确实来自您。大多数法律规定，核实的程度要与数据相称：对论坛账号来说，确认邮箱地址就足够了，而银行可以合理地要求提供带照片的身份证件。"
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "在大多数情况下，简单地验证您拥有与您的帐户相关联的电子邮件地址就足够了。 当您使用此服务发送请求时，您的电子邮件应用将发送一封电子邮件，提供此基本验证。"
+      "value": "您的请求是从您自己的邮箱发出的，这已经提供了基本的证明。"
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "为了进一步保护您的个人信息，我们代表您生成的请求会明确禁止组织将请求中包含的个人信息用于履行该请求以外的任何目的。"
+      "value": "我们撰写的请求还禁止组织将您提供的信息用于处理请求以外的任何用途。"
     }
   ],
   "faq.heading.YDR": [
@@ -1184,13 +1163,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "我还有一个问题，我如何与你联系？"
+      "value": "如何联系你们？"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "这个服务很幻想。我能帮忙吗？"
+      "value": "我可以帮忙吗？"
     }
   ],
   "faq.heading.data-protection": [
@@ -1202,7 +1181,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "如果一个组织不完全遵守我的要求，我应该怎么办？"
+      "value": "如果组织无视或拒绝我的请求怎么办？"
     }
   ],
   "faq.heading.how": [
@@ -1226,25 +1205,25 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "支持哪些国家、州或条例？"
+      "value": "你们支持哪些法律？"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "我可以使用这个服务提出什么样的请求？"
+      "value": "我可以提出什么请求？"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "谁在操作此服务？我能信任您吗？"
+      "value": "这项服务由谁运营，可信吗？"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "一个组织要求我提供更多的个人信息来核实我的身份，这是合法的吗？他们能否将这种信息用于其他目的？"
+      "value": "组织要求我证明身份，这样可以吗？"
     }
   ],
   "faq.title": [
@@ -1314,7 +1293,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "获取组织删除您的帐户或提供您的个人信息的副本。"
+      "value": "从任何组织删除您的账号，或获取您的数据副本。"
     }
   ],
   "hero.heading": [
@@ -1326,19 +1305,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "许多组织往往在未经您同意的情况下收集和出售您的个人资料。 使用此免费服务向他们发送数据删除或访问请求。开始搜索下面的组织。"
+      "value": "免费，由非营利组织运营。搜索组织，填写一份简短的表格，用您自己的邮箱发送具有法律约束力的请求。"
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "份投诉已提交给数据保护机构"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "部数据保护法律获得支持"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "个组织可供联系"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "份请求已发送给组织"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "数据一览"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "使用我们的智能后续行动助理来帮助确保本组织遵守您的要求。 甚至帮助您将您的请求升级到相关的政府管理机构。"
+      "value": "开启智能跟进，到了该发送提醒或向数据保护机构投诉的时候，我们会给您发邮件。"
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "后续行动"
+      "value": "跟进。"
     }
   ],
   "howItWorks.imgAlt": [
@@ -1350,25 +1359,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "对于使用此页面顶部的搜索框的组织。"
+      "value": "找到持有您数据的组织。"
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "搜索"
+      "value": "搜索。"
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "请求删除或提供数据副本的组织。"
+      "value": "填写一份简短的表格。我们撰写法律请求，并在您自己的邮箱中打开，随时可以发送。"
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "发送"
+      "value": "发送。"
     }
   ],
   "howItWorks.title": [
@@ -1378,10 +1387,6 @@
     }
   ],
   "howItWorks.whyBody": [
-    {
-      "type": 0,
-      "value": "我们是一家注册慈善机构，名为 "
-    },
     {
       "children": [
         {
@@ -1394,7 +1399,7 @@
     },
     {
       "type": 0,
-      "value": "。我们创建这项服务是因为我们认为隐私很重要，行使隐私权应该简单且免费。我们不会收集或出售个人数据。该服务由其创建者资助，并借助您的 "
+      "value": "，一家已注册的非营利组织。本服务免费且开源，资金来自"
     },
     {
       "children": [
@@ -1408,31 +1413,31 @@
     },
     {
       "type": 0,
-      "value": "。"
+      "value": "。您的请求从您自己的邮箱发出，因此我们看不到，除非您开启智能跟进。"
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "为什么信任我们？"
+      "value": "谁在运营"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "数据保护法要求各组织应要求删除或向你提供一份数据副本。 各组织遵守规定的时间很短，否则会面临巨额罚款。 我们的使命是使你能够很容易地行使自己的合法权利。"
+      "value": "数据保护法律要求组织在您提出要求时删除您的数据，或向您提供副本。组织有固定的天数来履行，不履行可能被罚款。"
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "你有隐私权！"
+      "value": "法律站在您这边"
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "删除您的帐户或访问您使用此免费服务的个人数据组织。"
+      "value": "从任何组织删除您的账号或获取您的个人数据副本。免费，由非营利组织运营。"
     }
   ],
   "nav.about": [
@@ -1457,12 +1462,6 @@
     {
       "type": 0,
       "value": "贡献"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "数据经纪商"
     }
   ],
   "nav.donate": [
@@ -1528,7 +1527,7 @@
   "org.descriptionExistingOrg": [
     {
       "type": 0,
-      "value": "快速轻松地向 "
+      "value": "向 "
     },
     {
       "type": 1,
@@ -1536,7 +1535,7 @@
     },
     {
       "type": 0,
-      "value": " 请求删除帐户或复制您的个人数据。"
+      "value": " 发送具有法律约束力的请求，要求删除您的账号或把数据副本发给您。免费，由非营利组织运营。"
     }
   ],
   "org.titleExistingOrg": [
@@ -1582,13 +1581,13 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "发送数据删除或访问请求。"
+      "value": "向任何组织发送删除或访问请求。"
     }
   ],
   "orgHero.subTitle2": [
     {
       "type": 0,
-      "value": "使用此 免费且独立的 服务向 "
+      "value": "用您自己的邮箱向 "
     },
     {
       "type": 1,
@@ -1596,13 +1595,13 @@
     },
     {
       "type": 0,
-      "value": " 发送数据删除或访问请求。"
+      "value": " 发送具有法律约束力的请求。免费、独立，由非营利组织运营。"
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "使用此免费且独立的服务，让组织删除您的个人数据或向您发送一份副本。"
+      "value": "在下方填写组织的信息，我们来撰写请求。免费、独立，由非营利组织运营。"
     }
   ],
   "orgHero.title": [
@@ -1622,7 +1621,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "选择请求类型并填写您的姓名。"
+      "value": "选择删除或获取数据副本，并填写您的姓名。"
     }
   ],
   "orgSteps.fillTitle": [
@@ -1634,7 +1633,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "开启智能跟进帮助后，当需要发送提醒或向数据保护机构投诉时，我们会通过电子邮件通知您。"
+      "value": "开启智能跟进，到了该发送提醒或向数据保护机构投诉的时候，我们会给您发邮件。"
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1658,7 +1657,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "为了确保该组织遵守您的请求，我们将在采取进一步行动的时候给您发送电子邮件。 您将被赋予发送提醒电子邮件或升级到本地数据保护机构的选择。"
+      "value": "到了该采取行动的时候，我们会给您发邮件。然后由您选择是发送提醒还是向数据保护机构投诉。"
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1666,7 +1665,7 @@
       "children": [
         {
           "type": 0,
-          "value": "选择此选项即表示您同意我们处理和存储以下个人信息：您的电子邮件地址、姓名和请求电子邮件的文本。与此请求相关的所有个人信息将在 120 天内自动从我们的系统中删除，除非您另有说明，并且您始终可以选择立即删除这些数据。我们通过在请求电子邮件的抄送字段中添加特殊电子邮件地址来自动收集这些信息。"
+          "value": "如果您选择“是”，即表示您同意我们保存您的邮箱地址、姓名和请求邮件的内容。我们能收到这些内容，是因为请求邮件会抄送（CC）到我们的一个专用地址。除非您另行告知，我们会在 120 天内全部删除，您也可以随时自行删除。"
         }
       ],
       "type": 8,
@@ -1676,19 +1675,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "开启智能跟进帮助"
+      "value": "开启智能跟进？"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "可选择提供任何其他信息，以帮助组织在其信息系统中找到您的数据，例如用户名、客户 ID 或帐号。 "
+      "value": "用户名、客户编号或账号有助于组织找到您的数据。"
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "请不要提供您的密码或组织尚未拥有的任何个人信息。"
+          "value": "切勿提供您的密码，也不要提供组织尚不了解的任何关于您的信息。"
         }
       ],
       "type": 8,
@@ -1698,13 +1697,13 @@
   "personalInfoForm.NoFollowUpLabel": [
     {
       "type": 0,
-      "value": "不，我可以自己管理"
+      "value": "不，我自己来跟进"
     }
   ],
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "是的，请给我发电子邮件给我跟进说明"
+      "value": "是，到了该采取行动时给我发邮件"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1716,25 +1715,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "请输入组织的域名(例如：google.co.uk 或 facebook.com)。"
+      "value": "只填网址，例如 facebook.com。"
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "组织域"
+      "value": "组织网站"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "组织电子邮件地址"
+      "value": "组织的隐私邮箱"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "请输入您想要联系的组织名称。"
+      "value": "您想联系的组织。"
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1746,7 +1745,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "请输入负责处理GDPR / CCPA / 隐私/法律请求的个人或部门的电子邮件地址。 您通常可以在隐私政策、条款和条件下在组织网站上找到此信息，或联系我们页面。"
+      "value": "负责处理隐私或法律请求的邮箱地址。通常可以在组织的隐私政策或联系页面中找到。"
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1758,19 +1757,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "填写表格以创建请求电子邮件，然后您可以查看和发送。"
+      "value": "填写表格。发送之前，您可以先检查邮件。"
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "附加识别信息(可选)"
+      "value": "其他可识别您身份的信息（可选）"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "这将被本组织用来识别您。"
+      "value": "组织用它来查找您的账号。"
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1782,13 +1781,13 @@
   "personalInfoForm.regulationType": [
     {
       "type": 0,
-      "value": "条例"
+      "value": "法律"
     }
   ],
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "选择基于您的居住地的规章，除非您有其他选择的具体理由。"
+      "value": "请选择您所在地区适用的法律，除非您有理由选用其他的。"
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1800,7 +1799,7 @@
   "personalInfoForm.sendButton": [
     {
       "type": 0,
-      "value": "审核并发送"
+      "value": "检查并发送"
     }
   ],
   "personalInfoForm.sendHint": [
@@ -1832,19 +1831,19 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "请只输入域名，例如 example.com"
+      "value": "只输入网站地址，例如 example.com"
     }
   ],
   "personalInfoForm.validEmail": [
     {
       "type": 0,
-      "value": "请输入有效的电子邮件。"
+      "value": "请输入有效的邮箱地址。"
     }
   ],
   "pressIntro.title": [
     {
       "type": 0,
-      "value": "推荐于"
+      "value": "媒体报道"
     }
   ],
   "privacy.additionalPersonalData": [
@@ -2078,7 +2077,7 @@
   "request.description": [
     {
       "type": 0,
-      "value": "查看通过此免费服务提交的 "
+      "value": "通过 YourDigitalRights.org 发送的 "
     },
     {
       "type": 1,
@@ -2086,19 +2085,19 @@
     },
     {
       "type": 0,
-      "value": " 请求的详细信息。"
+      "value": " 请求的状态。"
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "请求电子邮件日期："
+      "value": "请求发送时间"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "升级电子邮件日期："
+      "value": "投诉发送时间"
     }
   ],
   "request.details.header": [
@@ -2110,7 +2109,7 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "隐藏升级电子邮件"
+      "value": "隐藏投诉邮件"
     }
   ],
   "request.details.hide.reminder": [
@@ -2122,67 +2121,79 @@
   "request.details.hide.request": [
     {
       "type": 0,
-      "value": "隐藏请求电子邮件"
+      "value": "隐藏请求邮件"
     }
   ],
   "request.details.name": [
     {
       "type": 0,
-      "value": "请求人："
+      "value": "请求人"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "此时请求的详细信息不可用。一旦您发送了电子邮件，请刷新页面。"
+      "value": "暂无内容。请发送请求邮件，然后刷新此页面。"
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "收件人："
+      "value": "发送给"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "条例："
+      "value": "法律"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "提醒电子邮件日期："
+      "value": "提醒发送时间"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "收件人电子邮件地址："
+      "value": "发送至（邮箱）"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "查看升级电子邮件"
+      "value": "显示投诉邮件"
     }
   ],
   "request.details.show.reminder": [
     {
       "type": 0,
-      "value": "查看提醒电子邮件"
+      "value": "显示提醒邮件"
     }
   ],
   "request.details.show.request": [
     {
       "type": 0,
-      "value": "查看请求电子邮件"
+      "value": "显示请求邮件"
     }
   ],
   "request.details.type": [
     {
       "type": 0,
-      "value": "请求类型："
+      "value": "请求类型"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "访问"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "删除"
     }
   ],
   "request.hero.declined": [
@@ -2214,13 +2225,13 @@
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "域名："
+      "value": "组织"
     }
   ],
   "request.hero.handledPartially": [
     {
       "type": 0,
-      "value": "部分处理"
+      "value": "部分履行"
     }
   ],
   "request.hero.handledRequest": [
@@ -2230,31 +2241,41 @@
     },
     {
       "type": 0,
-      "value": " 成功处理了您的请求。"
+      "value": " 已按您的要求处理。"
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "处理成功"
+      "value": "已履行"
     }
   ],
-  "request.hero.header": [
+  "request.hero.headerAccess": [
     {
       "type": 0,
-      "value": "您的数据 "
-    },
-    {
-      "type": 1,
-      "value": "requestType"
-    },
-    {
-      "type": 0,
-      "value": " 请求 "
+      "value": "您向 "
     },
     {
       "type": 1,
       "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": " 提出的访问请求"
+    }
+  ],
+  "request.hero.headerDeletion": [
+    {
+      "type": 0,
+      "value": "您向 "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": " 提出的删除请求"
     }
   ],
   "request.hero.noReply": [
@@ -2270,7 +2291,7 @@
     },
     {
       "type": 0,
-      "value": " 部分处理了您的请求。"
+      "value": " 只按您的要求处理了一部分。"
     }
   ],
   "request.hero.reference": [
@@ -2282,25 +2303,35 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "参考："
+      "value": "编号"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "请发送请求电子邮件，然后刷新此页面。"
+      "value": "尚未发送。请发送请求邮件，然后刷新此页面。"
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "请求状态："
+      "value": "状态"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": " 是怎么处理的？"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "在某些特殊情况下，在法律上允许一个组织拒绝满足您的要求。"
+      "value": "法律允许组织在少数情况下拒绝。"
     }
   ],
   "request.next.declineAPPI": [
@@ -5152,7 +5183,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "建议：将您的请求升级至您的 "
+      "value": "我们建议向数据保护机构投诉，即 "
     },
     {
       "type": 1,
@@ -5160,7 +5191,7 @@
     },
     {
       "type": 0,
-      "value": " ("
+      "value": "（"
     },
     {
       "type": 1,
@@ -5168,13 +5199,13 @@
     },
     {
       "type": 0,
-      "value": ")。"
+      "value": "）。"
     }
   ],
   "request.next.escalateToAuthorityPartial": [
     {
       "type": 0,
-      "value": "建议：如果您认为 "
+      "value": "如果您认为 "
     },
     {
       "type": 1,
@@ -5182,7 +5213,7 @@
     },
     {
       "type": 0,
-      "value": " 本应完全满足您的请求，那么我们建议您将请求升级到 "
+      "value": " 应该完全按您的要求处理，我们建议向 "
     },
     {
       "type": 1,
@@ -5190,7 +5221,7 @@
     },
     {
       "type": 0,
-      "value": " ("
+      "value": "（"
     },
     {
       "type": 1,
@@ -5198,13 +5229,13 @@
     },
     {
       "type": 0,
-      "value": ")。"
+      "value": "）投诉。"
     }
   ],
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "您已将请求升级到 "
+      "value": "您的投诉已提交至 "
     },
     {
       "type": 1,
@@ -5212,7 +5243,7 @@
     },
     {
       "type": 0,
-      "value": " ("
+      "value": "（"
     },
     {
       "type": 1,
@@ -5220,23 +5251,27 @@
     },
     {
       "type": 0,
-      "value": ")，请继续直接与他们联系。我们无能为力。"
+      "value": "）。接下来请直接与其联系。我们能做的就到这里。"
     }
   ],
   "request.next.esclateButton": [
     {
       "type": 0,
-      "value": "升级至 "
+      "value": "向 "
     },
     {
       "type": 1,
       "value": "authority"
+    },
+    {
+      "type": 0,
+      "value": " 投诉"
     }
   ],
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "了解更多关于这些异常"
+      "value": "了解这些情形"
     }
   ],
   "request.next.organizationsHaveXDays": [
@@ -5250,7 +5285,7 @@
     },
     {
       "type": 0,
-      "value": " ，组织有 "
+      "value": "，组织有 "
     },
     {
       "type": 1,
@@ -5258,43 +5293,43 @@
     },
     {
       "type": 0,
-      "value": " 天的时间回复您的请求。"
+      "value": " 天的时间答复。"
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "向机构发送提醒邮件"
+      "value": "发送提醒"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "请从以下选项中选择："
+      "value": "您的选择："
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "如果您想要采取进一步行动，请从以下选项中选择："
+      "value": "如果您想做更多："
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "如果您不想等待，请从以下选项中选择："
+      "value": "如果您不想等待："
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "建议：向该组织发送提醒邮件。"
+      "value": "我们建议发送提醒。期限已过。"
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "建议：等待 "
+      "value": "我们建议等待。组织在其 "
     },
     {
       "type": 1,
@@ -5302,13 +5337,13 @@
     },
     {
       "type": 0,
-      "value": " 天，以便公司有时间处理您的请求。"
+      "value": " 天的期限内仍有时间答复。"
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "建议：从发送请求之日起等待 "
+      "value": "我们建议等待。请给组织留出从您最初请求起 "
     },
     {
       "type": 1,
@@ -5316,33 +5351,29 @@
     },
     {
       "type": 0,
-      "value": " 天，以便组织有时间在收到提醒邮件后预先处理您的请求。"
+      "value": " 天的时间来处理您的提醒。"
     }
   ],
   "request.next.whatsNext": [
     {
       "type": 0,
-      "value": "下一步"
+      "value": "接下来怎么做"
     }
   ],
   "request.success": [
-    {
-      "type": 0,
-      "value": "恭喜您， "
-    },
     {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " 成功处理了您的请求。您的个人数据将在您最初提出申请之日起 120 天内从本网站自动删除。或者，您也可以"
+      "value": " 已按您的要求处理。我们会在您发送之日起 120 天内删除所持有的与此请求相关的数据。您也可以"
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "现在就删除您的个人数据"
+          "value": "现在就删除"
         }
       ],
       "type": 8,
@@ -5356,7 +5387,7 @@
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "升级您的请求"
+      "value": "向数据保护机构投诉"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5380,13 +5411,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "您的请求时间表"
+      "value": "时间线"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "升级已发送"
+      "value": "投诉已发送"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5591,69 +5622,61 @@
     },
     {
       "type": 0,
-      "value": " 请求的详细信息"
+      "value": " 请求"
     }
   ],
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "更多详细信息"
+      "value": "出了什么问题"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "请解释为什么您不满意组织如何处理您的请求"
+      "value": "说明您为什么对组织处理您请求的方式不满意。"
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "打开升级表单"
+      "value": "打开投诉表格"
     }
   ],
   "requestEscalation.formDisclamer": [
-    {
-      "type": 0,
-      "value": "为了升级您的请求，您需要在 "
-    },
     {
       "type": 1,
       "value": "authority"
     },
     {
       "type": 0,
-      "value": " 网站上填写一份表格。单击下面的按钮在新选项卡中打开该表格。"
+      "value": " 通过其网站上的表格受理投诉。按钮会在新标签页中打开该表格。"
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "地点"
+      "value": "您所在的地区"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "请选择您的居住地点"
+      "value": "选择您所在的地区"
     }
   ],
   "requestEscalation.phoneDisclamer": [
     {
+      "type": 1,
+      "value": "authority"
+    },
+    {
       "type": 0,
-      "value": "为了升级您的请求，请拨打 "
+      "value": " 通过电话受理投诉。请拨打 "
     },
     {
       "type": 1,
       "value": "phone"
-    },
-    {
-      "type": 0,
-      "value": "上的 "
-    },
-    {
-      "type": 1,
-      "value": "authority"
     },
     {
       "type": 0,
@@ -5663,7 +5686,7 @@
   "requestEscalation.submit": [
     {
       "type": 0,
-      "value": "审核并发送"
+      "value": "检查并发送"
     }
   ],
   "search.companyPlaceholder": [
@@ -5675,13 +5698,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "找不到一个组织？"
+      "value": "找不到？"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "点击这里添加一个"
+      "value": "自行添加组织"
     }
   ],
   "sendEmailButton.choose": [
@@ -5693,25 +5716,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "复制电子邮件文本到剪贴板"
+      "value": "复制邮件文本"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "在您的默认电子邮件客户端打开"
+      "value": "您的邮件应用"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "在 Gmail 中打开"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "在 Yahoo Mail 中打开"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -5848,43 +5871,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "保持在线威胁之前, 并使用隐私警告控制您的个人资料! 我们的通讯提供最新的专家咨询、提示和技巧，以保护您在数字世界的隐私。 立即订阅以随时了解情况并获得授权！"
+      "value": "我们的个人数据保护通讯：实用建议，以及情况有变时该怎么做。"
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "订阅隐私提醒！"
+      "value": "订阅隐私提醒"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "已复制到剪贴板，您需要将其粘贴到电子邮件中，并点击发送。"
+      "value": "您的访问请求已复制。请粘贴到新邮件中，通读后点击发送。"
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "电子邮件应该已经在您的电子邮件应用程序中打开，您需要进行的只是审核并单击发送。"
+      "value": "您的删除请求已复制。请粘贴到新邮件中，通读后点击发送。"
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "谢谢你"
+      "value": "您的请求已准备好发送。"
     }
   ],
   "thankyou.donation": [
     {
       "type": 0,
-      "value": "通过 "
+      "value": "感谢您使用 YourDigitalRights.org。它之所以免费，是因为有人捐款。如果它帮到了您，请"
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "帮助我们保持免费服务，捐款"
+          "value": "捐款支持"
         }
       ],
       "type": 8,
@@ -5892,7 +5915,19 @@
     },
     {
       "type": 0,
-      "value": " 以帮助确保我们的长期财政稳定和独立。"
+      "value": "。"
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "您的访问请求已在邮件应用中打开。请通读后点击发送。目前尚未发出任何内容。"
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "您的删除请求已在邮件应用中打开。请通读后点击发送。目前尚未发出任何内容。"
     }
   ],
   "thankyou.findCompany": [
@@ -5904,39 +5939,48 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "组织必须遵守 "
+      "value": "组织有 "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " 天"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " ，并且可能会要求提供更多信息以验证您的身份。"
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "访问请求"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "删除请求"
+      "value": "的时间履行。它可能会先要求您确认身份。"
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "谢谢您！"
+      "value": "您的请求已准备好"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "谢谢！"
+      "value": "还差一步：点击发送"
     }
   ]
 }

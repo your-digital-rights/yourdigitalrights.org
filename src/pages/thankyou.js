@@ -9,13 +9,13 @@ import PropTypes from 'prop-types';
 
 const PrivacyAlerts = ({ router }) => {
   const intl = useIntl();
-  const Description = intl.formatMessage({id: "thankyou.description", defaultMessage: "Thank you"});
+  const Description = intl.formatMessage({id: "thankyou.description", defaultMessage: "Your request is ready to send."});
   const BaseURL = "/thankyou";
 
   return (
     <div>
       <NextSeo
-        title = {intl.formatMessage({id: "thankyou.seotitle", defaultMessage: "Thank You"})}
+        title = {intl.formatMessage({id: "thankyou.seotitle", defaultMessage: "Your request is ready"})}
         canonical = {generateCanonical(BaseURL, router.locale)}
         description = {Description}
         openGraph = {{

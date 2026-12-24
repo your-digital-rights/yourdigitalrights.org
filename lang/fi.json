@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "Haluamme kiittää seuraavia organisaatioita, jotka tukevat avoimen lähdekoodin työtämme tarjoamalla palvelunsa maksutta tai alennettuun hintaan:"
   },
-  "about.stat1Number": {
-    "message": "410 000+"
-  },
-  "about.stat1Text": {
-    "message": "Organisaatioille lähetettyä tietopyyntöä ympäri maailmaa"
-  },
-  "about.stat2Number": {
-    "message": "1 800+"
-  },
-  "about.stat2Text": {
-    "message": "Valvontaviranomaisille tehtyä valitusta"
-  },
   "about.stat3Number": {
     "message": "41 000+"
-  },
-  "about.stat3Text": {
-    "message": "Yritystä tietokannassamme"
-  },
-  "about.stat4Number": {
-    "message": "1 000+"
-  },
-  "about.stat4Text": {
-    "message": "DataBrokersWatch.orgin kautta seurattua tietovälittäjää"
   },
   "about.supportText": {
     "message": "Ensimmäisen pyyntösi lähettämisestä valituksen tekemiseen valvontaviranomaiselle työkalumme auttavat sinua joka vaiheessa."
@@ -150,25 +129,25 @@
     "message": "Tietoa {org}-organisaatiosta"
   },
   "aboutOrg.email": {
-    "message": "Sähköposti:"
+    "message": "Tietosuojasähköposti"
   },
   "aboutOrg.founded": {
-    "message": "Perustettu:"
+    "message": "Perustettu"
   },
   "aboutOrg.headquarters": {
-    "message": "Pääkonttori:"
+    "message": "Päämaja"
   },
   "aboutOrg.industry": {
-    "message": "Toimiala:"
+    "message": "Toimiala"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "Näytä {org}:n <a>tietosuojakäytäntö</a>"
+    "message": "Lue organisaation {org} <a>tietosuojaseloste</a>"
   },
   "aboutOrg.specialties": {
-    "message": "Yrityksen erikoisalat:"
+    "message": "Erikoisalat"
   },
   "aboutOrg.type": {
-    "message": "Yrityksen tyyppi:"
+    "message": "Tyyppi"
   },
   "contribute.creadit": {
     "message": "Vaikka emme voi maksaa työstäsi, annamme sinulle mielellämme tunnustusta panoksestasi, olipa se tällä verkkosivustolla, GitHubissa tai muulla tavoin."
@@ -210,22 +189,22 @@
     "message": "Tietojen jakaminen ja käsittelijät"
   },
   "deletePII.deleteAllPII": {
-    "message": "Kaikki pyynnöt"
+    "message": "Kaikki pyyntöni"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "Tämä pyyntö"
+    "message": "Vain tämä pyyntö"
   },
   "deletePII.doneAll": {
-    "message": "Olemme onnistuneesti poistaneet kaikki pyyntöihisi liittyvät henkilötiedot."
+    "message": "Valmis. Olemme poistaneet kaikkiin pyyntöihisi liittyvät tiedot."
   },
   "deletePII.doneRequest": {
-    "message": "Olemme onnistuneesti poistaneet tähän pyyntöön liittyvät henkilötiedot."
+    "message": "Valmis. Olemme poistaneet tähän pyyntöön liittyvät tiedot."
   },
   "deletePII.heading": {
     "message": "Poista tietoni"
   },
   "deletePII.intro": {
-    "message": "Henkilötietosi poistetaan automaattisesti 120 päivää pyynnön tekemisen jälkeen, mutta voit valita poistaa tietosi jo nyt. Haluatko poistaa tämän pyynnön (viite: {ref}) yhteydessä olevat tiedot vai kaikki pyyntösi?"
+    "message": "Poistamme pyyntöön liittyvät tiedot 120 päivän kuluttua siitä, kun lähetät sen. Voit poistaa ne myös heti. Poistetaanko tiedot vain tästä pyynnöstä ({ref}) vai kaikista pyynnöistäsi?"
   },
   "deletemydata.description": {
     "message": "Poista tietoni"
@@ -339,64 +318,67 @@
     "message": "Tarvitsemme tukeasi"
   },
   "faq.body.YDR.1": {
-    "message": "YourDigitalRights.org on ilmainen palvelu, joka auttaa sinua saamaan takaisin hallinnan verkkoyksityisyyteesi tekemällä organisaatioiden on helppo poistaa tai toimittaa kopio henkilökohtaisista tiedoistasi. Toteutamme tämän automatisoimalla prosessin, joka on kuvattu vahvassa tietosuojalainsäädännössä, joka antaa sinulle oikeuden poistaa tai saada pääsyn tietoihisi. Lähettämällä pyyntöjä organisaatioille voimme lisäksi auttaa varmistamaan, että pyynnöt toteutetaan edukseksesi."
+    "message": "Ilmainen palvelu, jonka avulla saat organisaatiot poistamaan henkilötietosi tai lähettämään sinulle kopion niistä. Tietosuojalait antavat sinulle molemmat oikeudet. Kirjoitamme pyynnön puolestasi ja autamme seurannassa, jos organisaatio ei noudata sitä."
   },
   "faq.body.contact.1": {
-    "message": "Ymmärräthän, ettemme voi tarjota henkilökohtaista tukea koskien yksittäisiä tietopyyntöjä tai kokemustasi tietyistä organisaatioista. Tiedämme, että joissain tapauksissa organisaatiot voivat olla varsin turhauttavia, mutta valitettavasti emme pysty auttamaan emmekä vastaa kyseisiin sähköposteihin."
+    "message": "Emme voi auttaa yksittäisissä pyynnöissä tai tietyn organisaation kanssa, emmekä vastaa tällaisiin sähköposteihin."
   },
   "faq.body.contact.2": {
-    "message": "Kaikissa muissa pyynnöissä, ota yhteyttä <a>sähköpostilla</a>."
+    "message": "Kaikessa muussa <a>lähetä meille sähköpostia</a>."
   },
   "faq.body.contribute.1": {
-    "message": "Kyllä, mielellään!"
+    "message": "Kyllä."
   },
   "faq.body.contribute.2": {
-    "message": "Turvaamme pitkän aikavälin taloudellisen vakautemme ja riippumattomuutemme <a>lahjoitusten</a> kautta. Voit antaa tukesi täällä."
+    "message": "<a>Lahjoitukset</a> pitävät palvelun ilmaisena ja riippumattomana."
   },
   "faq.body.contribute.3": {
-    "message": "Katso <a>tältä sivulta</a> lisätietoa, jos haluat raportoida virheestä, avustaa kehitystyössä tai tehdä tutkimusta."
+    "message": "Jos haluat ilmoittaa virheestä, auttaa palvelun rakentamisessa tai käyttää sitä tutkimukseen, katso <a>Osallistu-sivu</a>."
   },
   "faq.body.data-protection.1": {
-    "message": "Tietosuojalait suojaavat yksilöitä organisaatioiden harjoittamalta henkilötietojen käsittelyltä. Ne määrittelevät organisaatioiden vastuut henkilötietojen käsittelyssä ja antavat yksilöille oikeuksia liittyen omiin tietoihinsa. Monissa maissa on tietosuojalakeja; jotkin niistä vievät suojaa pidemmälle kuin toiset."
+    "message": "Lait, jotka asettavat säännöt siihen, miten organisaatiot käsittelevät henkilötietojasi, ja antavat sinulle oikeuksia niihin, esimerkiksi oikeuden saada ne poistettua tai saada niistä kopio. Monessa maassa on tällainen laki. Jotkin suojaavat sinua paremmin kuin toiset."
   },
   "faq.body.escalate.1": {
-    "message": "Tietosuojalainsäädäntö tarjoaa erilaisia eskalointikeinoja tällaisiin tapauksiin, mukaan lukien mahdollisuuden tehdä kantelu organisaatiosta valtion sääntelyviranomaiselle tai viedä asia oikeuteen (tunnetaan nimellä yksityinen oikeussuojakeino)."
+    "message": "Voit tehdä valituksen valtion tietosuojaviranomaiselle, ja joissakin paikoissa voit viedä organisaation oikeuteen."
   },
   "faq.body.escalate.2": {
-    "message": "Jos tämä kuulostaa monimutkaiselta, älä huoli; voimme auttaa. Kun lähetät tietopyynnön tämän palvelun kautta, ota käyttöön \"Älykäs jatkoseuranta\" -vaihtoehto saadaksesi henkilökohtaista neuvontaa, mitä tehdä, jos organisaatio ei ole noudattanut pyyntöäsi. Autamme sinua olemaan yhteydessä organisaatioon ja tarvittaessa viemään asian valtion sääntelyviranomaisen käsiteltäväksi."
+    "message": "Ensimmäisessä voimme auttaa. Ota älykäs jatkoseuranta käyttöön, kun lähetät pyyntösi. Silloin lähetämme sinulle sähköpostia, kun on aika muistutukselle tai valitukselle, ja autamme tekemään sen."
   },
   "faq.body.how.1": {
-    "message": "Kun olet valinnut organisaation ja täyttänyt lyhyen lomakkeen, luomme sinulle pyynnön sähköpostimuodossa, joka on osoitettu valitsemallesi organisaatiolle. Sähköposti avautuu sähköpostiohjelmassasi tarkistusta ja lähetystä varten. Halutessasi voimme ottaa sinuun yhteyttä hetken kuluttua pyynnön lähettämisestä varmistaaksemme, että pyyntö hoidetaan eduksesi. Tämä voi sisältää muistutussähköpostien lähettämistä organisaatiolle tai asian viemistä valtion sääntelyviranomaiselle."
+    "message": "Valitse organisaatio ja täytä lyhyt lomake. Kirjoitamme organisaatiolle osoitetun pyyntösähköpostin. Se avautuu sähköpostisovellukseesi, jotta voit tarkistaa ja lähettää sen. Jos otat älykkään jatkoseurannan käyttöön, lähetämme sinulle sähköpostia, kun on aika muistutukselle tai valitukselle tietosuojaviranomaiselle."
   },
   "faq.body.new-regulation.1": {
-    "message": "Haluaisimme tukea kaikkia tietosuojalakeja, jotka antavat yksilöille oikeuden saada pääsyn omiin henkilötietoihinsa ja pyytää niiden poistamista. <a>Ota yhteyttä</a>, jos haluaisit meidän lisäävän tuen tietylle säädökselle."
+    "message": "Pyrimme tukemaan jokaista lakia, joka antaa ihmisille oikeuden poistaa tietonsa tai saada niistä kopio. <a>Ota yhteyttä</a>, jos haluat ehdottaa jotakin."
   },
   "faq.body.refuse.1": {
-    "message": "Tietosuojalainsäädäntö sallii organisaatioiden kieltäytyä poistamasta henkilötietojasi tietyissä poikkeustapauksissa. Tässä on joitakin yleisiä esimerkkejä, mutta sinun kannattaa lukea sovellettava lainsäädäntö tarkemmin:"
+    "message": "Joskus. Lait sallivat organisaation kieltäytyä poistopyynnöstä muutamissa tapauksissa. Tarkista sinuun sovellettava laki. Yleisiä esimerkkejä:"
   },
   "faq.body.refuse.1.1": {
-    "message": "Kun organisaatiolla on laillinen velvollisuus säilyttää tietosi (esimerkiksi rahoituslaitosten on säilytettävä tietuetta tapahtumistasi noudattaakseen rahanpesun vastaista sääntelyä)"
+    "message": "Laki velvoittaa säilyttämään tiedot, esimerkiksi pankin tilitapahtumatiedot."
   },
   "faq.body.refuse.1.2": {
-    "message": "Kun tietojesi säilyttäminen on tarpeen sananvapauden ja tiedonvälityksen suojaamiseksi (tämä kattaa journalismin sekä tieteelliset, taiteelliset ja kirjalliset tarkoitukset)"
+    "message": "Sananvapaus ja tiedonvälityksen vapaus, myös journalismi, tutkimus, taide ja kirjallisuus."
   },
   "faq.body.refuse.1.3": {
-    "message": "Kun tietojesi säilyttäminen on tarpeen kansanterveydellisistä syistä"
+    "message": "Kansanterveys."
   },
   "faq.body.refuse.1.4": {
-    "message": "Kun tietojen säilyttäminen on tarpeen oikeudellisten vaateiden perustamiseksi, käyttämiseksi tai puolustamiseksi"
+    "message": "Oikeudellinen vaatimus, jota varten tietoja tarvitaan."
   },
   "faq.body.refuse.1.5": {
-    "message": "Kun tietojesi poistaminen haittaisi tieteellistä tai historiallista tutkimusta tai arkistointia, joka on yleisen edun mukaista"
+    "message": "Yleisen edun mukainen tutkimus tai arkistointi, jota poisto vahingoittaisi."
   },
   "faq.body.regulations.1": {
-    "message": "<a>Ota yhteyttä</a>, jos haluaisit auttaa meitä lisäämään tukea muille säädöksille."
+    "message": "<a>Ota yhteyttä</a>, jos haluat auttaa lisäämään uuden lain."
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, one {# päivä} other {# päivää}}"
   },
   "faq.body.regulations.location": {
-    "message": "Sijainti"
+    "message": "Missä"
   },
   "faq.body.regulations.name": {
-    "message": "Koko nimi"
+    "message": "Laki"
   },
   "faq.body.regulations.short-name": {
     "message": "Lyhenne"
@@ -405,46 +387,46 @@
     "message": "Vastausaika"
   },
   "faq.body.requests.1": {
-    "message": "Tuemme kahdenlaisia pyyntöjä:"
+    "message": "Kaksi asiaa:"
   },
   "faq.body.requests.1.1": {
-    "message": "<b>Tietojen poistopyynnöt</b> (tunnetaan myös poistopyyntöinä tai oikeutena tulla unohdetuksi) antavat sinulle mahdollisuuden pyytää organisaatiota poistamaan henkilötietosi."
+    "message": "<b>Poistopyynnöllä</b> (tunnetaan myös oikeutena tulla unohdetuksi) pyydät organisaatiota poistamaan henkilötietosi."
   },
   "faq.body.requests.1.2": {
-    "message": "<b>Tietopyynnöt</b> (tunnetaan myös nimellä Subject Access Request tai SAR) antavat sinulle mahdollisuuden pyytää organisaatiolta kopiota henkilötiedoistasi."
+    "message": "<b>Tietopyynnöllä</b> (tunnetaan myös nimellä tarkastusoikeus) pyydät organisaatiolta kopiota henkilötiedoistasi."
   },
   "faq.body.trust.1": {
-    "message": "Olemme rekisteröity voittoa tavoittelematon organisaatio nimeltään <a>Conscious Digital</a>. Uskomme läpinäkyvyyteen, ja siksi tämän palvelun lähdekoodi on <aa>avoimen lähdekoodin</aa>. Lokakuuhun 2022 mennessä olemme auttaneet yksityishenkilöitä lähettämään yli 100 000 pyyntöä erilaisille organisaatioille"
+    "message": "<a>Conscious Digital</a>, rekisteröity voittoa tavoittelematon yhdistys. Koodi on <aa>avointa lähdekoodia</aa>, joten kuka tahansa voi tarkistaa, mitä se tekee. Sen avulla on lähetetty yli 410 000 pyyntöä."
   },
   "faq.body.trust.2": {
-    "message": "Olemme itsenäisiä, emme myy henkilötietojasi emmekä ole kytköksissä mihinkään niistä organisaatioista, joille autamme sinua lähettämään tietopyyntöjä. Emme myöskään tarjoa näille organisaatioille mitään palveluja. Lopuksi meidät rahoitetaan sinun <a>lahjoituksillasi</a>."
+    "message": "Olemme riippumattomia: meillä ei ole siteitä organisaatioihin, joihin olet yhteydessä, emme myy niille mitään emmekä koskaan myy henkilötietoja. Rahoituksemme tulee <a>lahjoituksista</a>."
   },
   "faq.body.trust.3": {
-    "message": "Olemme suunnitelleet palvelun siten, ettei se oletusarvoisesti vaadi meitä keräämään henkilötietojasi. Kun jotkin valinnaiset ominaisuudet edellyttävät henkilötietojesi antamista, poistamme nämä tiedot 120 päivän kuluttua. Lisätietoja on <a>tietosuojakäytännössämme</a>."
+    "message": "Oletuksena palvelu ei kerää henkilötietoja. Jos otat älykkään jatkoseurannan käyttöön, tallennamme sen vaatimat tiedot ja poistamme ne 120 päivän kuluttua. Katso <a>tietosuojaselosteemme</a>."
   },
   "faq.body.verify.1": {
-    "message": "Tietosuojalait velvoittavat organisaatioita varmistamaan pyynnön tekijän henkilöllisyyden petosten estämiseksi. Useimmat lait myös edellyttävät, että todentamistapa on oikeassa suhteessa pyydettyjen tietojen luonteeseen. Esimerkiksi, jos pyydät kopiota viestihistoriastasi tavanomaiselta internet-foorumilta, riittää yleensä sähköpostiosoitteen omistajuuden varmennus. Toisaalta, jos pyydät taloudellisia tietojasi rahoituslaitokselta, he voivat pyytää sinulta lisätietoja, kuten valokuvallisen henkilöllisyystodistuksen ja todistuksen osoitteesta."
+    "message": "Kyllä. Organisaatioiden täytyy tarkistaa, että pyyntö tulee todella sinulta. Useimmat lait edellyttävät, että tarkistus sopii tietoihin: keskustelupalstan tilillä sähköpostiosoitteen vahvistuksen pitäisi riittää, kun taas pankki voi perustellusti pyytää kuvallisen henkilöllisyystodistuksen."
   },
   "faq.body.verify.2": {
-    "message": "Useimmissa tapauksissa riittää yksinkertainen varmennus siitä, että omistat tiliisi liitetyn sähköpostiosoitteen. Kun käytät tätä palvelua pyynnön lähettämiseen, sähköposti lähetetään sähköpostiohjelmastasi, mikä tarjoaa tämän perusvarmennuksen."
+    "message": "Pyyntösi lähetetään omasta sähköpostiosoitteestasi, ja se on jo perustodiste."
   },
   "faq.body.verify.3": {
-    "message": "Henkilötietojesi suojaamiseksi entisestään puolestasi luomamme pyynnöt kieltävät organisaatioita nimenomaisesti käyttämästä pyynnön sisältämiä henkilötietoja mihinkään muuhun tarkoitukseen kuin pyynnön täyttämiseen."
+    "message": "Kirjoittamamme pyyntö myös kieltää organisaatiota käyttämästä lähettämiäsi tietoja mihinkään muuhun kuin pyynnön käsittelyyn."
   },
   "faq.heading.YDR": {
     "message": "Mikä on YourDigitalRights.org?"
   },
   "faq.heading.contact": {
-    "message": "Minulla on lisäkysymys, miten voin ottaa teihin yhteyttä?"
+    "message": "Miten otan teihin yhteyttä?"
   },
   "faq.heading.contribute": {
-    "message": "Tämä palvelu on upea. Voinko olla avuksi?"
+    "message": "Voinko auttaa?"
   },
   "faq.heading.data-protection": {
     "message": "Mitä tietosuojalait ovat?"
   },
   "faq.heading.escalate": {
-    "message": "Mitä minun pitäisi tehdä, jos organisaatio ei noudata pyyntöäni täysimääräisesti?"
+    "message": "Mitä jos organisaatio ohittaa tai hylkää pyyntöni?"
   },
   "faq.heading.how": {
     "message": "Miten palvelu toimii?"
@@ -456,19 +438,19 @@
     "message": "Voivatko organisaatiot kieltäytyä?"
   },
   "faq.heading.regulations": {
-    "message": "Mitä maita, osavaltioita tai säännöksiä tuetaan?"
+    "message": "Mitä lakeja tuette?"
   },
   "faq.heading.requests": {
-    "message": "Millaisia pyyntöjä voin tehdä tämän palvelun avulla?"
+    "message": "Mitä voin pyytää?"
   },
   "faq.heading.trust": {
-    "message": "Kuka ylläpitää tätä palvelua? Voinko luottaa teihin?"
+    "message": "Kuka tätä pyörittää, ja voinko luottaa siihen?"
   },
   "faq.heading.verify": {
-    "message": "Organisaatio on pyytänyt minulta lisätietoja henkilöllisyyden varmistamiseksi. Onko tämä laillista? Voivatko he käyttää näitä tietoja muihin tarkoituksiin?"
+    "message": "Organisaatio pyysi minua todistamaan henkilöllisyyteni. Saako se tehdä niin?"
   },
   "faq.title": {
-    "message": "Usein kysytyt kysymykset"
+    "message": "Kysymyksiä ja vastauksia"
   },
   "footer.disclaimer": {
     "message": "<span>Vastuuvapauslauseke:</span> Tämä palvelu tarjotaan sellaisenaan, ilman minkäänlaista takuuta. Palvelun käyttö on täysin omalla vastuullasi. Emme vastaa mistään suorista tai epäsuorista vahingoista, jotka johtuvat tämän palvelun käytöstä. Tämän palvelun antamat tiedot sekä verkkosivustomme oikeudelliseen sisältöön liittyvä aineisto on tarkoitettu henkilökohtaiseen käyttöön, eikä se ole oikeudellista neuvontaa. Jos tarvitset oikeudellista neuvontaa tiettyyn ongelmaan, sinun tulisi kääntyä pätevän asianajajan puoleen."
@@ -486,52 +468,67 @@
     "message": "Jätä toive etenemissuunnitelmaamme"
   },
   "hero.headerText": {
-    "message": "Pyydä organisaatioita poistamaan tilisi tai toimittamaan kopio henkilötiedoistasi."
+    "message": "Poista tilisi tai pyydä kopio tiedoistasi miltä tahansa organisaatiolta."
   },
   "hero.heading": {
     "message": "Omista tietosi"
   },
   "hero.intro": {
-    "message": "Monet organisaatiot keräävät ja myyvät henkilötietojasi usein ilman suostumustasi. Käytä tätä maksutonta palvelua lähettääksesi niille tietojen poistamis- tai käyttöpääsypyynnön. Aloita etsimällä organisaatio alla."
+    "message": "Ilmainen, voittoa tavoittelemattoman yhdistyksen ylläpitämä. Etsi organisaatio, täytä lyhyt lomake ja lähetä oikeudellisesti sitova pyyntö omasta sähköpostistasi."
+  },
+  "hero.statComplaints": {
+    "message": "valitusta tehty tietosuojaviranomaisille"
+  },
+  "hero.statLaws": {
+    "message": "tietosuojalakia tuettuna"
+  },
+  "hero.statOrgs": {
+    "message": "organisaatiota, joihin voit olla yhteydessä"
+  },
+  "hero.statRequests": {
+    "message": "pyyntöä lähetetty organisaatioille"
+  },
+  "hero.statsTitle": {
+    "message": "Lukuina"
   },
   "howItWorks.followUp": {
-    "message": "käyttämällä älykästä seurantatoimintoamme varmistaaksesi, että organisaatio noudattaa pyyntöäsi, ja auttaaksesi sinua jopa viemään pyyntösi eteenpäin asianmukaiselle viranomaiselle."
+    "message": "Ota älykäs jatkoseuranta käyttöön, niin lähetämme sinulle sähköpostia, kun on aika lähettää muistutus tai tehdä valitus tietosuojaviranomaiselle."
   },
   "howItWorks.followUpTitle": {
-    "message": "Jatkotoimet"
+    "message": "Seuraa."
   },
   "howItWorks.imgAlt": {
     "message": "Käyttöliittymää kuvastava grafiikka"
   },
   "howItWorks.search": {
-    "message": "organisaatiolle sivun ylälaidassa olevaa hakukenttää käyttäen."
+    "message": "Etsi organisaatio, jolla on tietosi."
   },
   "howItWorks.searchTitle": {
-    "message": "Hae"
+    "message": "Etsi."
   },
   "howItWorks.send": {
-    "message": "organisaatiolle pyynnön poistaa tai toimittaa kopio tiedoistasi."
+    "message": "Täytä lyhyt lomake. Kirjoitamme oikeudellisen pyynnön, ja se avautuu omaan sähköpostiisi valmiina lähetettäväksi."
   },
   "howItWorks.sendTitle": {
-    "message": "Lähetä"
+    "message": "Lähetä."
   },
   "howItWorks.title": {
     "message": "Miten se toimii"
   },
   "howItWorks.whyBody": {
-    "message": "Olemme rekisteröity hyväntekeväisyysjärjestö nimeltä <cd>Conscious Digital</cd>. Loimme tämän palvelun, koska arvostamme yksityisyyttä ja haluamme, että oikeuttasi yksityisyyteen on helppo sekä maksuton käyttää. Emme kerää tai myy henkilötietoja. Palvelu rahoitetaan sen luojien ja sinun <donations>lahjoitustesi</donations> avulla."
+    "message": "<cd>Conscious Digital</cd>, rekisteröity voittoa tavoittelematon yhdistys. Palvelu on ilmainen ja avointa lähdekoodia, ja sitä rahoitetaan <donations>lahjoituksilla</donations>. Pyyntösi lähtee omasta sähköpostistasi, joten emme näe sitä koskaan, ellet ota älykästä jatkoseurantaa käyttöön."
   },
   "howItWorks.whyTitle": {
-    "message": "Miksi luottaa meihin?"
+    "message": "Kuka tätä pyörittää"
   },
   "howItWorks.yourData": {
-    "message": "Tietosuojalait velvoittavat organisaatioita poistamaan tai toimittamaan sinulle kopion tiedoistasi pyynnöstä. Organisaatioilla on vain vähän aikaa noudattaa pyyntöä, tai ne voivat kohdata merkittäviä sakkoja. Tavoitteenamme on tehdä näiden oikeuksien käyttämisestä helppoa."
+    "message": "Tietosuojalait velvoittavat organisaatiot poistamaan tietosi tai antamaan sinulle kopion, kun pyydät. Niillä on siihen kiinteä määrä päiviä, ja ne voivat saada sakkoja, jos eivät toimi."
   },
   "howItWorks.yourDataTitle": {
-    "message": "Sinulla on oikeus yksityisyyteen!"
+    "message": "Laki on puolellasi"
   },
   "index.description": {
-    "message": "Poista tilisi tai pyydä pääsyä tietoihin, joita organisaatiot ovat sinusta keränneet, tämän ilmaisen palvelun avulla."
+    "message": "Poista tilisi tai pyydä kopio henkilötiedoistasi miltä tahansa organisaatiolta. Ilmainen, voittoa tavoittelemattomalta yhdistykseltä."
   },
   "nav.about": {
     "message": "Tietoja"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "Osallistu"
-  },
-  "nav.data-brokers": {
-    "message": "Tietovälittäjät"
   },
   "nav.donate": {
     "message": "Lahjoita"
@@ -579,7 +573,7 @@
     "message": "Lähetä GDPR-, CCPA- ja LGPD-pohjaiset tietojen poistamis- ja käyttöpyynnöt mille tahansa organisaatiolle nopeasti ja vaivattomasti."
   },
   "org.descriptionExistingOrg": {
-    "message": "Pyydä tilin poistamista tai kopiota henkilötiedoistasi organisaatiolta {org} nopeasti ja vaivattomasti."
+    "message": "Lähetä organisaatiolle {org} oikeudellisesti sitova pyyntö poistaa tilisi tai lähettää sinulle kopio tiedoistasi. Ilmainen, voittoa tavoittelemattomalta yhdistykseltä."
   },
   "org.titleExistingOrg": {
     "message": "Poista {org}-tilisi tai pyydä kopio tiedoistasi"
@@ -594,25 +588,25 @@
     "message": "päivää ({regulation})"
   },
   "orgHero.newOrgTitle": {
-    "message": "Lähetä tietojen poistamis- tai käyttöpyyntö."
+    "message": "Lähetä poisto- tai tietopyyntö mille tahansa organisaatiolle."
   },
   "orgHero.subTitle2": {
-    "message": "Lähetä organisaatiolle {name} tietojen poistamis- tai käyttöpyyntö tämän maksuttoman ja riippumattoman palvelun avulla."
+    "message": "Lähetä organisaatiolle {name} oikeudellisesti sitova pyyntö omasta sähköpostistasi. Ilmainen, riippumaton ja voittoa tavoittelemattoman yhdistyksen ylläpitämä."
   },
   "orgHero.subTitleNewOrg": {
-    "message": "Pyydä organisaatioita poistamaan henkilötietosi tai lähettämään sinulle niistä kopio tämän maksuttoman ja riippumattoman palvelun avulla."
+    "message": "Lisää organisaation tiedot alle, niin kirjoitamme pyynnön. Ilmainen, riippumaton ja voittoa tavoittelemattoman yhdistyksen ylläpitämä."
   },
   "orgHero.title": {
     "message": "Poista {domain}-tilisi tai pyydä tietojasi."
   },
   "orgSteps.fillBody": {
-    "message": "Valitse pyynnön tyyppi ja lisää nimesi."
+    "message": "Valitse poisto tai kopio tiedoistasi ja lisää nimesi."
   },
   "orgSteps.fillTitle": {
     "message": "Täytä lomake"
   },
   "orgSteps.followUpBody": {
-    "message": "Ota älykäs jatkoseuranta käyttöön, niin lähetämme sinulle sähköpostia, kun on aika lähettää muistutus tai valitus tietosuojavirastolle."
+    "message": "Ota älykäs jatkoseuranta käyttöön, niin lähetämme sinulle sähköpostia, kun on aika lähettää muistutus tai tehdä valitus tietosuojaviranomaiselle."
   },
   "orgSteps.followUpTitle": {
     "message": "Apua, jos he eivät vastaa"
@@ -624,64 +618,64 @@
     "message": "Lähetä omasta sähköpostistasi"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "Varmistaaksemme, että organisaatio noudattaa pyyntöäsi, lähetämme sinulle sähköpostia, kun on aika toimia. Voit tällöin lähettää organisaatiolle muistutusviestin tai ilmoittaa asiasta paikalliselle tietosuojavirastolle."
+    "message": "Lähetämme sinulle sähköpostia, kun on aika toimia. Silloin valitset, lähetätkö muistutuksen vai teetkö valituksen tietosuojaviranomaiselle."
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>Valitsemalla tämän vaihtoehdon hyväksyt, että käsittelemme ja tallennamme seuraavat henkilötiedot: sähköpostiosoitteesi, nimesi ja pyyntösi sähköpostien tekstin. Kaikki tähän pyyntöön liittyvät henkilötiedot poistetaan automaattisesti järjestelmistämme 120 päivän kuluessa, ellet toisin ilmoita, ja sinulla on aina mahdollisuus pyytää tietojen välitöntä poistamista. Keräämme nämä tiedot automaattisesti lisäämällä erityisen sähköpostiosoitteen pyynnön sähköpostin kopio-kenttään.</strong>"
+    "message": "<strong>Jos valitset kyllä, annat suostumuksesi siihen, että tallennamme sähköpostiosoitteesi, nimesi ja pyyntösähköpostiesi tekstin. Saamme ne, koska pyyntösähköposti kopioidaan (CC) erityiseen osoitteeseemme. Poistamme kaiken 120 päivän kuluessa, ellet toisin ilmoita, ja voit poistaa sen itse milloin tahansa.</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "Ota älykäs jatkoseuranta käyttöön"
+    "message": "Otetaanko älykäs jatkoseuranta käyttöön?"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "Voit halutessasi antaa lisätietoja, jotka auttavat organisaatiota löytämään tietosi heidän järjestelmistään, kuten käyttäjänimi, asiakasnumero tai tilinumero. <strong>Älä kuitenkaan anna salasanaasi tai henkilötietoja, joita organisaatiolla ei vielä ole.</strong>"
+    "message": "Käyttäjätunnus, asiakasnumero tai tilinumero auttaa organisaatiota löytämään tietosi. <strong>Älä anna koskaan salasanaasi tai mitään sellaista, mitä organisaatio ei jo tiedä sinusta.</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
-    "message": "Ei, pärjään itse"
+    "message": "Ei, pidän itse kirjaa"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "Kyllä, lähettäkää minulle jatkotoimintaohjeet sähköpostitse"
+    "message": "Kyllä, lähettäkää sähköpostia, kun on aika toimia"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "Lähetä minulle kopio tiedoistani"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "Anna organisaation verkkotunnus (esimerkiksi: google.co.uk tai facebook.com)."
+    "message": "Vain osoite, esimerkiksi facebook.com."
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "Organisaation verkkotunnus"
+    "message": "Organisaation verkkosivusto"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "Organisaation sähköpostiosoite"
+    "message": "Organisaation tietosuojasähköposti"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "Anna sen organisaation nimi, johon haluat ottaa yhteyttä."
+    "message": "Organisaatio, johon haluat olla yhteydessä."
   },
   "personalInfoForm.companyNameLabel": {
     "message": "Organisaation nimi"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "Anna sen henkilön tai osaston sähköpostiosoite, joka vastaa GDPR- / CCPA- / tietosuoja- / oikeudellisten pyyntöjen käsittelystä. Löydät nämä tiedot yleensä organisaation verkkosivuston tietosuojakäytäntö-, käyttöehdot- tai yhteystietosivulta."
+    "message": "Osoite, joka käsittelee tietosuoja- tai oikeudellisia pyyntöjä. Se löytyy yleensä organisaation tietosuojaselosteesta tai yhteystietosivulta."
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "Poista tietoni"
   },
   "personalInfoForm.headline": {
-    "message": "Täytä lomake luodaksesi pyyntöviestin, jonka voit sen jälkeen tarkistaa ja lähettää."
+    "message": "Täytä lomake. Tarkistat sähköpostin ennen kuin mitään lähetetään."
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "Lisätietoja tunnistautumiseen (valinnainen)"
+    "message": "Muut tietosi, joilla sinut voi tunnistaa (valinnainen)"
   },
   "personalInfoForm.nameHelper": {
-    "message": "Organisaatio käyttää tätä tietoa tunnistaakseen sinut."
+    "message": "Organisaatio käyttää sitä tilisi löytämiseen."
   },
   "personalInfoForm.nameLabel": {
     "message": "Koko nimi"
   },
   "personalInfoForm.regulationType": {
-    "message": "Säännös"
+    "message": "Laki"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "Valitse säännös asuinpaikkasi perusteella, ellei sinulla ole erityistä syytä valita toisin."
+    "message": "Valitse asuinpaikkaasi koskeva laki, ellei sinulla ole syytä käyttää toista."
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "Pyynnön tyyppi"
@@ -699,13 +693,13 @@
     "message": "Tuki"
   },
   "personalInfoForm.validDomain": {
-    "message": "Anna pelkkä verkkotunnus, esimerkiksi example.com"
+    "message": "Anna vain verkkosivuston osoite, esimerkiksi example.com"
   },
   "personalInfoForm.validEmail": {
     "message": "Anna kelvollinen sähköpostiosoite."
   },
   "pressIntro.title": {
-    "message": "Esillä mm."
+    "message": "Mediassa"
   },
   "privacy.additionalPersonalData": {
     "message": "Pyynnön seuranta"
@@ -810,19 +804,19 @@
     "message": "Olemme suunnitelleet Privacy Alerts -ominaisuuden palveluidemme käyttäjiltä saadun palautteen perusteella. Se on yksinkertainen tapa parantaa yksityisyyttäsi verkossa ajan mittaan käyttämällä vain viisi minuuttia kuukaudessa luopumalla tutkimiemme pahimpien yritysten palveluista."
   },
   "request.description": {
-    "message": "Tarkastele lisätietoja {regulationType}-pyynnöstä, joka on lähetetty tämän ilmaisen palvelun kautta."
+    "message": "Palvelulla YourDigitalRights.org lähetetyn pyynnön tila: {regulationType}."
   },
   "request.details.date": {
-    "message": "Pyynnön sähköpostipäivämäärä:"
+    "message": "Pyyntö lähetetty"
   },
   "request.details.escalationDate": {
-    "message": "Eskaloinnin sähköpostipäivämäärä:"
+    "message": "Valitus lähetetty"
   },
   "request.details.header": {
     "message": "Pyyntötiedot"
   },
   "request.details.hide.escalation": {
-    "message": "Piilota eskalointisähköposti"
+    "message": "Piilota valitussähköposti"
   },
   "request.details.hide.reminder": {
     "message": "Piilota muistutussähköposti"
@@ -831,25 +825,25 @@
     "message": "Piilota pyyntösähköposti"
   },
   "request.details.name": {
-    "message": "Pyynnön tekijä:"
+    "message": "Pyytäjä"
   },
   "request.details.nowDetails": {
-    "message": "Pyyntötietoja ei ole tällä hetkellä saatavilla, päivitä sivu, kun olet lähettänyt sähköpostin."
+    "message": "Ei vielä mitään näytettävää. Lähetä pyyntösähköposti ja päivitä sitten tämä sivu."
   },
   "request.details.organization": {
-    "message": "Vastaanottaja:"
+    "message": "Lähetetty organisaatiolle"
   },
   "request.details.regulation": {
-    "message": "Säädös:"
+    "message": "Laki"
   },
   "request.details.reminderDate": {
-    "message": "Muistutussähköpostipäivämäärä:"
+    "message": "Muistutus lähetetty"
   },
   "request.details.sentTo": {
-    "message": "Vastaanottajan sähköpostiosoite:"
+    "message": "Lähetetty osoitteeseen"
   },
   "request.details.show.escalation": {
-    "message": "Näytä eskalointisähköposti"
+    "message": "Näytä valitussähköposti"
   },
   "request.details.show.reminder": {
     "message": "Näytä muistutussähköposti"
@@ -858,7 +852,13 @@
     "message": "Näytä pyyntösähköposti"
   },
   "request.details.type": {
-    "message": "Pyyntötyyppi:"
+    "message": "Pyynnön tyyppi"
+  },
+  "request.details.typeAccess": {
+    "message": "Tietojen saanti"
+  },
+  "request.details.typeDeletion": {
+    "message": "Poisto"
   },
   "request.hero.declined": {
     "message": "Hylätty"
@@ -870,40 +870,46 @@
     "message": "{companyName} ei ole vielä vastannut."
   },
   "request.hero.domainTitle": {
-    "message": "Verkkotunnus:"
+    "message": "Organisaatio"
   },
   "request.hero.handledPartially": {
-    "message": "Käsitelty osittain"
+    "message": "Osittain toteutettu"
   },
   "request.hero.handledRequest": {
-    "message": "{companyName} käsitteli pyyntösi onnistuneesti."
+    "message": "{companyName} teki, mitä pyysit."
   },
   "request.hero.handledSuccessfully": {
-    "message": "Käsitelty onnistuneesti"
+    "message": "Toteutettu"
   },
-  "request.hero.header": {
-    "message": "Tietojesi {requestType}-pyyntö kohteelle {companyName}"
+  "request.hero.headerAccess": {
+    "message": "Tietopyyntösi organisaatiolle {companyName}"
+  },
+  "request.hero.headerDeletion": {
+    "message": "Poistopyyntösi organisaatiolle {companyName}"
   },
   "request.hero.noReply": {
     "message": "Ei vastausta"
   },
   "request.hero.partiallyHandled": {
-    "message": "{companyName} käsitteli pyyntösi osittain."
+    "message": "{companyName} teki osan siitä, mitä pyysit."
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "Viite:"
+    "message": "Viite"
   },
   "request.hero.requestNotSent": {
-    "message": "Ole hyvä ja lähetä pyyntösähköposti ja päivitä sitten tämä sivu."
+    "message": "Ei vielä lähetetty. Lähetä pyyntösähköposti ja päivitä sitten tämä sivu."
   },
   "request.hero.requestStatus": {
-    "message": "Pyynnön tila:"
+    "message": "Tila"
+  },
+  "request.hero.statusQuestion": {
+    "message": "Mitä {companyName} teki?"
   },
   "request.next.circumstancesToDecline": {
-    "message": "On olemassa tiettyjä poikkeuksellisia olosuhteita, jolloin organisaatiolla on laillinen oikeus kieltäytyä noudattamasta pyyntöäsi."
+    "message": "Laki sallii organisaation kieltäytyä muutamissa tapauksissa."
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>Henkilötiedot, joiden tietokannassa oletettava olemassaolo tai puuttuminen voi todennäköisesti uhata henkilön henkeä, kehoa tai omaisuutta;</li><li>Henkilötiedot, joiden tietokannassa oletettava olemassaolo tai puuttuminen voi todennäköisesti yllyttää tai edesauttaa laitonta tai epäasiallista toimintaa;</li><li>Henkilötiedot, joiden tietokannassa oletettava olemassaolo tai puuttuminen voi todennäköisesti heikentää kansallista turvallisuutta, vahingoittaa luottamussuhdetta vieraaseen valtioon tai kansainväliseen järjestöön tai asettaa maan epäedulliseen asemaan neuvotteluissa toisen valtion tai kansainvälisen järjestön kanssa;</li><li>Henkilötiedot, joiden tietokannassa oletettava olemassaolo tai puuttuminen voi todennäköisesti haitata rikosten ehkäisyä, rikostorjuntaa tai rikostutkintaa taikka yleisen turvallisuuden ja järjestyksen ylläpitoa.</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>HIPAA:n alainen suojattu terveyteen liittyvä tieto;</li><li>Title 32.1:n mukaiset terveystiedot;</li><li>Potilaan tunnistetiedot 42 U.S.C. § 290dd-2:n nojalla;</li><li>Tunnistettavissa olevat yksityiset tiedot, joihin sovelletaan liittovaltion ihmiskoehenkilöiden suojaa koskevaa 45 C.F.R. Part 46 -sääntöä; tunnistettavissa olevat yksityiset tiedot, joita kerätään hyvässä kliinisessä tutkimuskäytännössä The International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use -suositusten mukaisesti; liittovaltion lakien mukainen ihmiskoehenkilöiden suoja 21 C.F.R. Parts 6, 50 ja 56; tai henkilötiedot, joita käytetään tai jaetaan tässä luvussa vahvistettujen vaatimusten mukaisesti taikka muussa soveltuvassa laissa sallitussa tutkimuksessa;</li> <li>Tiedot ja asiakirjat, jotka on luotu liittovaltion Health Care Quality Improvement Act of 1986:n (42 U.S.C. § 11101 et seq.) pohjalta;</li><li>Potilasturvallisuuteen liittyvät tiedot liittovaltion Patient Safety and Quality Improvement Actin (42 U.S.C. § 299b-21 et seq.) mukaisesti;</li><li>Terveydenhuoltoon liittyvistä tiedoista peräisin olevat tiedot, jotka on anonymisoitu HIPAA:n vaatimusten mukaisesti;</li><li>Tiedot, jotka ovat peräisin tai sekoittuneet erottamattomiksi edellä mainittujen tietojen kanssa, tai joita käsittelee HIPAA:n mukainen covered entity tai business associate, tai 42 U.S.C. § 290dd-2:n mukainen ohjelma tai qualified service organization;</li><li>Tiedot, joita käytetään pelkästään kansanterveyden edistämiseen ja jotka ovat HIPAA:n sallimia;</li><li>Kaikki henkilötiedot, jotka liittyvät kuluttajan luottokelpoisuuteen, luottomaineeseen, luottokapasiteettiin, luonteeseen, yleiseen maineeseen, henkilökohtaisiin ominaisuuksiin tai elämäntapaan, joita kuluttajaraportteja varten toimittaa kuluttajatietotoimisto tai tiedontuottaja, sekä kuluttajaraportin käyttäjä, mutta vain siltä osin kuin tätä toimintaa valvoo ja sallii liittovaltion Fair Credit Reporting Act (15 U.S.C. § 1681 et seq.);</li> <li>Henkilötiedot, joita kerätään, käsitellään, myydään tai luovutetaan liittovaltion Driver's Privacy Protection Act of 1994:n (18 U.S.C. § 2721 et seq.) mukaisesti;</li><li>Liittovaltion Family Educational Rights and Privacy Act (20 U.S.C. § 1232g et seq.) -lain alaiset henkilötiedot;</li> <li>Henkilötiedot, joita kerätään, käsitellään, myydään tai luovutetaan liittovaltion Farm Credit Actin (12 U.S.C. § 2001 et seq.) mukaisesti;</li><li>Tiedot, joita käsitellään tai ylläpidetään (i) kun yksilö hakee tai on työsuhteessa controlleriin, prosessoriin tai kolmanteen osapuoleen taikka toimii agenttina tai itsenäisenä urakoitsijana, siltä osin kuin tiedot kerätään ja niitä käytetään kyseisessä roolissa; (ii) yksilön hätänumerotietona, jota käytetään hätäyhteydenottoon; tai (iii) joita on tarpeen säilyttää etujen hallinnointia varten toisen henkilön suhteen kohtaan (i) liittyen ja joita käytetään noiden etujen hallinnointiin.</li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "Suositus: vie pyyntösi eteenpäin { authorityLong }:lle ({authorityShort})."
+    "message": "Suosittelemme tekemään valituksen tietosuojaviranomaiselle: {authorityLong} ({authorityShort})."
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "Suositus: jos uskot, että { companyName } olisi pitänyt noudattaa pyyntöäsi täysin, suosittelemme viemään asian eteenpäin { authorityLong }:lle ({authorityShort})."
+    "message": "Jos katsot, että {companyName} olisi pitänyt tehdä kaikki, mitä pyysit, suosittelemme tekemään valituksen tietosuojaviranomaiselle: {authorityLong} ({authorityShort})."
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "Olet vienyt pyyntösi eteenpäin taholle {dpaLong} ({dpaShort}); jatka yhteydenpitoa suoraan heidän kanssaan. Emme voi enää auttaa tässä asiassa."
+    "message": "Valituksesi on käsiteltävänä tässä viranomaisessa: {dpaLong} ({dpaShort}). Tästä eteenpäin asioit suoraan sen kanssa. Pidemmälle emme voi auttaa."
   },
   "request.next.esclateButton": {
-    "message": "Eskaloi { authority } -taholle"
+    "message": "Tee valitus: {authority}"
   },
   "request.next.findOutMore": {
-    "message": "Lue lisää näistä poikkeuksista"
+    "message": "Lue näistä tapauksista"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "{regulationType} mukaisesti organisaatioilla on { timeLimit } päivää aikaa vastata pyyntöösi."
+    "message": "Lain {regulationType} mukaan organisaatioilla on {timeLimit} päivää aikaa vastata."
   },
   "request.next.reminderButton": {
-    "message": "Lähetä organisaatiolle muistutussähköposti"
+    "message": "Lähetä muistutus"
   },
   "request.next.selectTheOptions1": {
-    "message": "Valitse jokin seuraavista vaihtoehdoista:"
+    "message": "Vaihtoehtosi:"
   },
   "request.next.selectTheOptions2": {
-    "message": "Jos haluat tehdä jatkotoimia, valitse jokin seuraavista vaihtoehdoista:"
+    "message": "Jos haluat tehdä enemmän:"
   },
   "request.next.selectTheOptions3": {
-    "message": "Jos et halua odottaa, valitse jokin seuraavista vaihtoehdoista:"
+    "message": "Jos et halua odottaa:"
   },
   "request.next.sendAReminderEmail": {
-    "message": "Suositus: lähetä organisaatiolle muistutussähköposti."
+    "message": "Suosittelemme lähettämään muistutuksen. Määräaika on umpeutunut."
   },
   "request.next.waitUntilXDays": {
-    "message": "Suositus: odota, kunnes { timeLimit } päivää on kulunut, jotta yrityksellä on aikaa käsitellä pyyntösi."
+    "message": "Suosittelemme odottamaan. Organisaatiolla on vielä aikaa vastata {timeLimit} päivän määräajan sisällä."
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "Suositus: odota, kunnes { timeLimit } päivää on kulunut pyynnön lähettämisestä, jotta organisaatiolla on aikaa käsitellä pyyntösi muistutussähköpostin jälkeen."
+    "message": "Suosittelemme odottamaan. Anna organisaatiolle aikaa toimia muistutuksesi perusteella {timeLimit} päivää alkuperäisestä pyynnöstäsi."
   },
   "request.next.whatsNext": {
-    "message": "Mitä seuraavaksi"
+    "message": "Mitä tehdä seuraavaksi"
   },
   "request.success": {
-    "message": "Onneksi olkoon, { companyName } noudatti pyyntöäsi onnistuneesti. Henkilötietosi poistetaan automaattisesti tältä sivustolta 120 päivän kuluttua alkuperäisestä pyynnöstäsi. Vaihtoehtoisesti voit <a>poistaa henkilötietosi nyt</a>."
+    "message": "{companyName} teki, mitä pyysit. Poistamme tähän pyyntöön liittyvät tiedot 120 päivän kuluessa sen lähettämispäivästä. Voit myös <a>poistaa ne nyt</a>."
   },
   "request.timeline.esclateTo": {
-    "message": "Eskaloi pyyntösi"
+    "message": "Tee valitus tietosuojaviranomaiselle"
   },
   "request.timeline.reminderSent": {
     "message": "Muistutus lähetetty"
@@ -1053,10 +1059,10 @@
     "message": "Pyyntö lähetetty"
   },
   "request.timeline.requestTimeline": {
-    "message": "Pyyntösi aikajana"
+    "message": "Aikajana"
   },
   "request.timeline.sendEscalation": {
-    "message": "Eskalointi lähetetty"
+    "message": "Valitus lähetetty"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {tänään} =1 {huomenna} other {# päivän kuluttua}}"
@@ -1077,28 +1083,28 @@
     "message": "{days, plural, =0 {tänään} =1 {eilen} other {# päivää sitten}}"
   },
   "request.title": {
-    "message": "Pyyntösi {regulationType} -tiedot"
+    "message": "Pyyntösi: {regulationType}"
   },
   "requestEscalation.complaint": {
-    "message": "Lisätiedot"
+    "message": "Mikä meni pieleen"
   },
   "requestEscalation.complaintText": {
-    "message": "Kerro, miksi et ole tyytyväinen organisaation tapaan käsitellä pyyntöäsi"
+    "message": "Kerro, miksi et ole tyytyväinen siihen, miten organisaatio käsitteli pyyntösi."
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "Avaa eskalointilomake"
+    "message": "Avaa valituslomake"
   },
   "requestEscalation.formDisclamer": {
-    "message": "Jotta voit viedä pyyntöäsi eteenpäin, sinun tulee täyttää lomake {authority}-verkkosivulla. Napsauta alla olevaa painiketta avataksesi lomakkeen uuteen välilehteen."
+    "message": "Viranomainen {authority} ottaa valitukset vastaan verkkosivunsa lomakkeella. Painike avaa sen uuteen välilehteen."
   },
   "requestEscalation.geography": {
-    "message": "Sijainti"
+    "message": "Asuinpaikkasi"
   },
   "requestEscalation.geographyText ": {
     "message": "Valitse asuinpaikkasi"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "Viedäksesi pyyntöäsi eteenpäin, soita {authority}-viranomaiselle numeroon {phone}."
+    "message": "Viranomainen {authority} ottaa valitukset vastaan puhelimitse. Soita numeroon {phone}."
   },
   "requestEscalation.submit": {
     "message": "Tarkista ja lähetä"
@@ -1107,25 +1113,25 @@
     "message": "Hae organisaatiota"
   },
   "search.noResults": {
-    "message": "Etkö löydä organisaatiota?"
+    "message": "Etkö löydä sitä?"
   },
   "search.noResultsMore": {
-    "message": "Napsauta tästä lisätäksesi sellaisen"
+    "message": "Lisää organisaatio itse"
   },
   "sendEmailButton.choose": {
     "message": "Valitse lähetystapa"
   },
   "sendEmailButton.copy": {
-    "message": "Kopioi sähköpostiteksti leikepöydälle"
+    "message": "Kopioi sähköpostin teksti"
   },
   "sendEmailButton.default": {
-    "message": "Avaa oletussähköpostiohjelmassa"
+    "message": "Sähköpostisovelluksesi"
   },
   "sendEmailButton.gmail": {
-    "message": "Avaa Gmailissa"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "Avaa Yahoo Mailissa"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "Lataa se Chromeen"
@@ -1191,39 +1197,39 @@
     "message": "Tilastot eivät ole juuri nyt saatavilla. Yritä myöhemmin uudelleen."
   },
   "subscribe.alertsOneLiner1": {
-    "message": "Ole askeleen edellä verkon uhkia ja hallitse henkilötietojasi Privacy Alerts -palvelun avulla! Uutiskirjeemme tarjoaa tuoreimmat asiantuntijaneuvot, vinkit ja niksit yksityisyyden suojaamiseksi digitaalisessa maailmassa. Tilaa nyt pysyäksesi ajan tasalla ja vahvistaaksesi asemaasi!"
+    "message": "Uutiskirjeemme henkilötietojesi suojaamisesta: käytännön neuvoja ja ohjeita siihen, mitä tehdä, kun jokin muuttuu."
   },
   "subscribe.title": {
-    "message": "Tilaa Privacy Alerts!"
+    "message": "Tilaa Privacy Alerts"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "on kopioitu leikepöydälle, sinun tarvitsee vain liittää se sähköpostiin, tarkistaa se ja napsauttaa Lähetä."
+  "thankyou.copyAccess": {
+    "message": "Tietopyyntösi on kopioitu. Liitä se uuteen sähköpostiin, lue se läpi ja paina Lähetä."
   },
-  "thankyou.copyPart1Email": {
-    "message": "sähköpostin pitäisi olla avautunut sähköpostiohjelmassasi, sinun tarvitsee vain tarkistaa se ja napsauttaa Lähetä."
+  "thankyou.copyDeletion": {
+    "message": "Poistopyyntösi on kopioitu. Liitä se uuteen sähköpostiin, lue se läpi ja paina Lähetä."
   },
   "thankyou.description": {
-    "message": "Kiitos"
+    "message": "Pyyntösi on valmis lähetettäväksi."
   },
   "thankyou.donation": {
-    "message": "Autat meitä pitämään tämän palvelun maksuttomana <a>tekemällä lahjoituksen</a>, joka auttaa varmistamaan pitkän aikavälin taloudellisen vakauden ja riippumattomuuden."
+    "message": "Kiitos, että käytät palvelua YourDigitalRights.org. Se on ilmainen, koska ihmiset lahjoittavat. Jos siitä oli sinulle apua, <a>tee lahjoitus</a>."
+  },
+  "thankyou.emailAccess": {
+    "message": "Tietopyyntösi on avautunut sähköpostisovellukseesi. Lue se läpi ja paina Lähetä. Mitään ei ole vielä lähetetty."
+  },
+  "thankyou.emailDeletion": {
+    "message": "Poistopyyntösi on avautunut sähköpostisovellukseesi. Lue se läpi ja paina Lähetä. Mitään ei ole vielä lähetetty."
   },
   "thankyou.findCompany": {
     "message": "Etsi toinen organisaatio"
   },
   "thankyou.howLongToReply": {
-    "message": "Organisaatioilla on {days} aikaa vastata, ja ne voivat pyytää lisätietoja henkilöllisyytesi varmistamiseksi."
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "Pyyntö saada pääsy tietoihin"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "Tietojen poistopyyntö"
+    "message": "Organisaatiolla on <em>{days, plural, one {# päivä} other {# päivää}}</em> aikaa noudattaa pyyntöä. Se voi ensin pyytää sinua vahvistamaan henkilöllisyytesi."
   },
   "thankyou.seotitle": {
-    "message": "Kiitos"
+    "message": "Pyyntösi on valmis"
   },
   "thankyou.title": {
-    "message": "Kiitos!"
+    "message": "Yksi vaihe jäljellä: paina Lähetä"
   }
 }

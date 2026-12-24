@@ -47,7 +47,7 @@ const DeletePII = ({ uuid }) => {
           <p className={prose}>
             <FormattedMessage
               id="deletePII.intro"
-              defaultMessage="Your personal data will be automatically deleted 120 days after a request was made, however you can choose to delete your data now. Do you wish to delete the data which is associated with this request (ref: {ref}), or with all of your requests?"
+              defaultMessage="We delete the data we hold about a request 120 days after you send it. You can delete it now instead. Delete the data for this request only ({ref}), or for all your requests?"
               values={{
                 ref: <a target="_blank" href={`/r/${uuid}`} rel="noreferrer noopener">{ref}</a>,
               }}
@@ -55,10 +55,10 @@ const DeletePII = ({ uuid }) => {
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
             <Button type="button" size="lg" onClick={() => onClick('request')}>
-              <FormattedMessage id="deletePII.deleteSpecificPII" defaultMessage="This request" />
+              <FormattedMessage id="deletePII.deleteSpecificPII" defaultMessage="This request only" />
             </Button>
             <Button type="button" size="lg" variant="outline" onClick={() => onClick('all')}>
-              <FormattedMessage id="deletePII.deleteAllPII" defaultMessage="All requests" />
+              <FormattedMessage id="deletePII.deleteAllPII" defaultMessage="All my requests" />
             </Button>
           </div>
         </>
@@ -67,7 +67,7 @@ const DeletePII = ({ uuid }) => {
         <p className={prose}>
           <FormattedMessage
             id="deletePII.doneAll"
-            defaultMessage="We have successfully deleted the personal data associated with all of your requests."
+            defaultMessage="Done. We have deleted the data we held about all your requests."
           />
         </p>
       }
@@ -75,7 +75,7 @@ const DeletePII = ({ uuid }) => {
         <p className={prose}>
           <FormattedMessage
             id="deletePII.doneRequest"
-            defaultMessage="We have successfully deleted the personal data associated with this request."
+            defaultMessage="Done. We have deleted the data we held about this request."
           />
         </p>
       }

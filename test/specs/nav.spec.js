@@ -8,10 +8,9 @@ test.describe('Desktop navigation', () => {
     await expect(p.navigationBar.nav).toBeVisible();
     expect(await p.navigationBar.linkText(1)).toBe('How it works');
     expect(await p.navigationBar.linkText(2)).toBe('FAQ');
-    expect(await p.navigationBar.linkText(3)).toBe('Data Brokers');
-    expect(await p.navigationBar.linkText(4)).toBe('Blog');
-    expect(await p.navigationBar.linkText(5)).toBe('Contribute');
-    expect(await p.navigationBar.linkText(6)).toBe('About');
+    expect(await p.navigationBar.linkText(3)).toBe('Blog');
+    expect(await p.navigationBar.linkText(4)).toBe('Contribute');
+    expect(await p.navigationBar.linkText(5)).toBe('About');
     expect(await p.navigationBar.linkLangSelect).toBe('English');
     expect(await p.navigationBar.linkButtonText).toBe('Make a Donation');
   });
@@ -30,17 +29,16 @@ test.describe('Mobile navigation', () => {
 
     expect(await p.navigationBar.mobLinkText(1)).toBe('How it works');
     expect(await p.navigationBar.mobLinkText(2)).toBe('FAQ');
-    expect(await p.navigationBar.mobLinkText(3)).toBe('Data Brokers');
-    expect(await p.navigationBar.mobLinkText(4)).toBe('Blog');
-    expect(await p.navigationBar.mobLinkText(5)).toBe('About');
+    expect(await p.navigationBar.mobLinkText(3)).toBe('Blog');
+    expect(await p.navigationBar.mobLinkText(4)).toBe('About');
     expect(await p.navigationBar.mobLangSelect).toBe('English');
     expect(await p.navigationBar.mobButtonText).toBe('Make a Donation');
-    expect(await p.navigationBar.mobLinkText(8)).toBe('Contribute');
-    expect(await p.navigationBar.mobLinkText(9)).toBe('Stats');
-    expect(await p.navigationBar.mobLinkText(10)).toBe('Make a Donation');
-    expect(await p.navigationBar.mobLinkText(11)).toBe('Privacy Policy');
-    expect(await p.navigationBar.mobLinkText(12)).toBe('Contact Us');
-    expect(await p.navigationBar.mobLinkText(13)).toBe('#ownyourdata');
+    expect(await p.navigationBar.mobLinkText(7)).toBe('Contribute');
+    expect(await p.navigationBar.mobLinkText(8)).toBe('Stats');
+    expect(await p.navigationBar.mobLinkText(9)).toBe('Make a Donation');
+    expect(await p.navigationBar.mobLinkText(10)).toBe('Privacy Policy');
+    expect(await p.navigationBar.mobLinkText(11)).toBe('Contact Us');
+    expect(await p.navigationBar.mobLinkText(12)).toBe('#ownyourdata');
   });
 
   test('removes focus from Search after interacting with page', async ({page}) => {

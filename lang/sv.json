@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "Vi vill tacka följande organisationer för att de stöder vårt arbete med öppen källkod genom att erbjuda sina tjänster gratis eller till rabatterat pris:"
   },
-  "about.stat1Number": {
-    "message": "410 000+"
-  },
-  "about.stat1Text": {
-    "message": "Dataförfrågningar skickade till organisationer över hela världen"
-  },
-  "about.stat2Number": {
-    "message": "1 800+"
-  },
-  "about.stat2Text": {
-    "message": "Klagomål inlämnade till tillsynsmyndigheter"
-  },
   "about.stat3Number": {
     "message": "41 000+"
-  },
-  "about.stat3Text": {
-    "message": "Företag i vår databas"
-  },
-  "about.stat4Number": {
-    "message": "1 000+"
-  },
-  "about.stat4Text": {
-    "message": "Datamäklare som bevakas via DataBrokersWatch.org"
   },
   "about.supportText": {
     "message": "Från din första förfrågan till ett klagomål hos en tillsynsmyndighet hjälper våra verktyg dig i varje steg."
@@ -150,25 +129,25 @@
     "message": "Om {org}"
   },
   "aboutOrg.email": {
-    "message": "E-post:"
+    "message": "E-post för integritetsfrågor"
   },
   "aboutOrg.founded": {
-    "message": "Grundat:"
+    "message": "Grundad"
   },
   "aboutOrg.headquarters": {
-    "message": "Huvudkontor:"
+    "message": "Huvudkontor"
   },
   "aboutOrg.industry": {
-    "message": "Bransch:"
+    "message": "Bransch"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "Visa {org}:s <a>Integritetspolicy</a>"
+    "message": "Läs {org}s <a>integritetspolicy</a>"
   },
   "aboutOrg.specialties": {
-    "message": "Företagsspecialiteter:"
+    "message": "Specialiteter"
   },
   "aboutOrg.type": {
-    "message": "Företagstyp:"
+    "message": "Typ"
   },
   "contribute.creadit": {
     "message": "Även om vi inte har råd att betala dig för ditt arbete, är vi mer än glada att ge dig erkännande för dina bidrag, vare sig det är på den här webbplatsen, på GitHub eller på annat sätt."
@@ -210,22 +189,22 @@
     "message": "Delning av data och databehandlare"
   },
   "deletePII.deleteAllPII": {
-    "message": "Alla förfrågningar"
+    "message": "Alla mina begäranden"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "Denna förfrågan"
+    "message": "Bara den här begäran"
   },
   "deletePII.doneAll": {
-    "message": "Vi har framgångsrikt raderat de personuppgifter som är kopplade till alla dina förfrågningar."
+    "message": "Klart. Vi har raderat uppgifterna om alla dina begäranden."
   },
   "deletePII.doneRequest": {
-    "message": "Vi har framgångsrikt raderat de personuppgifter som är kopplade till denna förfrågan."
+    "message": "Klart. Vi har raderat uppgifterna om den här begäran."
   },
   "deletePII.heading": {
     "message": "Radera mina data"
   },
   "deletePII.intro": {
-    "message": "Dina personuppgifter raderas automatiskt 120 dagar efter att en förfrågan gjorts, men du kan välja att radera dina uppgifter nu. Vill du radera uppgifterna som är kopplade till denna förfrågan (ref: {ref}), eller för alla dina förfrågningar?"
+    "message": "Vi raderar uppgifterna om en begäran 120 dagar efter att du skickat den. Du kan radera dem redan nu. Vill du radera uppgifterna bara för den här begäran ({ref}) eller för alla dina begäranden?"
   },
   "deletemydata.description": {
     "message": "Radera mina data"
@@ -339,112 +318,115 @@
     "message": "Vi behöver ditt stöd"
   },
   "faq.body.YDR.1": {
-    "message": "YourDigitalRights.org är en kostnadsfri tjänst som hjälper dig att återfå kontroll över din personliga integritet på nätet genom att göra det enkelt att få organisationer att radera eller ge dig en kopia av den personliga information de har om dig. Vi gör detta genom att automatisera den process som beskrivs i kraftfulla dataskyddslagar som ger dig rätten att radera eller få åtkomst till dina data. Utöver att skicka begäranden till organisationer kan vi hjälpa till att säkerställa att begäranden löses till din fördel."
+    "message": "En gratis tjänst för att få organisationer att radera dina personuppgifter eller skicka dig en kopia av dem. Båda rättigheterna ger dataskyddslagarna dig. Vi skriver begäran åt dig och hjälper dig att följa upp om organisationen inte gör som den ska."
   },
   "faq.body.contact.1": {
-    "message": "Vänligen förstå att vi inte kan erbjuda personlig support för specifika databegräranden eller din upplevelse av en viss organisation. Vi vet att organisationer ibland kan vara mycket frustrerande, men tyvärr kan vi inte hjälpa till och kommer inte att svara på sådana e-postmeddelanden."
+    "message": "Vi kan inte hjälpa till med enskilda begäranden eller med en viss organisation, och vi svarar inte på sådana mejl."
   },
   "faq.body.contact.2": {
-    "message": "För alla andra förfrågningar, vänligen kontakta oss via <a>e-post</a>."
+    "message": "I alla andra frågor kan du <a>mejla oss</a>."
   },
   "faq.body.contribute.1": {
-    "message": "Ja, gärna!"
+    "message": "Ja."
   },
   "faq.body.contribute.2": {
-    "message": "Vi förlitar oss på <a>donationer</a> för att säkerställa vår långsiktiga finansiella stabilitet och vårt oberoende. Du kan ge ett bidrag här."
+    "message": "<a>Donationer</a> gör att tjänsten kan vara gratis och oberoende."
   },
   "faq.body.contribute.3": {
-    "message": "Läs informationen på <a>denna sida</a> om du vill rapportera ett fel, bidra till utvecklingen eller bedriva forskning."
+    "message": "Vill du rapportera ett fel, hjälpa till att bygga tjänsten eller använda den för forskning, se sidan <a>Bidra</a>."
   },
   "faq.body.data-protection.1": {
-    "message": "Dataskyddslagar skyddar individer när det gäller organisationers behandling av deras personliga information. De definierar organisationers ansvar vid behandling av personlig information och ger individer vissa rättigheter i relation till deras data. Många länder har dataskyddslagar; vissa går längre i det skydd de erbjuder än andra."
+    "message": "Lagar som sätter regler för hur organisationer hanterar dina personuppgifter och ger dig rättigheter över dem, till exempel att få dem raderade eller att få en kopia. Många länder har en sådan lag. Vissa skyddar dig bättre än andra."
   },
   "faq.body.escalate.1": {
-    "message": "Dataskyddslagar tillhandahåller olika eskaleringsmekanismer för sådana fall, inklusive möjligheten att lämna in ett klagomål mot organisationen till en statlig tillsynsmyndighet eller att stämma organisationen (kallat en privat rätt att agera)."
+    "message": "Du kan klaga hos tillsynsmyndigheten, och på vissa håll kan du stämma organisationen."
   },
   "faq.body.escalate.2": {
-    "message": "Om detta låter komplicerat, oroa dig inte; vi kan hjälpa till. När du skickar in en databegräran via denna tjänst slår du på alternativet \"Smart uppföljningshjälp\" för att få personliga råd om vad du ska göra om en organisation inte har uppfyllt din begäran. Vi hjälper dig att kommunicera med organisationen och eskalerar vid behov till den statliga tillsynsmyndigheten."
+    "message": "Med det första kan vi hjälpa dig. Aktivera smart uppföljning när du skickar din begäran. Då mejlar vi dig när det är dags för en påminnelse eller ett klagomål, och hjälper dig att lämna in det."
   },
   "faq.body.how.1": {
-    "message": "Efter att du valt en organisation och fyllt i ett kort formulär genererar vi ett begärande e-postmeddelande adresserat till den valda organisationen. E-postmeddelandet öppnas i din e-postapp för att du ska kunna granska och skicka det. Om du vill kan vi följa upp med dig en tid efter att en begäran skickats för att säkerställa att den löses till din fördel. Detta kan innebära att man skickar påminnelsemejl till organisationen eller eskalerar till den statliga tillsynsmyndigheten."
+    "message": "Välj en organisation och fyll i ett kort formulär. Vi skriver ett begärandemejl till organisationen. Det öppnas i din mejlapp så att du kan läsa igenom och skicka det. Om du aktiverar smart uppföljning mejlar vi dig när det är dags för en påminnelse eller ett klagomål hos tillsynsmyndigheten."
   },
   "faq.body.new-regulation.1": {
-    "message": "Vi vill stödja alla dataskyddslagar som ger individer rätt att få åtkomst till och radera sin personliga information. Vänligen <a>kontakta oss</a> om du vill att vi lägger till stöd för en viss förordning."
+    "message": "Vi vill stödja varje lag som ger människor rätt att radera sina uppgifter eller få en kopia. <a>Kontakta oss</a> om du vill föreslå en."
   },
   "faq.body.refuse.1": {
-    "message": "Dataskyddslagar tillåter organisationer att vägra radera din personliga information under vissa exceptionella omständigheter. Här är några generella exempel, men du bör läsa den specifika förordning som gäller dig för detaljer:"
+    "message": "Ibland. Lagarna tillåter en organisation att avslå en raderingsbegäran i några fall. Kontrollera vilken lag som gäller för dig. Vanliga exempel:"
   },
   "faq.body.refuse.1.1": {
-    "message": "När organisationen är juridiskt skyldig att behålla dina data (till exempel måste finansiella institutioner spara dina transaktionsuppgifter för att följa penningtvättsregler)"
+    "message": "Lagen kräver att de sparar uppgifterna, till exempel en banks transaktionsuppgifter."
   },
   "faq.body.refuse.1.2": {
-    "message": "När det är nödvändigt att behålla dina data av yttrandefrihets- och informationsskäl (detta inkluderar journalistik samt akademiska, konstnärliga och litterära ändamål)"
+    "message": "Yttrande- och informationsfrihet, bland annat för journalistik, forskning, konst och litteratur."
   },
   "faq.body.refuse.1.3": {
-    "message": "När det är nödvändigt att behålla dina data av folkhälsoskäl"
+    "message": "Folkhälsa."
   },
   "faq.body.refuse.1.4": {
-    "message": "När det är nödvändigt att behålla dina data för att fastställa, göra gällande eller försvara rättsliga anspråk"
+    "message": "Ett rättsligt anspråk som de behöver uppgifterna för."
   },
   "faq.body.refuse.1.5": {
-    "message": "När radering av dina data skulle skada vetenskaplig eller historisk forskning eller arkivering som är av allmänintresse"
+    "message": "Forskning eller arkivering av allmänt intresse som skulle skadas av radering."
   },
   "faq.body.regulations.1": {
-    "message": "Vänligen <a>kontakta oss</a> om du vill hjälpa oss att implementera stöd för ytterligare förordningar."
+    "message": "<a>Kontakta oss</a> om du vill hjälpa till att lägga till en lag."
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, one {# dag} other {# dagar}}"
   },
   "faq.body.regulations.location": {
-    "message": "Plats"
+    "message": "Var"
   },
   "faq.body.regulations.name": {
-    "message": "Fullständigt namn"
+    "message": "Lag"
   },
   "faq.body.regulations.short-name": {
     "message": "Förkortning"
   },
   "faq.body.regulations.timelimit": {
-    "message": "Tidsfrist för svar"
+    "message": "Svarstid"
   },
   "faq.body.requests.1": {
-    "message": "Vi stödjer två typer av förfrågningar:"
+    "message": "Två saker:"
   },
   "faq.body.requests.1.1": {
-    "message": "<b>Begäran om dataradering</b> (även kallad raderingsbegäran eller rätten att bli bortglömd) gör det möjligt för dig att be en organisation radera din personliga information."
+    "message": "En <b>raderingsbegäran</b> (kallas också rätten att bli bortglömd) ber en organisation att radera dina personuppgifter."
   },
   "faq.body.requests.1.2": {
-    "message": "<b>Begäran om tillgång</b> (även känd som subjektbegäran om tillgång eller SAR) gör det möjligt för dig att be en organisation tillhandahålla en kopia av din personliga information."
+    "message": "En <b>begäran om tillgång</b> (kallas också registerutdrag) ber en organisation om en kopia av dina personuppgifter."
   },
   "faq.body.trust.1": {
-    "message": "Vi är en registrerad ideell organisation som heter <a>Conscious Digital</a>. Vi tror på öppenhet och därför är källkoden för denna tjänst <aa>open source</aa>. Sedan oktober 2022 har vi hjälpt individer att skicka in över 100 000 begäranden till olika organisationer"
+    "message": "<a>Conscious Digital</a>, en registrerad ideell organisation. Koden är <aa>öppen källkod</aa>, så vem som helst kan kontrollera vad den gör. Över 410 000 begäranden har skickats med den."
   },
   "faq.body.trust.2": {
-    "message": "Vi är oberoende, säljer inte din personliga information, och är inte anslutna till någon av de organisationer som vi hjälper dig att skicka förfrågningar om data till. Vi tillhandahåller inte heller några tjänster åt dessa organisationer. Slutligen finansieras vi av dina <a>donationer</a>."
+    "message": "Vi är oberoende: vi har inga kopplingar till organisationerna du kontaktar, vi säljer ingenting till dem och vi säljer aldrig personuppgifter. Vi finansieras av <a>donationer</a>."
   },
   "faq.body.trust.3": {
-    "message": "Vi har utformat den här tjänsten så att den som standard inte kräver att vi samlar in någon av din personliga information. När vissa valfria funktioner kräver att du tillhandahåller personlig information raderar vi dessa uppgifter efter 120 dagar. Se vår <a>sekretesspolicy</a> för mer information."
+    "message": "Som standard samlar tjänsten inte in några personuppgifter. Om du aktiverar smart uppföljning sparar vi det som behövs för den och raderar det efter 120 dagar. Se vår <a>integritetspolicy</a>."
   },
   "faq.body.verify.1": {
-    "message": "Dataskyddslagar kräver att organisationer verifierar identiteten på den person som lämnar in en förfrågan för att förhindra bedrägeri. De flesta lagar anger också att verifieringsmetoden ska vara proportionerlig mot arten av de uppgifter som berörs. Om du till exempel begär en kopia av din meddelandehistorik från ett vanligt internetforum bör det räcka med en enkel verifiering av att du äger den e-postadress som är kopplad till ditt konto. Å andra sidan, om du begär din transaktionshistorik från en finansiell institution, är det motiverat att be dig tillhandahålla ytterligare information såsom en fotolegitimation och bevis på adress."
+    "message": "Ja. Organisationer måste kontrollera att en begäran verkligen kommer från dig. De flesta lagar säger att kontrollen ska passa uppgifterna: för ett forumkonto bör det räcka att bekräfta din e-postadress, medan en bank rimligen kan be om id-handling med foto."
   },
   "faq.body.verify.2": {
-    "message": "I de flesta fall bör en enkel verifiering av att du äger den e-postadress som är kopplad till ditt konto räcka. När du använder den här tjänsten för att skicka en förfrågan skickas ett e-postmeddelande från din e-postapp, vilket ger denna grundläggande verifiering."
+    "message": "Din begäran skickas från din egen e-postadress, och det är redan ett grundläggande bevis."
   },
   "faq.body.verify.3": {
-    "message": "För att ytterligare skydda dina personuppgifter förbjuder de förfrågningar vi skapar åt dig uttryckligen organisationer att använda personuppgifterna i förfrågan för något annat syfte än att uppfylla förfrågan."
+    "message": "Den begäran vi skriver förbjuder dessutom organisationen att använda det du skickar till något annat än att hantera begäran."
   },
   "faq.heading.YDR": {
     "message": "Vad är YourDigitalRights.org?"
   },
   "faq.heading.contact": {
-    "message": "Jag har ytterligare en fråga, hur kan jag kontakta er?"
+    "message": "Hur kontaktar jag er?"
   },
   "faq.heading.contribute": {
-    "message": "Den här tjänsten är fantastisk. Kan jag hjälpa till?"
+    "message": "Kan jag hjälpa till?"
   },
   "faq.heading.data-protection": {
     "message": "Vad är dataskyddslagar?"
   },
   "faq.heading.escalate": {
-    "message": "Vad ska jag göra om en organisation inte följer min förfrågan fullt ut?"
+    "message": "Vad händer om organisationen ignorerar eller avslår min begäran?"
   },
   "faq.heading.how": {
     "message": "Hur fungerar tjänsten?"
@@ -456,19 +438,19 @@
     "message": "Kan organisationer säga nej?"
   },
   "faq.heading.regulations": {
-    "message": "Vilka länder, delstater eller regelverk stöds?"
+    "message": "Vilka lagar stöder ni?"
   },
   "faq.heading.requests": {
-    "message": "Vilken typ av förfrågningar kan jag göra med den här tjänsten?"
+    "message": "Vad kan jag begära?"
   },
   "faq.heading.trust": {
-    "message": "Vem driver den här tjänsten? Kan jag lita på er?"
+    "message": "Vem driver det här, och kan jag lita på det?"
   },
   "faq.heading.verify": {
-    "message": "En organisation har bett mig att ge ytterligare personlig information för att verifiera min identitet. Är detta lagligt? Kan de använda informationen för andra ändamål?"
+    "message": "Organisationen bad mig bevisa vem jag är. Är det tillåtet?"
   },
   "faq.title": {
-    "message": "Vanliga frågor och svar"
+    "message": "Frågor och svar"
   },
   "footer.disclaimer": {
     "message": "<span>Ansvarsfriskrivning:</span> Denna tjänst tillhandahålls i befintligt skick, utan någon form av garanti. Användningen av denna tjänst sker helt på egen risk. Vi tar inget ansvar för direkta eller indirekta skador till följd av användningen av denna tjänst. Informationen som tillhandahålls av denna tjänst och innehållet på vår webbplats relaterat till juridiska frågor är endast för privat bruk och utgör inte juridisk rådgivning. Om du behöver juridisk rådgivning för ett specifikt problem bör du kontakta en licensierad advokat."
@@ -486,52 +468,67 @@
     "message": "Lämna ett önskemål i vår färdplan"
   },
   "hero.headerText": {
-    "message": "Be organisationer att radera ditt konto eller ge dig en kopia av din personliga information."
+    "message": "Radera ditt konto, eller få en kopia av dina uppgifter, hos vilken organisation som helst."
   },
   "hero.heading": {
     "message": "Äg dina data"
   },
   "hero.intro": {
-    "message": "Många organisationer samlar in och säljer din personliga data, ofta utan ditt samtycke. Använd den här kostnadsfria tjänsten för att skicka en begäran om dataradering eller tillgång. Börja med att söka efter en organisation nedan."
+    "message": "Gratis och drivet av en ideell organisation. Sök efter en organisation, fyll i ett kort formulär och skicka en juridiskt bindande begäran från din egen e-post."
+  },
+  "hero.statComplaints": {
+    "message": "klagomål inlämnade till tillsynsmyndigheter"
+  },
+  "hero.statLaws": {
+    "message": "dataskyddslagar som stöds"
+  },
+  "hero.statOrgs": {
+    "message": "organisationer du kan kontakta"
+  },
+  "hero.statRequests": {
+    "message": "begäranden skickade till organisationer"
+  },
+  "hero.statsTitle": {
+    "message": "I siffror"
   },
   "howItWorks.followUp": {
-    "message": "genom att använda vår smarta uppföljningsassistent för att hjälpa till att säkerställa att organisationen uppfyller din förfrågan, och även hjälpa dig att eskalera din förfrågan till relevant myndighet."
+    "message": "Aktivera smart uppföljning så mejlar vi dig när det är dags att skicka en påminnelse eller klaga hos tillsynsmyndigheten."
   },
   "howItWorks.followUpTitle": {
-    "message": "Uppföljning"
+    "message": "Följ upp."
   },
   "howItWorks.imgAlt": {
     "message": "En grafisk representation av användargränssnittet"
   },
   "howItWorks.search": {
-    "message": "för en organisation genom att använda sökrutan högst upp på den här sidan."
+    "message": "Hitta organisationen som har dina uppgifter."
   },
   "howItWorks.searchTitle": {
-    "message": "Sök"
+    "message": "Sök."
   },
   "howItWorks.send": {
-    "message": "organisationen en förfrågan om att radera eller tillhandahålla en kopia av dina data."
+    "message": "Fyll i ett kort formulär. Vi skriver den juridiska begäran, och den öppnas i din egen e-post, redo att skickas."
   },
   "howItWorks.sendTitle": {
-    "message": "Skicka"
+    "message": "Skicka."
   },
   "howItWorks.title": {
     "message": "Hur det fungerar"
   },
   "howItWorks.whyBody": {
-    "message": "Vi är en registrerad välgörenhetsorganisation som heter <cd>Conscious Digital</cd>. Vi skapade den här tjänsten eftersom vi anser att integritet är viktigt och att det ska vara enkelt och kostnadsfritt att utöva sin rätt till integritet. Vi samlar inte in eller säljer personuppgifter. Tjänsten finansieras av dess skapare och med hjälp av dina <donations>donationer</donations>."
+    "message": "<cd>Conscious Digital</cd>, en registrerad ideell organisation. Tjänsten är gratis och har öppen källkod, och den finansieras av <donations>donationer</donations>. Din begäran skickas från din egen e-post, så vi ser den aldrig om du inte aktiverar smart uppföljning."
   },
   "howItWorks.whyTitle": {
-    "message": "Varför lita på oss?"
+    "message": "Vem som driver tjänsten"
   },
   "howItWorks.yourData": {
-    "message": "Dataskyddslagar kräver att organisationer raderar eller tillhandahåller dig en kopia av dina data på begäran. Organisationer har en kort tidsperiod att uppfylla detta, annars riskerar de höga böter. Vårt uppdrag är att göra det enkelt för dig att utöva dina lagliga rättigheter."
+    "message": "Dataskyddslagar kräver att organisationer raderar dina uppgifter, eller ger dig en kopia, när du ber om det. De har ett fast antal dagar på sig och kan få böter om de inte gör det."
   },
   "howItWorks.yourDataTitle": {
-    "message": "Du har rätt till integritet!"
+    "message": "Lagen är på din sida"
   },
   "index.description": {
-    "message": "Radera ditt konto eller få tillgång till de personuppgifter organisationer har om dig med den här kostnadsfria tjänsten."
+    "message": "Radera ditt konto eller få en kopia av dina personuppgifter hos vilken organisation som helst. Gratis, från en ideell organisation."
   },
   "nav.about": {
     "message": "Om"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "Bidra"
-  },
-  "nav.data-brokers": {
-    "message": "Datamäklare"
   },
   "nav.donate": {
     "message": "Ge en donation"
@@ -579,7 +573,7 @@
     "message": "Skicka GDPR-, CCPA- och LGPD-begäranden om radering och åtkomst av data till vilken organisation som helst snabbt och enkelt."
   },
   "org.descriptionExistingOrg": {
-    "message": "Begär kontoradering eller en kopia av dina personuppgifter från {org} snabbt och enkelt."
+    "message": "Skicka {org} en juridiskt bindande begäran om att radera ditt konto eller skicka dig en kopia av dina uppgifter. Gratis, från en ideell organisation."
   },
   "org.titleExistingOrg": {
     "message": "Radera ditt {org}-konto eller få en kopia av dina uppgifter"
@@ -594,25 +588,25 @@
     "message": "dagar enligt {regulation}"
   },
   "orgHero.newOrgTitle": {
-    "message": "Skicka en begäran om radering eller åtkomst av data."
+    "message": "Skicka en raderingsbegäran eller en begäran om tillgång till vilken organisation som helst."
   },
   "orgHero.subTitle2": {
-    "message": "Skicka en begäran om radering av eller åtkomst till data till {name} med den här kostnadsfria och oberoende tjänsten."
+    "message": "Skicka {name} en juridiskt bindande begäran från din egen e-post. Gratis, oberoende och drivet av en ideell organisation."
   },
   "orgHero.subTitleNewOrg": {
-    "message": "Få organisationer att radera eller skicka dig en kopia av dina personuppgifter med den här kostnadsfria och oberoende tjänsten."
+    "message": "Fyll i organisationens uppgifter nedan så skriver vi begäran. Gratis, oberoende och drivet av en ideell organisation."
   },
   "orgHero.title": {
     "message": "Radera ditt {domain}-konto eller begär dina uppgifter."
   },
   "orgSteps.fillBody": {
-    "message": "Välj typ av förfrågan och ange ditt namn."
+    "message": "Välj radering eller en kopia av dina uppgifter och fyll i ditt namn."
   },
   "orgSteps.fillTitle": {
     "message": "Fyll i formuläret"
   },
   "orgSteps.followUpBody": {
-    "message": "Aktivera smart uppföljningsassistans så mejlar vi dig när det är dags att skicka en påminnelse eller ett klagomål till dataskyddsmyndigheten."
+    "message": "Aktivera smart uppföljning så mejlar vi dig när det är dags att skicka en påminnelse eller klaga hos tillsynsmyndigheten."
   },
   "orgSteps.followUpTitle": {
     "message": "Få hjälp om de inte svarar"
@@ -624,64 +618,64 @@
     "message": "Skicka från din egen e-post"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "För att säkerställa att organisationen uppfyller din förfrågan, kommer vi att skicka e-post när det är dags att vidta ytterligare åtgärder. Du får då välja att skicka en påminnelse via e-post till organisationen eller att eskalera ärendet till den lokala dataskyddsmyndigheten."
+    "message": "Vi mejlar dig när det är dags att agera. Då väljer du om du vill skicka en påminnelse eller klaga hos tillsynsmyndigheten."
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>Genom att välja detta alternativ godkänner du att vi behandlar och lagrar följande personuppgifter: din e-postadress, ditt namn och texten i dina begärande e-postmeddelanden. All personlig information som rör denna begäran kommer automatiskt att raderas från våra system inom 120 dagar, såvida du inte anger annat, och du har alltid möjlighet att få dessa uppgifter raderade omedelbart. Vi samlar in denna information automatiskt genom att lägga till en särskild e-postadress i fältet CC i begärans e-postmeddelande.</strong>"
+    "message": "<strong>Om du väljer ja godkänner du att vi sparar din e-postadress, ditt namn och texten i dina begärandemejl. Vi får dem eftersom begärandemejlet skickas i kopia (CC) till en särskild adress hos oss. Vi raderar allt inom 120 dagar om du inte säger något annat, och du kan radera det själv när som helst.</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "Aktivera smart uppföljningsassistans"
+    "message": "Aktivera smart uppföljning?"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "Valfritt: ange ytterligare information som hjälper organisationen att hitta dina uppgifter i deras datasystem, t.ex. användarnamn, kund-ID eller kontonummer. <strong>Lämna inte ut ditt lösenord eller någon personlig information som organisationen inte redan har.</strong>"
+    "message": "Ett användarnamn, kundnummer eller kontonummer hjälper organisationen att hitta dina uppgifter. <strong>Ange aldrig ditt lösenord, eller något som organisationen inte redan vet om dig.</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
-    "message": "Nej, jag kan hantera det själv"
+    "message": "Nej, jag håller själv koll"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "Ja, skicka uppföljningsinstruktioner via e-post"
+    "message": "Ja, mejla mig när det är dags att agera"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "Skicka mig en kopia av mina data"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "Ange domännamnet för den organisationen (exempel: google.co.uk eller facebook.com)."
+    "message": "Bara adressen, till exempel facebook.com."
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "Organisationens domän"
+    "message": "Organisationens webbplats"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "Organisationens e-postadress"
+    "message": "Organisationens e-postadress för integritetsfrågor"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "Ange namnet på den organisation du vill kontakta."
+    "message": "Organisationen du vill kontakta."
   },
   "personalInfoForm.companyNameLabel": {
     "message": "Organisationens namn"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "Ange e-postadressen till den person eller avdelning som ansvarar för GDPR / CCPA / integritet / juridiska förfrågningar. Du hittar vanligtvis denna information på organisationens webbplats under integritetspolicyn, användarvillkoren eller kontaktsidan."
+    "message": "Adressen som hanterar integritets- eller juridiska ärenden. Den finns oftast i organisationens integritetspolicy eller på dess kontaktsida."
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "Radera mina data"
   },
   "personalInfoForm.headline": {
-    "message": "Fyll i formuläret för att skapa en begäran via e-post som du sedan kan granska och skicka."
+    "message": "Fyll i formuläret. Du granskar mejlet innan något skickas."
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "Ytterligare identifierande information (valfritt)"
+    "message": "Andra uppgifter som identifierar dig (valfritt)"
   },
   "personalInfoForm.nameHelper": {
-    "message": "Detta används av organisationen för att identifiera dig."
+    "message": "Organisationen använder det för att hitta ditt konto."
   },
   "personalInfoForm.nameLabel": {
     "message": "Fullständigt namn"
   },
   "personalInfoForm.regulationType": {
-    "message": "Förordning"
+    "message": "Lag"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "Välj förordning baserat på din bostadsort, om du inte har en specifik anledning att välja något annat."
+    "message": "Välj den som gäller där du bor, om du inte har skäl att välja en annan."
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "Typ av förfrågan"
@@ -699,13 +693,13 @@
     "message": "Stöd"
   },
   "personalInfoForm.validDomain": {
-    "message": "Ange endast en domän, till exempel example.com"
+    "message": "Ange bara webbadressen, till exempel example.com"
   },
   "personalInfoForm.validEmail": {
     "message": "Ange en giltig e-postadress."
   },
   "pressIntro.title": {
-    "message": "Som presenterats på"
+    "message": "Omnämnd i"
   },
   "privacy.additionalPersonalData": {
     "message": "Uppföljning av förfrågningar"
@@ -810,100 +804,112 @@
     "message": "Vi har utformat Privacy Alerts baserat på feedback från de som använder våra tjänster. Det är ett enkelt sätt att förbättra din onlineintegritet över tid genom att lägga endast fem minuter i månaden på att välja bort de värsta företagen, noggrant utvalda av vårt forskningsteam."
   },
   "request.description": {
-    "message": "Visa detaljer om en {regulationType}-förfrågan som skickats in via denna kostnadsfria tjänst."
+    "message": "Status för en {regulationType}-begäran som skickats med YourDigitalRights.org."
   },
   "request.details.date": {
-    "message": "Datum för förfrågningsmejl:"
+    "message": "Begäran skickad"
   },
   "request.details.escalationDate": {
-    "message": "Datum för eskaleringsmejl:"
+    "message": "Klagomål skickat"
   },
   "request.details.header": {
     "message": "Förfrågningsdetaljer"
   },
   "request.details.hide.escalation": {
-    "message": "Dölj eskaleringsmejl"
+    "message": "Dölj klagomålsmejlet"
   },
   "request.details.hide.reminder": {
-    "message": "Dölj påminnelsemejl"
+    "message": "Dölj påminnelsemejlet"
   },
   "request.details.hide.request": {
-    "message": "Dölj förfrågningsmejl"
+    "message": "Dölj begärandemejlet"
   },
   "request.details.name": {
-    "message": "Begärd av:"
+    "message": "Begärd av"
   },
   "request.details.nowDetails": {
-    "message": "Förfrågningsdetaljer är inte tillgängliga för närvarande, vänligen uppdatera sidan när du har skickat mejlet."
+    "message": "Inget att visa än. Skicka begärandemejlet och uppdatera sedan den här sidan."
   },
   "request.details.organization": {
-    "message": "Mottagare:"
+    "message": "Skickad till"
   },
   "request.details.regulation": {
-    "message": "Förordning:"
+    "message": "Lag"
   },
   "request.details.reminderDate": {
-    "message": "Datum för påminnelsemejl:"
+    "message": "Påminnelse skickad"
   },
   "request.details.sentTo": {
-    "message": "Mottagarens mejladress:"
+    "message": "Skickad till (e-post)"
   },
   "request.details.show.escalation": {
-    "message": "Visa eskaleringsmejl"
+    "message": "Visa klagomålsmejlet"
   },
   "request.details.show.reminder": {
-    "message": "Visa påminnelsemejl"
+    "message": "Visa påminnelsemejlet"
   },
   "request.details.show.request": {
-    "message": "Visa förfrågningsmejl"
+    "message": "Visa begärandemejlet"
   },
   "request.details.type": {
-    "message": "Typ av förfrågan:"
+    "message": "Typ av begäran"
+  },
+  "request.details.typeAccess": {
+    "message": "Tillgång"
+  },
+  "request.details.typeDeletion": {
+    "message": "Radering"
   },
   "request.hero.declined": {
-    "message": "Avböjd"
+    "message": "Avslagen"
   },
   "request.hero.declinedRequest": {
-    "message": "{companyName} avböjde din förfrågan."
+    "message": "{companyName} avslog din begäran."
   },
   "request.hero.didNotReply": {
     "message": "{companyName} har inte svarat ännu."
   },
   "request.hero.domainTitle": {
-    "message": "Domän:"
+    "message": "Organisation"
   },
   "request.hero.handledPartially": {
-    "message": "Delvis hanterad"
+    "message": "Delvis uppfylld"
   },
   "request.hero.handledRequest": {
-    "message": "{companyName} hanterade din förfrågan framgångsrikt."
+    "message": "{companyName} gjorde som du bad om."
   },
   "request.hero.handledSuccessfully": {
-    "message": "Hanterad framgångsrikt"
+    "message": "Uppfylld"
   },
-  "request.hero.header": {
-    "message": "Din {requestType}-förfrågan till {companyName}"
+  "request.hero.headerAccess": {
+    "message": "Din begäran om tillgång, skickad till {companyName}"
+  },
+  "request.hero.headerDeletion": {
+    "message": "Din raderingsbegäran, skickad till {companyName}"
   },
   "request.hero.noReply": {
     "message": "Inget svar"
   },
   "request.hero.partiallyHandled": {
-    "message": "{companyName} hanterade din förfrågan delvis."
+    "message": "{companyName} gjorde en del av det du bad om."
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "Referens:"
+    "message": "Referens"
   },
   "request.hero.requestNotSent": {
-    "message": "vänligen skicka förfrågningsmejlet och uppdatera sedan den här sidan."
+    "message": "Inte skickad än. Skicka begärandemejlet och uppdatera sedan den här sidan."
   },
   "request.hero.requestStatus": {
-    "message": "Förfrågningsstatus:"
+    "message": "Status"
+  },
+  "request.hero.statusQuestion": {
+    "message": "Vad gjorde {companyName}?"
   },
   "request.next.circumstancesToDecline": {
-    "message": "Det finns vissa exceptionella omständigheter när en organisation enligt lag har rätt att avböja att uppfylla din begäran."
+    "message": "Lagen tillåter en organisation att avslå i några fall."
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>All personuppgifter vars kända närvaro eller frånvaro i en databas sannolikt skulle hota en identifierbar persons liv, kropp eller egendom;</li><li>All personuppgifter vars kända närvaro eller frånvaro i en databas sannolikt skulle föranleda eller trigga en olaglig aktivitet eller felaktigt beteende;</li><li>All personuppgifter vars kända närvaro eller frånvaro i en databas sannolikt skulle undergräva nationell säkerhet, skada förtroendet i relationen med ett främmande land eller en internationell organisation, eller försätta landet i ett sämre förhandlingsläge med ett annat land eller en internationell organisation;</li><li>All personuppgifter vars kända närvaro eller frånvaro i en databas sannolikt skulle störa brottsbekämpning, brottskontroll eller brottsutredningar eller på annat sätt upprätthållandet av allmän säkerhet och ordning.</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>Skyddad hälsoinformation under HIPAA;</li><li>Hälsoregister i syfte enligt avsnitt 32.1;</li><li>Information som identifierar patient för ändamål enligt 42 U.S.C. § 290dd-2;</li><li>Identifierbar privat information enligt den federala policyn för skydd av mänskliga forskningsobjekt under 45 C.F.R. Part 46; identifierbar privat information som annars samlas in som en del av mänsklig forskningsverksamhet i enlighet med riktlinjerna för god klinisk sed utfärdade av The International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use; skyddet av mänskliga forskningsobjekt under 21 C.F.R. Parts 6, 50 och 56, eller personuppgifter som används eller delas i forskning som utförs i enlighet med kraven i detta kapitel, eller annan forskning som utförs i enlighet med tillämplig lagstiftning;</li> <li>Information och dokument som skapas för ändamål enligt den federala Health Care Quality Improvement Act från 1986 (42 U.S.C. § 11101 ff.);</li><li>Arbetsprodukter för patientsäkerhet enligt den federala Patient Safety and Quality Improvement Act (42 U.S.C. § 299b-21 ff.);</li><li>Information som härrör från någon av de hälso- och sjukvårdsrelaterade uppgifter som anges i denna underrubrik och som avidentifierats i enlighet med kraven för avidentifiering enligt HIPAA;</li><li>Information som härrör från och har sammanblandats så att den inte går att skilja åt, eller information som behandlas på samma sätt som information som är undantagen enligt denna underrubrik och som underhålls av en omfattad enhet eller en affärspartner enligt definitionerna i HIPAA eller ett program eller en kvalificerad tjänsteorganisation enligt 42 U.S.C. § 290dd-2;</li><li>Information som enbart används för folkhälsoaktiviteter och syften enligt vad som godkänts av HIPAA;</li><li>Insamling, underhåll, utlämnande, försäljning, kommunikation eller användning av all personlig information som rör en konsuments kreditvärdighet, kreditstatus, kreditförmåga, karaktär, allmänna rykte, personliga egenskaper eller levnadssätt av ett konsumentkreditupplysningsföretag eller en uppgiftslämnare som tillhandahåller information för användning i en konsumentrapport, och av en användare av en konsumentrapport, men endast i den utsträckning som sådan aktivitet regleras och är tillåten enligt den federala Fair Credit Reporting Act (15 U.S.C. § 1681 ff.);</li> <li>Personuppgifter som samlas in, behandlas, säljs eller lämnas ut i enlighet med den federala Driver's Privacy Protection Act från 1994 (18 U.S.C. § 2721 ff.);</li><li>Personuppgifter som regleras av den federala Family Educational Rights and Privacy Act (20 U.S.C. § 1232g ff.);</li> <li>Personuppgifter som samlas in, behandlas, säljs eller lämnas ut i enlighet med den federala Farm Credit Act (12 U.S.C. § 2001 ff.);</li><li>Data som behandlas eller underhålls (i) i samband med att en individ ansöker hos, är anställd av eller agerar som ombud eller oberoende entreprenör åt en personuppgiftsansvarig, personuppgiftsbiträde eller tredje part, i den utsträckning som uppgifterna används i den rollen; (ii) som nöd-kontaktinformation för en individ enligt detta kapitel som används för nödkontaktändamål; eller (iii) som är nödvändigt att behålla för att hantera förmåner för en annan individ relaterad till individen enligt (i) och används för syftet att administrera dessa förmåner.</li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "Rekommendation: eskalera din begäran till din {authorityLong} ({authorityShort})."
+    "message": "Vi rekommenderar att du klagar hos tillsynsmyndigheten, {authorityLong} ({authorityShort})."
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "Rekommendation: om du anser att {companyName} borde ha uppfyllt din begäran helt, rekommenderar vi att du eskalerar din begäran till {authorityLong} ({authorityShort})."
+    "message": "Om du anser att {companyName} borde ha gjort allt du bad om rekommenderar vi att du klagar hos {authorityLong} ({authorityShort})."
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "Du har eskalerat din begäran till {dpaLong} ({dpaShort}), vänligen fortsätt att kommunicera direkt med dem. Det finns inget mer vi kan göra för att hjälpa."
+    "message": "Ditt klagomål ligger hos {dpaLong} ({dpaShort}). Härifrån sköter du kontakten direkt med dem. Längre kan vi inte hjälpa dig."
   },
   "request.next.esclateButton": {
-    "message": "Eskalera till { authority }"
+    "message": "Klaga hos {authority}"
   },
   "request.next.findOutMore": {
-    "message": "Läs mer om dessa undantag"
+    "message": "Läs om de här fallen"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "Enligt {regulationType} har organisationer { timeLimit } dagar på sig att svara på din begäran."
+    "message": "Enligt {regulationType} har organisationer {timeLimit} dagar på sig att svara."
   },
   "request.next.reminderButton": {
-    "message": "Skicka en påminnelsemejl till organisationen"
+    "message": "Skicka en påminnelse"
   },
   "request.next.selectTheOptions1": {
-    "message": "Vänligen välj från följande alternativ:"
+    "message": "Dina alternativ:"
   },
   "request.next.selectTheOptions2": {
-    "message": "Om du vill gå vidare, välj ett av följande alternativ:"
+    "message": "Om du vill göra mer:"
   },
   "request.next.selectTheOptions3": {
-    "message": "Om du inte vill vänta, välj ett av följande alternativ:"
+    "message": "Om du hellre inte vill vänta:"
   },
   "request.next.sendAReminderEmail": {
-    "message": "Rekommendation: skicka en påminnelsemejl till organisationen."
+    "message": "Vi rekommenderar att du skickar en påminnelse. Tiden har gått ut."
   },
   "request.next.waitUntilXDays": {
-    "message": "Rekommendation: vänta tills { timeLimit } dagar har gått så att företaget får tid att behandla din begäran."
+    "message": "Vi rekommenderar att du väntar. Organisationen har fortfarande tid att svara inom sina {timeLimit} dagar."
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "Rekommendation: vänta tills { timeLimit } dagar har gått från datumet då begäran skickades, så att organisationen får tid att behandla din begäran, efter din påminnelsemejl."
+    "message": "Vi rekommenderar att du väntar. Ge organisationen till {timeLimit} dagar efter din ursprungliga begäran att agera på din påminnelse."
   },
   "request.next.whatsNext": {
-    "message": "Vad händer nu"
+    "message": "Vad du kan göra nu"
   },
   "request.success": {
-    "message": "Grattis, {companyName} har framgångsrikt uppfyllt din begäran. Dina personuppgifter kommer automatiskt att raderas från denna webbplats inom 120 dagar från datumet för din ursprungliga begäran. Alternativt kan du <a>ta bort dina personuppgifter nu</a>."
+    "message": "{companyName} gjorde som du bad om. Vi raderar uppgifterna om den här begäran inom 120 dagar från den dag du skickade den. Du kan också <a>radera dem nu</a>."
   },
   "request.timeline.esclateTo": {
-    "message": "Eskalera din begäran"
+    "message": "Klaga hos tillsynsmyndigheten"
   },
   "request.timeline.reminderSent": {
     "message": "Påminnelse skickad"
@@ -1053,10 +1059,10 @@
     "message": "Förfrågan skickad"
   },
   "request.timeline.requestTimeline": {
-    "message": "Din förfrågnings tidslinje"
+    "message": "Tidslinje"
   },
   "request.timeline.sendEscalation": {
-    "message": "Eskalering skickad"
+    "message": "Klagomål skickat"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {i dag} =1 {i morgon} other {om # dagar}}"
@@ -1077,28 +1083,28 @@
     "message": "{days, plural, =0 {i dag} =1 {i går} other {för # dagar sedan}}"
   },
   "request.title": {
-    "message": "Detaljer för din {regulationType}-begäran"
+    "message": "Din {regulationType}-begäran"
   },
   "requestEscalation.complaint": {
-    "message": "Ytterligare detaljer"
+    "message": "Vad som gick fel"
   },
   "requestEscalation.complaintText": {
-    "message": "Förklara gärna varför du inte är nöjd med hur organisationen har hanterat din begäran"
+    "message": "Berätta varför du inte är nöjd med hur organisationen hanterade din begäran."
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "Öppna eskaleringsformulär"
+    "message": "Öppna klagomålsformuläret"
   },
   "requestEscalation.formDisclamer": {
-    "message": "För att eskalera din begäran måste du fylla i ett formulär på {authority}s webbplats. Klicka på knappen nedan för att öppna formuläret i en ny flik."
+    "message": "{authority} tar emot klagomål via ett formulär på sin webbplats. Knappen öppnar det i en ny flik."
   },
   "requestEscalation.geography": {
-    "message": "Plats"
+    "message": "Där du bor"
   },
   "requestEscalation.geographyText ": {
-    "message": "Vänligen ange var du är bosatt"
+    "message": "Välj var du bor"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "För att eskalera din förfrågan, vänligen ring {authority} på {phone}."
+    "message": "{authority} tar emot klagomål per telefon. Ring {phone}."
   },
   "requestEscalation.submit": {
     "message": "Granska och skicka"
@@ -1107,25 +1113,25 @@
     "message": "Sök efter en organisation"
   },
   "search.noResults": {
-    "message": "Hittar du inte en organisation?"
+    "message": "Hittar du den inte?"
   },
   "search.noResultsMore": {
-    "message": "Klicka här för att lägga till en"
+    "message": "Lägg till organisationen själv"
   },
   "sendEmailButton.choose": {
     "message": "Välj hur du vill skicka"
   },
   "sendEmailButton.copy": {
-    "message": "Kopiera e-posttext till urklipp"
+    "message": "Kopiera mejltexten"
   },
   "sendEmailButton.default": {
-    "message": "Öppna i ditt standardprogram för e-post"
+    "message": "Din mejlapp"
   },
   "sendEmailButton.gmail": {
-    "message": "Öppna i Gmail"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "Öppna i Yahoo Mail"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "Ladda ner den för Chrome"
@@ -1191,39 +1197,39 @@
     "message": "Statistiken är inte tillgänglig just nu. Försök igen senare."
   },
   "subscribe.alertsOneLiner1": {
-    "message": "Håll dig före onlinhot och ta kontroll över dina personuppgifter med Privacy Alerts! Vårt nyhetsbrev ger de senaste expertråden, tipsen och knepen för att skydda din integritet i den digitala världen. Prenumerera nu för att hålla dig informerad och stärkt!"
+    "message": "Vårt nyhetsbrev om att skydda dina personuppgifter: praktiska råd, och vad du ska göra när något förändras."
   },
   "subscribe.title": {
-    "message": "Prenumerera på Privacy Alerts!"
+    "message": "Få Privacy Alerts"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "har kopierats till urklippet, allt du behöver göra är att klistra in den i ett e-postmeddelande, granska den och klicka på Skicka."
+  "thankyou.copyAccess": {
+    "message": "Din begäran om tillgång är kopierad. Klistra in den i ett nytt mejl, läs igenom den och tryck på Skicka."
   },
-  "thankyou.copyPart1Email": {
-    "message": "E-posten borde ha öppnats i ditt e-postprogram, allt du behöver göra är att granska den och klicka på Skicka."
+  "thankyou.copyDeletion": {
+    "message": "Din raderingsbegäran är kopierad. Klistra in den i ett nytt mejl, läs igenom den och tryck på Skicka."
   },
   "thankyou.description": {
-    "message": "Tack"
+    "message": "Din begäran är redo att skickas."
   },
   "thankyou.donation": {
-    "message": "Hjälp oss att hålla denna tjänst kostnadsfri genom att <a>göra en donation</a> för att säkerställa vår långsiktiga ekonomiska stabilitet och oberoende."
+    "message": "Tack för att du använder YourDigitalRights.org. Det är gratis tack vare att människor donerar. Om det hjälpte dig, <a>skänk en gåva</a>."
+  },
+  "thankyou.emailAccess": {
+    "message": "Din begäran om tillgång har öppnats i din mejlapp. Läs igenom den och tryck på Skicka. Inget har skickats än."
+  },
+  "thankyou.emailDeletion": {
+    "message": "Din raderingsbegäran har öppnats i din mejlapp. Läs igenom den och tryck på Skicka. Inget har skickats än."
   },
   "thankyou.findCompany": {
     "message": "Hitta en annan organisation"
   },
   "thankyou.howLongToReply": {
-    "message": "Organisationer har {days} på sig att följa begäran och kan be om ytterligare information för att verifiera din identitet."
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "En begäran om åtkomst"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "En begäran om radering"
+    "message": "Organisationen har <em>{days, plural, one {# dag} other {# dagar}}</em> på sig att följa begäran. Den kan först be dig bekräfta vem du är."
   },
   "thankyou.seotitle": {
-    "message": "Tack"
+    "message": "Din begäran är klar"
   },
   "thankyou.title": {
-    "message": "Tack!"
+    "message": "Ett steg kvar: tryck på Skicka"
   }
 }

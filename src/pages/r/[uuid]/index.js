@@ -44,7 +44,7 @@ const Uuid = ({data, router, intl}) => {
   const Title = intl.formatMessage(
     {
       id: "request.title",
-      defaultMessage: "Details for your {regulationType} request",
+      defaultMessage: "Your {regulationType} request",
     },
     {
       regulationType,
@@ -53,7 +53,7 @@ const Uuid = ({data, router, intl}) => {
   const Description = intl.formatMessage(
     {
       id: "request.description",
-      defaultMessage: "View details about a {regulationType} request submitted with this free service.",
+      defaultMessage: "The status of a {regulationType} request sent with YourDigitalRights.org.",
     },
     {
       regulationType: regulationType,

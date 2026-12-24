@@ -172,7 +172,7 @@ class Form extends Component {
         ? ""
         : this.props.intl.formatMessage({
           id: "personalInfoForm.validEmail",
-          defaultMessage: "Please enter a valid email.",
+          defaultMessage: "Enter a valid email address.",
         });
       this.companyEmail.current.setCustomValidity(companyEmailError);
     }, 300);
@@ -181,7 +181,7 @@ class Form extends Component {
   invalidDomainMessage = () =>
     this.props.intl.formatMessage({
       id: "personalInfoForm.validDomain",
-      defaultMessage: "Please enter a domain only, for example example.com",
+      defaultMessage: "Enter the website address only, for example example.com",
     });
 
   handleCompanyDomainInput = (event) => {

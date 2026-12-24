@@ -54,7 +54,7 @@ test.describe('Form: select organization and submit', () => {
 
   test('does not open a mailto url with invalid data', async () => {
     await p.personalInfoForm.fillIn('Full name', '');
-    await p.personalInfoForm.fillIn('Additional identifying information', '');
+    await p.personalInfoForm.fillIn('Other details that identify you', '');
     await p.personalInfoForm.submit();
     const mailTo = await sharedPage.locator('body').getAttribute('data-open-url');
     expect(mailTo).toBeNull();
@@ -68,10 +68,10 @@ test.describe('Form: select organization and submit', () => {
 
     await p.personalInfoForm.fillIn('Full name', 'Rob');
     await p.personalInfoForm.fillIn(
-      'Additional identifying information',
+      'Other details that identify you',
       '10 Downing Street'
     );
-    await p.personalInfoForm.select('Regulation', 'European Union (GDPR)');
+    await p.personalInfoForm.select('Law', 'European Union (GDPR)');
     await p.personalInfoForm.submit();
 
     const mailToUrl = await sharedPage.locator('body').getAttribute('data-open-url');
@@ -96,9 +96,9 @@ test.describe('Form: select organization and submit', () => {
 
   test('shows a thank you message', async () => {
     await expect(sharedPage.locator('#ThanksMessage')).toBeVisible();
-    expect(await p.thanksMessage.title).toBe('Thank You!');
+    expect(await p.thanksMessage.title).toBe('One step left: press Send');
     expect(await p.thanksMessage.text).toContain(
-      'request email should have opened in your email application'
+      'request has opened in your email app'
     );
   });
 });
@@ -117,7 +117,7 @@ test.describe('Form: add new organization', () => {
 
     // Search with no results and click add org
     await p.searchForm.fillInSearch('abcxyz123');
-    const addOrgResult = sharedPage.locator("li:has-text(\"Can't find an organization?\")");
+    const addOrgResult = sharedPage.locator("li:has-text(\"Can't find it?\")");
     await addOrgResult.waitFor({state: 'visible', timeout: 60_000});
     await addOrgResult.click();
     await sharedPage.waitForURL('**/d/add');
@@ -129,12 +129,12 @@ test.describe('Form: add new organization', () => {
 
   test('opens correct mailto with valid custom org data', async () => {
     await p.personalInfoForm.fillIn('Organization name', 'abcxyz123');
-    await p.personalInfoForm.fillIn('Organization domain', 'abcxyz123.com');
-    await p.personalInfoForm.fillIn('Organization email', 'dpo@abcxyz123.com');
+    await p.personalInfoForm.fillIn('Organization website', 'abcxyz123.com');
+    await p.personalInfoForm.fillIn('Organization privacy email', 'dpo@abcxyz123.com');
     await p.personalInfoForm.fillIn('Full name', 'Rob');
-    await p.personalInfoForm.select('Regulation', 'California (CCPA)');
+    await p.personalInfoForm.select('Law', 'California (CCPA)');
     await p.personalInfoForm.fillIn(
-      'Additional identifying information',
+      'Other details that identify you',
       '10 Downing Street'
     );
     await p.personalInfoForm.submit();
@@ -160,7 +160,7 @@ test.describe('Form: organization domain normalization', () => {
     const p = await setupPageInDesktopView(page, '/', false);
 
     await p.searchForm.fillInSearch('abcxyz123');
-    const addOrgResult = page.locator("li:has-text(\"Can't find an organization?\")");
+    const addOrgResult = page.locator("li:has-text(\"Can't find it?\")");
     await addOrgResult.waitFor({state: 'visible', timeout: 60_000});
     await addOrgResult.click();
     await page.waitForURL('**/d/add');
@@ -171,11 +171,11 @@ test.describe('Form: organization domain normalization', () => {
   test('reduces a pasted address to a bare domain', async ({page}) => {
     const p = await openAddOrgForm(page);
     const domainField = await p.personalInfoForm.selectElementByLabel(
-      'Organization domain'
+      'Organization website'
     );
 
     await p.personalInfoForm.fillIn(
-      'Organization domain',
+      'Organization website',
       'https://WWW.AbcXyz123.com/privacy?x=1'
     );
     await domainField.blur();
@@ -186,17 +186,17 @@ test.describe('Form: organization domain normalization', () => {
   test('refuses a value that is not a domain', async ({page}) => {
     const p = await openAddOrgForm(page);
     const domainField = await p.personalInfoForm.selectElementByLabel(
-      'Organization domain'
+      'Organization website'
     );
 
-    await p.personalInfoForm.fillIn('Organization domain', 'not a domain');
+    await p.personalInfoForm.fillIn('Organization website', 'not a domain');
     // Wait for the 300ms debounced validation to fire.
     await page.waitForTimeout(500);
     await domainField.blur();
 
     expect(
       await domainField.evaluate(el => el.validationMessage)
-    ).toMatch(/domain only/i);
+    ).toMatch(/website address only/i);
   });
 });
 
@@ -208,21 +208,21 @@ test.describe('Form: invalid organization email', () => {
 
     // Search with no results and click add org
     await p.searchForm.fillInSearch('abcxyz123');
-    const addOrgResult = page.locator("li:has-text(\"Can't find an organization?\")");
+    const addOrgResult = page.locator("li:has-text(\"Can't find it?\")");
     await addOrgResult.waitFor({state: 'visible', timeout: 60_000});
     await addOrgResult.click();
     await page.waitForURL('**/d/add');
 
     // Fill in form with invalid org email
     await p.personalInfoForm.fillIn('Organization name', 'abcxyz123');
-    await p.personalInfoForm.fillIn('Organization domain', 'abcxyz123.com');
-    await p.personalInfoForm.fillIn('Organization email', 'notanemail');
+    await p.personalInfoForm.fillIn('Organization website', 'abcxyz123.com');
+    await p.personalInfoForm.fillIn('Organization privacy email', 'notanemail');
     // Wait for the 300ms debounced email validation to fire
     await page.waitForTimeout(500);
     await p.personalInfoForm.fillIn('Full name', 'Rob');
-    await p.personalInfoForm.select('Regulation', 'California (CCPA)');
+    await p.personalInfoForm.select('Law', 'California (CCPA)');
     await p.personalInfoForm.fillIn(
-      'Additional identifying information',
+      'Other details that identify you',
       '10 Downing Street'
     );
     await p.personalInfoForm.submit();
@@ -231,7 +231,7 @@ test.describe('Form: invalid organization email', () => {
     await expect(page.locator('#personalInfoForm')).toBeVisible();
 
     const emailField = await p.personalInfoForm.selectElementByLabel(
-      'Organization email'
+      'Organization privacy email'
     );
     await expect(emailField).toBeFocused();
 

@@ -235,52 +235,10 @@
       "value": "Köszönjük az alábbi szervezeteknek, hogy szolgáltatásaik ingyenes vagy kedvezményes változatával támogatják nyílt forráskódú munkánkat:"
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410 000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "Szervezeteknek küldött adatkérelem világszerte"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1 800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "Hatóságokhoz benyújtott panasz"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41 000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "Vállalat az adatbázisunkban"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1 000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "A DataBrokersWatch.org által nyomon követett adatbróker"
     }
   ],
   "about.supportText": [
@@ -350,31 +308,31 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "E-mail:"
+      "value": "Adatvédelmi e-mail-cím"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "Alapítva:"
+      "value": "Alapítva"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "Központ:"
+      "value": "Székhely"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "Iparág:"
+      "value": "Iparág"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
       "type": 0,
-      "value": "Tekintse meg a(z) "
+      "value": "Olvassa el a(z) "
     },
     {
       "type": 1,
@@ -388,7 +346,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Adatvédelmi szabályzatát"
+          "value": "adatvédelmi tájékoztatóját"
         }
       ],
       "type": 8,
@@ -398,13 +356,13 @@
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "A vállalat szakterületei:"
+      "value": "Szakterületek"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "A vállalat típusa:"
+      "value": "Típus"
     }
   ],
   "contribute.creadit": [
@@ -558,25 +516,25 @@
   "deletePII.deleteAllPII": [
     {
       "type": 0,
-      "value": "Minden kérelem"
+      "value": "Minden kérelmem"
     }
   ],
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "Ez a kérelem"
+      "value": "Csak ez a kérelem"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "Sikeresen töröltük az összes kéréséhez kapcsolódó személyes adatot."
+      "value": "Kész. Töröltük a kérelmeivel kapcsolatban tárolt adatokat."
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "Sikeresen töröltük a jelen kéréshez kapcsolódó személyes adatokat."
+      "value": "Kész. Töröltük a kérelemmel kapcsolatban tárolt adatokat."
     }
   ],
   "deletePII.heading": [
@@ -588,7 +546,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "A személyes adataidat a kérelem benyújtásától számított 120 nap elteltével automatikusan töröljük, de most is kérheted az adataid törlését. Szeretnéd törölni az ehhez a kérelemhez (ref: "
+      "value": "A kérelem adatait a küldés után 120 nappal töröljük. Most is törölheti őket. Csak ennek a kérelemnek az adatait ("
     },
     {
       "type": 1,
@@ -596,7 +554,7 @@
     },
     {
       "type": 0,
-      "value": ") kapcsolódó adatokat, vagy az összes kérelmedhez tartozó adatot?"
+      "value": ") töröljük, vagy az összes kérelemét?"
     }
   ],
   "deletemydata.description": [
@@ -866,25 +824,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "A YourDigitalRights.org egy ingyenes szolgáltatás, amely segít visszaszerezni az online adatvédelem feletti ellenőrzést azáltal, hogy egyszerűvé teszi a szervezetek számára, hogy töröljék vagy hozzáférést biztosítsanak az Ön általuk tárolt személyes adataihoz. Ezt azzal érjük el, hogy automatizáljuk azt az eljárást, amelyet a hatékony adatvédelmi törvények írnak elő, és amelyek biztosítják, hogy joga legyen töröltetni vagy hozzáférni az adatokhoz. A kérelmek beküldésén túl segíteni tudunk abban is, hogy a kérelmeket az Ön javára rendezzék."
+      "value": "Ingyenes szolgáltatás, amellyel arra kérheti a szervezeteket, hogy töröljék személyes adatait, vagy küldjenek másolatot róluk. Az adatvédelmi törvények mindkét jogot megadják Önnek. Mi megírjuk a kérelmet, és segíthetünk a nyomon követésben, ha a szervezet nem tesz eleget neki."
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "Kérjük, értse meg, hogy nem tudunk személyes támogatást nyújtani konkrét adatkérelmekkel vagy egy adott szervezettel kapcsolatos tapasztalataival kapcsolatban. Tudjuk, hogy néha szervezetek nagyon bosszantóak tudnak lenni, de sajnos nem tudunk segíteni, és nem fogunk válaszolni az ilyen e-mailekre."
+      "value": "Egyedi kérelmekben vagy egy adott szervezettel kapcsolatban nem tudunk segíteni, és az ilyen e-mailekre nem válaszolunk."
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "Minden egyéb kérdéssel, kérjük, "
+      "value": "Minden másért "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "e-mailben"
+          "value": "írjon nekünk"
         }
       ],
       "type": 8,
@@ -892,25 +850,25 @@
     },
     {
       "type": 0,
-      "value": " keressen minket."
+      "value": "."
     }
   ],
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "Igen, kérem!"
+      "value": "Igen."
     }
   ],
   "faq.body.contribute.2": [
     {
       "type": 0,
-      "value": "Hosszú távú pénzügyi stabilitásunk és függetlenségünk biztosításához "
+      "value": "Az "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "adományokra"
+          "value": "adományok"
         }
       ],
       "type": 8,
@@ -918,19 +876,19 @@
     },
     {
       "type": 0,
-      "value": " támaszkodunk. Itt tud hozzájárulni."
+      "value": " teszik lehetővé, hogy a szolgáltatás ingyenes és független maradjon."
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "Kérjük, tekintse meg az "
+      "value": "Ha hibát jelentene, segítene a fejlesztésben, vagy kutatásra használná a szolgáltatást, nézze meg a "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "ezen az oldalon"
+          "value": "Közreműködés oldalt"
         }
       ],
       "type": 8,
@@ -938,43 +896,43 @@
     },
     {
       "type": 0,
-      "value": " található információkat, ha hibát szeretne jelenteni, vagy segítene a fejlesztésben vagy kutatásban."
+      "value": "."
     }
   ],
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "Az adatvédelmi törvények védik az egyéneket, amikor szervezetek kezelik a személyes adataikat. Meghatározzák a szervezetek kötelezettségeit a személyes adatok feldolgozása során, és különböző jogokat biztosítanak az egyéneknek az adataik vonatkozásában. Számos országban léteznek adatvédelmi törvények; némelyik több védelmet nyújt, mint mások."
+      "value": "Olyan törvények, amelyek szabályozzák, hogyan kezelhetik a szervezetek a személyes adatait, és jogokat adnak Önnek felettük, például a törlés vagy a másolatkérés jogát. Sok országban van ilyen. Egyesek jobban védik Önt, mint mások."
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "Az adatvédelmi törvények különféle eszkalációs lehetőségeket biztosítanak ilyen esetekre, például panasz benyújtását a szervezettel szemben egy állami felügyeleti hatósághoz, vagy bírósági eljárást indíthatnak ellene (ún. polgári jogi igény)."
+      "value": "Panaszt tehet az állami adatvédelmi hatóságnál, egyes helyeken pedig bíróság elé is vihet a szervezetet."
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "Ha ez bonyolultnak hangzik, ne aggódjon; mi segítünk. Amikor adatkérelmet nyújt be ezen a szolgáltatáson keresztül, kapcsolja be az \"Intelligens nyomon követési segítség\" opciót, hogy személyre szabott útmutatást kapjon, mit tegyen, ha a szervezet nem tett eleget a kérésének. Segítünk a szervezettel való kommunikációban, és ha szükséges, a panasz benyújtásában is a felügyeleti hatóságnál."
+      "value": "Az elsőben tudunk segíteni. Kapcsolja be az Okos nyomon követést a kérelem küldésekor, és e-mailt küldünk, amikor ideje emlékeztetőt küldeni vagy panaszt tenni, és segítünk a panasz benyújtásában."
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "Miután kiválasztott egy szervezetet és kitöltött egy rövid űrlapot, létrehozunk egy kérő e-mailt a választott szervezet címére. Az e-mail megnyílik a levelezőprogramjában, ahol áttekintheti és elküldheti. Opcionálisan később is felvesszük Önnel a kapcsolatot, hogy megbizonyosodjunk róla, megoldódott-e a kérése az Ön javára. Ez magában foglalhatja emlékeztető e-mailek küldését a szervezetnek, vagy a felügyeleti hatósághoz fordulást."
+      "value": "Válasszon ki egy szervezetet, és töltsön ki egy rövid űrlapot. Megírjuk a kérelmet tartalmazó e-mailt a szervezetnek címezve, és megnyitjuk az e-mail-alkalmazásában, hogy átnézze és elküldje. Ha bekapcsolja az Okos nyomon követést, e-mailt küldünk, amikor ideje emlékeztetőt küldeni vagy panaszt tenni az adatvédelmi hatóságnál."
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "Szeretnénk támogatni minden olyan adatvédelmi törvényt, amely hozzáférési és törlési jogot biztosít az egyéneknek a személyes adataikra vonatkozóan. Kérjük, "
+      "value": "Arra törekszünk, hogy minden olyan törvényt támogassunk, amely jogot ad az adatok törlésére vagy másolatuk kérésére. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "lépjen kapcsolatba velünk"
+          "value": "Írjon nekünk"
         }
       ],
       "type": 8,
@@ -982,55 +940,51 @@
     },
     {
       "type": 0,
-      "value": ", ha szeretné, hogy egy adott szabályozást is támogassunk."
+      "value": ", ha valamelyiket szeretné kérni."
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "Az adatvédelmi törvények bizonyos kivételes esetekben lehetővé teszik a szervezetek számára, hogy megtagadják az Ön személyes adatainak törlését. Íme néhány általános példa, de a részletes információkért olvassa el az Önre vonatkozó konkrét szabályozást:"
+      "value": "Néha. A törvények néhány esetben megengedik, hogy a szervezet elutasítsa az adattörlési kérelmet. Nézze meg az Önre vonatkozó törvényt. Gyakori példák:"
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "Ha a szervezetet törvény kötelezi az adatok megőrzésére (például a pénzintézetek kötelesek megőrizni a tranzakciós naplókat a pénzmosás elleni előírások betartása érdekében)"
+      "value": "A törvény kötelezi őket az adatok megőrzésére, például egy bank tranzakciós nyilvántartásaira."
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "Ha az adatok megőrzése a véleménynyilvánítás vagy a tájékoztatás szabadsága miatt szükséges (ide tartoznak a tudományos, művészi, irodalmi és újságírói célok)"
+      "value": "A véleménynyilvánítás és a tájékozódás szabadsága, beleértve az újságírást, a kutatást, a művészetet és az irodalmat."
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "Ha az adatok megőrzése közegészségügyi okokból szükséges"
+      "value": "A közegészség."
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "Ha az adatok megőrzése szükséges jogi igények megállapításához, érvényesítéséhez vagy védelméhez"
+      "value": "Jogi igény, amelyhez szükségük van az adatokra."
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "Ha az adatok törlése hátrányosan érintené a tudományos vagy történelmi kutatást, vagy a közérdekű archiválást"
+      "value": "Közérdekű kutatás vagy archiválás, amelyet a törlés károsítana."
     }
   ],
   "faq.body.regulations.1": [
     {
-      "type": 0,
-      "value": "Kérjük, "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "lépjen kapcsolatba velünk"
+          "value": "Írjon nekünk"
         }
       ],
       "type": 8,
@@ -1038,25 +992,57 @@
     },
     {
       "type": 0,
-      "value": ", ha szeretne segíteni abban, hogy további szabályozások támogatását valósítsuk meg."
+      "value": ", ha segítene egy újabb törvény felvételében."
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " nap"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " nap"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
     {
       "type": 0,
-      "value": "Hely"
+      "value": "Hol"
     }
   ],
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "Teljes név"
+      "value": "Törvény"
     }
   ],
   "faq.body.regulations.short-name": [
     {
       "type": 0,
-      "value": "Rövidítés"
+      "value": "Rövid név"
     }
   ],
   "faq.body.regulations.timelimit": [
@@ -1068,15 +1054,19 @@
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "Kétféle kérést támogatunk:"
+      "value": "Két dolgot:"
     }
   ],
   "faq.body.requests.1.1": [
     {
+      "type": 0,
+      "value": "Az "
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "Adattörlési kérelmek"
+          "value": "adattörlési kérelem"
         }
       ],
       "type": 8,
@@ -1084,15 +1074,19 @@
     },
     {
       "type": 0,
-      "value": " (más néven törlési kérelmek vagy az elfeledtetéshez való jog iránti kérelmek) lehetővé teszik, hogy felkérjen egy szervezetet személyes adatainak törlésére."
+      "value": " (más néven törlési kérelem vagy az elfeledtetéshez való jog gyakorlása) arra kéri a szervezetet, hogy törölje a személyes adatait."
     }
   ],
   "faq.body.requests.1.2": [
     {
+      "type": 0,
+      "value": "A "
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "Hozzáférési kérelmek"
+          "value": "hozzáférési kérelem"
         }
       ],
       "type": 8,
@@ -1100,13 +1094,13 @@
     },
     {
       "type": 0,
-      "value": " (más néven érintetti hozzáférési kérelmek vagy röviden SAR) lehetővé teszik, hogy kérjen egy szervezettől egy másolatot a személyes adatokról."
+      "value": " (más néven érintetti hozzáférési kérelem) a szervezettől kér másolatot a személyes adatairól."
     }
   ],
   "faq.body.trust.1": [
     {
       "type": 0,
-      "value": "Mi egy bejegyzett nonprofit szervezet vagyunk, "
+      "value": "A "
     },
     {
       "children": [
@@ -1120,7 +1114,7 @@
     },
     {
       "type": 0,
-      "value": " néven. Hiszünk az átláthatóságban, ezért a szolgáltatás forráskódja "
+      "value": ", egy bejegyzett nonprofit szervezet. A kód "
     },
     {
       "children": [
@@ -1134,19 +1128,19 @@
     },
     {
       "type": 0,
-      "value": ". 2022 októberéig több mint 100 000 kérelmet segítettünk benyújtani különböző szervezetekhez"
+      "value": ", így bárki ellenőrizheti, mit csinál. Több mint 410 000 kérelmet küldtek már vele."
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "Függetlenek vagyunk, nem értékesítjük a személyes adatait, és nem állunk kapcsolatban egyetlen olyan szervezettel sem, amelynek segítünk elküldeni az adatkérelmeket. Nem nyújtunk semmiféle szolgáltatást ezeknek a szervezeteknek. Végül az Ön "
+      "value": "Függetlenek vagyunk: nincs kapcsolatunk azokkal a szervezetekkel, amelyeket megkeres, nem adunk el nekik semmit, és személyes adatot soha nem értékesítünk. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "adományaiból"
+          "value": "Adományokból"
         }
       ],
       "type": 8,
@@ -1160,13 +1154,13 @@
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "Úgy alakítottuk ki ezt a szolgáltatást, hogy alapértelmezés szerint ne legyen szükségünk semmilyen személyes adat begyűjtésére. Amikor bizonyos választható funkciók igénylik személyes adatok megadását, ezeket az adatokat 120 nap elteltével töröljük. További részletekért tekintse meg "
+      "value": "Alapértelmezés szerint a szolgáltatás nem gyűjt személyes adatot. Ha bekapcsolja az Okos nyomon követést, eltároljuk, ami ehhez kell, és 120 nap után töröljük. Lásd az "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "adatvédelmi irányelveinket"
+          "value": "adatvédelmi tájékoztatónkat"
         }
       ],
       "type": 8,
@@ -1180,19 +1174,19 @@
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "Az adatvédelmi törvények előírják a szervezetek számára, hogy a csalások megelőzése érdekében ellenőrizzék a kérelmet benyújtó személy kilétét. A legtöbb jogszabály azt is kimondja, hogy az ellenőrzés módjának arányosnak kell lennie az érintett adatok jellegével. Például, ha egy szokványos internetes fórumon kéri az üzeneteinek másolatát, elegendő lehet az e-mail cím birtoklásának egyszerű igazolása. Másrészről, ha egy pénzintézettől kéri a tranzakciós előzményeit, jogszerű, hogy fényképes igazolványt és lakcímigazolást kérnek."
+      "value": "Igen. A szervezeteknek ellenőrizniük kell, hogy a kérelem valóban Öntől származik. A legtöbb törvény szerint az ellenőrzésnek illeszkednie kell az adatokhoz: egy fórumfiókhoz elég lehet az e-mail-cím megerősítése, míg egy bank indokoltan kérhet fényképes igazolványt."
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "A legtöbb esetben elegendő, ha egyszerűen igazolja, hogy Ön rendelkezik a fiókjához tartozó e-mail címmel. Amikor ezt a szolgáltatást használja egy kérelem elküldéséhez, a rendszer az e-mail alkalmazásából küldi el a levelet, ami biztosítja ezt az alapvető igazolást."
+      "value": "A kérelmét a saját e-mail-címéről küldi el, ami már magában is megadja ezt az alapvető bizonyítékot."
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "Személyes adatai további védelme érdekében az Ön nevében általunk készített kérelmek kifejezetten megtiltják a szervezeteknek, hogy a kérelemben szereplő személyes adatokat a kérelem teljesítésén kívül bármilyen más célra felhasználják."
+      "value": "Az általunk megírt kérelem azt is megtiltja a szervezetnek, hogy az Öntől kapott adatokat bármi másra használja, mint a kérelem kezelésére."
     }
   ],
   "faq.heading.YDR": [
@@ -1204,13 +1198,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "Ha további kérdésem van, hogyan léphetek kapcsolatba Önökkel?"
+      "value": "Hogyan léphetek kapcsolatba Önökkel?"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "Ez a szolgáltatás fantasztikus. Tudok segíteni valahogy?"
+      "value": "Segíthetek?"
     }
   ],
   "faq.heading.data-protection": [
@@ -1222,7 +1216,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "Mit tegyek, ha egy szervezet nem teljesíti maradéktalanul a kérésemet?"
+      "value": "Mi van, ha a szervezet figyelmen kívül hagyja vagy elutasítja a kérelmemet?"
     }
   ],
   "faq.heading.how": [
@@ -1246,31 +1240,31 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "Mely országok, államok vagy jogszabályok támogatottak?"
+      "value": "Mely törvényeket támogatják?"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "Milyen típusú kérelmeket nyújthatok be ezzel a szolgáltatással?"
+      "value": "Mit kérhetek?"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "Ki működteti ezt a szolgáltatást? Bízhatok Önökben?"
+      "value": "Ki üzemelteti, és megbízhatok benne?"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "Egy szervezet arra kért, hogy további személyes adatokat adjak meg a személyazonosságom igazolásához. Ez jogszerű? Felhasználhatják más célokra ezeket az adatokat?"
+      "value": "A szervezet azt kérte, hogy igazoljam a személyazonosságomat. Megengedett ez?"
     }
   ],
   "faq.title": [
     {
       "type": 0,
-      "value": "Gyakran Ismételt Kérdések"
+      "value": "Kérdések és válaszok"
     }
   ],
   "footer.disclaimer": [
@@ -1334,7 +1328,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "Kérje a szervezetektől, hogy töröljék fiókját, vagy adjanak másolatot személyes adatairól."
+      "value": "Töröltesse fiókját, vagy kérjen másolatot az adatairól bármelyik szervezettől."
     }
   ],
   "hero.heading": [
@@ -1346,19 +1340,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "Sok szervezet gyűjti és értékesíti az Ön személyes adatait, gyakran az Ön beleegyezése nélkül. Használja ezt az ingyenes szolgáltatást, hogy adattörlési vagy hozzáférési kérelmet küldjön nekik. Kezdje azzal, hogy megkeresi az adott szervezetet az alábbi keresőben."
+      "value": "Ingyenes, és nonprofit szervezet működteti. Keressen meg egy szervezetet, töltsön ki egy rövid űrlapot, és küldjön jogilag kötelező erejű kérelmet a saját e-mail-címéről."
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "panasz a hatóságoknál"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "támogatott adatvédelmi törvény"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "megkereshető szervezet"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "szervezeteknek elküldött kérelem"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "Számokban"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "használja az okos utókövető asszisztensünket, hogy segítsen biztosítani, hogy a szervezet eleget tegyen a kérésének, és akár segít abban is, hogy kérelmét továbbítsa az illetékes hatósághoz."
+      "value": "Kapcsolja be az Okos nyomon követést, és e-mailt küldünk, amikor ideje emlékeztetőt küldeni vagy panaszt tenni az adatvédelmi hatóságnál."
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "Nyomon követés"
+      "value": "Kövesse nyomon."
     }
   ],
   "howItWorks.imgAlt": [
@@ -1370,25 +1394,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "egy szervezet számára, a keresőmezőt használva az oldal tetején."
+      "value": "Keresse meg a szervezetet, amelynél az adatai vannak."
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "Keresés"
+      "value": "Keressen."
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "egy kérelem küldése a szervezetnek, amelyben kéri adatainak törlését vagy másolatának biztosítását."
+      "value": "Töltsön ki egy rövid űrlapot. Mi megírjuk a jogi kérelmet, és megnyílik a saját e-mail-alkalmazásában, küldésre készen."
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "Küldés"
+      "value": "Küldjön."
     }
   ],
   "howItWorks.title": [
@@ -1400,7 +1424,7 @@
   "howItWorks.whyBody": [
     {
       "type": 0,
-      "value": "Bejegyzett jótékonysági szervezet vagyunk "
+      "value": "A "
     },
     {
       "children": [
@@ -1414,13 +1438,13 @@
     },
     {
       "type": 0,
-      "value": " néven. Azért hoztuk létre ezt a szolgáltatást, mert hiszünk abban, hogy a magánélet fontos, és hogy a magánélethez való jog érvényesítése egyszerű és ingyenes kell legyen. Nem gyűjtünk és nem adunk el személyes adatokat. A szolgáltatás finanszírozását az alkotói és az Ön "
+      "value": ", egy bejegyzett nonprofit szervezet. A szolgáltatás ingyenes és nyílt forráskódú, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "adományai"
+          "value": "adományokból"
         }
       ],
       "type": 8,
@@ -1428,31 +1452,31 @@
     },
     {
       "type": 0,
-      "value": " biztosítják."
+      "value": " működik. A kérelme a saját e-mail-címéről megy el, ezért nem látjuk, hacsak be nem kapcsolja az Okos nyomon követést."
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "Miért bízhatsz bennünk?"
+      "value": "Ki áll mögötte"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "Az adatvédelmi törvények előírják a szervezeteknek, hogy kérésére töröljék vagy bocsássák rendelkezésre az adatait. A szervezeteknek rövid határidejük van ennek teljesítésére, különben komoly büntetést kockáztatnak. Küldetésünk, hogy megkönnyítsük Önnek jogai érvényesítését."
+      "value": "Az adatvédelmi törvények előírják, hogy a szervezeteknek törölniük kell az adatait, vagy másolatot kell adniuk, ha kéri. Meghatározott számú napjuk van a teljesítésre, és bírságot kaphatnak, ha nem teszik meg."
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "Önnek joga van a magánélethez!"
+      "value": "A törvény az Ön oldalán áll"
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "Töröld a fiókodat, vagy kérj hozzáférést a szervezetek által rólad tárolt személyes adatokhoz ezzel az ingyenes szolgáltatással."
+      "value": "Töröltesse fiókját, vagy kérjen másolatot személyes adatairól bármelyik szervezettől. Ingyenes, nonprofit szervezettől."
     }
   ],
   "nav.about": [
@@ -1477,12 +1501,6 @@
     {
       "type": 0,
       "value": "Közreműködés"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "Adatbrókerek"
     }
   ],
   "nav.donate": [
@@ -1548,7 +1566,7 @@
   "org.descriptionExistingOrg": [
     {
       "type": 0,
-      "value": "Kérjen fióktörlést vagy személyes adatainak másolatát a(z) "
+      "value": "Küldjön a(z) "
     },
     {
       "type": 1,
@@ -1556,7 +1574,7 @@
     },
     {
       "type": 0,
-      "value": "-től gyorsan és egyszerűen."
+      "value": " szervezetnek jogilag kötelező erejű kérelmet fiókja törlésére vagy adatai másolatának elküldésére. Ingyenes, nonprofit szervezettől."
     }
   ],
   "org.titleExistingOrg": [
@@ -1602,13 +1620,13 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "Küldjön adat törlési vagy hozzáférési kérelmet."
+      "value": "Küldjön adattörlési vagy hozzáférési kérelmet bármelyik szervezetnek."
     }
   ],
   "orgHero.subTitle2": [
     {
       "type": 0,
-      "value": "Küldjön adattörlési vagy hozzáférési kérelmet a(z) "
+      "value": "Küldjön a(z) "
     },
     {
       "type": 1,
@@ -1616,13 +1634,13 @@
     },
     {
       "type": 0,
-      "value": " részére ezzel az ingyenes és független szolgáltatással."
+      "value": " szervezetnek jogilag kötelező erejű kérelmet a saját e-mail-címéről. Ingyenes, független, és nonprofit szervezet működteti."
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "Kérje a szervezetektől személyes adatai törlését vagy azok másolatának megküldését ezzel az ingyenes és független szolgáltatással."
+      "value": "Adja meg lent a szervezet adatait, és megírjuk a kérelmet. Ingyenes, független, és nonprofit szervezet működteti."
     }
   ],
   "orgHero.title": [
@@ -1642,7 +1660,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "Válaszd ki a kérelem típusát, és add meg a neved."
+      "value": "Válassza az adattörlést vagy az adatai másolatát, és adja meg a nevét."
     }
   ],
   "orgSteps.fillTitle": [
@@ -1654,7 +1672,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "Kapcsold be az Okos nyomon követést, és e-mailt küldünk, amikor ideje emlékeztetőt vagy panaszt küldeni az adatvédelmi hatóságnak."
+      "value": "Kapcsolja be az Okos nyomon követést, és e-mailt küldünk, amikor ideje emlékeztetőt küldeni vagy panaszt tenni az adatvédelmi hatóságnál."
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1678,7 +1696,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "Annak érdekében, hogy biztosítsuk a szervezet kérelmednek megfelelő teljesítését, e-mailt küldünk neked, ha további lépésekre van szükség. Választhatsz, hogy emlékeztető e-mailt küldesz a szervezetnek, vagy jelented az ügyet a helyi adatvédelmi hatóságnál."
+      "value": "E-mailt küldünk, amikor ideje cselekedni. Ekkor Ön dönti el, hogy emlékeztetőt küld, vagy panaszt tesz az adatvédelmi hatóságnál."
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1686,7 +1704,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Ha ezt a lehetőséget választja, hozzájárul ahhoz, hogy feldolgozzuk és tároljuk a következő személyes adatokat: az e-mail-címe, a neve és a kérésének szövege. Az ezzel kapcsolatos minden személyes adatot automatikusan törlünk a rendszerünkből 120 napon belül, hacsak másképp nem rendelkezik, és mindig lehetősége van kérni az azonnali törlést. Ezt az információt automatikusan begyűjtjük úgy, hogy a kérésnél egy speciális e-mail-címet adunk hozzá a CC mezőhöz."
+          "value": "Ha az igent választja, hozzájárul, hogy eltároljuk az e-mail-címét, a nevét és a kérelem e-mailjeinek szövegét. Azért kapjuk meg őket, mert a kérelem e-mailjét másolatban (CC) elküldjük egy külön erre szolgáló címünkre. Mindezt 120 napon belül töröljük, hacsak mást nem kér, és Ön is bármikor törölheti."
         }
       ],
       "type": 8,
@@ -1696,19 +1714,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "Okos nyomon követés bekapcsolása"
+      "value": "Bekapcsolja az Okos nyomon követést?"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "Ha szeretnél, megadhatsz további olyan információkat (pl. felhasználónév, ügyfélazonosító vagy fiókszám), amelyek segítik a szervezetet abban, hogy megtalálja az adataidat a saját rendszerében. "
+      "value": "A felhasználónév, az ügyfélazonosító vagy a fiókszám segít a szervezetnek megtalálni az adatait. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Kérjük, ne add meg a jelszavadat vagy olyan személyes információt, amellyel a szervezet nem rendelkezik."
+          "value": "Soha ne adja meg a jelszavát, sem olyat, amit a szervezet még nem tud Önről."
         }
       ],
       "type": 8,
@@ -1718,13 +1736,13 @@
   "personalInfoForm.NoFollowUpLabel": [
     {
       "type": 0,
-      "value": "Nem, megoldom egyedül"
+      "value": "Nem, magam követem nyomon"
     }
   ],
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "Igen, küldjetek nekem e-mailt az utókövetési teendőkről"
+      "value": "Igen, küldjenek e-mailt, amikor ideje cselekedni"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1736,25 +1754,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "Kérjük, add meg a szervezet domainnevét (példa: google.co.uk vagy facebook.com)."
+      "value": "Csak a cím, például facebook.com."
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "A szervezet domainje"
+      "value": "A szervezet weboldala"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "A szervezet e-mail címe"
+      "value": "A szervezet adatvédelmi e-mail-címe"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "Kérjük, írd be annak a szervezetnek a nevét, amellyel kapcsolatba szeretnél lépni."
+      "value": "A szervezet, amelyet meg szeretne keresni."
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1766,7 +1784,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "Kérjük, add meg annak a személynek vagy részlegnek az e-mail címét, amely a GDPR-/CCPA-/adatvédelmi-/jogi kérelmek kezeléséért felelős. Ezeket az adatokat általában a szervezet weboldalán, az adatvédelmi tájékoztatóban, a felhasználási feltételekben vagy a kapcsolat menüpontban találhatod."
+      "value": "Az a cím, amely az adatvédelmi vagy jogi kérelmeket kezeli. Általában a szervezet adatvédelmi tájékoztatójában vagy a kapcsolat oldalán található."
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1778,19 +1796,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "Töltse ki az űrlapot a kérés e-mailjének létrehozásához, amelyet ezután áttekinthet és elküldhet."
+      "value": "Töltse ki az űrlapot. Az e-mailt átnézheti, mielőtt bármi elmenne."
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "További azonosító információk (nem kötelező)"
+      "value": "Egyéb, azonosítására szolgáló adatok (nem kötelező)"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "Ezt a szervezet arra használja majd, hogy azonosítsa személyedet."
+      "value": "A szervezet ez alapján keresi meg a fiókját."
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1802,13 +1820,13 @@
   "personalInfoForm.regulationType": [
     {
       "type": 0,
-      "value": "Szabályozás"
+      "value": "Törvény"
     }
   ],
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "Válasszon lakóhelye alapján szabályozást, hacsak nincs más nyomós oka másik szabályozás választására."
+      "value": "Azt válassza, amelyik a lakóhelyére vonatkozik, hacsak nincs oka másikat használni."
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1852,19 +1870,19 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "Kérjük, csak a domaint adja meg, például example.com"
+      "value": "Csak a weboldal címét adja meg, például example.com"
     }
   ],
   "personalInfoForm.validEmail": [
     {
       "type": 0,
-      "value": "Kérjük, adjon meg érvényes e-mail-címet."
+      "value": "Adjon meg érvényes e-mail-címet."
     }
   ],
   "pressIntro.title": [
     {
       "type": 0,
-      "value": "Megjelent itt"
+      "value": "Írtak rólunk"
     }
   ],
   "privacy.additionalPersonalData": [
@@ -2098,7 +2116,7 @@
   "request.description": [
     {
       "type": 0,
-      "value": "Tekintsd meg a részleteket egy "
+      "value": "A YourDigitalRights.org segítségével elküldött "
     },
     {
       "type": 1,
@@ -2106,19 +2124,19 @@
     },
     {
       "type": 0,
-      "value": " kérelemről, amelyet ezen az ingyenes szolgáltatáson keresztül nyújtottak be."
+      "value": " szerinti kérelem állapota."
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "A kérés e-mail dátuma:"
+      "value": "Kérelem elküldve"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "Eszkalációs e-mail dátuma:"
+      "value": "Panasz elküldve"
     }
   ],
   "request.details.header": [
@@ -2130,79 +2148,91 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "Eszkalációs e-mail elrejtése"
+      "value": "A panasz e-mailjének elrejtése"
     }
   ],
   "request.details.hide.reminder": [
     {
       "type": 0,
-      "value": "Emlékeztető e-mail elrejtése"
+      "value": "Az emlékeztető e-mailjének elrejtése"
     }
   ],
   "request.details.hide.request": [
     {
       "type": 0,
-      "value": "Kérő e-mail elrejtése"
+      "value": "A kérelem e-mailjének elrejtése"
     }
   ],
   "request.details.name": [
     {
       "type": 0,
-      "value": "A kérést kezdeményezte:"
+      "value": "Kérelmező"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "A kérés részletei jelenleg nem érhetők el, kérjük frissítse az oldalt, miután elküldte az e-mailt."
+      "value": "Még nincs mit megjeleníteni. Küldje el a kérelem e-mailjét, majd frissítse az oldalt."
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "Címzett:"
+      "value": "Címzett"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "Rendelet:"
+      "value": "Törvény"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "Emlékeztető e-mail dátuma:"
+      "value": "Emlékeztető elküldve"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "Címzett e-mail címe:"
+      "value": "Címzett (e-mail)"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "Eszkalációs e-mail megtekintése"
+      "value": "A panasz e-mailjének megjelenítése"
     }
   ],
   "request.details.show.reminder": [
     {
       "type": 0,
-      "value": "Emlékeztető e-mail megtekintése"
+      "value": "Az emlékeztető e-mailjének megjelenítése"
     }
   ],
   "request.details.show.request": [
     {
       "type": 0,
-      "value": "Kérő e-mail megtekintése"
+      "value": "A kérelem e-mailjének megjelenítése"
     }
   ],
   "request.details.type": [
     {
       "type": 0,
-      "value": "Kérés típusa:"
+      "value": "Kérelem típusa"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "Hozzáférés"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "Adattörlés"
     }
   ],
   "request.hero.declined": [
@@ -2213,15 +2243,23 @@
   ],
   "request.hero.declinedRequest": [
     {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " elutasította a kérését."
+      "value": " elutasította a kérelmét."
     }
   ],
   "request.hero.didNotReply": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
     {
       "type": 1,
       "value": "companyName"
@@ -2234,13 +2272,13 @@
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "Domain:"
+      "value": "Szervezet"
     }
   ],
   "request.hero.handledPartially": [
     {
       "type": 0,
-      "value": "Részben teljesítésre került"
+      "value": "Részben teljesítve"
     }
   ],
   "request.hero.handledRequest": [
@@ -2254,27 +2292,19 @@
     },
     {
       "type": 0,
-      "value": " sikeresen teljesítette a kérését."
+      "value": " megtette, amit kért."
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "Sikeresen teljesítve"
+      "value": "Teljesítve"
     }
   ],
-  "request.hero.header": [
+  "request.hero.headerAccess": [
     {
       "type": 0,
-      "value": "Az Ön "
-    },
-    {
-      "type": 1,
-      "value": "requestType"
-    },
-    {
-      "type": 0,
-      "value": " adatkérelme a(z) "
+      "value": "Az Ön hozzáférési kérelme a(z) "
     },
     {
       "type": 1,
@@ -2282,7 +2312,21 @@
     },
     {
       "type": 0,
-      "value": " számára"
+      "value": " felé"
+    }
+  ],
+  "request.hero.headerDeletion": [
+    {
+      "type": 0,
+      "value": "Az Ön adattörlési kérelme a(z) "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": " felé"
     }
   ],
   "request.hero.noReply": [
@@ -2302,7 +2346,7 @@
     },
     {
       "type": 0,
-      "value": " részben teljesítette a kérését."
+      "value": " a kért dolgok egy részét megtette."
     }
   ],
   "request.hero.reference": [
@@ -2314,25 +2358,39 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "Hivatkozás:"
+      "value": "Hivatkozási szám"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "Kérjük, küldje el a kérő e-mailt, majd frissítse ezt az oldalt."
+      "value": "Még nincs elküldve. Küldje el a kérelem e-mailjét, majd frissítse az oldalt."
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "Kérés állapota:"
+      "value": "Állapot"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 0,
+      "value": "Mit tett a(z) "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": "?"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "Bizonyos kivételes körülmények között a szervezet törvényesen megtagadhatja a kérésének teljesítését."
+      "value": "A törvény néhány esetben megengedi a szervezetnek az elutasítást."
     }
   ],
   "request.next.declineAPPI": [
@@ -5176,7 +5234,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "Ajánlás: továbbítsa kérelmét az illetékes "
+      "value": "Azt javasoljuk, hogy tegyen panaszt az adatvédelmi hatóságnál: "
     },
     {
       "type": 1,
@@ -5192,13 +5250,13 @@
     },
     {
       "type": 0,
-      "value": ") felé."
+      "value": ")."
     }
   ],
   "request.next.escalateToAuthorityPartial": [
     {
       "type": 0,
-      "value": "Ajánlás: ha úgy gondolja, hogy a "
+      "value": "Ha úgy gondolja, hogy a(z) "
     },
     {
       "type": 1,
@@ -5206,7 +5264,7 @@
     },
     {
       "type": 0,
-      "value": " maradéktalanul eleget kellett volna tegyen a kérésének, javasoljuk, hogy forduljon a "
+      "value": " mindent meg kellett volna tennie, amit kért, azt javasoljuk, hogy tegyen panaszt: "
     },
     {
       "type": 1,
@@ -5222,13 +5280,13 @@
     },
     {
       "type": 0,
-      "value": ") szervezethez."
+      "value": ")."
     }
   ],
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "A kérelmét továbbította a(z) "
+      "value": "A panasza a következő hatóságnál van: "
     },
     {
       "type": 1,
@@ -5244,13 +5302,13 @@
     },
     {
       "type": 0,
-      "value": ") részére, kérjük, folytassa közvetlenül velük a kommunikációt. Többet sajnos nem tehetünk az ügyben."
+      "value": "). Innentől velük egyeztessen közvetlenül. Ennél tovább mi nem tudunk segíteni."
     }
   ],
   "request.next.esclateButton": [
     {
       "type": 0,
-      "value": "Eszkalálás a(z) "
+      "value": "Panasz a(z) "
     },
     {
       "type": 1,
@@ -5264,7 +5322,7 @@
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "Tudjon meg többet ezekről a kivételekről"
+      "value": "Olvasson ezekről az esetekről"
     }
   ],
   "request.next.organizationsHaveXDays": [
@@ -5278,7 +5336,7 @@
     },
     {
       "type": 0,
-      "value": " szerint a szervezeteknek "
+      "value": " értelmében a szervezeteknek "
     },
     {
       "type": 1,
@@ -5286,43 +5344,43 @@
     },
     {
       "type": 0,
-      "value": " nap áll rendelkezésükre, hogy válaszoljanak a kérésére."
+      "value": " napjuk van válaszolni."
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "Küldjön emlékeztető e-mailt a szervezetnek"
+      "value": "Emlékeztető küldése"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "Kérjük, válasszon az alábbi lehetőségek közül:"
+      "value": "Lehetőségei:"
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "Ha további lépéseket kíván tenni, válasszon az alábbi lehetőségek közül:"
+      "value": "Ha többet szeretne tenni:"
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "Ha nem kíván várni, válasszon az alábbi lehetőségek közül:"
+      "value": "Ha nem szeretne várni:"
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "Ajánlás: küldjön emlékeztető e-mailt a szervezetnek."
+      "value": "Azt javasoljuk, hogy küldjön emlékeztetőt. A határidő lejárt."
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "Ajánlás: várjon, amíg eltelik "
+      "value": "Azt javasoljuk, hogy várjon. A szervezetnek még van ideje válaszolni a "
     },
     {
       "type": 1,
@@ -5330,13 +5388,13 @@
     },
     {
       "type": 0,
-      "value": " nap, hogy a vállalatnak legyen ideje feldolgozni a kérését."
+      "value": " napon belül."
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "Ajánlás: várjon, amíg "
+      "value": "Azt javasoljuk, hogy várjon. Adjon a szervezetnek az eredeti kérelem után "
     },
     {
       "type": 1,
@@ -5344,19 +5402,19 @@
     },
     {
       "type": 0,
-      "value": " nap eltelik a kérés elküldésének dátumától, hogy elegendő időt adjon a szervezetnek a kérés feldolgozására, az emlékeztető e-mail elküldését követően."
+      "value": " napot, hogy eleget tegyen az emlékeztetőnek."
     }
   ],
   "request.next.whatsNext": [
     {
       "type": 0,
-      "value": "Mi a következő lépés"
+      "value": "Mi a teendő most"
     }
   ],
   "request.success": [
     {
       "type": 0,
-      "value": "Gratulálunk, a(z) "
+      "value": "A(z) "
     },
     {
       "type": 1,
@@ -5364,13 +5422,13 @@
     },
     {
       "type": 0,
-      "value": " sikeresen eleget tett a kérésének. A személyes adatait 120 napon belül automatikusan töröljük erről a weboldalról, a kérelem eredeti dátumától számítva. Alternatív megoldásként "
+      "value": " megtette, amit kért. A kérelemmel kapcsolatban tárolt adatokat a küldés napjától számított 120 napon belül töröljük. Most is "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "itt azonnal törölheti"
+          "value": "törölheti őket"
         }
       ],
       "type": 8,
@@ -5378,13 +5436,13 @@
     },
     {
       "type": 0,
-      "value": " őket."
+      "value": "."
     }
   ],
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "Eszkalálja a kérését"
+      "value": "Panasz az adatvédelmi hatóságnál"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5408,13 +5466,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "A kérés idővonala"
+      "value": "Idővonal"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "Eszkalálás elküldve"
+      "value": "Panasz elküldve"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5611,7 +5669,7 @@
   "request.title": [
     {
       "type": 0,
-      "value": "Részletek az Ön "
+      "value": "Az Ön "
     },
     {
       "type": 1,
@@ -5619,31 +5677,31 @@
     },
     {
       "type": 0,
-      "value": " kéréséhez"
+      "value": " szerinti kérelme"
     }
   ],
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "További részletek"
+      "value": "Mi ment félre"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "Kérjük, magyarázza el, miért nem elégedett azzal, ahogyan a szervezet kezelte a kérését"
+      "value": "Írja le, miért nem elégedett azzal, ahogyan a szervezet kezelte a kérelmét."
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "Eszkalációs űrlap megnyitása"
+      "value": "A panaszűrlap megnyitása"
     }
   ],
   "requestEscalation.formDisclamer": [
     {
       "type": 0,
-      "value": "A kérelem továbbításához ki kell töltenie egy űrlapot a(z) "
+      "value": "A(z) "
     },
     {
       "type": 1,
@@ -5651,25 +5709,25 @@
     },
     {
       "type": 0,
-      "value": " weboldalán. Kattintson az alábbi gombra az űrlap új lapon való megnyitásához."
+      "value": " a weboldalán található űrlapon fogad panaszokat. A gomb új lapon nyitja meg."
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "Hely"
+      "value": "Lakóhelye"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "Kérjük, válassza ki a lakóhelyét"
+      "value": "Válassza ki a lakóhelyét"
     }
   ],
   "requestEscalation.phoneDisclamer": [
     {
       "type": 0,
-      "value": "Kérelme továbbvitele érdekében hívja fel a(z) "
+      "value": "A(z) "
     },
     {
       "type": 1,
@@ -5677,7 +5735,7 @@
     },
     {
       "type": 0,
-      "value": " szervezetet a(z) "
+      "value": " telefonon fogad panaszokat. Hívja a következő számot: "
     },
     {
       "type": 1,
@@ -5685,7 +5743,7 @@
     },
     {
       "type": 0,
-      "value": " számon."
+      "value": "."
     }
   ],
   "requestEscalation.submit": [
@@ -5703,13 +5761,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "Nem találod a szervezetet?"
+      "value": "Nem találja?"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "Kattints ide a hozzáadáshoz"
+      "value": "Adja hozzá Ön a szervezetet"
     }
   ],
   "sendEmailButton.choose": [
@@ -5721,25 +5779,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "E-mail szövegének vágólapra másolása"
+      "value": "Az e-mail szövegének másolása"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "Megnyitás az alapértelmezett levelezőprogramban"
+      "value": "Az Ön e-mail-alkalmazása"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "Megnyitás Gmailben"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "Megnyitás Yahoo Mailben"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -5876,43 +5934,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "Előzze meg az online fenyegetéseket, és vegye kézbe személyes adatait a Privacy Alerts segítségével! Hírlevelünkben szakértői tanácsokat, tippeket és trükköket kínálunk, hogy megvédhesse magát a digitális világban. Iratkozzon fel most, hogy naprakész és felkészült legyen!"
+      "value": "Hírlevelünk a személyes adatai védelméről: gyakorlati tanácsok, és hogy mit tegyen, ha valami megváltozik."
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "Iratkozzon fel a Privacy Alertsre!"
+      "value": "Iratkozzon fel a Privacy Alertsre"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "a vágólapra lett másolva, csak be kell illesztenie egy e-mailbe, áttekintenie, majd kattintania a Küldés gombra."
+      "value": "A hozzáférési kérelmét kimásoltuk. Illessze be egy új e-mailbe, olvassa át, és nyomja meg a Küldés gombot."
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "az e-mailnek meg kellett nyílnia a levelezőprogramjában, csak át kell néznie, és a Küldés gombra kattintania."
+      "value": "Az adattörlési kérelmét kimásoltuk. Illessze be egy új e-mailbe, olvassa át, és nyomja meg a Küldés gombot."
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "Köszönjük"
+      "value": "A kérelme készen áll a küldésre."
     }
   ],
   "thankyou.donation": [
     {
       "type": 0,
-      "value": "Segítsen nekünk ingyenesen tartani ezt a szolgáltatást azzal, hogy "
+      "value": "Köszönjük, hogy a YourDigitalRights.org szolgáltatást használja. Ingyenes, mert az emberek adományoznak. Ha segített, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "adományt tesz"
+          "value": "adakozzon"
         }
       ],
       "type": 8,
@@ -5920,7 +5978,19 @@
     },
     {
       "type": 0,
-      "value": ", ezzel támogatva hosszú távú pénzügyi stabilitásunkat és függetlenségünket."
+      "value": "."
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "A hozzáférési kérelme megnyílt az e-mail-alkalmazásában. Olvassa át, és nyomja meg a Küldés gombot. Még semmi nem ment el."
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "Az adattörlési kérelme megnyílt az e-mail-alkalmazásában. Olvassa át, és nyomja meg a Küldés gombot. Még semmi nem ment el."
     }
   ],
   "thankyou.findCompany": [
@@ -5932,39 +6002,59 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "A szervezeteknek "
+      "value": "A szervezetnek "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "one": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " napja"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " napja"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " áll rendelkezésükre a teljesítéshez, és további információkat kérhetnek a személyazonosság igazolása érdekében."
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "Hozzáférési kérelem"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "Törlési kérelem"
+      "value": " van a teljesítésre. Előbb kérheti, hogy igazolja a személyazonosságát."
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "Köszönjük"
+      "value": "A kérelme készen áll"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "Köszönjük!"
+      "value": "Még egy lépés: nyomja meg a Küldés gombot"
     }
   ]
 }

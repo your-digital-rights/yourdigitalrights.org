@@ -11,7 +11,7 @@ const Timeline = ({ requestItem, days }) => {
         <h2 className="report-title px-0">
           <FormattedMessage
             id="request.timeline.requestTimeline"
-            defaultMessage="Your request timeline"
+            defaultMessage="Timeline"
           />
         </h2>
         {sent && (
@@ -31,12 +31,12 @@ const Timeline = ({ requestItem, days }) => {
         )}
         <ol className="grid grid-cols-3 gap-4 text-left [&>li:nth-child(2)]:text-center [&>li:nth-child(3)]:text-right">
           {typeof requestItem.requestEmailSentAt === 'undefined' && (
-            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
+            <li className="min-w-0 hyphens-auto break-words border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
               <FormattedMessage id="request.timeline.requestNotSent" defaultMessage="Request not sent" />
             </li> 
           )}
           {typeof requestItem.requestEmailSentAt !== 'undefined' && (
-          <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
+          <li className="min-w-0 hyphens-auto break-words border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
             <FormattedMessage id="request.timeline.requestSent" defaultMessage="Request sent" />
             <br />
             <FormattedMessage 
@@ -47,7 +47,7 @@ const Timeline = ({ requestItem, days }) => {
           </li>
           )}
           {typeof days.sinceReminder === 'number' && (
-            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
+            <li className="min-w-0 hyphens-auto break-words border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
                             <FormattedMessage 
                 id="request.timeline.reminderSent" 
                 defaultMessage="Reminder sent" 
@@ -61,7 +61,7 @@ const Timeline = ({ requestItem, days }) => {
             </li>
           )}
           {typeof days.sinceReminder !== 'number' && days.toReminder >= 0 && (
-            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
+            <li className="min-w-0 hyphens-auto break-words border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
                             <FormattedMessage 
                 id="request.timeline.sendReminder" 
                 defaultMessage="Send a reminder"
@@ -75,7 +75,7 @@ const Timeline = ({ requestItem, days }) => {
             </li>
           )}
           {typeof days.sinceReminder !== 'number' && days.toReminder < 0 && (
-            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
+            <li className="min-w-0 hyphens-auto break-words border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
                             <FormattedMessage 
                 id="request.timeline.sendReminder" 
                 defaultMessage="Send a reminder"
@@ -83,10 +83,10 @@ const Timeline = ({ requestItem, days }) => {
             </li>
           )}          
           {typeof days.sinceEscalation === 'number' && (
-            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
+            <li className="min-w-0 hyphens-auto break-words border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
               <FormattedMessage 
                 id="request.timeline.sendEscalation" 
-                defaultMessage="Escalation sent" 
+                defaultMessage="Complaint sent" 
               />
               <br />
               <FormattedMessage 
@@ -97,10 +97,10 @@ const Timeline = ({ requestItem, days }) => {
             </li>
           )}
           {typeof days.sinceEscalation !== 'number' && days.toEscalation >= 0 && (
-            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
+            <li className="min-w-0 hyphens-auto break-words border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
               <FormattedMessage 
                 id="request.timeline.esclateTo" 
-                defaultMessage="Escalate your request" 
+                defaultMessage="Complain to the regulator" 
               />
               <br />
               <FormattedMessage 
@@ -111,10 +111,10 @@ const Timeline = ({ requestItem, days }) => {
             </li>
           )}
           {typeof days.sinceEscalation !== 'number' && days.toEscalation < 0 && (
-            <li className="border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
+            <li className="min-w-0 hyphens-auto break-words border-t border-rule pt-3 text-[0.9375rem] leading-snug text-ink-2 first:font-bold first:text-ink">
               <FormattedMessage 
                 id="request.timeline.esclateTo" 
-                defaultMessage="Escalate your request" 
+                defaultMessage="Complain to the regulator" 
               />
             </li>
           )}          

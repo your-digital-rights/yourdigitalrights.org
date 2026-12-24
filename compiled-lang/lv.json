@@ -231,52 +231,10 @@
       "value": "Vēlamies pateikties šīm organizācijām, kas atbalsta mūsu atvērtā koda darbu, nodrošinot savus pakalpojumus bez maksas vai ar atlaidi:"
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410 000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "Datu pieprasījumi, kas nosūtīti organizācijām visā pasaulē"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1 800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "Sūdzības, kas iesniegtas uzraudzības iestādēs"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41 000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "Uzņēmumi mūsu datubāzē"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1 000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "Datu brokeri, kurus uzrauga DataBrokersWatch.org"
     }
   ],
   "about.supportText": [
@@ -342,31 +300,31 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "E-pasts:"
+      "value": "E-pasts privātuma jautājumiem"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "Dibināts:"
+      "value": "Dibināta"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "Galvenais birojs:"
+      "value": "Galvenais birojs"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "Nozare:"
+      "value": "Nozare"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
       "type": 0,
-      "value": "Skatīt "
+      "value": "Izlasiet organizācijas "
     },
     {
       "type": 1,
@@ -380,7 +338,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Privātuma politiku"
+          "value": "privātuma politiku"
         }
       ],
       "type": 8,
@@ -390,13 +348,13 @@
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "Uzņēmuma specializācijas jomas:"
+      "value": "Specializācija"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "Uzņēmuma veids:"
+      "value": "Veids"
     }
   ],
   "contribute.creadit": [
@@ -550,25 +508,25 @@
   "deletePII.deleteAllPII": [
     {
       "type": 0,
-      "value": "Visi pieprasījumi"
+      "value": "Visi mani pieprasījumi"
     }
   ],
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "Šis pieprasījums"
+      "value": "Tikai šis pieprasījums"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "Mēs sekmīgi esam dzēsuši personiskos datus, kas saistīti ar visiem jūsu pieprasījumiem."
+      "value": "Gatavs. Mēs izdzēsām datus, kas mums bija par visiem jūsu pieprasījumiem."
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "Mēs sekmīgi esam dzēsuši personiskos datus, kas saistīti ar šo pieprasījumu."
+      "value": "Gatavs. Mēs izdzēsām datus, kas mums bija par šo pieprasījumu."
     }
   ],
   "deletePII.heading": [
@@ -580,7 +538,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "Jūsu personas dati tiks automātiski dzēsti 120 dienas pēc pieprasījuma iesniegšanas, tomēr jūs varat izvēlēties tos dzēst jau tagad. Vai vēlaties dzēst datus, kas saistīti ar šo pieprasījumu (atsauce: "
+      "value": "Datus par pieprasījumu mēs dzēšam 120 dienas pēc tā nosūtīšanas. Varat tos izdzēst jau tagad. Vai izdzēst datus tikai par šo pieprasījumu ("
     },
     {
       "type": 1,
@@ -588,7 +546,7 @@
     },
     {
       "type": 0,
-      "value": "), vai arī visus savus pieprasījumus?"
+      "value": ") vai par visiem jūsu pieprasījumiem?"
     }
   ],
   "deletemydata.description": [
@@ -854,25 +812,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "YourDigitalRights.org ir bezmaksas pakalpojums, kas palīdz jums atgūt kontroli pār savu tiešsaistes privātumu, atvieglojot organizāciju iesniegto lūgumu dzēst vai sniegt jūsu rīcībā esošo personisko informāciju. Mēs to panākam, automatizējot procesu, kas aprakstīts spēcīgos datu aizsardzības likumos, kas piešķir jums tiesības dzēst vai piekļūt saviem datiem. Papildus pieprasījumu nosūtīšanai organizācijām, mēs varam palīdzēt nodrošināt, ka pieprasījumi tiek atrisināti jūsu labā."
+      "value": "Bezmaksas pakalpojums, kas palīdz panākt, lai organizācijas izdzēš jūsu personas datus vai nosūta jums to kopiju. Datu aizsardzības likumi dod jums abas šīs tiesības. Mēs uzrakstām pieprasījumu jūsu vietā un varam palīdzēt tālākās darbībās, ja organizācija prasību neizpilda."
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "Lūdzu, ņemiet vērā, ka mēs nevaram sniegt personisku atbalstu saistībā ar konkrētiem datu pieprasījumiem vai jūsu pieredzi ar kādu noteiktu organizāciju. Mēs saprotam, ka dažos gadījumos organizācijas var būt diezgan kaitinošas, taču diemžēl mēs nevaram palīdzēt un neatbildēsim uz šādiem e-pastiem."
+      "value": "Mēs nevaram palīdzēt ar atsevišķiem pieprasījumiem vai konkrētu organizāciju, un uz šādām vēstulēm neatbildam."
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "Visu citu pieprasījumu gadījumā, lūdzu, sazinieties ar mums, izmantojot "
+      "value": "Visos citos jautājumos "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "e-pastu"
+          "value": "rakstiet mums"
         }
       ],
       "type": 8,
@@ -886,19 +844,15 @@
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "Jā, lūdzu!"
+      "value": "Jā."
     }
   ],
   "faq.body.contribute.2": [
     {
-      "type": 0,
-      "value": "Mēs paļaujamies uz "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "ziedojumiem"
+          "value": "Ziedojumi"
         }
       ],
       "type": 8,
@@ -906,19 +860,19 @@
     },
     {
       "type": 0,
-      "value": ", lai nodrošinātu mūsu ilgtermiņa finansiālo stabilitāti un neatkarību. Jūs varat sniegt savu ieguldījumu šeit."
+      "value": " palīdz pakalpojumam palikt bezmaksas un neatkarīgam."
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "Lūdzu, skatiet informāciju "
+      "value": "Ja vēlaties ziņot par kļūdu, palīdzēt veidot pakalpojumu vai izmantot to pētniecībai, skatiet "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "šajā lapā"
+          "value": "sadaļu par piedalīšanos"
         }
       ],
       "type": 8,
@@ -926,43 +880,43 @@
     },
     {
       "type": 0,
-      "value": ", ja vēlaties ziņot par kļūdu, atbalstīt izstrādi vai veikt pētījumus."
+      "value": "."
     }
   ],
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "Datu aizsardzības likumi aizsargā indivīdus attiecībā uz viņu personiskās informācijas apstrādi organizācijās. Tie definē organizāciju atbildību, apstrādājot personisko informāciju, un piešķir indivīdiem noteiktas tiesības attiecībā uz viņu datiem. Daudzās valstīs ir pieņemti datu aizsardzības likumi; daži no tiem nodrošina plašāku aizsardzību nekā citi."
+      "value": "Likumi, kas nosaka, kā organizācijām jārīkojas ar jūsu personas datiem, un dod jums tiesības uz tiem, piemēram, tiesības tos dzēst vai saņemt to kopiju. Šādi likumi ir daudzās valstīs. Vieni aizsargā labāk nekā otri."
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "Datu aizsardzības likumi paredz dažādus eskalācijas mehānismus šādiem gadījumiem, tostarp iespēju iesniegt sūdzību valsts uzraudzības iestādē vai vērsties tiesā pret organizāciju (to sauc par privātpersonas tiesību aizsardzības iespēju)."
+      "value": "Varat sūdzēties valsts datu aizsardzības iestādei, un dažviet arī vērsties tiesā pret organizāciju."
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "Ja tas šķiet sarežģīti, neuztraucieties; mēs varam palīdzēt. Iesniedzot datu pieprasījumu, izmantojot šo pakalpojumu, aktivizējiet \"Viedo sekošanas atbalstu\", lai saņemtu personalizētus norādījumus par turpmāko rīcību gadījumā, ja organizācija nav izpildījusi jūsu pieprasījumu. Mēs palīdzēsim jums sazināties ar organizāciju un, ja nepieciešams, eskalēt jautājumu valsts uzraudzības iestādē."
+      "value": "Ar pirmo mēs varam palīdzēt. Nosūtot pieprasījumu, ieslēdziet viedo turpinājumu, un mēs nosūtīsim e-pastu, kad pienāks laiks atgādinājumam vai sūdzībai, un palīdzēsim to iesniegt."
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "Pēc organizācijas izvēles un īsas veidlapas aizpildīšanas mēs ģenerēsim pieprasījuma e-pastu izvēlētajai organizācijai. E-pasts atvērsies jūsu e-pasta lietotnē, lai jūs to varētu pārskatīt un nosūtīt. Papildus tam mēs varam ar jums sazināties neilgu laiku pēc pieprasījuma nosūtīšanas, lai pārliecinātos, ka pieprasījums tiek atrisināts jums labvēlīgi. Tas var ietvert atgādinājuma e-pastu nosūtīšanu organizācijai vai eskalāciju valsts uzraudzības iestādē."
+      "value": "Izvēlieties organizāciju un aizpildiet īsu veidlapu. Mēs uzrakstām pieprasījuma e-pastu šai organizācijai, un tas atveras jūsu e-pasta lietotnē, lai jūs to pārskatītu un nosūtītu. Ja ieslēdzat viedo turpinājumu, mēs nosūtām e-pastu, kad pienāk laiks atgādinājumam vai sūdzībai datu aizsardzības iestādei."
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "Mēs vēlētos atbalstīt visus datu aizsardzības likumus, kas nodrošina indivīdiem tiesības piekļūt viņu personiskajai informācijai un to dzēst. Lūdzu, "
+      "value": "Mēs cenšamies atbalstīt katru likumu, kas dod cilvēkiem tiesības dzēst savus datus vai saņemt to kopiju. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "sazinieties ar mums"
+          "value": "Sazinieties ar mums"
         }
       ],
       "type": 8,
@@ -970,55 +924,51 @@
     },
     {
       "type": 0,
-      "value": ", ja vēlaties, lai mēs pievienotu atbalstu kādai konkrētai regulai."
+      "value": ", lai pieprasītu kādu no tiem."
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "Datu aizsardzības likumi dažos izņēmuma gadījumos ļauj organizācijām atteikt jūsu personas informācijas dzēšanu. Šeit ir daži vispārīgi piemēri, taču jums vajadzētu izlasīt konkrēto likumu, kas uz jums attiecas, lai iegūtu detalizētu informāciju:"
+      "value": "Dažreiz. Likumi ļauj organizācijai noraidīt dzēšanas pieprasījumu dažos gadījumos. Pārbaudiet likumu, kas attiecas uz jums. Biežākie piemēri:"
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "Ja organizācijai ir juridisks pienākums saglabāt jūsu datus (piemēram, finanšu iestādēm ir jāsaglabā jūsu darījumu uzskaites, lai ievērotu naudas atmazgāšanas novēršanas noteikumus)"
+      "value": "Likums prasa datus saglabāt, piemēram, bankas darījumu ierakstus."
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "Ja jūsu datu saglabāšana ir nepieciešama vārda un informācijas brīvības apsvērumu dēļ (tas ietver žurnālistiku un akadēmiskas, mākslinieciskas, kā arī literāras vajadzības)"
+      "value": "Vārda brīvība un informācijas brīvība, tostarp žurnālistika, pētniecība, māksla un literatūra."
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "Ja jūsu datu saglabāšana ir nepieciešama sabiedrības veselības apsvērumu dēļ"
+      "value": "Sabiedrības veselība."
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "Ja jūsu datu saglabāšana ir nepieciešama juridisko prasību noteikšanai, īstenošanai vai aizstāvēšanai"
+      "value": "Juridiska prasība, kurai organizācijai vajadzīgi dati."
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "Ja jūsu datu dzēšana kaitētu zinātniskai vai vēsturiskai pētniecībai vai arhivēšanai, kas ir sabiedrības interesēs"
+      "value": "Pētniecība vai arhivēšana sabiedrības interesēs, ko dzēšana apdraudētu."
     }
   ],
   "faq.body.regulations.1": [
     {
-      "type": 0,
-      "value": "Lūdzu, "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "sazinieties ar mums"
+          "value": "Sazinieties ar mums"
         }
       ],
       "type": 8,
@@ -1026,19 +976,62 @@
     },
     {
       "type": 0,
-      "value": ", ja vēlaties palīdzēt mums ieviest papildu regulu atbalstu."
+      "value": ", ja vēlaties palīdzēt pievienot vēl kādu likumu."
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " diena"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dienas"
+            }
+          ]
+        },
+        "zero": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dienu"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
     {
       "type": 0,
-      "value": "Atrašanās vieta"
+      "value": "Kur"
     }
   ],
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "Pilns vārds"
+      "value": "Likums"
     }
   ],
   "faq.body.regulations.short-name": [
@@ -1056,7 +1049,7 @@
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "Mēs atbalstām divu veidu pieprasījumus:"
+      "value": "Divi veidi:"
     }
   ],
   "faq.body.requests.1.1": [
@@ -1064,7 +1057,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Datu dzēšanas pieprasījumi"
+          "value": "Dzēšanas pieprasījums"
         }
       ],
       "type": 8,
@@ -1072,7 +1065,7 @@
     },
     {
       "type": 0,
-      "value": " (zināmi arī kā dzēšanas pieprasījumi vai tiesības tikt aizmirstam) ļauj jums lūgt organizācijai dzēst jūsu personas informāciju."
+      "value": " (to sauc arī par tiesībām tikt aizmirstam) lūdz organizācijai izdzēst jūsu personas datus."
     }
   ],
   "faq.body.requests.1.2": [
@@ -1080,7 +1073,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Piekļuves pieprasījumi"
+          "value": "Piekļuves pieprasījums"
         }
       ],
       "type": 8,
@@ -1088,14 +1081,10 @@
     },
     {
       "type": 0,
-      "value": " (tiek dēvēti arī par Subjekta piekļuves pieprasījumiem jeb SAR) ļauj jums lūgt organizācijai sniegt jūsu personas datu kopiju."
+      "value": " (to sauc arī par datu subjekta piekļuves pieprasījumu) lūdz organizācijai nosūtīt jūsu personas datu kopiju."
     }
   ],
   "faq.body.trust.1": [
-    {
-      "type": 0,
-      "value": "Mēs esam reģistrēta bezpeļņas organizācija ar nosaukumu "
-    },
     {
       "children": [
         {
@@ -1108,13 +1097,13 @@
     },
     {
       "type": 0,
-      "value": ". Mēs ticam caurspīdīgumam, tāpēc šī pakalpojuma avota kods ir "
+      "value": ", reģistrēta bezpeļņas organizācija. Kods ir "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "atvērtā koda"
+          "value": "atvērtā pirmkoda"
         }
       ],
       "type": 8,
@@ -1122,13 +1111,13 @@
     },
     {
       "type": 0,
-      "value": ". Kopš 2022. gada oktobra mēs esam palīdzējuši cilvēkiem iesniegt vairāk nekā 100 000 pieprasījumu dažādām organizācijām."
+      "value": ", tāpēc ikviens var pārbaudīt, ko tas dara. Ar to nosūtīti vairāk nekā 410 000 pieprasījumu."
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "Mēs esam neatkarīgi, nepārdodam jūsu personas informāciju un neesam saistīti ar nevienu no organizācijām, kurām mēs palīdzam jums nosūtīt datu pieprasījumus. Tāpat mēs šīm organizācijām nesniedzam nekādus pakalpojumus. Visbeidzot, mūsu darbību finansē jūsu "
+      "value": "Mēs esam neatkarīgi: mums nav sakaru ar organizācijām, kurām rakstāt, mēs tām neko nepārdodam un nekad nepārdodam personas datus. Mūs finansē "
     },
     {
       "children": [
@@ -1148,13 +1137,13 @@
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "Mēs esam izveidojuši šo pakalpojumu tā, lai pēc noklusējuma mums nebūtu jāievāc nekādi jūsu personas dati. Ja atsevišķas izvēles funkcijas prasa sniegt personas informāciju, mēs šo informāciju dzēšam pēc 120 dienām. Plašāku informāciju skatiet mūsu "
+      "value": "Pēc noklusējuma pakalpojums nevāc personas datus. Ja ieslēdzat viedo turpinājumu, mēs glabājam to, kas tam nepieciešams, un dzēšam pēc 120 dienām. Skatiet mūsu "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "privātuma politikā"
+          "value": "privātuma politiku"
         }
       ],
       "type": 8,
@@ -1168,19 +1157,19 @@
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "Datu aizsardzības likumi prasa organizācijām pārbaudīt pieprasījuma iesniedzēja identitāti, lai novērstu krāpniecību. Lielākā daļa likumu arī nosaka, ka pārbaudes metodei jābūt samērīgai ar pieprasīto datu veidu. Piemēram, ja jūs pieprasāt sava ziņojumu vēstures kopiju parastā interneta forumā, pietiek ar vienkāršu pārbaudi, vai jums pieder e-pasta adrese, kas saistīta ar jūsu kontu. Savukārt, ja jūs pieprasāt savu darījumu vēsturi no finanšu iestādes, tai ir tiesības lūgt papildu informāciju, piemēram, personas apliecību un adreses apliecinājumu."
+      "value": "Jā. Organizācijām jāpārbauda, vai pieprasījums tiešām nāk no jums. Lielākā daļa likumu paredz, ka pārbaudei jāatbilst datiem: foruma kontam pietiek ar e-pasta adreses apstiprināšanu, bet banka pamatoti var prasīt personu apliecinošu dokumentu ar fotogrāfiju."
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "Vairumā gadījumu pietiek ar vienkāršu pārbaudi, ka jūs esat kontam piesaistītās e-pasta adreses īpašnieks. Kad izmantojat šo pakalpojumu, lai nosūtītu pieprasījumu, no jūsu e-pasta lietotnes tiek nosūtīts e-pasts, kas nodrošina šo pamata pārbaudi."
+      "value": "Jūsu pieprasījums tiek sūtīts no jūsu e-pasta, un tas jau dod šādu pamata apliecinājumu."
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "Lai vēl labāk aizsargātu jūsu personisko informāciju, pieprasījumi, ko sagatavojam jūsu vārdā, skaidri aizliedz organizācijām izmantot pieprasījumā iekļauto personisko informāciju jebkādiem citiem mērķiem, izņemot pieprasījuma izpildi."
+      "value": "Pieprasījumā, ko mēs uzrakstām, organizācijai arī aizliegts izmantot jūsu nosūtīto informāciju citam nolūkam, kā vien pieprasījuma izskatīšanai."
     }
   ],
   "faq.heading.YDR": [
@@ -1192,13 +1181,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "Man ir vēl viens jautājums, kā es varu ar jums sazināties?"
+      "value": "Kā ar jums sazināties?"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "Šis pakalpojums ir lielisks. Vai varu palīdzēt?"
+      "value": "Vai varu palīdzēt?"
     }
   ],
   "faq.heading.data-protection": [
@@ -1210,7 +1199,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "Ko darīt, ja organizācija neizpilda manu pieprasījumu pilnībā?"
+      "value": "Ko darīt, ja organizācija ignorē vai noraida manu pieprasījumu?"
     }
   ],
   "faq.heading.how": [
@@ -1234,31 +1223,31 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "Kuras valstis, štati vai tiesiskais regulējums tiek atbalstīts?"
+      "value": "Kurus likumus jūs atbalstāt?"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "Kādus pieprasījumus es varu iesniegt, izmantojot šo pakalpojumu?"
+      "value": "Ko es varu pieprasīt?"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "Kas nodrošina šo pakalpojumu? Vai varu jums uzticēties?"
+      "value": "Kas to vada, un vai tam var uzticēties?"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "Kāda organizācija man lūdz sniegt papildu personas informāciju, lai pārbaudītu manu identitāti. Vai tas ir likumīgi? Vai viņi drīkst šo informāciju izmantot citiem nolūkiem?"
+      "value": "Organizācija lūdza apliecināt, kas es esmu. Vai tas ir atļauts?"
     }
   ],
   "faq.title": [
     {
       "type": 0,
-      "value": "Biežāk uzdotie jautājumi"
+      "value": "Jautājumi un atbildes"
     }
   ],
   "footer.disclaimer": [
@@ -1322,7 +1311,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "Palūdziet organizācijām dzēst jūsu kontu vai sniegt jūsu personas datu kopiju."
+      "value": "Izdzēsiet savu kontu vai saņemiet savu datu kopiju no jebkuras organizācijas."
     }
   ],
   "hero.heading": [
@@ -1334,19 +1323,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "Daudzas organizācijas vāc un pārdod jūsu personas datus, nereti bez jūsu piekrišanas. Izmantojiet šo bezmaksas pakalpojumu, lai nosūtītu tām datu dzēšanas vai piekļuves pieprasījumu. Sāciet, meklējot organizāciju zemāk."
+      "value": "Bezmaksas, un to vada bezpeļņas organizācija. Atrodiet organizāciju, aizpildiet īsu veidlapu un nosūtiet juridiski saistošu pieprasījumu no sava e-pasta."
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "sūdzības iesniegtas datu aizsardzības iestādēm"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "atbalstīti datu aizsardzības likumi"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "organizācijas, kurām varat rakstīt"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "pieprasījumi nosūtīti organizācijām"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "Skaitļos"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "izmantojot mūsu viedo turpinājuma palīgu, lai palīdzētu nodrošināt jūsu pieprasījuma izpildi un pat palīdzētu jums iesniegt sūdzību attiecīgajai valsts uzraudzības iestādei."
+      "value": "Ieslēdziet viedo turpinājumu, un mēs nosūtīsim e-pastu, kad pienāks laiks atgādinājumam vai sūdzībai datu aizsardzības iestādei."
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "Turpinājums"
+      "value": "Sekojiet līdzi."
     }
   ],
   "howItWorks.imgAlt": [
@@ -1358,25 +1377,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "organizācijai, izmantojot meklēšanas lodziņu šīs lapas augšpusē."
+      "value": "Atrodiet organizāciju, kuras rīcībā ir jūsu dati."
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "Meklēt"
+      "value": "Meklējiet."
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "organizācijai pieprasīt jūsu datu dzēšanu vai kopijas sniegšanu."
+      "value": "Aizpildiet īsu veidlapu. Mēs uzrakstām juridisko pieprasījumu, un tas atveras jūsu e-pastā, gatavs sūtīšanai."
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "Sūtīt"
+      "value": "Sūtiet."
     }
   ],
   "howItWorks.title": [
@@ -1386,10 +1405,6 @@
     }
   ],
   "howItWorks.whyBody": [
-    {
-      "type": 0,
-      "value": "Mēs esam reģistrēta labdarības organizācija ar nosaukumu "
-    },
     {
       "children": [
         {
@@ -1402,7 +1417,7 @@
     },
     {
       "type": 0,
-      "value": ". Mēs izveidojām šo pakalpojumu, jo uzskatām, ka privātumam ir nozīme un ka tiesību uz privātumu īstenošana ir jāpadara vienkārša un bez maksas. Mēs nevācam un nepārdodam personas datus. Pakalpojumu finansē tā veidotāji un jūsu "
+      "value": ", reģistrēta bezpeļņas organizācija. Pakalpojums ir bezmaksas un ar atvērto pirmkodu, un to finansē "
     },
     {
       "children": [
@@ -1416,31 +1431,31 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ". Jūsu pieprasījums tiek sūtīts no jūsu e-pasta, tāpēc mēs to neredzam, ja vien neieslēdzat viedo turpinājumu."
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "Kāpēc mums uzticēties?"
+      "value": "Kas to vada"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "Datu aizsardzības likumi uzliek organizācijām pienākumu pēc pieprasījuma dzēst jūsu datus vai sniegt jums to kopiju. Organizācijām ir noteikts īss termiņš, kurā jāizpilda pieprasījums, pretējā gadījumā tās var saskarties ar lieliem naudas sodiem. Mūsu misija ir padarīt jūsu tiesību īstenošanu vienkāršu."
+      "value": "Datu aizsardzības likumi prasa organizācijām dzēst jūsu datus vai sniegt jums to kopiju, kad to lūdzat. Tām ir noteikts dienu skaits, lai prasību izpildītu, un neizpildes gadījumā var piemērot naudas sodu."
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "Jums ir tiesības uz privātumu!"
+      "value": "Likums ir jūsu pusē"
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "Dzēsiet savu kontu vai pieprasiet piekļuvi personas datiem, kas par jums ir organizācijām, izmantojot šo bezmaksas pakalpojumu."
+      "value": "Izdzēsiet savu kontu vai saņemiet savu personas datu kopiju no jebkuras organizācijas. Bezmaksas, no bezpeļņas organizācijas."
     }
   ],
   "nav.about": [
@@ -1465,12 +1480,6 @@
     {
       "type": 0,
       "value": "Sniegt ieguldījumu"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "Datu brokeri"
     }
   ],
   "nav.donate": [
@@ -1536,7 +1545,7 @@
   "org.descriptionExistingOrg": [
     {
       "type": 0,
-      "value": "Pieprasiet konta dzēšanu vai jūsu personas datu kopiju no "
+      "value": "Nosūtiet organizācijai "
     },
     {
       "type": 1,
@@ -1544,7 +1553,7 @@
     },
     {
       "type": 0,
-      "value": " ātri un vienkārši."
+      "value": " juridiski saistošu pieprasījumu dzēst jūsu kontu vai nosūtīt jums datu kopiju. Bezmaksas, no bezpeļņas organizācijas."
     }
   ],
   "org.titleExistingOrg": [
@@ -1586,7 +1595,7 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "Nosūtiet datu dzēšanas vai piekļuves pieprasījumu."
+      "value": "Nosūtiet dzēšanas vai piekļuves pieprasījumu jebkurai organizācijai."
     }
   ],
   "orgHero.subTitle2": [
@@ -1600,13 +1609,13 @@
     },
     {
       "type": 0,
-      "value": " datu dzēšanas vai piekļuves pieprasījumu, izmantojot šo bezmaksas un neatkarīgo pakalpojumu."
+      "value": " juridiski saistošu pieprasījumu no sava e-pasta. Bezmaksas, neatkarīgi, un to vada bezpeļņas organizācija."
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "Panāciet, lai organizācijas dzēš jūsu personas datus vai nosūta jums to kopiju, izmantojot šo bezmaksas un neatkarīgo pakalpojumu."
+      "value": "Pievienojiet organizācijas datus zemāk, un mēs uzrakstīsim pieprasījumu. Bezmaksas, neatkarīgi, un to vada bezpeļņas organizācija."
     }
   ],
   "orgHero.title": [
@@ -1626,7 +1635,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "Izvēlieties pieprasījuma veidu un ievadiet savu vārdu."
+      "value": "Izvēlieties dzēšanu vai savu datu kopiju un pievienojiet savu vārdu."
     }
   ],
   "orgSteps.fillTitle": [
@@ -1638,7 +1647,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "Ieslēdziet viedo turpinājuma palīdzību, un mēs jums nosūtīsim e-pastu, kad būs laiks sūtīt atgādinājumu vai sūdzību datu aizsardzības iestādei."
+      "value": "Ieslēdziet viedo turpinājumu, un mēs nosūtīsim e-pastu, kad pienāks laiks atgādinājumam vai sūdzībai datu aizsardzības iestādei."
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1662,7 +1671,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "Lai nodrošinātu, ka organizācija izpilda jūsu pieprasījumu, mēs jums nosūtīsim e-pastu, kad pienāks laiks veikt turpmākās darbības. Jums būs iespēja nosūtīt organizācijai atgādinājuma e-pastu vai vērsties vietējā datu aizsardzības iestādē."
+      "value": "Mēs nosūtām e-pastu, kad pienācis laiks rīkoties. Tad jūs izvēlaties, vai sūtīt atgādinājumu, vai iesniegt sūdzību datu aizsardzības iestādei."
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1670,7 +1679,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Izvēloties šo opciju, jūs piekrītat, ka mēs apstrādājam un glabājam šādu personisko informāciju: jūsu e-pasta adresi, vārdu un jūsu pieprasījuma e-pastu saturu. Visa ar šo pieprasījumu saistītā personiskā informācija tiks automātiski dzēsta no mūsu sistēmām 120 dienu laikā, ja vien nenorādīsiet citādi, un jūs vienmēr varat pieprasīt šos datus nekavējoties dzēst. Mēs apkopojam šo informāciju automātiski, pievienojot īpašu e-pasta adresi pieprasījuma e-pasta CC laukā."
+          "value": "Ja izvēlaties Jā, jūs piekrītat, ka mēs glabājam jūsu e-pasta adresi, vārdu un pieprasījuma e-pastu tekstu. Mēs tos saņemam, jo pieprasījuma e-pasts tiek nosūtīts arī kā kopija (CC) uz mūsu īpašu adresi. Mēs visu izdzēšam 120 dienu laikā, ja vien nepasakāt citādi, un arī jūs paši to varat izdzēst jebkurā laikā."
         }
       ],
       "type": 8,
@@ -1680,19 +1689,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "Ieslēgt viedo turpinājuma palīdzību"
+      "value": "Ieslēgt viedo turpinājumu?"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "Pēc izvēles norādiet jebkādu papildu informāciju, kas palīdzēs organizācijai atrast jūsu datus viņu informācijas sistēmās, piemēram, lietotājvārdu, klienta ID vai konta numuru. "
+      "value": "Lietotājvārds, klienta ID vai konta numurs palīdz organizācijai atrast jūsu datus. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Lūdzu, nesniedziet savu paroli vai jebkādu personīgu informāciju, kas organizācijai jau nav zināma."
+          "value": "Nekad nenorādiet savu paroli vai ko citu, ko organizācija par jums vēl nezina."
         }
       ],
       "type": 8,
@@ -1702,13 +1711,13 @@
   "personalInfoForm.NoFollowUpLabel": [
     {
       "type": 0,
-      "value": "Nē, es varu tikt galā pats"
+      "value": "Nē, sekošu līdzi bez palīdzības"
     }
   ],
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "Jā, sūtiet man turpmākās darbības norādījumus pa e-pastu"
+      "value": "Jā, nosūtiet e-pastu, kad pienācis laiks rīkoties"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1720,25 +1729,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "Lūdzu, ievadiet organizācijas domēna nosaukumu (piemēram: google.co.uk vai facebook.com)."
+      "value": "Tikai adrese, piemēram, facebook.com."
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "Organizācijas domēns"
+      "value": "Organizācijas tīmekļa vietne"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "Organizācijas e-pasta adrese"
+      "value": "Organizācijas e-pasts privātuma jautājumiem"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "Lūdzu, ievadiet tās organizācijas nosaukumu, ar kuru vēlaties sazināties."
+      "value": "Organizācija, ar kuru vēlaties sazināties."
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1750,7 +1759,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "Lūdzu, ievadiet tās personas vai nodaļas e-pasta adresi, kura atbild par GDPR / CCPA / privātuma / juridisko pieprasījumu apstrādi. Jūs parasti varat atrast šo informāciju organizācijas tīmekļa vietnē zem privātuma politikas, noteikumiem un nosacījumiem vai sadaļā 'Sazinieties ar mums'."
+      "value": "Adrese, kas apstrādā privātuma vai juridiskos pieprasījumus. Parasti tā ir organizācijas privātuma politikā vai kontaktu lapā."
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1762,19 +1771,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "Aizpildiet veidlapu, lai izveidotu pieprasījuma e-pastu, kuru vēlāk varēsiet pārskatīt un nosūtīt."
+      "value": "Aizpildiet veidlapu. Pirms jebkas tiek nosūtīts, jūs pārskatāt e-pastu."
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "Papildu identificējoša informācija (pēc izvēles)"
+      "value": "Citi dati, pēc kuriem jūs var atpazīt (nav obligāti)"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "Organizācija izmantos to, lai identificētu jūs."
+      "value": "Organizācija pēc tā atrod jūsu kontu."
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1786,13 +1795,13 @@
   "personalInfoForm.regulationType": [
     {
       "type": 0,
-      "value": "Regula"
+      "value": "Likums"
     }
   ],
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "Izvēlieties regulu, pamatojoties uz savu dzīvesvietu, ja vien jums nav kāda īpaša iemesla izvēlēties citādi."
+      "value": "Izvēlieties likumu, kas attiecas uz jūsu dzīvesvietu, ja vien nav iemesla izmantot citu."
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1804,7 +1813,7 @@
   "personalInfoForm.sendButton": [
     {
       "type": 0,
-      "value": "Pārskatīt un Nosūtīt"
+      "value": "Pārskatīt un nosūtīt"
     }
   ],
   "personalInfoForm.sendHint": [
@@ -1836,19 +1845,19 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "Lūdzu, ievadiet tikai domēnu, piemēram, example.com"
+      "value": "Ievadiet tikai tīmekļa vietnes adresi, piemēram, example.com"
     }
   ],
   "personalInfoForm.validEmail": [
     {
       "type": 0,
-      "value": "Lūdzu, ievadiet derīgu e-pasta adresi."
+      "value": "Ievadiet derīgu e-pasta adresi."
     }
   ],
   "pressIntro.title": [
     {
       "type": 0,
-      "value": "Kā redzams"
+      "value": "Mūs pieminējuši"
     }
   ],
   "privacy.additionalPersonalData": [
@@ -2081,28 +2090,24 @@
   ],
   "request.description": [
     {
-      "type": 0,
-      "value": "Skatiet detalizētu informāciju par "
-    },
-    {
       "type": 1,
       "value": "regulationType"
     },
     {
       "type": 0,
-      "value": " pieprasījumu, kas iesniegts, izmantojot šo bezmaksas pakalpojumu."
+      "value": " pieprasījuma statuss, kas nosūtīts ar YourDigitalRights.org."
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "Pieprasījuma e-pasta datums:"
+      "value": "Pieprasījums nosūtīts"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "Eskalācijas e-pasta datums:"
+      "value": "Sūdzība nosūtīta"
     }
   ],
   "request.details.header": [
@@ -2114,79 +2119,91 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "Slēpt eskalācijas e-pastu"
+      "value": "Paslēpt sūdzības e-pastu"
     }
   ],
   "request.details.hide.reminder": [
     {
       "type": 0,
-      "value": "Slēpt atgādinājuma e-pastu"
+      "value": "Paslēpt atgādinājuma e-pastu"
     }
   ],
   "request.details.hide.request": [
     {
       "type": 0,
-      "value": "Slēpt pieprasījuma e-pastu"
+      "value": "Paslēpt pieprasījuma e-pastu"
     }
   ],
   "request.details.name": [
     {
       "type": 0,
-      "value": "Pieprasījumu iesniedza:"
+      "value": "Pieprasītājs"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "Pieprasījuma detaļas pašlaik nav pieejamas. Lūdzu, atjauniniet lapu pēc tam, kad esat nosūtījis e-pastu."
+      "value": "Pagaidām nav ko rādīt. Nosūtiet pieprasījuma e-pastu un atsvaidziniet šo lapu."
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "Saņēmējs:"
+      "value": "Adresāts"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "Regula:"
+      "value": "Likums"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "Atgādinājuma e-pasta datums:"
+      "value": "Atgādinājums nosūtīts"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "Saņēmēja e-pasta adrese:"
+      "value": "Adresāts (e-pasts)"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "Skatīt eskalācijas e-pastu"
+      "value": "Rādīt sūdzības e-pastu"
     }
   ],
   "request.details.show.reminder": [
     {
       "type": 0,
-      "value": "Skatīt atgādinājuma e-pastu"
+      "value": "Rādīt atgādinājuma e-pastu"
     }
   ],
   "request.details.show.request": [
     {
       "type": 0,
-      "value": "Skatīt pieprasījuma e-pastu"
+      "value": "Rādīt pieprasījuma e-pastu"
     }
   ],
   "request.details.type": [
     {
       "type": 0,
-      "value": "Pieprasījuma veids:"
+      "value": "Pieprasījuma veids"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "Piekļuve"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "Dzēšana"
     }
   ],
   "request.hero.declined": [
@@ -2218,7 +2235,7 @@
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "Domēns:"
+      "value": "Organizācija"
     }
   ],
   "request.hero.handledPartially": [
@@ -2234,27 +2251,29 @@
     },
     {
       "type": 0,
-      "value": " sekmīgi izpildīja jūsu pieprasījumu."
+      "value": " izdarīja to, ko jūs lūdzāt."
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "Pilnībā izpildīts"
+      "value": "Izpildīts"
     }
   ],
-  "request.hero.header": [
+  "request.hero.headerAccess": [
     {
       "type": 0,
-      "value": "Jūsu datu "
+      "value": "Jūsu piekļuves pieprasījums organizācijai "
     },
     {
       "type": 1,
-      "value": "requestType"
-    },
+      "value": "companyName"
+    }
+  ],
+  "request.hero.headerDeletion": [
     {
       "type": 0,
-      "value": " pieprasījums uzņēmumam "
+      "value": "Jūsu dzēšanas pieprasījums organizācijai "
     },
     {
       "type": 1,
@@ -2274,7 +2293,7 @@
     },
     {
       "type": 0,
-      "value": " daļēji izpildīja jūsu pieprasījumu."
+      "value": " izdarīja daļu no tā, ko jūs lūdzāt."
     }
   ],
   "request.hero.reference": [
@@ -2286,25 +2305,39 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "Atsauce:"
+      "value": "Atsauce"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "lūdzu, nosūtiet pieprasījuma e-pastu un pēc tam atjauniniet šo lapu."
+      "value": "Vēl nav nosūtīts. Nosūtiet pieprasījuma e-pastu un atsvaidziniet šo lapu."
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "Pieprasījuma statuss:"
+      "value": "Statuss"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 0,
+      "value": "Ko izdarīja "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": "?"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "Pastāv noteikti izņēmuma gadījumi, kad organizācijai ir likumīgas tiesības noraidīt jūsu pieprasījumu."
+      "value": "Likums ļauj organizācijai atteikt dažos gadījumos."
     }
   ],
   "request.next.declineAPPI": [
@@ -5148,7 +5181,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "Ieteikums: eskalējiet savu pieprasījumu savai "
+      "value": "Iesakām sūdzēties datu aizsardzības iestādei: "
     },
     {
       "type": 1,
@@ -5170,7 +5203,7 @@
   "request.next.escalateToAuthorityPartial": [
     {
       "type": 0,
-      "value": "Ieteikums: ja uzskatāt, ka "
+      "value": "Ja uzskatāt, ka "
     },
     {
       "type": 1,
@@ -5178,7 +5211,7 @@
     },
     {
       "type": 0,
-      "value": " vajadzēja pilnībā izpildīt jūsu pieprasījumu, mēs iesakām eskalēt jūsu pieprasījumu "
+      "value": " bija jāizdara viss, ko lūdzāt, iesakām sūdzēties šai iestādei: "
     },
     {
       "type": 1,
@@ -5200,7 +5233,7 @@
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "Jūs esat eskalējis savu pieprasījumu "
+      "value": "Jūsu sūdzība ir nonākusi šajā iestādē: "
     },
     {
       "type": 1,
@@ -5216,13 +5249,13 @@
     },
     {
       "type": 0,
-      "value": "), lūdzu, turpiniet saziņu ar viņiem tieši. Mēs nevaram palīdzēt nekā citādi."
+      "value": "). Turpmāk sazinieties ar to tieši. Tālāk mēs vairs nevaram palīdzēt."
     }
   ],
   "request.next.esclateButton": [
     {
       "type": 0,
-      "value": "Eskalēt uz "
+      "value": "Sūdzēties iestādei "
     },
     {
       "type": 1,
@@ -5232,13 +5265,13 @@
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "Uzziniet vairāk par šiem izņēmumiem"
+      "value": "Lasīt par šiem gadījumiem"
     }
   ],
   "request.next.organizationsHaveXDays": [
     {
       "type": 0,
-      "value": "Atbilstoši "
+      "value": "Saskaņā ar "
     },
     {
       "type": 1,
@@ -5254,43 +5287,43 @@
     },
     {
       "type": 0,
-      "value": " dienas, lai atbildētu uz jūsu pieprasījumu."
+      "value": " dienas, lai atbildētu."
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "Nosūtiet organizācijai atgādinājuma e-pastu"
+      "value": "Nosūtīt atgādinājumu"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "Lūdzu, izvēlieties kādu no šīm opcijām:"
+      "value": "Jūsu iespējas:"
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "Ja vēlaties veikt turpmākas darbības, lūdzu, izvēlieties kādu no šīm opcijām:"
+      "value": "Ja vēlaties darīt vairāk:"
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "Ja nevēlaties gaidīt, lūdzu, izvēlieties kādu no šīm opcijām:"
+      "value": "Ja nevēlaties gaidīt:"
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "Ieteikums: nosūtiet organizācijai atgādinājuma e-pastu."
+      "value": "Iesakām nosūtīt atgādinājumu. Termiņš ir beidzies."
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "Ieteikums: pagaidiet, līdz būs pagājušas "
+      "value": "Iesakām pagaidīt. Organizācijai vēl ir laiks atbildēt "
     },
     {
       "type": 1,
@@ -5298,13 +5331,13 @@
     },
     {
       "type": 0,
-      "value": " dienas, lai uzņēmumam būtu laiks apstrādāt jūsu pieprasījumu."
+      "value": " dienu laikā."
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "Ieteikums: pagaidiet, līdz no pieprasījuma nosūtīšanas dienas būs pagājušas "
+      "value": "Iesakām pagaidīt. Dodiet organizācijai laiku līdz "
     },
     {
       "type": 1,
@@ -5312,33 +5345,29 @@
     },
     {
       "type": 0,
-      "value": " dienas, lai organizācijai būtu laiks apstrādāt jūsu pieprasījumu pēc jūsu atgādinājuma e-pasta."
+      "value": " dienām pēc jūsu sākotnējā pieprasījuma, lai tā izpildītu jūsu atgādinājumu."
     }
   ],
   "request.next.whatsNext": [
     {
       "type": 0,
-      "value": "Kas tālāk"
+      "value": "Ko darīt tālāk"
     }
   ],
   "request.success": [
-    {
-      "type": 0,
-      "value": "Apsveicam, "
-    },
     {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " ir veiksmīgi izpildījis jūsu pieprasījumu. Jūsu personas dati tiks automātiski dzēsti no šīs tīmekļa vietnes 120 dienu laikā no jūsu sākotnējā pieprasījuma datuma. Alternatīvi, jūs varat "
+      "value": " izdarīja to, ko jūs lūdzāt. Mēs izdzēšam datus, kas mums ir par šo pieprasījumu, 120 dienu laikā pēc tā nosūtīšanas dienas. Varat tos "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "dzēst savus personas datus tagad"
+          "value": "izdzēst arī tagad"
         }
       ],
       "type": 8,
@@ -5352,7 +5381,7 @@
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "Eskalēt jūsu pieprasījumu"
+      "value": "Sūdzēties datu aizsardzības iestādei"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5376,13 +5405,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "Jūsu pieprasījuma laika grafiks"
+      "value": "Laika skala"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "Eskalācija nosūtīta"
+      "value": "Sūdzība nosūtīta"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5674,7 +5703,7 @@
   "request.title": [
     {
       "type": 0,
-      "value": "Detaļas par jūsu "
+      "value": "Jūsu "
     },
     {
       "type": 1,
@@ -5682,31 +5711,31 @@
     },
     {
       "type": 0,
-      "value": " pieprasījumu"
+      "value": " pieprasījums"
     }
   ],
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "Papildu detaļas"
+      "value": "Kas nogāja greizi"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "Lūdzu, izskaidrojiet, kāpēc jūs neapmierina veids, kā organizācija rīkojusies ar jūsu pieprasījumu"
+      "value": "Pastāstiet, kāpēc jūs neapmierina tas, kā organizācija izskatīja jūsu pieprasījumu."
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "Atvērt eskalācijas veidlapu"
+      "value": "Atvērt sūdzības veidlapu"
     }
   ],
   "requestEscalation.formDisclamer": [
     {
       "type": 0,
-      "value": "Lai eskalētu savu pieprasījumu, jums būs jāaizpilda veidlapa "
+      "value": "Iestāde "
     },
     {
       "type": 1,
@@ -5714,25 +5743,25 @@
     },
     {
       "type": 0,
-      "value": " tīmekļa vietnē. Noklikšķiniet uz zemāk redzamās pogas, lai atvērtu veidlapu jaunā cilnē."
+      "value": " pieņem sūdzības, izmantojot veidlapu savā vietnē. Poga to atver jaunā cilnē."
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "Atrašanās vieta"
+      "value": "Jūsu dzīvesvieta"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "Lūdzu, atlasiet savu dzīvesvietu"
+      "value": "Izvēlieties savu dzīvesvietu"
     }
   ],
   "requestEscalation.phoneDisclamer": [
     {
       "type": 0,
-      "value": "Lai paātrinātu jūsu pieprasījuma izskatīšanu, lūdzu, zvaniet "
+      "value": "Iestāde "
     },
     {
       "type": 1,
@@ -5740,7 +5769,7 @@
     },
     {
       "type": 0,
-      "value": " pa tālruni "
+      "value": " pieņem sūdzības pa tālruni. Zvaniet uz "
     },
     {
       "type": 1,
@@ -5754,7 +5783,7 @@
   "requestEscalation.submit": [
     {
       "type": 0,
-      "value": "Pārskatīt un Nosūtīt"
+      "value": "Pārskatīt un nosūtīt"
     }
   ],
   "search.companyPlaceholder": [
@@ -5766,13 +5795,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "Nevarat atrast organizāciju?"
+      "value": "Neatrodat?"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "Noklikšķiniet šeit, lai to pievienotu"
+      "value": "Pievienojiet organizāciju paši"
     }
   ],
   "sendEmailButton.choose": [
@@ -5784,25 +5813,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "Kopēt e-pasta tekstu starpliktuvē"
+      "value": "Kopēt e-pasta tekstu"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "Atvērt noklusējuma e-pasta programmā"
+      "value": "Jūsu e-pasta lietotne"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "Atvērt Gmail"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "Atvērt Yahoo Mail"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -5939,43 +5968,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "Esi soli priekšā tiešsaistes draudiem un pārvaldi savus personas datus ar Privacy Alerts! Mūsu jaunumu izdevums piedāvā jaunākos ekspertu padomus, ieteikumus un paņēmienus, lai aizsargātu tavu privātumu digitālajā vidē. Abonē tūlīt, lai būtu informēts un varētu rīkoties!"
+      "value": "Mūsu jaunumu vēstule par personas datu aizsardzību: praktiski padomi un ko darīt, kad kaut kas mainās."
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "Abonējiet Privacy Alerts!"
+      "value": "Saņemiet Privacy Alerts"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "ir nokopēts starpliktuvē, viss, kas jums jādara, ir jāielīmē tas e-pastā, jāpārskata un jānoklikšķina uz Nosūtīt."
+      "value": "Jūsu piekļuves pieprasījums ir nokopēts. Ielīmējiet to jaunā e-pastā, izlasiet un nospiediet Sūtīt."
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "e-pastam vajadzētu atvērties jūsu e-pasta programmā, viss, kas jums jādara, ir jāpārskata un jānoklikšķina uz Nosūtīt."
+      "value": "Jūsu dzēšanas pieprasījums ir nokopēts. Ielīmējiet to jaunā e-pastā, izlasiet un nospiediet Sūtīt."
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "Paldies"
+      "value": "Jūsu pieprasījums ir gatavs sūtīšanai."
     }
   ],
   "thankyou.donation": [
     {
       "type": 0,
-      "value": "Palīdziet mums saglabāt šo pakalpojumu bez maksas, "
+      "value": "Paldies, ka izmantojat YourDigitalRights.org. Tas ir bezmaksas, jo cilvēki ziedo. Ja tas jums palīdzēja, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "veicot ziedojumu"
+          "value": "ziedojiet"
         }
       ],
       "type": 8,
@@ -5983,7 +6012,19 @@
     },
     {
       "type": 0,
-      "value": ", lai nodrošinātu mūsu ilgtermiņa finansiālo stabilitāti un neatkarību."
+      "value": "."
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "Jūsu piekļuves pieprasījums ir atvērts e-pasta lietotnē. Izlasiet to un nospiediet Sūtīt. Vēl nekas nav nosūtīts."
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "Jūsu dzēšanas pieprasījums ir atvērts e-pasta lietotnē. Izlasiet to un nospiediet Sūtīt. Vēl nekas nav nosūtīts."
     }
   ],
   "thankyou.findCompany": [
@@ -5995,39 +6036,70 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "Organizācijām ir "
+      "value": "Organizācijai ir "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "one": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " diena"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dienas"
+                }
+              ]
+            },
+            "zero": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dienu"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " lai izpildītu pieprasījumu, un tās var pieprasīt papildinformāciju, lai pārbaudītu jūsu identitāti."
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "Piekļuves pieprasījums"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "Dzēšanas pieprasījums"
+      "value": ", lai prasību izpildītu. Tā vispirms var lūgt jums apstiprināt, kas jūs esat."
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "Paldies"
+      "value": "Jūsu pieprasījums ir gatavs"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "Paldies!"
+      "value": "Vēl viens solis: nospiediet Sūtīt"
     }
   ]
 }

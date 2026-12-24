@@ -57,7 +57,7 @@ class WhatsNext extends Component {
             >
               <FormattedMessage
                 id="request.next.reminderButton"
-                defaultMessage="Send the organization a reminder email"
+                defaultMessage="Send a reminder"
               />
             </EmailSendButton>
           </form>
@@ -74,7 +74,7 @@ class WhatsNext extends Component {
           >
             <FormattedMessage
               id="request.next.esclateButton"
-              defaultMessage="Escalate to the { authority }"
+              defaultMessage="Complain to the {authority}"
               values={{
                 authority: authority,
               }}
@@ -91,7 +91,7 @@ class WhatsNext extends Component {
       <section id="whatsNext" className="py-12 md:py-16">
         <Container>
           <div className="report-section">
-            <h2 className="report-title px-0"><FormattedMessage id="request.next.whatsNext" defaultMessage="What's next" /></h2>
+            <h2 className="report-title px-0"><FormattedMessage id="request.next.whatsNext" defaultMessage="What to do next" /></h2>
             <Recommendations
               requestItem={requestItem}
               days={days}

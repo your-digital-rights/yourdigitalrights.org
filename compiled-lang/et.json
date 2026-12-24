@@ -231,52 +231,10 @@
       "value": "Täname järgmisi organisatsioone, kes toetavad meie avatud lähtekoodiga tööd, pakkudes oma teenuseid tasuta või soodushinnaga:"
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410 000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "Organisatsioonidele üle maailma saadetud andmepäringut"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1 800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "Järelevalveasutustele esitatud kaebust"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41 000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "Ettevõtet meie andmebaasis"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1 000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "DataBrokersWatch.org kaudu jälgitavat andmevahendajat"
     }
   ],
   "about.supportText": [
@@ -342,31 +300,31 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "E-post:"
+      "value": "Privaatsuse e-posti aadress"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "Asutatud:"
+      "value": "Asutatud"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "Peakorter:"
+      "value": "Peakontor"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "Tööstusharu:"
+      "value": "Tegevusala"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
       "type": 0,
-      "value": "Vaata "
+      "value": "Lugege organisatsiooni "
     },
     {
       "type": 1,
@@ -390,13 +348,13 @@
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "Ettevõtte erioskused:"
+      "value": "Erialad"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "Ettevõtte tüüp:"
+      "value": "Liik"
     }
   ],
   "contribute.creadit": [
@@ -550,25 +508,25 @@
   "deletePII.deleteAllPII": [
     {
       "type": 0,
-      "value": "Kõik päringud"
+      "value": "Kõik minu päringud"
     }
   ],
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "See päring"
+      "value": "Ainult see päring"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "Oleme kõik teie päringutega seotud isikuandmed edukalt kustutanud."
+      "value": "Valmis. Kustutasime andmed, mida hoidsime kõigi teie päringute kohta."
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "Oleme edukalt kustutanud selle päringuga seotud isikuandmed."
+      "value": "Valmis. Kustutasime andmed, mida hoidsime selle päringu kohta."
     }
   ],
   "deletePII.heading": [
@@ -580,7 +538,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "Teie isikuandmed kustutatakse automaatselt 120 päeva pärast päringu esitamist, kuid soovi korral saate oma andmed kohe kustutada. Kas soovite kustutada selle päringuga seotud andmed (viide: "
+      "value": "Kustutame päringu andmed 120 päeva pärast selle saatmist. Võite need kustutada ka praegu. Kas kustutame andmed ainult selle päringu ("
     },
     {
       "type": 1,
@@ -588,7 +546,7 @@
     },
     {
       "type": 0,
-      "value": ") või kõikide oma päringutega seotud andmed?"
+      "value": ") või kõigi teie päringute kohta?"
     }
   ],
   "deletemydata.description": [
@@ -850,25 +808,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "YourDigitalRights.org on tasuta teenus, mis aitab teil taastada kontrolli oma veebipõhise privaatsuse üle, tehes hõlpsaks organisatsioonidele päringute esitamise, et nad kustutaksid teie isikuandmed või pakuksid teile nende koopia. Me teeme seda, kiirendades protsessi, mida nõuavad andmekaitset käsitlevad seadused, mis annavad teile õiguse andmed kustutada või neile ligi pääseda. Lisaks päringute esitamisele organisatsioonidele saame aidata ka tagada, et päringud laheneksid teie kasuks."
+      "value": "Tasuta teenus, mille abil saate paluda organisatsioonidel oma isikuandmed kustutada või saata teile nende koopia. Andmekaitseseadused annavad teile mõlemad õigused. Me koostame päringu teie eest ja aitame teil sellele järgnevaid samme teha, kui organisatsioon seda ei täida."
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "Palun mõistke, et me ei paku isiklikku tuge konkreetsete andmepäringute või teatud organisatsioonidega seotud kogemuste kohta. Teame, et mõnikord võib asutustega suhtlemine olla frustreeriv, kuid kahjuks ei saa me aidata ega sellistele kirjadele vastata."
+      "value": "Üksikute päringute või konkreetse organisatsiooni küsimustes me aidata ei saa ja sellistele e-kirjadele me ei vasta."
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "Kõigi muude küsimuste korral võtke meiega ühendust "
+      "value": "Kõige muuga "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "e-posti"
+          "value": "kirjutage meile"
         }
       ],
       "type": 8,
@@ -876,25 +834,21 @@
     },
     {
       "type": 0,
-      "value": " teel."
+      "value": "."
     }
   ],
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "Jah, palun!"
+      "value": "Jah."
     }
   ],
   "faq.body.contribute.2": [
     {
-      "type": 0,
-      "value": "Tugineme "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "annetustele"
+          "value": "Annetused"
         }
       ],
       "type": 8,
@@ -902,19 +856,19 @@
     },
     {
       "type": 0,
-      "value": ", et tagada meie pikaajaline rahaline stabiilsus ja sõltumatus. Saate teha oma panuse siin."
+      "value": " hoiavad teenuse tasuta ja sõltumatuna."
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "Kui soovite teatada veast, kaasa lüüa arenduses või teha uurimistööd, siis lugege palun "
+      "value": "Kui soovite teatada veast, aidata teenust arendada või kasutada seda uurimistööks, vaadake "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "seda lehte"
+          "value": "lehte Panusta"
         }
       ],
       "type": 8,
@@ -928,37 +882,37 @@
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "Andmekaitsealased seadused kaitsevad isikuid nende isikuandmete töötlemisel, määrates kindlaks organisatsioonide vastutuse isikuandmete töötlemisel ning andes inimestele teatud õigused oma andmete suhtes. Paljudes riikides on andmekaitset käsitlevad õigusaktid; mõned pakuvad ulatuslikumat kaitset kui teised."
+      "value": "Seadused, mis kehtestavad reeglid, kuidas organisatsioonid teie isikuandmeid käsitlevad, ja annavad teile nende üle õigusi, näiteks õiguse need kustutada või saada koopia. Paljudes riikides on selline seadus. Mõned kaitsevad teid rohkem kui teised."
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "Kui organisatsioon ei täida teie päringut või teeb seda osaliselt, võimaldavad andmekaitsealased õigusaktid kasutada erinevaid kaebuse esitamise mehhanisme, näiteks kaebuse esitamist valitsusasutusele või kohtusse andmist (õigus esitada hagi)."
+      "value": "Võite esitada kaebuse riiklikule andmekaitseasutusele ja mõnes kohas anda organisatsiooni kohtusse."
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "Kui see tundub keeruline, ärge muretsege; me saame aidata. Kui esitate selle teenuse kaudu andmepäringu, lülitage sisse \"nutikas järelkontroll\", et saada isikupärastatud juhiseid, mida teha, kui organisatsioon ei täida teie päringut. Aitame teil organisatsiooniga ühendust võtta ja vajaduse korral esitada kaebus valitsusasutusele."
+      "value": "Esimesega saame aidata. Lülitage päringu saatmisel sisse nutikas järelkontroll, siis saadame teile e-kirja, kui on aeg saata meeldetuletus või esitada kaebus, ning aitame teil kaebuse esitada."
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "Pärast organisatsiooni valimist ja lühikese vormi täitmist koostame e-kirja, mis on adresseeritud valitud organisatsioonile. E-kiri avaneb teie e-posti rakenduses, kust saate selle üle vaadata ja saata. Soovi korral võime mõne aja möödudes teiega uuesti ühendust võtta, et veenduda, et päring on lahendatud teie kasuks. See võib hõlmata meeldetuletuse saadetist organisatsioonile või kaebuse esitamist riiklikule andmekaitseasutusele."
+      "value": "Valige organisatsioon ja täitke lühike vorm. Koostame sellele organisatsioonile adresseeritud päringu e-kirja ja see avaneb teie e-posti rakenduses, et saaksite selle üle vaadata ja ära saata. Kui lülitate sisse nutika järelkontrolli, saadame teile e-kirja, kui on aeg saata meeldetuletus või esitada kaebus andmekaitseasutusele."
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "Soovime toetada kõiki andmekaitse õigusakte, mis annavad inimestele õiguse oma isikuandmetele ligi pääseda ja need kustutada. Kui teil on soov, et lisaksime toe mõnele konkreetsele regulatsioonile, võtke meiega "
+      "value": "Püüame toetada iga seadust, mis annab inimestele õiguse oma andmed kustutada või nende koopia saada. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "ühendust"
+          "value": "Võtke meiega ühendust"
         }
       ],
       "type": 8,
@@ -966,55 +920,51 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ", kui soovite mõnda lisamist paluda."
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "Andmekaitsealased õigusaktid lubavad organisatsioonidel teie isikuandmete kustutamisest keelduda teatud erandlikel juhtudel. Siin on üldised näited, kuid täpsemalt lugege kindlasti teie suhtes kehtivat seadust:"
+      "value": "Mõnikord. Seadused lubavad organisatsioonil kustutamispäringust keelduda üksikutel juhtudel. Vaadake oma suhtes kehtivat seadust. Levinud näited:"
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "Kui organisatsioon on seadusega kohustatud teie andmeid säilitama (näiteks on finantsasutused kohustatud säilitama teie tehingute kirjeid rahapesu tõkestamise seaduste järgimiseks)"
+      "value": "Seadus kohustab neid andmeid säilitama, näiteks panga tehinguandmeid."
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "Kui andmete säilitamine on vajalik sõnavabaduse ja info säilitamise huvides (sh ajakirjanduslikel, akadeemilistel, kunstilistel ja kirjanduslikel eesmärkidel)"
+      "value": "Sõna- ja teabevabadus, sealhulgas ajakirjandus, teadustöö, kunst ja kirjandus."
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "Kui andmete säilitamine on vajalik rahvatervise põhjustel"
+      "value": "Rahvatervis."
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "Kui andmete säilitamine on vajalik õigusnõuete esitamiseks, teostamiseks või kaitsmiseks"
+      "value": "Õigusnõue, mille jaoks neil andmeid vaja on."
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "Kui andmete kustutamine kahjustaks avalikes huvides olevat teadus- või ajaloolist uurimistööd või arhiveerimist"
+      "value": "Avalikes huvides tehtav teadustöö või arhiveerimine, mida kustutamine kahjustaks."
     }
   ],
   "faq.body.regulations.1": [
     {
-      "type": 0,
-      "value": "Kui soovite aidata meil rakendada tuge täiendavatele regulatsioonidele, siis võtke meiega "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "ühendust"
+          "value": "Võtke meiega ühendust"
         }
       ],
       "type": 8,
@@ -1022,25 +972,57 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ", kui soovite aidata lisada veel ühe seaduse."
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " päev"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " päeva"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
     {
       "type": 0,
-      "value": "Asukoht"
+      "value": "Kus"
     }
   ],
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "Täisnimi"
+      "value": "Seadus"
     }
   ],
   "faq.body.regulations.short-name": [
     {
       "type": 0,
-      "value": "Lühend"
+      "value": "Lühinimi"
     }
   ],
   "faq.body.regulations.timelimit": [
@@ -1052,7 +1034,7 @@
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "Pakume kahte tüüpi päringuid:"
+      "value": "Kahte asja:"
     }
   ],
   "faq.body.requests.1.1": [
@@ -1060,7 +1042,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Andmete kustutamise päringud"
+          "value": "Kustutuspäring"
         }
       ],
       "type": 8,
@@ -1068,7 +1050,7 @@
     },
     {
       "type": 0,
-      "value": " (tuntud ka kui kustutuspäringud või õigus olla unustatud) võimaldavad teil paluda organisatsioonil oma isikuandmed kustutada."
+      "value": " (nimetatakse ka kustutamispäringuks või õiguseks olla unustatud) palub organisatsioonil teie isikuandmed kustutada."
     }
   ],
   "faq.body.requests.1.2": [
@@ -1076,7 +1058,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Juurdepääsu taotlused"
+          "value": "Juurdepääsupäring"
         }
       ],
       "type": 8,
@@ -1084,14 +1066,10 @@
     },
     {
       "type": 0,
-      "value": " (tuntud ka Subject Access Requests või SAR) võimaldavad teil paluda organisatsioonil anda teile koopia teie isikuandmetest."
+      "value": " (nimetatakse ka andmesubjekti juurdepääsupäringuks) palub organisatsioonilt koopiat teie isikuandmetest."
     }
   ],
   "faq.body.trust.1": [
-    {
-      "type": 0,
-      "value": "Me oleme registreeritud mittetulundusühing nimega "
-    },
     {
       "children": [
         {
@@ -1104,13 +1082,13 @@
     },
     {
       "type": 0,
-      "value": ". Usume läbipaistvusse, mistõttu on selle teenuse lähtekood "
+      "value": ", registreeritud mittetulundusühing. Kood on "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "avatud"
+          "value": "avatud lähtekoodiga"
         }
       ],
       "type": 8,
@@ -1118,19 +1096,19 @@
     },
     {
       "type": 0,
-      "value": ". 2022. aasta oktoobri seisuga oleme aidanud kasutajatel esitada rohkem kui 100 000 päringut erinevatele organisatsioonidele."
+      "value": ", nii et igaüks saab kontrollida, mida see teeb. Selle abil on saadetud üle 410 000 päringu."
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "Oleme sõltumatu teenus, ei müü teie isikuandmeid ega ole seotud ühegi loendis oleva organisatsiooniga. Lisaks ei paku me nendele organisatsioonidele ühtegi teenust. Meid rahastavad teie "
+      "value": "Oleme sõltumatud: meil pole sidemeid organisatsioonidega, kellele te kirjutate, me ei müü neile midagi ega müü kunagi isikuandmeid. Meid rahastatakse "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "annetus"
+          "value": "annetustest"
         }
       ],
       "type": 8,
@@ -1144,13 +1122,13 @@
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "Oleme loonud selle teenuse nii, et vaikimisi ei pea me koguma teie isikuandmeid. Kui mõni valikuline funktsioon nõuab teie isikuandmete esitamist, kustutame need 120 päeva pärast. Täpsemalt lugege meie "
+      "value": "Vaikimisi ei kogu teenus isikuandmeid. Kui lülitate sisse nutika järelkontrolli, salvestame selleks vajaliku ja kustutame selle 120 päeva pärast. Vaadake meie "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "privaatsuspoliitikast"
+          "value": "privaatsuspoliitikat"
         }
       ],
       "type": 8,
@@ -1164,19 +1142,19 @@
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "Andmekaitset käsitlevad õigusaktid nõuavad, et organisatsioonid kontrolliksid päringu esitanu isikusamasust, vältimaks pettust. Enamik seadusi sätestab ka, et kontrolli meetod peaks olema proportsionaalne töödeldavate andmete iseloomuga. Näiteks kui nõuate koopiat oma sõnumite ajaloost tavaliselt internetifoorumilt, piisab lihtsast e-posti aadressi omamise kontrollimisest. Kui aga soovite pangandusasutuselt oma tehingute ajalugu, on neil õigus paluda teil esitada täiendavat teavet, näiteks foto ID ja elukohatõendit."
+      "value": "Jah. Organisatsioonid peavad kontrollima, et päring tuleb tõesti teilt. Enamik seadusi nõuab, et kontroll vastaks andmetele: foorumikonto puhul peaks piisama e-posti aadressi kinnitamisest, pank aga võib põhjendatult küsida pildiga isikut tõendavat dokumenti."
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "Enamasti piisab lihtsast kontrollist, et omate päringus kasutatud e-posti aadressi. Kui kasutate selle teenuse kaudu päringu saatmiseks e-kirja, tuleb see teie enda e-posti rakendusest, mis on juba piisav omaniku tõendamine."
+      "value": "Teie päring saadetakse teie enda e-postilt, mis annab juba selle põhitõendi."
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "Teie isikuandmete täiendavaks kaitsmiseks keelavad teie nimel koostatud päringud organisatsioonidel sõnaselgelt kasutada päringus sisalduvaid isikuandmeid mis tahes muul eesmärgil kui päringu täitmiseks."
+      "value": "Meie koostatud päring keelab organisatsioonil kasutada teie saadetut millekski muuks kui päringu käsitlemiseks."
     }
   ],
   "faq.heading.YDR": [
@@ -1188,13 +1166,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "Mul on veel küsimusi. Kuidas teiega ühendust saada?"
+      "value": "Kuidas teiega ühendust võtta?"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "See teenus on suurepärane. Kas ma saan aidata?"
+      "value": "Kas ma saan aidata?"
     }
   ],
   "faq.heading.data-protection": [
@@ -1206,7 +1184,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "Mida teha, kui organisatsioon ei täida minu päringut täielikult?"
+      "value": "Mis saab, kui organisatsioon ignoreerib või lükkab mu päringu tagasi?"
     }
   ],
   "faq.heading.how": [
@@ -1230,31 +1208,31 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "Milliseid riike, osariike või regulatsioone te toetate?"
+      "value": "Milliseid seadusi te toetate?"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "Milliseid päringuid saan selle teenuse kaudu esitada?"
+      "value": "Mida ma saan nõuda?"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "Kes seda teenust haldab? Kas ma saan teid usaldada?"
+      "value": "Kes seda haldab ja kas ma võin sellele loota?"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "Organisatsioon küsib minult rohkem isikuandmeid, et kinnitada minu isikusamasust. Kas see on seaduslik? Kas nad võivad seda teavet muul eesmärgil kasutada?"
+      "value": "Organisatsioon palus mul tõendada, kes ma olen. Kas see on lubatud?"
     }
   ],
   "faq.title": [
     {
       "type": 0,
-      "value": "Korduma kippuvad küsimused"
+      "value": "Küsimused ja vastused"
     }
   ],
   "footer.disclaimer": [
@@ -1318,7 +1296,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "Saate organisatsioonidelt nõuda oma konto kustutamist või nõuda koopiat oma isikuandmetest."
+      "value": "Kustutage oma konto või saage koopia oma andmetest igalt organisatsioonilt."
     }
   ],
   "hero.heading": [
@@ -1330,19 +1308,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "Paljud organisatsioonid koguvad ja müüvad teie isikuandmeid sageli ilma teie nõusolekuta. Kasutage seda tasuta teenust, et saata neile andmete kustutamise või juurdepääsu päring. Alustage allpool organisatsiooni otsinguga."
+      "value": "Tasuta ja mittetulundusühingu hallata. Otsige organisatsioon, täitke lühike vorm ja saatke oma e-postilt õiguslikult siduv päring."
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "andmekaitseasutustele esitatud kaebust"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "toetatud andmekaitseseadust"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "organisatsiooni, kellega saate ühendust võtta"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "organisatsioonidele saadetud päringut"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "Numbrites"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "meie nutikat järelkontrolli abil, et tagada organisatsiooni vastavus teie päringule või aidata teil pöörduda vastava riikliku regulaatori poole."
+      "value": "Lülitage sisse nutikas järelkontroll ja saadame teile e-kirja, kui on aeg saata meeldetuletus või esitada kaebus andmekaitseasutusele."
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "Järelkontroll"
+      "value": "Jälgige."
     }
   ],
   "howItWorks.imgAlt": [
@@ -1354,25 +1362,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "et leida organisatsioon, kasutades selle lehe ülaosas olevat otsingukasti."
+      "value": "Leidke organisatsioon, kes teie andmeid hoiab."
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "Otsi"
+      "value": "Otsige."
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "organisatsioonile päringu, et teie andmed kustutataks või saadaks nende koopia."
+      "value": "Täitke lühike vorm. Me koostame õigusliku päringu ja see avaneb teie enda e-postis, saatmiseks valmis."
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "Saada"
+      "value": "Saatke."
     }
   ],
   "howItWorks.title": [
@@ -1382,10 +1390,6 @@
     }
   ],
   "howItWorks.whyBody": [
-    {
-      "type": 0,
-      "value": "Oleme registreeritud mittetulundusühing nimega "
-    },
     {
       "children": [
         {
@@ -1398,13 +1402,13 @@
     },
     {
       "type": 0,
-      "value": ". Lõime selle teenuse, sest usume, et privaatsus on oluline ning et privaatsusõiguse kasutamine peaks olema lihtne ja tasuta. Me ei kogu ega müü isikuandmeid. Teenust rahastavad selle loojad ja teie "
+      "value": ", registreeritud mittetulundusühing. Teenus on tasuta ja avatud lähtekoodiga ning seda rahastatakse "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "annetus"
+          "value": "annetustest"
         }
       ],
       "type": 8,
@@ -1412,31 +1416,31 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ". Teie päring läheb teie enda e-postilt, seega me seda ei näe, kui te just nutikat järelkontrolli sisse ei lülita."
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "Miks meid usaldada?"
+      "value": "Kes seda haldab"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "Andmekaitset käsitlevad õigusaktid kohustavad organisatsioone teie nõudmisel kustutama või edastama teie andmeid. Organisatsioonidel on selleks lühike tähtaeg, vastasel juhul on neil oht saada suuri trahve. Meie missioon on teha teile lihtsaks oma seaduslike õiguste kasutamine."
+      "value": "Andmekaitseseadused nõuavad, et organisatsioonid kustutaksid teie andmed või annaksid teile koopia, kui seda palute. Neil on täitmiseks kindel arv päevi ja nad võivad saada trahvi, kui nad seda ei tee."
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "Teil on õigus privaatsusele!"
+      "value": "Seadus on teie poolel"
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "Kustutage oma konto või pääsete ligi teie kohta kogutud isikuandmetele, kasutades seda tasuta teenust."
+      "value": "Kustutage oma konto või saage koopia oma isikuandmetest igalt organisatsioonilt. Tasuta, mittetulundusühingult."
     }
   ],
   "nav.about": [
@@ -1461,12 +1465,6 @@
     {
       "type": 0,
       "value": "Panusta"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "Andmevahendajad"
     }
   ],
   "nav.donate": [
@@ -1532,7 +1530,7 @@
   "org.descriptionExistingOrg": [
     {
       "type": 0,
-      "value": "Küsige "
+      "value": "Saatke organisatsioonile "
     },
     {
       "type": 1,
@@ -1540,7 +1538,7 @@
     },
     {
       "type": 0,
-      "value": " kontot kustutada või taotlege oma isikuandmete koopiat kiiresti ja lihtsalt."
+      "value": " õiguslikult siduv päring oma konto kustutamiseks või oma andmete koopia saatmiseks. Tasuta, mittetulundusühingult."
     }
   ],
   "org.titleExistingOrg": [
@@ -1586,7 +1584,7 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "Saatke andmete kustutamise või juurdepääsu päring."
+      "value": "Saatke kustutus- või juurdepääsupäring mis tahes organisatsioonile."
     }
   ],
   "orgHero.subTitle2": [
@@ -1600,13 +1598,13 @@
     },
     {
       "type": 0,
-      "value": " andmete kustutamise või juurdepääsu päring, kasutades seda tasuta ja sõltumatut teenust."
+      "value": " oma e-postilt õiguslikult siduv päring. Tasuta, sõltumatu ja mittetulundusühingu hallata."
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "Paluge organisatsioonidel oma isikuandmed kustutada või saata teile neist koopia, kasutades seda tasuta ja sõltumatut teenust."
+      "value": "Lisage allpool organisatsiooni andmed ja me koostame päringu. Tasuta, sõltumatu ja mittetulundusühingu hallata."
     }
   ],
   "orgHero.title": [
@@ -1626,7 +1624,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "Valige päringu tüüp ja lisage oma nimi."
+      "value": "Valige kustutamine või koopia oma andmetest ja lisage oma nimi."
     }
   ],
   "orgSteps.fillTitle": [
@@ -1638,7 +1636,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "Lülitage sisse nutikas järelkontroll ja saadame teile e-kirja, kui on aeg saata meeldetuletus või kaebus andmekaitseasutusele."
+      "value": "Lülitage sisse nutikas järelkontroll ja saadame teile e-kirja, kui on aeg saata meeldetuletus või esitada kaebus andmekaitseasutusele."
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1662,7 +1660,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "Selleks, et tagada organisatsiooni vastavus teie päringule, saadame teile e-kirja, kui on aeg võtta täiendavaid meetmeid. Teil on võimalus saata organisatsioonile meeldetuletav e-kiri või esitada kaebus kohalikule andmekaitseasutusele."
+      "value": "Saadame teile e-kirja, kui on aeg tegutseda. Siis otsustate ise, kas saata meeldetuletus või esitada kaebus andmekaitseasutusele."
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1670,7 +1668,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Selle valiku valimisega annate nõusoleku, et töötleme ja salvestame järgmisi isikuandmeid: teie e-posti aadress, nimi ja teie päringumeilide sisu. Kogu selle päringuga seotud teave kustutatakse meie süsteemidest automaatselt 120 päeva jooksul, välja arvatud juhul, kui otsustate teisiti, ning alati on teil võimalus need andmed kohe kustutada. Kogume neid andmeid automaatselt, lisades päringumeili koopia (CC) väljale spetsiaalse e-posti aadressi."
+          "value": "Kui valite jah, nõustute, et salvestame teie e-posti aadressi, nime ja päringu e-kirjade teksti. Saame need, sest päringu e-kiri saadetakse koopiana (CC) meie erilisele aadressile. Kustutame kõik 120 päeva jooksul, kui te ei ütle teisiti, ja saate selle igal ajal ka ise kustutada."
         }
       ],
       "type": 8,
@@ -1680,19 +1678,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "Lülita sisse nutikas järelkontroll"
+      "value": "Kas lülitada sisse nutikas järelkontroll?"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "Soovi korral esitage teavet, mis aitab organisatsioonil teie andmeid nende süsteemidest üles leida, näiteks kasutajanimi, kliendi ID või kontonumber. "
+      "value": "Kasutajanimi, kliendinumber või kontonumber aitab organisatsioonil teie andmed leida. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Palun ärge edastage oma parooli ega muid isikuandmeid, mida organisatsioonil juba ei ole."
+          "value": "Ärge kunagi andke oma parooli ega midagi, mida organisatsioon teie kohta juba ei tea."
         }
       ],
       "type": 8,
@@ -1702,13 +1700,13 @@
   "personalInfoForm.NoFollowUpLabel": [
     {
       "type": 0,
-      "value": "Ei, saan ise hakkama"
+      "value": "Ei, jälgin ise"
     }
   ],
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "Jah, saatke mulle järelmeetmete juhised e-posti teel"
+      "value": "Jah, saatke e-kiri, kui on aeg tegutseda"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1720,25 +1718,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "Sisestage organisatsiooni domeeninimi (näiteks google.co.uk või facebook.com)."
+      "value": "Ainult aadress, näiteks facebook.com."
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "Organisatsiooni domeen"
+      "value": "Organisatsiooni veebisait"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "Organisatsiooni e-posti aadress"
+      "value": "Organisatsiooni privaatsuse e-posti aadress"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "Sisestage organisatsiooni nimi, millega soovite ühendust võtta."
+      "value": "Organisatsioon, millega soovite ühendust võtta."
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1750,7 +1748,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "Sisestage palun e-posti aadress inimesele või osakonnale, kes vastutab GDPR / CCPA / privaatsuse / juriidiliste taotluste käitlemise eest. Tavaliselt leiate selle teabe organisatsiooni veebisaidi privaatsuspoliitikast, tingimustest või kontaktilehelt."
+      "value": "Aadress, mis käsitleb privaatsus- või õigusalaseid päringuid. Tavaliselt on see organisatsiooni privaatsuspoliitikas või kontaktilehel."
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1762,19 +1760,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "Täida vorm, et luua päringumeil, mille saad seejärel üle vaadata ja saata."
+      "value": "Täitke vorm. Vaatate e-kirja üle enne, kui midagi saadetakse."
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "Täiendav tuvastatav teave (valikuline)"
+      "value": "Muud teid tuvastavad andmed (valikuline)"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "Seda kasutab organisatsioon teie tuvastamiseks."
+      "value": "Organisatsioon kasutab seda teie konto leidmiseks."
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1792,7 +1790,7 @@
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "Valige seadus lähtuvalt oma elukohast, kui teil puudub konkreetne põhjus teisiti valida."
+      "value": "Valige see, mis kehtib teie elukohas, kui teil pole põhjust kasutada mõnda muud."
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1836,7 +1834,7 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "Sisestage ainult domeen, näiteks example.com"
+      "value": "Sisestage ainult veebisaidi aadress, näiteks example.com"
     }
   ],
   "personalInfoForm.validEmail": [
@@ -1848,7 +1846,7 @@
   "pressIntro.title": [
     {
       "type": 0,
-      "value": "Esitatud kanalites"
+      "value": "Meist on kirjutanud"
     }
   ],
   "privacy.additionalPersonalData": [
@@ -2082,7 +2080,7 @@
   "request.description": [
     {
       "type": 0,
-      "value": "Kuva üksikasju "
+      "value": "Teenuse YourDigitalRights.org kaudu saadetud päringu ("
     },
     {
       "type": 1,
@@ -2090,19 +2088,19 @@
     },
     {
       "type": 0,
-      "value": " päringu kohta, mida selle tasuta teenusega esitati."
+      "value": ") staatus."
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "Päringu e-kirja kuupäev:"
+      "value": "Päring saadetud"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "Edasikaebuse e-kirja kuupäev:"
+      "value": "Kaebus saadetud"
     }
   ],
   "request.details.header": [
@@ -2114,7 +2112,7 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "Peida edasikaebuse e-kiri"
+      "value": "Peida kaebuse e-kiri"
     }
   ],
   "request.details.hide.reminder": [
@@ -2132,61 +2130,73 @@
   "request.details.name": [
     {
       "type": 0,
-      "value": "Päringu esitas:"
+      "value": "Päringu esitaja"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "Päringu üksikasjad pole hetkel saadaval, värskendage lehte pärast e-kirja saatmist."
+      "value": "Siin pole veel midagi näidata. Saatke päringu e-kiri ja värskendage seda lehte."
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "Saaja:"
+      "value": "Saaja"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "Seadus:"
+      "value": "Seadus"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "Meeldetuletuse e-kirja kuupäev:"
+      "value": "Meeldetuletus saadetud"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "Saaja e-posti aadress:"
+      "value": "Saaja (e-post)"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "Kuva edasikaebuse e-kiri"
+      "value": "Näita kaebuse e-kirja"
     }
   ],
   "request.details.show.reminder": [
     {
       "type": 0,
-      "value": "Kuva meeldetuletuse e-kiri"
+      "value": "Näita meeldetuletuse e-kirja"
     }
   ],
   "request.details.show.request": [
     {
       "type": 0,
-      "value": "Kuva päringu e-kiri"
+      "value": "Näita päringu e-kirja"
     }
   ],
   "request.details.type": [
     {
       "type": 0,
-      "value": "Päringu tüüp:"
+      "value": "Päringu liik"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "Juurdepääs"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "Kustutamine"
     }
   ],
   "request.hero.declined": [
@@ -2212,19 +2222,19 @@
     },
     {
       "type": 0,
-      "value": " ei ole veel vastanud."
+      "value": " pole veel vastanud."
     }
   ],
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "Domeen:"
+      "value": "Organisatsioon"
     }
   ],
   "request.hero.handledPartially": [
     {
       "type": 0,
-      "value": "Osa ulatuses täidetud"
+      "value": "Osaliselt täidetud"
     }
   ],
   "request.hero.handledRequest": [
@@ -2234,27 +2244,29 @@
     },
     {
       "type": 0,
-      "value": " täitis teie päringu edukalt."
+      "value": " tegi seda, mida palusite."
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "Edukalt täidetud"
+      "value": "Täidetud"
     }
   ],
-  "request.hero.header": [
+  "request.hero.headerAccess": [
     {
       "type": 0,
-      "value": "Teie andmete "
+      "value": "Teie juurdepääsupäring organisatsioonile "
     },
     {
       "type": 1,
-      "value": "requestType"
-    },
+      "value": "companyName"
+    }
+  ],
+  "request.hero.headerDeletion": [
     {
       "type": 0,
-      "value": " päring aadressile "
+      "value": "Teie kustutuspäring organisatsioonile "
     },
     {
       "type": 1,
@@ -2274,7 +2286,7 @@
     },
     {
       "type": 0,
-      "value": " täitis teie päringu osaliselt."
+      "value": " tegi osa sellest, mida palusite."
     }
   ],
   "request.hero.reference": [
@@ -2286,25 +2298,39 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "Viide:"
+      "value": "Viitenumber"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "palun saatke päringu e-kiri ja värskendage seejärel lehte."
+      "value": "Pole veel saadetud. Saatke päringu e-kiri ja värskendage seda lehte."
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "Päringu staatus:"
+      "value": "Staatus"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 0,
+      "value": "Mida "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": " tegi?"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "On olemas teatud erandlikud asjaolud, kus organisatsioonil on seaduslik õigus keelduda teie päringu täitmisest."
+      "value": "Seadus lubab organisatsioonil üksikutel juhtudel keelduda."
     }
   ],
   "request.next.declineAPPI": [
@@ -5528,7 +5554,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "Soovitus: esitage kaebus oma "
+      "value": "Soovitame esitada kaebus andmekaitseasutusele: "
     },
     {
       "type": 1,
@@ -5536,7 +5562,7 @@
     },
     {
       "type": 0,
-      "value": "-le ("
+      "value": " ("
     },
     {
       "type": 1,
@@ -5550,7 +5576,7 @@
   "request.next.escalateToAuthorityPartial": [
     {
       "type": 0,
-      "value": "Soovitus: kui arvate, et "
+      "value": "Kui arvate, et "
     },
     {
       "type": 1,
@@ -5558,7 +5584,7 @@
     },
     {
       "type": 0,
-      "value": " oleks pidanud teie päringu täielikult täitma, soovitame teil esitada kaebus "
+      "value": " oleks pidanud tegema kõik, mida palusite, soovitame esitada kaebus asutusele "
     },
     {
       "type": 1,
@@ -5566,7 +5592,7 @@
     },
     {
       "type": 0,
-      "value": "-le ("
+      "value": " ("
     },
     {
       "type": 1,
@@ -5580,7 +5606,7 @@
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "Olete esitanud kaebuse "
+      "value": "Teie kaebus on asutuse "
     },
     {
       "type": 1,
@@ -5588,7 +5614,7 @@
     },
     {
       "type": 0,
-      "value": "-le ("
+      "value": " ("
     },
     {
       "type": 1,
@@ -5596,37 +5622,37 @@
     },
     {
       "type": 0,
-      "value": "), palun jätkake nendega otse suhtlemist. Meil ei ole võimalik midagi enamat teha."
+      "value": ") käes. Edaspidi tegelege nendega otse. Kaugemale me aidata ei saa."
     }
   ],
   "request.next.esclateButton": [
     {
       "type": 0,
-      "value": "Esita kaebus "
+      "value": "Esita kaebus: "
     },
     {
       "type": 1,
       "value": "authority"
-    },
-    {
-      "type": 0,
-      "value": " juurde"
     }
   ],
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "Lugege lähemalt nende erandite kohta"
+      "value": "Lugege nende juhtude kohta"
     }
   ],
   "request.next.organizationsHaveXDays": [
+    {
+      "type": 0,
+      "value": "Seaduse "
+    },
     {
       "type": 1,
       "value": "regulationType"
     },
     {
       "type": 0,
-      "value": " kohaselt on organisatsioonidel "
+      "value": " järgi on organisatsioonidel vastamiseks "
     },
     {
       "type": 1,
@@ -5634,43 +5660,43 @@
     },
     {
       "type": 0,
-      "value": " päeva aega teie päringule vastata."
+      "value": " päeva."
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "Saada organisatsioonile meeldetuletav e-kiri"
+      "value": "Saada meeldetuletus"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "Valige alljärgnevatest valikutest:"
+      "value": "Teie valikud:"
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "Kui soovite täiendavaid meetmeid, siis valige alljärgnevatest valikutest:"
+      "value": "Kui soovite teha rohkem:"
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "Kui te ei soovi oodata, siis valige alljärgnevatest valikutest:"
+      "value": "Kui te ei soovi oodata:"
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "Soovitus: saatke organisatsioonile meeldetuletav e-kiri."
+      "value": "Soovitame saata meeldetuletuse. Tähtaeg on möödas."
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "Soovitus: oodake, kuni "
+      "value": "Soovitame oodata. Organisatsioonil on veel aega vastata oma "
     },
     {
       "type": 1,
@@ -5678,13 +5704,13 @@
     },
     {
       "type": 0,
-      "value": " päeva on möödunud, et anda ettevõttele aega teie päringu töötlemiseks."
+      "value": " päeva jooksul."
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "Soovitus: oodake, kuni "
+      "value": "Soovitame oodata. Andke organisatsioonile aega kuni "
     },
     {
       "type": 1,
@@ -5692,33 +5718,29 @@
     },
     {
       "type": 0,
-      "value": " päeva on möödunud alates päringu saatmisest, et anda organisatsioonile aega teie päringu töötlemiseks pärast meeldetuletust."
+      "value": " päeva pärast teie algset päringut, et ta teie meeldetuletusele reageeriks."
     }
   ],
   "request.next.whatsNext": [
     {
       "type": 0,
-      "value": "Mis edasi"
+      "value": "Mida edasi teha"
     }
   ],
   "request.success": [
-    {
-      "type": 0,
-      "value": "Palju õnne, "
-    },
     {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " on teie päringu edukalt täitnud. Teie isikuandmed kustutatakse siit veebisaidilt 120 päeva jooksul alates päringu esitamise kuupäevast. Soovi korral saate need kohe "
+      "value": " tegi seda, mida palusite. Kustutame andmed, mida selle päringu kohta hoiame, 120 päeva jooksul päringu saatmise päevast. Võite need ka "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "kustutada"
+          "value": "kohe kustutada"
         }
       ],
       "type": 8,
@@ -5732,7 +5754,7 @@
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "Esita kaebus"
+      "value": "Kaebus andmekaitseasutusele"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5756,13 +5778,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "Teie päringu ajajoon"
+      "value": "Ajajoon"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "Edasikaebus saadetud"
+      "value": "Kaebus saadetud"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5959,7 +5981,7 @@
   "request.title": [
     {
       "type": 0,
-      "value": "Teie "
+      "value": "Teie päring ("
     },
     {
       "type": 1,
@@ -5967,31 +5989,31 @@
     },
     {
       "type": 0,
-      "value": " päringu üksikasjad"
+      "value": ")"
     }
   ],
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "Lisateave"
+      "value": "Mis valesti läks"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "Palun selgitage, miks te pole rahul sellega, kuidas organisatsioon teie päringut käsitles"
+      "value": "Öelge, miks te ei ole rahul sellega, kuidas organisatsioon teie päringut käsitles."
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "Ava edasikaebuse vorm"
+      "value": "Ava kaebuse vorm"
     }
   ],
   "requestEscalation.formDisclamer": [
     {
       "type": 0,
-      "value": "Edasikaebuse esitamiseks peate täitma vormi veebilehel "
+      "value": "Asutus "
     },
     {
       "type": 1,
@@ -5999,25 +6021,25 @@
     },
     {
       "type": 0,
-      "value": ". Klõpsake alloleval nupul, et avada vorm uuel vahelehel."
+      "value": " võtab kaebusi vastu oma veebisaidi vormi kaudu. Nupp avab selle uues vahekaardis."
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "Asukoht"
+      "value": "Kus te elate"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "Palun valige oma elukoht"
+      "value": "Valige oma elukoht"
     }
   ],
   "requestEscalation.phoneDisclamer": [
     {
       "type": 0,
-      "value": "Et oma päringut eskaleerida, helistage "
+      "value": "Asutus "
     },
     {
       "type": 1,
@@ -6025,7 +6047,7 @@
     },
     {
       "type": 0,
-      "value": " numbril "
+      "value": " võtab kaebusi vastu telefoni teel. Helistage numbril "
     },
     {
       "type": 1,
@@ -6051,13 +6073,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "Ei leia organisatsiooni?"
+      "value": "Ei leia?"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "Lisa see siit"
+      "value": "Lisage organisatsioon ise"
     }
   ],
   "sendEmailButton.choose": [
@@ -6069,25 +6091,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "Kopeeri meili tekst lõikelauale"
+      "value": "Kopeeri e-kirja tekst"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "Ava oma vaikimisi e-posti kliendis"
+      "value": "Teie e-posti rakendus"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "Ava Gmailis"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "Ava Yahoo Mailis"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -6224,43 +6246,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "Olge veebiohtudest samm ees ja võtke oma isikuandmete üle kontroll Privacy Alertsi abil! Meie uudiskiri pakub uusimaid ekspertsoovitusi, näpunäiteid ja nippe, kuidas kaitsta oma privaatsust digitaalses maailmas. Tellige juba täna, et olla kursis ja enesekindel!"
+      "value": "Meie uudiskiri teie isikuandmete kaitsmise kohta: praktilised nõuanded ja mida teha, kui midagi muutub."
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "Liitu Privacy Alertsiga!"
+      "value": "Liituge Privacy Alertsiga"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "on lõikelauale kopeeritud, teil tuleb see ainult meilisse kleepida, üle vaadata ja Saada klõpsata."
+      "value": "Teie juurdepääsupäring on kopeeritud. Kleepige see uude e-kirja, lugege läbi ja vajutage Saada."
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "e-kiri peaks olema nüüd avanenud teie e-posti rakenduses, teil on vaja see vaid üle vaadata ja Saada klõpsata."
+      "value": "Teie kustutuspäring on kopeeritud. Kleepige see uude e-kirja, lugege läbi ja vajutage Saada."
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "Aitäh"
+      "value": "Teie päring on saatmiseks valmis."
     }
   ],
   "thankyou.donation": [
     {
       "type": 0,
-      "value": "Aidake meil hoida see teenus tasuta, "
+      "value": "Täname, et kasutate teenust YourDigitalRights.org. See on tasuta, sest inimesed annetavad. Kui see teid aitas, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "tehes annetuse"
+          "value": "tehke annetus"
         }
       ],
       "type": 8,
@@ -6268,7 +6290,19 @@
     },
     {
       "type": 0,
-      "value": " meie pikaajalise rahalise stabiilsuse ja sõltumatuse tagamiseks."
+      "value": "."
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "Teie juurdepääsupäring avanes teie e-posti rakenduses. Lugege see läbi ja vajutage Saada. Midagi pole veel välja läinud."
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "Teie kustutuspäring avanes teie e-posti rakenduses. Lugege see läbi ja vajutage Saada. Midagi pole veel välja läinud."
     }
   ],
   "thankyou.findCompany": [
@@ -6280,39 +6314,59 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "Organisatsioonidel on "
+      "value": "Organisatsioonil on täitmiseks "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "one": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " päev"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " päeva"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " aega nõuete täitmiseks, ning nad võivad paluda lisateavet teie isikusamasuse kinnitamiseks."
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "päring andmetele juurdepääsuks"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "päring andmete kustutamiseks"
+      "value": ". Ta võib enne paluda teil oma isikut kinnitada."
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "Aitäh"
+      "value": "Teie päring on valmis"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "Aitäh!"
+      "value": "Üks samm veel: vajutage Saada"
     }
   ]
 }

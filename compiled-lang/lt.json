@@ -231,52 +231,10 @@
       "value": "Norime padėkoti šioms organizacijoms, kurios remia mūsų atvirojo kodo veiklą, suteikdamos nemokamas arba su nuolaida savo paslaugų versijas:"
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410 000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "Organizacijoms visame pasaulyje pateiktos duomenų užklausos"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1 800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "Priežiūros institucijoms pateikti skundai"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41 000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "Įmonės mūsų duomenų bazėje"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1 000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "Duomenų tarpininkai, stebimi per DataBrokersWatch.org"
     }
   ],
   "about.supportText": [
@@ -342,31 +300,31 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "El. paštas:"
+      "value": "Privatumo el. pašto adresas"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "Įkurta:"
+      "value": "Įsteigta"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "Buveinė:"
+      "value": "Būstinė"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "Pramonė:"
+      "value": "Sritis"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
       "type": 0,
-      "value": "Peržiūrėti "
+      "value": "Perskaitykite organizacijos "
     },
     {
       "type": 1,
@@ -390,13 +348,13 @@
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "Įmonės specializacijos:"
+      "value": "Specializacija"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "Įmonės tipas:"
+      "value": "Tipas"
     }
   ],
   "contribute.creadit": [
@@ -550,25 +508,25 @@
   "deletePII.deleteAllPII": [
     {
       "type": 0,
-      "value": "Visos užklausos"
+      "value": "Visi mano prašymai"
     }
   ],
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "Ši užklausa"
+      "value": "Tik šis prašymas"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "Sėkmingai ištrynėme su visais jūsų prašymais susijusius asmens duomenis."
+      "value": "Atlikta. Ištrynėme duomenis, kuriuos saugojome apie visus jūsų prašymus."
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "Sėkmingai ištrynėme su šiuo prašymu susijusius asmens duomenis."
+      "value": "Atlikta. Ištrynėme duomenis, kuriuos saugojome apie šį prašymą."
     }
   ],
   "deletePII.heading": [
@@ -580,7 +538,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "Jūsų asmens duomenys bus automatiškai ištrinti praėjus 120 dienų po užklausos pateikimo, tačiau galite juos ištrinti dabar. Ar norėtumėte ištrinti duomenis, susijusius su šia užklausa (nuoroda: "
+      "value": "Prašymo duomenis ištriname praėjus 120 dienų nuo jo išsiuntimo. Galite juos ištrinti ir dabar. Ar ištrinti duomenis tik apie šį prašymą ("
     },
     {
       "type": 1,
@@ -588,7 +546,7 @@
     },
     {
       "type": 0,
-      "value": "), ar su visomis savo užklausomis?"
+      "value": "), ar apie visus jūsų prašymus?"
     }
   ],
   "deletemydata.description": [
@@ -854,25 +812,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "YourDigitalRights.org yra nemokama paslauga, padedanti atgauti kontrolę dėl savo privatumo internete, supaprastinant užklausų teikimą organizacijoms dėl jūsų asmens duomenų ištrynimo ar kopijos pateikimo. Tai įgyvendiname automatizuodami procesą, aprašytą stipriuose duomenų apsaugos įstatymuose, kurie suteikia jums teisę ištrinti arba gauti prieigą prie savo duomenų. Be užklausų siuntimo organizacijoms, mes taip pat padedame užtikrinti, kad užklausos būtų išspręstos jūsų naudai."
+      "value": "Nemokama paslauga, padedanti pasiekti, kad organizacijos ištrintų jūsų asmens duomenis arba atsiųstų jų kopiją. Duomenų apsaugos įstatymai suteikia jums abi teises. Prašymą parašome už jus ir galime padėti jį sekti toliau, jei organizacija jo nevykdo."
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "Atminkite, kad mes negalime suteikti asmeninės pagalbos dėl konkrečių duomenų užklausų ar jūsų patirties su tam tikra organizacija. Suprantame, kad kai kuriais atvejais organizacijos gali būti tikrai varginančios, tačiau, deja, mes negalime padėti ir atsakyti į tokius laiškus."
+      "value": "Negalime padėti dėl atskirų prašymų ar konkrečios organizacijos ir į tokius laiškus neatsakome."
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "Dėl visų kitų užklausų susisiekite su mumis "
+      "value": "Dėl visko kito "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "el. paštu"
+          "value": "rašykite mums"
         }
       ],
       "type": 8,
@@ -886,19 +844,15 @@
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "Taip, prašau!"
+      "value": "Taip."
     }
   ],
   "faq.body.contribute.2": [
     {
-      "type": 0,
-      "value": "Mes remiamės "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "aukomis"
+          "value": "Aukos"
         }
       ],
       "type": 8,
@@ -906,19 +860,19 @@
     },
     {
       "type": 0,
-      "value": ", kad užtikrintume ilgalaikį finansinį stabilumą ir nepriklausomybę. Savo indėlį galite suteikti čia."
+      "value": " padeda paslaugai likti nemokamai ir nepriklausomai."
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "Jei norite pranešti apie klaidą, prisidėti prie kūrimo ar atlikti tyrimus, prašome žr. informaciją "
+      "value": "Jei norite pranešti apie klaidą, padėti kurti paslaugą ar naudoti ją tyrimams, žr. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "šiame puslapyje"
+          "value": "puslapį Prisidėkite"
         }
       ],
       "type": 8,
@@ -932,37 +886,37 @@
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "Duomenų apsaugos įstatymai saugo asmenis, kai organizacijos tvarko jų asmeninę informaciją. Jie apibrėžia organizacijų atsakomybes tvarkant asmeninę informaciją ir suteikia asmenims tam tikras teises jų duomenų atžvilgiu. Daugelis šalių turi duomenų apsaugos įstatymus; kai kurie iš jų suteikia platesnę apsaugą nei kiti."
+      "value": "Įstatymai, nustatantys, kaip organizacijos tvarko jūsų asmens duomenis, ir suteikiantys jums teises į juos, pavyzdžiui, teisę juos ištrinti ar gauti kopiją. Daug šalių tokį įstatymą turi. Vieni jus saugo labiau nei kiti."
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "Duomenų apsaugos įstatymai numato įvairius eskalavimo mechanizmus tokiems atvejams, įskaitant galimybę pateikti skundą vyriausybinei priežiūros institucijai arba kreiptis į teismą (vadinamą privačiu ieškiniu)."
+      "value": "Galite pateikti skundą valstybinei duomenų apsaugos institucijai, o kai kuriose vietose ir paduoti organizaciją į teismą."
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "Jei tai skamba sudėtingai, nesijaudinkite – mes galime padėti. Pateikdami duomenų užklausą per šią paslaugą, įjunkite „Išmaniąją tolesnę pagalbą“, kad gautumėte suasmenintų patarimų, ką daryti, jei organizacija neįvykdė jūsų užklausos. Mes padėsime jums bendrauti su organizacija, o prireikus – kreipsimės į vyriausybinę priežiūros instituciją."
+      "value": "Su pirmuoju galime padėti. Siųsdami prašymą įjunkite išmanųjį tolesnių veiksmų sekimą, ir mes el. paštu pranešime, kada laikas siųsti priminimą ar pateikti skundą, ir padėsime jį pateikti."
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "Pasirinkę organizaciją ir užpildę trumpą formą, mes suformuosime užklausos el. laišką, skirtą pasirinktai organizacijai. El. laiškas bus atidarytas jūsų el. pašto programoje, kad galėtumėte jį peržiūrėti ir išsiųsti. Pasirinktinai, mes galime su jumis susisiekti praėjus šiek tiek laiko nuo užklausos išsiuntimo, kad įsitikintume, jog užklausa išspręsta jums palankiai. Tai gali apimti priminimo el. laiškų siuntimą organizacijai arba kreipimąsi į vyriausybinę priežiūros instituciją."
+      "value": "Pasirinkite organizaciją ir užpildykite trumpą formą. Parašome šiai organizacijai skirtą prašymo laišką, ir jis atsidaro jūsų el. pašto programoje, kad galėtumėte jį peržiūrėti ir išsiųsti. Jei įjungsite išmanųjį tolesnių veiksmų sekimą, el. paštu pranešime, kada laikas siųsti priminimą ar pateikti skundą duomenų apsaugos institucijai."
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "Mes norėtume palaikyti visus duomenų apsaugos įstatymus, suteikiančius asmenims teisę prieiti prie savo asmeninės informacijos ir ją ištrinti. Prašome "
+      "value": "Siekiame palaikyti kiekvieną įstatymą, suteikiantį žmonėms teisę ištrinti savo duomenis ar gauti jų kopiją. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "susisiekti su mumis"
+          "value": "Susisiekite su mumis"
         }
       ],
       "type": 8,
@@ -970,55 +924,51 @@
     },
     {
       "type": 0,
-      "value": ", jei norėtumėte, kad pridėtume palaikymą konkrečiam reglamentui."
+      "value": ", jei norite kokio nors paprašyti."
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "Duomenų apsaugos įstatymai leidžia organizacijoms atsisakyti ištrinti jūsų asmens duomenis tam tikromis išimtinėmis aplinkybėmis. Čia pateikiami bendri pavyzdžiai, tačiau išsamiai informacijai prašome perskaityti konkrečiai jums taikomą reglamentą:"
+      "value": "Kartais. Įstatymai leidžia organizacijai kai kuriais atvejais atsisakyti vykdyti ištrynimo prašymą. Pasitikrinkite jums taikomą įstatymą. Dažni pavyzdžiai:"
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "Kai organizacija privalo teisiškai saugoti jūsų duomenis (pavyzdžiui, finansų įstaigos privalo saugoti jūsų sandorių įrašus, kad laikytųsi kovos su pinigų plovimu reglamentų)"
+      "value": "Įstatymas įpareigoja juos saugoti duomenis, pavyzdžiui, banko operacijų įrašus."
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "Kai jūsų duomenis būtina saugoti dėl saviraiškos ir informacijos laisvės (tai apima žurnalistiką, akademinius, meninius ir literatūrinius tikslus)"
+      "value": "Saviraiškos ir informacijos laisvė, įskaitant žurnalistiką, mokslinius tyrimus, meną ir literatūrą."
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "Kai jūsų duomenis būtina saugoti dėl visuomenės sveikatos priežasčių"
+      "value": "Visuomenės sveikata."
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "Kai jūsų duomenis būtina saugoti siekiant nustatyti, įgyvendinti arba apginti teisinius reikalavimus"
+      "value": "Teisinis reikalavimas, kuriam jiems reikalingi duomenys."
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "Kai jūsų duomenų ištrynimas pakenktų moksliniams ar istoriniams tyrimams arba archyvavimui, kurie yra viešojo intereso dalis"
+      "value": "Viešojo intereso tyrimai ar archyvavimas, kuriems ištrynimas pakenktų."
     }
   ],
   "faq.body.regulations.1": [
     {
-      "type": 0,
-      "value": "Prašome "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "susisiekti su mumis"
+          "value": "Susisiekite su mumis"
         }
       ],
       "type": 8,
@@ -1026,37 +976,91 @@
     },
     {
       "type": 0,
-      "value": ", jei norėtumėte padėti įgyvendinti papildomų reglamentų palaikymą."
+      "value": ", jei norite padėti pridėti dar vieną įstatymą."
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "few": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dienos"
+            }
+          ]
+        },
+        "many": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dienos"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " diena"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dienų"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
     {
       "type": 0,
-      "value": "Vieta"
+      "value": "Kur"
     }
   ],
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "Pilnas vardas"
+      "value": "Įstatymas"
     }
   ],
   "faq.body.regulations.short-name": [
     {
       "type": 0,
-      "value": "Sutrumpinimas"
+      "value": "Trumpas pavadinimas"
     }
   ],
   "faq.body.regulations.timelimit": [
     {
       "type": 0,
-      "value": "Atsakymo laikas"
+      "value": "Atsakymo terminas"
     }
   ],
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "Mes palaikome dviejų tipų užklausas:"
+      "value": "Du dalykai:"
     }
   ],
   "faq.body.requests.1.1": [
@@ -1064,7 +1068,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Duomenų ištrynimo užklausos"
+          "value": "Ištrynimo prašymas"
         }
       ],
       "type": 8,
@@ -1072,7 +1076,7 @@
     },
     {
       "type": 0,
-      "value": " (dar vadinamos ištrynimo užklausomis arba teise būti pamirštam) leidžia jums paprašyti organizacijos ištrinti jūsų asmeninę informaciją."
+      "value": " (dar vadinamas panaikinimo prašymu ar teise būti pamirštam) prašo organizacijos ištrinti jūsų asmens duomenis."
     }
   ],
   "faq.body.requests.1.2": [
@@ -1080,7 +1084,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Prieigos užklausos"
+          "value": "Prieigos prašymas"
         }
       ],
       "type": 8,
@@ -1088,14 +1092,10 @@
     },
     {
       "type": 0,
-      "value": " (dar vadinamos subjekto prieigos užklausomis arba trumpai SAR) suteikia galimybę paprašyti organizacijos pateikti jūsų asmeninės informacijos kopiją."
+      "value": " (dar vadinamas duomenų subjekto prieigos prašymu) prašo organizacijos jūsų asmens duomenų kopijos."
     }
   ],
   "faq.body.trust.1": [
-    {
-      "type": 0,
-      "value": "Mes esame registruota ne pelno organizacija, vadinama "
-    },
     {
       "children": [
         {
@@ -1108,13 +1108,13 @@
     },
     {
       "type": 0,
-      "value": ". Tikime skaidrumu, todėl šios paslaugos išeities kodas yra "
+      "value": ", registruota ne pelno organizacija. Kodas yra "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "atvirojo kodo"
+          "value": "atviro kodo"
         }
       ],
       "type": 8,
@@ -1122,19 +1122,19 @@
     },
     {
       "type": 0,
-      "value": ". Nuo 2022 m. spalio padėjome asmenims pateikti daugiau nei 100 000 užklausų įvairioms organizacijoms"
+      "value": ", todėl kiekvienas gali patikrinti, ką jis daro. Su juo jau išsiųsta daugiau nei 410 000 prašymų."
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "Mes esame nepriklausomi, neparduodame jūsų asmeninės informacijos, nesame susiję su jokiomis organizacijomis, kurioms padedame jums siųsti duomenų užklausas. Mes taip pat neteikiame jokių paslaugų šioms organizacijoms. Galiausiai, mus finansuoja jūsų "
+      "value": "Esame nepriklausomi: neturime ryšių su organizacijomis, kurioms rašote, jokių paslaugų joms neparduodame ir niekada neparduodame asmens duomenų. Finansuojamės iš "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "aukos"
+          "value": "aukų"
         }
       ],
       "type": 8,
@@ -1148,13 +1148,13 @@
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "Mes sukūrėme šią paslaugą taip, kad pagal nutylėjimą nereikėtų rinkti jokios jūsų asmeninės informacijos. Kai kurios pasirenkamos funkcijos reikalauja pateikti asmeninę informaciją, tačiau mes ištriname šiuos duomenis po 120 dienų. Išsamesnę informaciją rasite mūsų "
+      "value": "Pagal numatytuosius nustatymus paslauga nerenka asmens duomenų. Jei įjungsite išmanųjį tolesnių veiksmų sekimą, saugome tai, ko jam reikia, ir po 120 dienų ištriname. Žr. mūsų "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "privatumo politikoje"
+          "value": "privatumo politiką"
         }
       ],
       "type": 8,
@@ -1168,19 +1168,19 @@
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "Duomenų apsaugos įstatymai reikalauja, kad organizacijos patikrintų asmens, pateikiančio užklausą, tapatybę, siekiant išvengti sukčiavimo. Dauguma įstatymų taip pat nurodo, kad patikros metodas turėtų būti proporcingas duomenų pobūdžiui. Pavyzdžiui, jei prašote pateikti savo pranešimų istoriją iš įprasto interneto forumo, paprastas patvirtinimas, kad naudojate su savo paskyra susietą el. pašto adresą, turėtų būti pakankamas. Kita vertus, jei prašote savo finansinės institucijos pateikti jūsų finansinių operacijų istoriją, ji turi teisę paprašyti papildomos informacijos, pavyzdžiui, nuotraukos tapatybės dokumento ir adreso patvirtinimo."
+      "value": "Taip. Organizacijos privalo patikrinti, ar prašymas tikrai jūsų. Pagal daugumą įstatymų patikrinimas turi atitikti duomenis: forumo paskyrai turėtų pakakti patvirtinti el. pašto adresą, o bankas pagrįstai gali paprašyti dokumento su nuotrauka."
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "Daugeliu atvejų paprasta patikra, patvirtinanti, kad turite prieigą prie su paskyra susietojo el. pašto adreso, turėtų būti pakankama. Kai naudojatės šia paslauga išsiųsti užklausą, iš jūsų el. pašto programos išsiunčiamas laiškas, kuris pateikia pagrindinę patikrą."
+      "value": "Jūsų prašymas siunčiamas iš jūsų paties el. pašto, o tai jau yra pagrindinis įrodymas."
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "Siekdami dar geriau apsaugoti jūsų asmeninę informaciją, jūsų vardu sugeneruotose užklausose aiškiai draudžiame organizacijoms naudoti užklausoje pateiktą asmeninę informaciją bet kokiais kitais tikslais, išskyrus užklausos įvykdymą."
+      "value": "Mūsų parašytas prašymas taip pat draudžia organizacijai naudoti jūsų atsiųstą informaciją bet kam, išskyrus prašymo nagrinėjimą."
     }
   ],
   "faq.heading.YDR": [
@@ -1192,13 +1192,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "Turiu papildomą klausimą, kaip galiu su jumis susisiekti?"
+      "value": "Kaip su jumis susisiekti?"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "Ši paslauga yra puiki. Ar galiu kuo nors padėti?"
+      "value": "Ar galiu padėti?"
     }
   ],
   "faq.heading.data-protection": [
@@ -1210,7 +1210,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "Ką turėčiau daryti, jei organizacija visiškai nevykdo mano užklausos?"
+      "value": "Ką daryti, jei organizacija ignoruoja arba atmeta mano prašymą?"
     }
   ],
   "faq.heading.how": [
@@ -1234,31 +1234,31 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "Kokios šalys, valstijos ar reguliavimai yra palaikomi?"
+      "value": "Kokius įstatymus palaikote?"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "Kokias užklausas galiu pateikti naudodamasis šia paslauga?"
+      "value": "Ko galiu prašyti?"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "Kas valdo šią paslaugą? Ar galiu jumis pasitikėti?"
+      "value": "Kas tai valdo ir ar galiu tuo pasitikėti?"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "Organizacija paprašė pateikti daugiau asmeninės informacijos, kad patvirtintų mano tapatybę. Ar tai teisėta? Ar jie gali naudoti šią informaciją kitais tikslais?"
+      "value": "Organizacija paprašė įrodyti, kas esu. Ar tai leidžiama?"
     }
   ],
   "faq.title": [
     {
       "type": 0,
-      "value": "Dažniausiai užduodami klausimai"
+      "value": "Klausimai ir atsakymai"
     }
   ],
   "footer.disclaimer": [
@@ -1322,7 +1322,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "Prašykite organizacijų ištrinti jūsų paskyrą arba pateikti jūsų asmeninę informaciją."
+      "value": "Ištrinkite savo paskyrą arba gaukite savo duomenų kopiją iš bet kurios organizacijos."
     }
   ],
   "hero.heading": [
@@ -1334,19 +1334,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "Daugelis organizacijų renka ir parduoda jūsų asmens duomenis, dažnai be jūsų sutikimo. Naudokite šią nemokamą paslaugą, kad išsiųstumėte joms duomenų ištrynimo arba prieigos užklausą. Pradėkite, ieškodami organizacijos žemiau."
+      "value": "Nemokama, ją valdo ne pelno organizacija. Susiraskite organizaciją, užpildykite trumpą formą ir iš savo el. pašto išsiųskite teisiškai įpareigojantį prašymą."
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "skundų, pateiktų duomenų apsaugos institucijoms"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "palaikomų duomenų apsaugos įstatymų"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "organizacijų, su kuriomis galite susisiekti"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "prašymų, išsiųstų organizacijoms"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "Skaičiais"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "naudojantis mūsų išmaniuoju tolesnių veiksmų asistentu, kuris padeda užtikrinti, kad organizacija laikytųsi jūsų užklausos, ir netgi padeda jums eskaluoti užklausą atitinkamai vyriausybinei priežiūros institucijai."
+      "value": "Įjunkite išmanųjį tolesnių veiksmų sekimą, ir mes el. paštu pranešime, kada laikas siųsti priminimą ar pateikti skundą duomenų apsaugos institucijai."
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "Tolesni veiksmai"
+      "value": "Sekite."
     }
   ],
   "howItWorks.imgAlt": [
@@ -1358,25 +1388,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "organizacijai, pasinaudodami paieškos laukeliu šio puslapio viršuje."
+      "value": "Raskite organizaciją, kuri saugo jūsų duomenis."
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "Ieškoti"
+      "value": "Ieškokite."
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "organizacijai užklausą ištrinti arba pateikti jūsų duomenų kopiją."
+      "value": "Užpildykite trumpą formą. Mes parašome teisinį prašymą, ir jis atsidaro jūsų el. pašte, paruoštas siųsti."
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "Siųsti"
+      "value": "Siųskite."
     }
   ],
   "howItWorks.title": [
@@ -1386,10 +1416,6 @@
     }
   ],
   "howItWorks.whyBody": [
-    {
-      "type": 0,
-      "value": "Mes esame registruota labdaringa organizacija, vadinama "
-    },
     {
       "children": [
         {
@@ -1402,13 +1428,13 @@
     },
     {
       "type": 0,
-      "value": ". Mes sukūrėme šią paslaugą, nes tikime, kad privatumas yra svarbus ir kad naudotis savo teise į privatumą turėtų būti paprasta ir nemokama. Mes nerenkame ir neparduodame asmens duomenų. Paslauga finansuojama jos kūrėjų ir su jūsų "
+      "value": ", registruota ne pelno organizacija. Paslauga nemokama, atviro kodo ir finansuojama iš "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "aukomis"
+          "value": "aukų"
         }
       ],
       "type": 8,
@@ -1416,31 +1442,31 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ". Jūsų prašymas išeina iš jūsų paties el. pašto, todėl jo nematome, nebent įjungtumėte išmanųjį tolesnių veiksmų sekimą."
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "Kodėl verta mumis pasitikėti?"
+      "value": "Kas tai valdo"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "Duomenų apsaugos įstatymai reikalauja, kad organizacijos ištrintų ar pateiktų jūsų duomenų kopiją pagal pareikalavimą. Organizacijoms suteikiamas trumpas laikotarpis reikalavimui įvykdyti, antraip joms gali būti skirtos didelės baudos. Mūsų užduotis – padėti jums lengvai pasinaudoti savo teisinėmis teisėmis."
+      "value": "Duomenų apsaugos įstatymai įpareigoja organizacijas ištrinti jūsų duomenis arba pateikti kopiją, kai to paprašote. Joms skiriamas nustatytas dienų skaičius, o jei nevykdo, joms gali būti skirta bauda."
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "Jūs turite teisę į privatumą!"
+      "value": "Įstatymas jūsų pusėje"
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "Ištrinkite savo paskyrą arba gaukite prieigą prie organizacijų turimų asmens duomenų naudodamiesi šia nemokama paslauga."
+      "value": "Ištrinkite savo paskyrą arba gaukite savo asmens duomenų kopiją iš bet kurios organizacijos. Nemokamai, iš ne pelno organizacijos."
     }
   ],
   "nav.about": [
@@ -1465,12 +1491,6 @@
     {
       "type": 0,
       "value": "Prisidėti"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "Duomenų tarpininkai"
     }
   ],
   "nav.donate": [
@@ -1536,7 +1556,7 @@
   "org.descriptionExistingOrg": [
     {
       "type": 0,
-      "value": "Greitai ir paprastai paprašykite ištrinti paskyrą ar gauti jūsų asmens duomenų kopiją iš "
+      "value": "Išsiųskite organizacijai "
     },
     {
       "type": 1,
@@ -1544,7 +1564,7 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": " teisiškai įpareigojantį prašymą ištrinti jūsų paskyrą arba atsiųsti jūsų duomenų kopiją. Nemokamai, iš ne pelno organizacijos."
     }
   ],
   "org.titleExistingOrg": [
@@ -1586,13 +1606,13 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "Siųskite duomenų ištrynimo ar prieigos užklausą."
+      "value": "Siųskite ištrynimo ar prieigos prašymą bet kuriai organizacijai."
     }
   ],
   "orgHero.subTitle2": [
     {
       "type": 0,
-      "value": "Nusiųskite duomenų ištrynimo ar prieigos užklausą organizacijai "
+      "value": "Išsiųskite organizacijai "
     },
     {
       "type": 1,
@@ -1600,13 +1620,13 @@
     },
     {
       "type": 0,
-      "value": ", naudodamiesi šia nemokama ir nepriklausoma paslauga."
+      "value": " teisiškai įpareigojantį prašymą iš savo el. pašto. Nemokama, nepriklausoma, ją valdo ne pelno organizacija."
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "Naudodamiesi šia nemokama ir nepriklausoma paslauga, paprašykite organizacijų ištrinti jūsų asmens duomenis arba atsiųsti jums jų kopiją."
+      "value": "Žemiau įrašykite organizacijos duomenis, o prašymą parašysime mes. Nemokama, nepriklausoma, ją valdo ne pelno organizacija."
     }
   ],
   "orgHero.title": [
@@ -1626,7 +1646,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "Pasirinkite užklausos tipą ir įrašykite savo vardą."
+      "value": "Pasirinkite ištrynimą arba savo duomenų kopiją ir įrašykite savo vardą."
     }
   ],
   "orgSteps.fillTitle": [
@@ -1638,7 +1658,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "Įjunkite išmanų tolesnių veiksmų pagalbininką, ir mes el. paštu pranešime, kada laikas siųsti priminimą arba skundą duomenų apsaugos institucijai."
+      "value": "Įjunkite išmanųjį tolesnių veiksmų sekimą, ir mes el. paštu pranešime, kada laikas siųsti priminimą ar pateikti skundą duomenų apsaugos institucijai."
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1662,7 +1682,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "Kad užtikrintume, jog organizacija vykdo jūsų užklausą, el. paštu informuosime jus, kada reikėtų imtis tolesnių veiksmų. Tuomet turėsite galimybę išsiųsti organizacijai priminimo laišką arba kreiptis į vietinę duomenų apsaugos instituciją."
+      "value": "Parašome jums, kai laikas imtis veiksmų. Tada patys pasirenkate, ar siųsti priminimą, ar pateikti skundą duomenų apsaugos institucijai."
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1670,7 +1690,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Pasirinkdami šią parinktį, sutinkate, kad mes apdorotume ir saugotume šią asmeninę informaciją: jūsų el. pašto adresą, vardą ir jūsų užklausos el. laiškų tekstą. Visa su šia užklausa susijusi asmeninė informacija bus automatiškai ištrinta iš mūsų sistemų per 120 dienų, nebent nurodysite kitaip, ir visuomet turite galimybę šiuos duomenis ištrinti nedelsiant. Šią informaciją renkame automatiškai, įtraukdami specialų el. pašto adresą į užklausos el. laiško CC lauką."
+          "value": "Jei pasirinksite taip, sutiksite, kad saugotume jūsų el. pašto adresą, vardą ir prašymo laiškų tekstą. Juos gauname todėl, kad prašymo laiškas kopija (CC) siunčiamas į specialų mūsų adresą. Viską ištriname per 120 dienų, nebent pasakysite kitaip, o jūs patys galite tai ištrinti bet kada."
         }
       ],
       "type": 8,
@@ -1680,19 +1700,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "Įjungti išmanų tolesnių veiksmų pagalbininką"
+      "value": "Įjungti išmanųjį tolesnių veiksmų sekimą?"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "Laisvai pateikite bet kokią papildomą informaciją, kuri padėtų organizacijai surasti jūsų duomenis jų informacinėse sistemose, pvz., vartotojo vardą, kliento ID ar paskyros numerį. "
+      "value": "Vartotojo vardas, kliento numeris ar paskyros numeris padeda organizacijai rasti jūsų duomenis. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Neprašome pateikti slaptažodžio ar kitos asmeninės informacijos, kurios organizacija dar neturi."
+          "value": "Niekada nenurodykite slaptažodžio ar ko nors, ko organizacija apie jus dar nežino."
         }
       ],
       "type": 8,
@@ -1702,13 +1722,13 @@
   "personalInfoForm.NoFollowUpLabel": [
     {
       "type": 0,
-      "value": "Ne, susitvarkysiu pats"
+      "value": "Ne, sekiu pats"
     }
   ],
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "Taip, atsiųskite man tolesnių veiksmų instrukcijas el. paštu"
+      "value": "Taip, parašykite, kai laikas imtis veiksmų"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1720,25 +1740,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "Prašome įvesti organizacijos domeno pavadinimą (pavyzdžiui, google.co.uk arba facebook.com)."
+      "value": "Tik adresas, pavyzdžiui, facebook.com."
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "Organizacijos domenas"
+      "value": "Organizacijos svetainė"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "Organizacijos el. pašto adresas"
+      "value": "Organizacijos privatumo el. pašto adresas"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "Prašome įvesti organizacijos, su kuria norite susisiekti, pavadinimą."
+      "value": "Organizacija, su kuria norite susisiekti."
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1750,7 +1770,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "Įveskite asmens ar skyriaus, atsakingo už GDPR / CCPA / privatumą / teisinius užklausimus, el. pašto adresą. Paprastai jį rasite organizacijos svetainėje, privatumo politikoje, taisyklėse ir sąlygose arba puslapyje \"Susisiekite su mumis\"."
+      "value": "Adresas, kuriuo priimami privatumo ar teisiniai prašymai. Dažniausiai jis nurodytas organizacijos privatumo politikoje arba kontaktų puslapyje."
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1762,19 +1782,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "Užpildykite formą, kad sukurtumėte užklausos el. laišką, kurį vėliau galėsite peržiūrėti ir išsiųsti."
+      "value": "Užpildykite formą. Laišką peržiūrite prieš tai, kai ką nors išsiunčiama."
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "Papildoma identifikavimo informacija (neprivaloma)"
+      "value": "Kiti jus identifikuojantys duomenys (neprivaloma)"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "Organizacija naudos tai jūsų tapatybei nustatyti."
+      "value": "Organizacija jį naudoja jūsų paskyrai rasti."
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1786,13 +1806,13 @@
   "personalInfoForm.regulationType": [
     {
       "type": 0,
-      "value": "Reglamentas"
+      "value": "Įstatymas"
     }
   ],
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "Pasirinkite reglamentą pagal savo gyvenamąją vietą, nebent turite konkrečią priežastį pasirinkti kitą."
+      "value": "Pasirinkite tą, kuris taikomas ten, kur gyvenate, nebent turite priežastį rinktis kitą."
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1804,7 +1824,7 @@
   "personalInfoForm.sendButton": [
     {
       "type": 0,
-      "value": "Peržiūrėti ir išsiųsti"
+      "value": "Peržiūrėti ir siųsti"
     }
   ],
   "personalInfoForm.sendHint": [
@@ -1836,19 +1856,19 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "Prašome įvesti tik domeną, pavyzdžiui, example.com"
+      "value": "Įrašykite tik svetainės adresą, pavyzdžiui, example.com"
     }
   ],
   "personalInfoForm.validEmail": [
     {
       "type": 0,
-      "value": "Prašome įvesti galiojantį el. pašto adresą."
+      "value": "Įveskite tinkamą el. pašto adresą."
     }
   ],
   "pressIntro.title": [
     {
       "type": 0,
-      "value": "Kaip skelbiama"
+      "value": "Apie mus rašė"
     }
   ],
   "privacy.additionalPersonalData": [
@@ -2082,7 +2102,7 @@
   "request.description": [
     {
       "type": 0,
-      "value": "Peržiūrėkite išsamią informaciją apie "
+      "value": "Prašymo pagal "
     },
     {
       "type": 1,
@@ -2090,19 +2110,19 @@
     },
     {
       "type": 0,
-      "value": " užklausą, pateiktą naudojantis šia nemokama paslauga."
+      "value": ", išsiųsto per YourDigitalRights.org, būsena."
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "Prašymo el. laiško data:"
+      "value": "Prašymas išsiųstas"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "Eskalacijos el. laiško data:"
+      "value": "Skundas išsiųstas"
     }
   ],
   "request.details.header": [
@@ -2114,79 +2134,91 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "Slėpti eskalacijos el. laišką"
+      "value": "Slėpti skundo laišką"
     }
   ],
   "request.details.hide.reminder": [
     {
       "type": 0,
-      "value": "Slėpti priminimo el. laišką"
+      "value": "Slėpti priminimo laišką"
     }
   ],
   "request.details.hide.request": [
     {
       "type": 0,
-      "value": "Slėpti prašymo el. laišką"
+      "value": "Slėpti prašymo laišką"
     }
   ],
   "request.details.name": [
     {
       "type": 0,
-      "value": "Prašymą pateikė:"
+      "value": "Prašymą pateikė"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "Šiuo metu prašymo detalės nepasiekiamos, pateikę prašymo el. laišką atnaujinkite puslapį."
+      "value": "Kol kas nėra ką rodyti. Išsiųskite prašymo laišką ir atnaujinkite šį puslapį."
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "Gavėjas:"
+      "value": "Išsiųsta"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "Reglamentas:"
+      "value": "Įstatymas"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "Priminto el. laiško data:"
+      "value": "Priminimas išsiųstas"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "Gavėjo el. pašto adresas:"
+      "value": "Gavėjas (el. paštas)"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "Rodyti eskalacijos el. laišką"
+      "value": "Rodyti skundo laišką"
     }
   ],
   "request.details.show.reminder": [
     {
       "type": 0,
-      "value": "Rodyti priminimo el. laišką"
+      "value": "Rodyti priminimo laišką"
     }
   ],
   "request.details.show.request": [
     {
       "type": 0,
-      "value": "Rodyti prašymo el. laišką"
+      "value": "Rodyti prašymo laišką"
     }
   ],
   "request.details.type": [
     {
       "type": 0,
-      "value": "Prašymo tipas:"
+      "value": "Prašymo tipas"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "Prieiga"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "Ištrynimas"
     }
   ],
   "request.hero.declined": [
@@ -2218,13 +2250,13 @@
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "Domenas:"
+      "value": "Organizacija"
     }
   ],
   "request.hero.handledPartially": [
     {
       "type": 0,
-      "value": "Iš dalies įvykdytas"
+      "value": "Įvykdyta iš dalies"
     }
   ],
   "request.hero.handledRequest": [
@@ -2234,27 +2266,29 @@
     },
     {
       "type": 0,
-      "value": " sėkmingai įvykdė jūsų prašymą."
+      "value": " padarė tai, ko prašėte."
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "Sėkmingai įvykdytas"
+      "value": "Įvykdyta"
     }
   ],
-  "request.hero.header": [
+  "request.hero.headerAccess": [
     {
       "type": 0,
-      "value": "Jūsų duomenų "
+      "value": "Jūsų prieigos prašymas organizacijai "
     },
     {
       "type": 1,
-      "value": "requestType"
-    },
+      "value": "companyName"
+    }
+  ],
+  "request.hero.headerDeletion": [
     {
       "type": 0,
-      "value": " prašymas "
+      "value": "Jūsų ištrynimo prašymas organizacijai "
     },
     {
       "type": 1,
@@ -2274,7 +2308,7 @@
     },
     {
       "type": 0,
-      "value": " iš dalies įvykdė jūsų prašymą."
+      "value": " padarė dalį to, ko prašėte."
     }
   ],
   "request.hero.reference": [
@@ -2286,25 +2320,39 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "Nuoroda:"
+      "value": "Nuorodos numeris"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "prašome išsiųsti prašymo el. laišką, tada atnaujinti šį puslapį."
+      "value": "Dar neišsiųsta. Išsiųskite prašymo laišką ir atnaujinkite šį puslapį."
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "Prašymo būsena:"
+      "value": "Būsena"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 0,
+      "value": "Ką padarė "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": "?"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "Yra tam tikrų išimčių, kai organizacijai teisiškai leidžiama atmesti jūsų prašymą."
+      "value": "Įstatymas leidžia organizacijai kai kuriais atvejais atsisakyti."
     }
   ],
   "request.next.declineAPPI": [
@@ -5160,7 +5208,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "Rekomendacija: perduokite savo užklausą savo "
+      "value": "Rekomenduojame pateikti skundą duomenų apsaugos institucijai: "
     },
     {
       "type": 1,
@@ -5182,7 +5230,7 @@
   "request.next.escalateToAuthorityPartial": [
     {
       "type": 0,
-      "value": "Rekomendacija: jei manote, kad "
+      "value": "Jei manote, kad "
     },
     {
       "type": 1,
@@ -5190,7 +5238,7 @@
     },
     {
       "type": 0,
-      "value": " turėjo visiškai įvykdyti jūsų užklausą, tuomet rekomenduojame perduoti užklausą "
+      "value": " turėjo padaryti viską, ko prašėte, rekomenduojame pateikti skundą institucijai "
     },
     {
       "type": 1,
@@ -5212,7 +5260,7 @@
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "Jūs perdavėte savo užklausą "
+      "value": "Jūsų skundas yra institucijoje "
     },
     {
       "type": 1,
@@ -5228,13 +5276,13 @@
     },
     {
       "type": 0,
-      "value": "), toliau bendraukite su jais tiesiogiai. Daugiau niekuo negalime padėti."
+      "value": "). Toliau bendraukite su ja tiesiogiai. Toliau mes pagelbėti negalime."
     }
   ],
   "request.next.esclateButton": [
     {
       "type": 0,
-      "value": "Pateikti eskalaciją "
+      "value": "Skundas institucijai: "
     },
     {
       "type": 1,
@@ -5244,7 +5292,7 @@
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "Sužinoti daugiau apie šias išimtis"
+      "value": "Skaitykite apie šiuos atvejus"
     }
   ],
   "request.next.organizationsHaveXDays": [
@@ -5258,7 +5306,7 @@
     },
     {
       "type": 0,
-      "value": " organizacijos turi "
+      "value": " organizacijos atsakyti turi "
     },
     {
       "type": 1,
@@ -5266,43 +5314,43 @@
     },
     {
       "type": 0,
-      "value": " dienų atsakyti į jūsų prašymą."
+      "value": " d."
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "Išsiųsti organizacijai priminimo el. laišką"
+      "value": "Siųsti priminimą"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "Pasirinkite iš toliau pateiktų parinkčių:"
+      "value": "Jūsų galimybės:"
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "Jei norite atlikti tolesnius veiksmus, pasirinkite iš toliau pateiktų parinkčių:"
+      "value": "Jei norite padaryti daugiau:"
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "Jei nenorite laukti, pasirinkite iš toliau pateiktų parinkčių:"
+      "value": "Jei nenorite laukti:"
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "Rekomendacija: išsiųsti organizacijai priminimo el. laišką."
+      "value": "Rekomenduojame išsiųsti priminimą. Terminas praėjo."
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "Rekomendacija: palaukite, kol praeis "
+      "value": "Rekomenduojame palaukti. Organizacija dar turi laiko atsakyti per savo "
     },
     {
       "type": 1,
@@ -5310,13 +5358,13 @@
     },
     {
       "type": 0,
-      "value": " dienų, kad įmonė turėtų laiko apdoroti jūsų prašymą."
+      "value": " d. terminą."
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "Rekomendacija: palaukite, kol praeis "
+      "value": "Rekomenduojame palaukti. Duokite organizacijai laiko iki "
     },
     {
       "type": 1,
@@ -5324,7 +5372,7 @@
     },
     {
       "type": 0,
-      "value": " dienų nuo prašymo išsiuntimo datos, kad organizacija turėtų laiko apdoroti jūsų prašymą po jūsų priminimo el. laiško."
+      "value": " d. po jūsų pradinio prašymo, kad ji sureaguotų į priminimą."
     }
   ],
   "request.next.whatsNext": [
@@ -5335,22 +5383,18 @@
   ],
   "request.success": [
     {
-      "type": 0,
-      "value": "Sveikiname, "
-    },
-    {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " sėkmingai įvykdė jūsų užklausą. Jūsų asmens duomenys bus automatiškai ištrinti iš šios svetainės per 120 dienų nuo pirminės užklausos datos. Taip pat galite "
+      "value": " padarė tai, ko prašėte. Duomenis, kuriuos saugome apie šį prašymą, ištriname per 120 dienų nuo jo išsiuntimo dienos. Taip pat galite juos "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "ištrinti savo asmens duomenis dabar"
+          "value": "ištrinti dabar"
         }
       ],
       "type": 8,
@@ -5364,7 +5408,7 @@
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "Eskaluoti jūsų prašymą"
+      "value": "Skundas duomenų apsaugos institucijai"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5388,13 +5432,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "Jūsų prašymo eiga"
+      "value": "Eiga"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "Eskalacija išsiųsta"
+      "value": "Skundas išsiųstas"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5761,39 +5805,35 @@
   "request.title": [
     {
       "type": 0,
-      "value": "Jūsų "
+      "value": "Jūsų prašymas pagal "
     },
     {
       "type": 1,
       "value": "regulationType"
-    },
-    {
-      "type": 0,
-      "value": " prašymo detalės"
     }
   ],
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "Papildoma informacija"
+      "value": "Kas nepavyko"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "Prašome paaiškinti, kodėl nesate patenkinti, kaip organizacija įvykdė jūsų prašymą"
+      "value": "Parašykite, kodėl nesate patenkinti tuo, kaip organizacija tvarkė jūsų prašymą."
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "Atidaryti eskalavimo formą"
+      "value": "Atidaryti skundo formą"
     }
   ],
   "requestEscalation.formDisclamer": [
     {
       "type": 0,
-      "value": "Norėdami perduoti savo užklausą aukštesnei institucijai, turėsite užpildyti formą "
+      "value": "Institucija "
     },
     {
       "type": 1,
@@ -5801,25 +5841,25 @@
     },
     {
       "type": 0,
-      "value": " svetainėje. Spustelėkite toliau esantį mygtuką, kad atidarytumėte formą naujame skirtuke."
+      "value": " skundus priima per formą savo svetainėje. Mygtukas ją atveria naujame skirtuke."
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "Vieta"
+      "value": "Kur gyvenate"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "Prašome pasirinkti savo gyvenamąją vietą"
+      "value": "Pasirinkite, kur gyvenate"
     }
   ],
   "requestEscalation.phoneDisclamer": [
     {
       "type": 0,
-      "value": "Norėdami eskaluoti savo užklausą, susisiekite su "
+      "value": "Institucija "
     },
     {
       "type": 1,
@@ -5827,7 +5867,7 @@
     },
     {
       "type": 0,
-      "value": " telefonu "
+      "value": " skundus priima telefonu. Skambinkite "
     },
     {
       "type": 1,
@@ -5841,7 +5881,7 @@
   "requestEscalation.submit": [
     {
       "type": 0,
-      "value": "Peržiūrėti ir išsiųsti"
+      "value": "Peržiūrėti ir siųsti"
     }
   ],
   "search.companyPlaceholder": [
@@ -5853,13 +5893,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "Nerandate organizacijos?"
+      "value": "Nerandate?"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "Spustelėkite čia, kad pridėtumėte ją"
+      "value": "Pridėkite organizaciją patys"
     }
   ],
   "sendEmailButton.choose": [
@@ -5871,25 +5911,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "Nukopijuoti el. laiško tekstą į iškarpinę"
+      "value": "Kopijuoti laiško tekstą"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "Atidaryti numatytoje el. pašto programoje"
+      "value": "Jūsų el. pašto programa"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "Atidaryti „Gmail“"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "Atidaryti „Yahoo Mail“"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -6026,43 +6066,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "Būkite žingsniu priekyje internetinių grėsmių ir valdykite savo asmens duomenis su \"Privacy Alerts\"! Mūsų naujienlaiškyje pateikiami naujausi profesionalūs patarimai, patarimai ir gudrybės, padėsiančios apsaugoti jūsų privatumą skaitmeniniame pasaulyje. Prenumeruokite dabar ir išlikite informuoti bei įgalinti!"
+      "value": "Mūsų naujienlaiškis apie jūsų asmens duomenų apsaugą: praktiniai patarimai ir ką daryti, kai kas nors pasikeičia."
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "Prenumeruokite \"Privacy Alerts\"!"
+      "value": "Prenumeruokite Privacy Alerts"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "buvo nukopijuotas į iškarpinę, tereikia jį įklijuoti į el. laišką, peržiūrėti ir spustelėti Siųsti."
+      "value": "Jūsų prieigos prašymas nukopijuotas. Įklijuokite jį į naują laišką, perskaitykite ir paspauskite Siųsti."
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "el. laiškas turėjo būti atidarytas jūsų el. pašto programoje, belieka jį peržiūrėti ir spustelėti Siųsti."
+      "value": "Jūsų ištrynimo prašymas nukopijuotas. Įklijuokite jį į naują laišką, perskaitykite ir paspauskite Siųsti."
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "Ačiū"
+      "value": "Jūsų prašymas paruoštas siųsti."
     }
   ],
   "thankyou.donation": [
     {
       "type": 0,
-      "value": "Padėkite mums išlaikyti šią paslaugą nemokamą, "
+      "value": "Dėkojame, kad naudojatės YourDigitalRights.org. Ji nemokama, nes žmonės aukoja. Jei ji jums padėjo, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "paskirdami auką"
+          "value": "paaukokite"
         }
       ],
       "type": 8,
@@ -6070,7 +6110,19 @@
     },
     {
       "type": 0,
-      "value": ", kad užtikrintume mūsų ilgalaikį finansinį stabilumą ir nepriklausomybę."
+      "value": "."
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "Jūsų prieigos prašymas atsidarė jūsų el. pašto programoje. Perskaitykite jį ir paspauskite Siųsti. Kol kas niekas neišsiųsta."
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "Jūsų ištrynimo prašymas atsidarė jūsų el. pašto programoje. Perskaitykite jį ir paspauskite Siųsti. Kol kas niekas neišsiųsta."
     }
   ],
   "thankyou.findCompany": [
@@ -6082,39 +6134,81 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "Organizacijos turi "
+      "value": "Organizacija prašymą turi įvykdyti per "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "few": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dienas"
+                }
+              ]
+            },
+            "many": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dienos"
+                }
+              ]
+            },
+            "one": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dieną"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dienų"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " laiko atsakymui, be to, jos gali paprašyti papildomos informacijos siekiant patvirtinti jūsų tapatybę."
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "Prieigos užklausa"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "Ištrynimo užklausa"
+      "value": ". Pirmiausia ji gali paprašyti patvirtinti, kas esate."
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "Ačiū"
+      "value": "Jūsų prašymas paruoštas"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "Ačiū!"
+      "value": "Liko vienas žingsnis: paspauskite Siųsti"
     }
   ]
 }

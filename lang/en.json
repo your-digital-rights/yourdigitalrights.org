@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "We'd like to thank the following organizations for supporting our open-source effort by providing a free or discounted version of their services:"
   },
-  "about.stat1Number": {
-    "message": "410,000+"
-  },
-  "about.stat1Text": {
-    "message": "Data requests submitted to organizations worldwide"
-  },
-  "about.stat2Number": {
-    "message": "1,800+"
-  },
-  "about.stat2Text": {
-    "message": "Complaints filed with regulators"
-  },
   "about.stat3Number": {
     "message": "41,000+"
-  },
-  "about.stat3Text": {
-    "message": "Companies in our database"
-  },
-  "about.stat4Number": {
-    "message": "1,000+"
-  },
-  "about.stat4Text": {
-    "message": "Data brokers tracked through DataBrokersWatch.org"
   },
   "about.supportText": {
     "message": "From sending your first request to filing a complaint with a regulator, our tools help you every step of the way."
@@ -150,25 +129,25 @@
     "message": "About {org}"
   },
   "aboutOrg.email": {
-    "message": "Email:"
+    "message": "Privacy email"
   },
   "aboutOrg.founded": {
-    "message": "Founded:"
+    "message": "Founded"
   },
   "aboutOrg.headquarters": {
-    "message": "Headquarters:"
+    "message": "Headquarters"
   },
   "aboutOrg.industry": {
-    "message": "Industry:"
+    "message": "Industry"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "View {org}'s <a>Privacy Policy</a>"
+    "message": "Read {org}'s <a>privacy policy</a>"
   },
   "aboutOrg.specialties": {
-    "message": "Company Specialties:"
+    "message": "Specialties"
   },
   "aboutOrg.type": {
-    "message": "Company Type:"
+    "message": "Type"
   },
   "contribute.creadit": {
     "message": "While we cannot afford to pay you for your work, we are more than happy to give you credit for your contributions, whether it's on this website, on github, or in other ways."
@@ -210,22 +189,22 @@
     "message": "Data sharing and processors"
   },
   "deletePII.deleteAllPII": {
-    "message": "All requests"
+    "message": "All my requests"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "This request"
+    "message": "This request only"
   },
   "deletePII.doneAll": {
-    "message": "We have successfully deleted the personal data associated with all of your requests."
+    "message": "Done. We have deleted the data we held about all your requests."
   },
   "deletePII.doneRequest": {
-    "message": "We have successfully deleted the personal data associated with this request."
+    "message": "Done. We have deleted the data we held about this request."
   },
   "deletePII.heading": {
     "message": "Delete my data"
   },
   "deletePII.intro": {
-    "message": "Your personal data will be automatically deleted 120 days after a request was made, however you can choose to delete your data now. Do you wish to delete the data which is associated with this request (ref: {ref}), or with all of your requests?"
+    "message": "We delete the data we hold about a request 120 days after you send it. You can delete it now instead. Delete the data for this request only ({ref}), or for all your requests?"
   },
   "deletemydata.description": {
     "message": "Delete my data"
@@ -339,112 +318,115 @@
     "message": "We need your support"
   },
   "faq.body.YDR.1": {
-    "message": "YourDigitalRights.org is a free service that helps you regain control of your online privacy by making it easy to get organizations to delete or provide a copy of the personal information that they have on you. We do this by automating the process outlined in powerful data protection laws that give you the right to delete or access your data. In addition to sending requests to organizations, we can help ensure that requests are resolved in your favor."
+    "message": "A free service for getting organizations to delete your personal data or send you a copy of it. Data protection laws give you both rights. We write the request for you, and we can help you follow up if the organization does not comply."
   },
   "faq.body.contact.1": {
-    "message": "Please understand that we cannot provide personal support regarding specific data requests or your experience with a particular organization. We know that, in some cases, organizations can be pretty frustrating, but unfortunately, we cannot help and will not reply to such emails."
+    "message": "We cannot help with individual requests or with a particular organization, and we do not reply to those emails."
   },
   "faq.body.contact.2": {
-    "message": "For all other requests, please contact us via <a>email</a>."
+    "message": "For anything else, <a>email us</a>."
   },
   "faq.body.contribute.1": {
-    "message": "Yes, please!"
+    "message": "Yes."
   },
   "faq.body.contribute.2": {
-    "message": "We rely on <a>donations</a> to ensure our long-term financial stability and independence. You can make a contribution here."
+    "message": "<a>Donations</a> keep the service free and independent."
   },
   "faq.body.contribute.3": {
-    "message": "Please see the information on <a>this page</a> if you would like to report a bug, assist with the development, or conduct research."
+    "message": "If you want to report a bug, help build the service or use it for research, see the <a>Contribute page</a>."
   },
   "faq.body.data-protection.1": {
-    "message": "Data protection laws protect individuals with regard to the processing of their personal information by organizations. They define the responsibilities organizations have when processing personal information and grant individuals certain rights in relation to their data. Many countries have data protection laws; some go further in terms of the protection they provide than others."
+    "message": "Laws that set rules for how organizations handle your personal data and give you rights over it, such as the right to have it deleted or to get a copy. Many countries have one. Some protect you more than others."
   },
   "faq.body.escalate.1": {
-    "message": "Data protection laws provide various escalation mechanisms for such cases, including the possibility of filing a complaint against the organization with a government regulatory agency or taking the organization to court (called a private right of action)."
+    "message": "You can complain to the government regulator, and in some places take the organization to court."
   },
   "faq.body.escalate.2": {
-    "message": "If this sounds complicated, please don't worry; we can help. When submitting a data request via this service, turn on the “Smart Follow-up Assistance” option to get personalized advice on what to do in case an organization has not complied with your request. We will help you communicate with the organization and if needed, escalate to the government regulatory agency."
+    "message": "We can help with the first. Turn on Smart Follow-up when you send your request, and we email you when it is time to send a reminder or file a complaint, and help you file it."
   },
   "faq.body.how.1": {
-    "message": "After selecting an organization and filling in a short form, we will generate a request email addressed to the organization you have chosen. The email will open up in your email app for you to review and send. Optionally, we can follow up with you a short while after a request has been sent to ensure that the request is resolved in your favor. This can include sending the organization reminder emails or escalating to the government regulatory agency."
+    "message": "Pick an organization and fill in a short form. We write a request email addressed to that organization, and it opens in your email app for you to review and send. If you turn on Smart Follow-up, we email you when it is time to send a reminder or to complain to the regulator."
   },
   "faq.body.new-regulation.1": {
-    "message": "We would like to support all data protection laws which grant individuals the right to access and delete their personal information. Please <a>contact us</a> if you would like us to add support for a particular regulation."
+    "message": "We aim to support every law that gives people the right to delete or get a copy of their data. <a>Contact us</a> to ask for one."
   },
   "faq.body.refuse.1": {
-    "message": "Data protection laws allow organizations to refuse to delete your personal information in certain exceptional circumstances. Here are some general examples, but you should read the specific regulation that applies to you for details:"
+    "message": "Sometimes. The laws allow an organization to refuse a deletion request in a few cases. Check the law that applies to you. Common examples:"
   },
   "faq.body.refuse.1.1": {
-    "message": "When the organization is legally obliged to keep hold of your data (for example, financial institutions must keep records of your transactions in order to comply with anti-money laundering regulations)"
+    "message": "The law requires them to keep the data, such as a bank's transaction records."
   },
   "faq.body.refuse.1.2": {
-    "message": "When keeping your data is necessary for reasons of freedom of expression and information (this includes journalism and academic, artistic, and literary purposes)"
+    "message": "Freedom of expression and information, including journalism, research, art and literature."
   },
   "faq.body.refuse.1.3": {
-    "message": "When keeping hold of your data is necessary for public health reasons"
+    "message": "Public health."
   },
   "faq.body.refuse.1.4": {
-    "message": "When keeping your data is necessary for establishing, exercising, or defending legal claims"
+    "message": "A legal claim they need the data for."
   },
   "faq.body.refuse.1.5": {
-    "message": "When erasing your data would prejudice scientific or historical research or archiving that is in the public interest"
+    "message": "Research or archiving in the public interest that deletion would damage."
   },
   "faq.body.regulations.1": {
-    "message": "Please <a>contact us</a> if you would like to help us implement support for additional regulations."
+    "message": "<a>Contact us</a> if you want to help add another law."
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, one {# day} other {# days}}"
   },
   "faq.body.regulations.location": {
-    "message": "Location"
+    "message": "Where"
   },
   "faq.body.regulations.name": {
-    "message": "Full Name"
+    "message": "Law"
   },
   "faq.body.regulations.short-name": {
-    "message": "Abbreviation"
+    "message": "Short name"
   },
   "faq.body.regulations.timelimit": {
-    "message": "Time to Reply"
+    "message": "Time to reply"
   },
   "faq.body.requests.1": {
-    "message": "We support two types of requests:"
+    "message": "Two things:"
   },
   "faq.body.requests.1.1": {
-    "message": "<b>Data Deletion Requests</b> (also known as erasure requests or the right to be forgotten requests) allow you to ask an organization to delete your personal information."
+    "message": "A <b>deletion request</b> (also called an erasure or right to be forgotten request) asks an organization to delete your personal data."
   },
   "faq.body.requests.1.2": {
-    "message": "<b>Access requests</b> (also known as Subject Access Requests or SAR for short) allow you to ask an organization to provide a copy of your personal information."
+    "message": "An <b>access request</b> (also called a subject access request) asks an organization for a copy of your personal data."
   },
   "faq.body.trust.1": {
-    "message": "We are a registered nonprofit organization called <a>Conscious Digital</a>. We believe in transparency, and therefore the source code for this service is <aa>open source</aa>. As for October 2022, we have helped individuals submit more than 100,000 requests to various organizations"
+    "message": "<a>Conscious Digital</a>, a registered nonprofit. The code is <aa>open source</aa>, so anyone can check what it does. People have sent more than 410,000 requests with it."
   },
   "faq.body.trust.2": {
-    "message": "We are independent, do not sell your personal information, are not affiliated with any of the organizations which we help you send data requests to. We also do not provide these organizations with any services. Finally, we are funded by your <a>donations</a>."
+    "message": "We are independent: we have no ties to the organizations you contact, we sell nothing to them, and we never sell personal data. We are funded by <a>donations</a>."
   },
   "faq.body.trust.3": {
-    "message": "We have designed this service so that, by default, it does not require us to collect any of your personal information. When certain optional features require you to provide personal information, we delete this data after 120 days. Please see our <a>privacy policy</a> for details."
+    "message": "By default the service collects no personal data. If you turn on Smart Follow-up, we store what that needs and delete it after 120 days. See our <a>privacy policy</a>."
   },
   "faq.body.verify.1": {
-    "message": "Data protection laws require organizations to verify the identity of the individual submitting a request to prevent fraud. Most laws also state that the verification method should be proportional to the nature of the data involved. For example, if you request a copy of your message history from a typical internet forum a simple verification that you own the email address associated with your account should be enough. On the other hand, if you request your transaction history from a financial institution, they are justified in asking you to provide additional information such as a photo ID and proof of address."
+    "message": "Yes. Organizations must check that a request really comes from you. Most laws say the check must fit the data: for a forum account, confirming your email address should be enough, while a bank can fairly ask for photo ID."
   },
   "faq.body.verify.2": {
-    "message": "In most cases, a simple verification that you own the email address associated with your account should be enough. When you use this service to send a request, an email is sent from your email app, which provides this basic verification."
+    "message": "Your request is sent from your own email, which already gives that basic proof."
   },
   "faq.body.verify.3": {
-    "message": "To further protect your personal information, the requests we generate on your behalf explicitly prohibit organizations from using the personal information included as part of the request for any purpose other than fulfilling the request."
+    "message": "The request we write also forbids the organization from using what you send for anything except handling the request."
   },
   "faq.heading.YDR": {
     "message": "What is YourDigitalRights.org?"
   },
   "faq.heading.contact": {
-    "message": "I have a further question, how can I contact you?"
+    "message": "How do I contact you?"
   },
   "faq.heading.contribute": {
-    "message": "This service is fantastic. Can I help?"
+    "message": "Can I help?"
   },
   "faq.heading.data-protection": {
     "message": "What are data protection laws?"
   },
   "faq.heading.escalate": {
-    "message": "What should I do if an organization does not fully comply with my request?"
+    "message": "What if the organization ignores or refuses my request?"
   },
   "faq.heading.how": {
     "message": "How does the service work?"
@@ -456,19 +438,19 @@
     "message": "Can organizations say no?"
   },
   "faq.heading.regulations": {
-    "message": "What countries, states, or regulations are supported?"
+    "message": "Which laws do you support?"
   },
   "faq.heading.requests": {
-    "message": "What kind of requests can I make using this service?"
+    "message": "What can I request?"
   },
   "faq.heading.trust": {
-    "message": "Who is operating this service? Can I trust you?"
+    "message": "Who runs this, and can I trust it?"
   },
   "faq.heading.verify": {
-    "message": "An organization has asked me to provide further personal information to verify my identity. Is this legal? Can they use this information for other purposes?"
+    "message": "The organization asked me to prove who I am. Is that allowed?"
   },
   "faq.title": {
-    "message": "Frequently Asked Questions"
+    "message": "Questions and answers"
   },
   "footer.disclaimer": {
     "message": "<span>Disclaimer:</span> This service is provided as is, without warranty of any kind. Use of this service is entirely at your own risk. We cannot take responsibility for any direct or indirect damages resulting from the use of this service. The information provided by this service along with the content on our website related to legal matters is provided for your private use and does not constitute legal advice. If you need legal advice for a specific problem, you should consult with a licensed attorney."
@@ -486,52 +468,67 @@
     "message": "make a wish on our roadmap"
   },
   "hero.headerText": {
-    "message": "Get organizations to delete your account or provide a copy of your personal information."
+    "message": "Delete your account, or get a copy of your data, from any organization."
   },
   "hero.heading": {
     "message": "Own Your Data"
   },
   "hero.intro": {
-    "message": "Many organizations collect and sell your personal data, often without your consent. Use this free service to send them a data deletion or access request. Start by searching for an organization below."
+    "message": "Free, and run by a nonprofit. Search for an organization, fill in a short form, and send a legally binding request from your own email."
+  },
+  "hero.statComplaints": {
+    "message": "complaints filed with regulators"
+  },
+  "hero.statLaws": {
+    "message": "data protection laws supported"
+  },
+  "hero.statOrgs": {
+    "message": "organizations you can contact"
+  },
+  "hero.statRequests": {
+    "message": "requests sent to organizations"
+  },
+  "hero.statsTitle": {
+    "message": "In numbers"
   },
   "howItWorks.followUp": {
-    "message": "using our smart follow-up assistant to help ensure that the organization complies with your request, and even help you escalate your request to the relevant government regulator."
+    "message": "Turn on Smart Follow-up and we email you when it is time to send a reminder or complain to the regulator."
   },
   "howItWorks.followUpTitle": {
-    "message": "Follow-up"
+    "message": "Follow up."
   },
   "howItWorks.imgAlt": {
     "message": "A graphic representing the user interface"
   },
   "howItWorks.search": {
-    "message": "for an organization using the search box at the top of this page."
+    "message": "Find the organization that holds your data."
   },
   "howItWorks.searchTitle": {
-    "message": "Search"
+    "message": "Search."
   },
   "howItWorks.send": {
-    "message": "the organization a request to delete, or provide a copy of your data."
+    "message": "Fill in a short form. We write the legal request, and it opens in your own email, ready to send."
   },
   "howItWorks.sendTitle": {
-    "message": "Send"
+    "message": "Send."
   },
   "howItWorks.title": {
     "message": "How it works"
   },
   "howItWorks.whyBody": {
-    "message": "We are a registered charity called <cd>Conscious Digital</cd>. We created this service because we believe that privacy matters, and that exercising your right to privacy should be easy and free. We do not collect or sell personal data. The service is funded by its creators and with the help of your <donations>donations</donations>."
+    "message": "<cd>Conscious Digital</cd>, a registered nonprofit. The service is free and open source, and it is funded by <donations>donations</donations>. Your request goes from your own email, so we never see it unless you turn on Smart Follow-up."
   },
   "howItWorks.whyTitle": {
-    "message": "Why Trust Us?"
+    "message": "Who runs this"
   },
   "howItWorks.yourData": {
-    "message": "Data protection laws require organizations to delete or provide you with a copy of your data upon request. Organizations have a short time period to comply, otherwise, they can face steep fines. Our mission is to make it easy for you to exercise your legal rights."
+    "message": "Data protection laws require organizations to delete your data, or give you a copy, when you ask. They have a fixed number of days to comply and can be fined if they do not."
   },
   "howItWorks.yourDataTitle": {
-    "message": "You have the right to privacy!"
+    "message": "The law is on your side"
   },
   "index.description": {
-    "message": "Delete your account or access the personal data organizations have on you using this free service."
+    "message": "Delete your account or get a copy of your personal data from any organization. Free, from a nonprofit."
   },
   "nav.about": {
     "message": "About"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "Contribute"
-  },
-  "nav.data-brokers": {
-    "message": "Data Brokers"
   },
   "nav.donate": {
     "message": "Make a Donation"
@@ -579,7 +573,7 @@
     "message": "Send GDPR, CCPA and LGPD data deletion and access requests to any organization quickly and easily."
   },
   "org.descriptionExistingOrg": {
-    "message": "Request account deletion or a copy of your personal data from {org} quickly and easily."
+    "message": "Send {org} a legally binding request to delete your account or send you a copy of your data. Free, from a nonprofit."
   },
   "org.titleExistingOrg": {
     "message": "Delete Your {org} Account or Get a Copy of Your Data"
@@ -594,25 +588,25 @@
     "message": "days under the {regulation}"
   },
   "orgHero.newOrgTitle": {
-    "message": "Send a data deletion or access request."
+    "message": "Send a deletion or access request to any organization."
   },
   "orgHero.subTitle2": {
-    "message": "Send {name} a data deletion or access request using this free and independent service."
+    "message": "Send {name} a legally binding request from your own email. Free, independent and run by a nonprofit."
   },
   "orgHero.subTitleNewOrg": {
-    "message": "Get organizations to delete or send you a copy of your personal data using this free and independent service."
+    "message": "Add the organization's details below and we write the request. Free, independent and run by a nonprofit."
   },
   "orgHero.title": {
     "message": "Delete your {domain} account or request your data."
   },
   "orgSteps.fillBody": {
-    "message": "Choose a request type and add your name."
+    "message": "Choose deletion or a copy of your data, and add your name."
   },
   "orgSteps.fillTitle": {
     "message": "Fill in the form"
   },
   "orgSteps.followUpBody": {
-    "message": "Turn on Smart Follow-up and we email you when it is time to send a reminder or a complaint to the regulator."
+    "message": "Turn on Smart Follow-up and we email you when it is time to send a reminder or complain to the regulator."
   },
   "orgSteps.followUpTitle": {
     "message": "Get help if they do not reply"
@@ -624,70 +618,70 @@
     "message": "Send it from your own email"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "To ensure that the organization complies with your request, we will email you when it’s time to take further action. You will be given the choice to send the organization a reminder email, or to escalate to the local data protection agency."
+    "message": "We email you when it is time to act. You then choose whether to send a reminder or to complain to the regulator."
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>By selecting this option you are agreeing to let us process and store the following personal information: your email address, name and the text of your request emails. All personal information relating to this request will be automatically deleted from our systems within 120 days, unless you specify otherwise and you always have the choice to have this data deleted immediately. We collect this information automatically by adding a special email address to the CC field of the request email.</strong>"
+    "message": "<strong>If you choose yes, you agree that we store your email address, your name and the text of your request emails. We receive them because the request email is copied (CC) to a special address of ours. We delete all of it within 120 days unless you tell us otherwise, and you can delete it yourself at any time.</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "Turn on Smart Follow-up Assistance"
+    "message": "Turn on Smart Follow-up?"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "Optionally provide any additional information which will help the organization to locate your data in their information systems such as Username, Customer ID or Account Number. <strong>Please do not provide your password or any personal information which the organization does not already have.</strong>"
+    "message": "A username, customer ID or account number helps the organization find your data. <strong>Never give your password, or anything the organization does not already know about you.</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
-    "message": "No, I can manage on my own"
+    "message": "No, I will keep track myself"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "Yes, email me follow-up instructions"
+    "message": "Yes, email me when it is time to act"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "Send me a copy of my data"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "Please enter the domain name of the organization (example: google.co.uk or facebook.com)."
+    "message": "The address only, for example facebook.com."
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "Organization domain"
+    "message": "Organization website"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "Organization email address"
+    "message": "Organization privacy email"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "Please enter the name of the organization you would like to contact."
+    "message": "The organization you want to contact."
   },
   "personalInfoForm.companyNameLabel": {
     "message": "Organization name"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "Please enter the email address of the person or department responsible for handling GDPR / CCPA / privacy / legal requests. You can usually find this information on the organization’s website under the privacy policy, terms and conditions or contact us page."
+    "message": "The address that handles privacy or legal requests. It is usually in the organization's privacy policy or on its contact page."
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "Delete my data"
   },
   "personalInfoForm.headline": {
-    "message": "Fill in the form to create a request email which you can then review and send."
+    "message": "Fill in the form. You review the email before anything is sent."
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "Additional identifying information (optional)"
+    "message": "Other details that identify you (optional)"
   },
   "personalInfoForm.nameHelper": {
-    "message": "This will be used by the organization to identify you."
+    "message": "The organization uses it to find your account."
   },
   "personalInfoForm.nameLabel": {
     "message": "Full name"
   },
   "personalInfoForm.regulationType": {
-    "message": "Regulation"
+    "message": "Law"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "Choose regulation based on your place of residence, unless you have a specific reason to choose otherwise."
+    "message": "Choose the one for where you live, unless you have a reason to use another."
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "Request type"
   },
   "personalInfoForm.sendButton": {
-    "message": "Review and Send"
+    "message": "Review and send"
   },
   "personalInfoForm.sendHint": {
     "message": "Your request opens in your own email, addressed to {email}. Nothing goes out until you press send."
@@ -699,13 +693,13 @@
     "message": "Support"
   },
   "personalInfoForm.validDomain": {
-    "message": "Please enter a domain only, for example example.com"
+    "message": "Enter the website address only, for example example.com"
   },
   "personalInfoForm.validEmail": {
-    "message": "Please enter a valid email."
+    "message": "Enter a valid email address."
   },
   "pressIntro.title": {
-    "message": "As featured on"
+    "message": "As featured in"
   },
   "privacy.additionalPersonalData": {
     "message": "Request Follow Ups"
@@ -810,100 +804,112 @@
     "message": "We have designed Privacy Alerts based on feedback from the people using our services. It is a simple way to improve your online privacy over time by spending only five minutes a month opting out of the worst-offending companies hand-picked by our research team."
   },
   "request.description": {
-    "message": "View details about a {regulationType} request submitted with this free service."
+    "message": "The status of a {regulationType} request sent with YourDigitalRights.org."
   },
   "request.details.date": {
-    "message": "Request email date:"
+    "message": "Request sent"
   },
   "request.details.escalationDate": {
-    "message": "Escalation email date:"
+    "message": "Complaint sent"
   },
   "request.details.header": {
     "message": "Request details"
   },
   "request.details.hide.escalation": {
-    "message": "Hide escalation email"
+    "message": "Hide the complaint email"
   },
   "request.details.hide.reminder": {
-    "message": "Hide reminder email"
+    "message": "Hide the reminder email"
   },
   "request.details.hide.request": {
-    "message": "Hide request email"
+    "message": "Hide the request email"
   },
   "request.details.name": {
-    "message": "Requested by:"
+    "message": "Requested by"
   },
   "request.details.nowDetails": {
-    "message": "Request details are not avaialble at this time, please refresh the page once you have sent the email."
+    "message": "Nothing to show yet. Send the request email, then refresh this page."
   },
   "request.details.organization": {
-    "message": "Recipient:"
+    "message": "Sent to"
   },
   "request.details.regulation": {
-    "message": "Regulation:"
+    "message": "Law"
   },
   "request.details.reminderDate": {
-    "message": "Reminder email date:"
+    "message": "Reminder sent"
   },
   "request.details.sentTo": {
-    "message": "Recipient email address:"
+    "message": "Sent to (email)"
   },
   "request.details.show.escalation": {
-    "message": "View escalation email"
+    "message": "Show the complaint email"
   },
   "request.details.show.reminder": {
-    "message": "View reminder email"
+    "message": "Show the reminder email"
   },
   "request.details.show.request": {
-    "message": "View request email"
+    "message": "Show the request email"
   },
   "request.details.type": {
-    "message": "Request type:"
+    "message": "Request type"
+  },
+  "request.details.typeAccess": {
+    "message": "Access"
+  },
+  "request.details.typeDeletion": {
+    "message": "Deletion"
   },
   "request.hero.declined": {
-    "message": "Declined"
+    "message": "Refused"
   },
   "request.hero.declinedRequest": {
-    "message": "{companyName} declined your request."
+    "message": "{companyName} refused your request."
   },
   "request.hero.didNotReply": {
-    "message": "{companyName} did not reply yet."
+    "message": "{companyName} has not replied yet."
   },
   "request.hero.domainTitle": {
-    "message": "Domain:"
+    "message": "Organization"
   },
   "request.hero.handledPartially": {
-    "message": "Handled partially"
+    "message": "Complied in part"
   },
   "request.hero.handledRequest": {
-    "message": "{companyName} handled your request successfuly."
+    "message": "{companyName} did what you asked."
   },
   "request.hero.handledSuccessfully": {
-    "message": "Handled successfully"
+    "message": "Complied"
   },
-  "request.hero.header": {
-    "message": "Your data {requestType} request to {companyName}"
+  "request.hero.headerAccess": {
+    "message": "Your access request to {companyName}"
+  },
+  "request.hero.headerDeletion": {
+    "message": "Your deletion request to {companyName}"
   },
   "request.hero.noReply": {
     "message": "No reply"
   },
   "request.hero.partiallyHandled": {
-    "message": "{companyName} handled your request partially."
+    "message": "{companyName} did part of what you asked."
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "Reference:"
+    "message": "Reference"
   },
   "request.hero.requestNotSent": {
-    "message": "please send the request email, then refresh this page."
+    "message": "Not sent yet. Send the request email, then refresh this page."
   },
   "request.hero.requestStatus": {
-    "message": "Request Status:"
+    "message": "Status"
+  },
+  "request.hero.statusQuestion": {
+    "message": "What did {companyName} do?"
   },
   "request.next.circumstancesToDecline": {
-    "message": "There are certain exceptional circumstances when an organization is legally permitted to decline to comply with your request."
+    "message": "The law allows an organization to refuse in a few cases."
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>Any personal data whose known presence or absence of a database is likely to threaten the life, body, or property of the identifiable person;</li><li>Any personal data whose known presence or absence of a database is likely to prompt or trigger an illegal activity or wrongful conduct;</li><li>Any personal data whose known presence or absence of a database is likely to undermine national security, damage a relationship of confidence with a foreign country or international organization, or put the country at a disadvantage in negotiations with another country or with an international organization;</li><li>Any personal data whose known presence or absence of a database is likely to interfere with crime prevention, crime control, or criminal investigations or with otherwise upholding public safety and order.</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>Protected health information under HIPAA;</li><li>Health records for purposes of Title 32.1;</li><li>Patient identifying information for purposes of 42 U.S.C. § 290dd-2;</li><li>Identifiable private information for purposes of the federal policy for the protection of human subjects under 45 C.F.R. Part 46; identifiable private information that is otherwise information collected as part of human subjects research pursuant to the good clinical practice guidelines issued by The International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use; the protection of human subjects under 21 C.F.R. Parts 6, 50, and 56, or personal data used or shared in research conducted in accordance with the requirements set forth in this chapter, or other research conducted in accordance with applicable law;</li> <li>Information and documents created for purposes of the federal Health Care Quality Improvement Act of 1986 (42 U.S.C. § 11101 et seq.);</li><li>Patient safety work product for purposes of the federal Patient Safety and Quality Improvement Act (42 U.S.C. § 299b-21 et seq.);</li><li>Information derived from any of the health care-related information listed in this subsection that is de-identified in accordance with the requirements for de-identification pursuant to HIPAA;</li><li>Information originating from, and intermingled to be indistinguishable with, or information treated in the same manner as information exempt under this subsection that is maintained by a covered entity or business associate as defined by HIPAA or a program or a qualified service organization as defined by 42 U.S.C. § 290dd-2;</li><li>Information used only for public health activities and purposes as authorized by HIPAA;</li><li>The collection, maintenance, disclosure, sale, communication, or use of any personal information bearing on a consumer's credit worthiness, credit standing, credit capacity, character, general reputation, personal characteristics, or mode of living by a consumer reporting agency or furnisher that provides information for use in a consumer report, and by a user of a consumer report, but only to the extent that such activity is regulated by and authorized under the federal Fair Credit Reporting Act (15 U.S.C. § 1681 et seq.);</li> <li>Personal data collected, processed, sold, or disclosed in compliance with the federal Driver's Privacy Protection Act of 1994 (18 U.S.C. § 2721 et seq.);</li><li>Personal data regulated by the federal Family Educational Rights and Privacy Act (20 U.S.C. § 1232g et seq.);</li> <li>Personal data collected, processed, sold, or disclosed in compliance with the federal Farm Credit Act (12 U.S.C. § 2001 et seq.);</li><li>Data processed or maintained (i) in the course of an individual applying to, employed by, or acting as an agent or independent contractor of a controller, processor, or third party, to the extent that the data is collected and used within the context of that role; (ii) as the emergency contact information of an individual under this chapter used for emergency contact purposes; or (iii) that is necessary to retain to administer benefits for another individual relating to the individual under clause (i) and used for the purposes of administering those benefits.</li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "Recommendation: escalate your request to your { authorityLong } ({authorityShort})."
+    "message": "We recommend complaining to the regulator, the {authorityLong} ({authorityShort})."
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "Recommendation: if you believe { companyName } should have fully complied with your request, then we recommend that you escalate your request to the { authorityLong } ({authorityShort})."
+    "message": "If you think {companyName} should have done everything you asked, we recommend complaining to the {authorityLong} ({authorityShort})."
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "You have escalated your request to the {dpaLong} ({dpaShort}), please continue to communicate with them directly. There's nothing else that we can do to help."
+    "message": "Your complaint is with the {dpaLong} ({dpaShort}). From here, deal with them directly. This is as far as we can take it."
   },
   "request.next.esclateButton": {
-    "message": "Escalate to the { authority }"
+    "message": "Complain to the {authority}"
   },
   "request.next.findOutMore": {
-    "message": "Find out more about these exceptions"
+    "message": "Read about these cases"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "According to the {regulationType} organizations have { timeLimit } days to reply to your request."
+    "message": "Under the {regulationType}, organizations have {timeLimit} days to reply."
   },
   "request.next.reminderButton": {
-    "message": "Send the organization a reminder email"
+    "message": "Send a reminder"
   },
   "request.next.selectTheOptions1": {
-    "message": "Please select from the following options:"
+    "message": "Your options:"
   },
   "request.next.selectTheOptions2": {
-    "message": "If you wish to take further action then please select from the following options:"
+    "message": "If you want to do more:"
   },
   "request.next.selectTheOptions3": {
-    "message": "If you do not wish to wait then please select from the following options:"
+    "message": "If you would rather not wait:"
   },
   "request.next.sendAReminderEmail": {
-    "message": "Recommendation: send the organization a reminder email."
+    "message": "We recommend sending a reminder. The deadline has passed."
   },
   "request.next.waitUntilXDays": {
-    "message": "Recommendation: wait until { timeLimit } days have passed to give the company time to process your request."
+    "message": "We recommend waiting. The organization still has time to reply within its {timeLimit} days."
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "Recommendation: wait until { timeLimit } days have passed from the date the request was sent to give the organization time to preocess your request, following your reminder email."
+    "message": "We recommend waiting. Give the organization until {timeLimit} days after your original request to act on your reminder."
   },
   "request.next.whatsNext": {
-    "message": "What's next"
+    "message": "What to do next"
   },
   "request.success": {
-    "message": "Congratulations, { companyName } successfully complied with your request. Your personal data will be automatically deleted from this website within 120 days from the date of your original request. Alternatively you can <a>delete your personal data now</a>."
+    "message": "{companyName} did what you asked. We delete the data we hold about this request within 120 days of the day you sent it. You can also <a>delete it now</a>."
   },
   "request.timeline.esclateTo": {
-    "message": "Escalate your request"
+    "message": "Complain to the regulator"
   },
   "request.timeline.reminderSent": {
     "message": "Reminder sent"
@@ -1053,10 +1059,10 @@
     "message": "Request sent"
   },
   "request.timeline.requestTimeline": {
-    "message": "Your request timeline"
+    "message": "Timeline"
   },
   "request.timeline.sendEscalation": {
-    "message": "Escalation sent"
+    "message": "Complaint sent"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {today} one {tomorrow} other {in # days}}"
@@ -1077,55 +1083,55 @@
     "message": "{days, plural, =0 {today} one {yesterday} other {# days ago}}"
   },
   "request.title": {
-    "message": "Details for your {regulationType} request"
+    "message": "Your {regulationType} request"
   },
   "requestEscalation.complaint": {
-    "message": "Additional details"
+    "message": "What went wrong"
   },
   "requestEscalation.complaintText": {
-    "message": "Please explain why you are not satisfied with how the organization has dealt with your request"
+    "message": "Say why you are not satisfied with how the organization handled your request."
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "Open Escalation Form"
+    "message": "Open the complaint form"
   },
   "requestEscalation.formDisclamer": {
-    "message": "In order to escalate your request you will need to complete a form on the {authority} website. Click the button bellow to open the form in a new tab."
+    "message": "The {authority} takes complaints through a form on its website. The button opens it in a new tab."
   },
   "requestEscalation.geography": {
-    "message": "Location"
+    "message": "Where you live"
   },
   "requestEscalation.geographyText ": {
-    "message": "Please select your place of residence"
+    "message": "Select where you live"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "In order to escalate your request please call the {authority} on {phone}."
+    "message": "The {authority} takes complaints by phone. Call {phone}."
   },
   "requestEscalation.submit": {
-    "message": "Review and Send"
+    "message": "Review and send"
   },
   "search.companyPlaceholder": {
     "message": "Search for an organization"
   },
   "search.noResults": {
-    "message": "Can't find an organization?"
+    "message": "Can't find it?"
   },
   "search.noResultsMore": {
-    "message": "Click here to add one"
+    "message": "Add the organization yourself"
   },
   "sendEmailButton.choose": {
     "message": "Choose how to send"
   },
   "sendEmailButton.copy": {
-    "message": "Copy email text to clipboard"
+    "message": "Copy the email text"
   },
   "sendEmailButton.default": {
-    "message": "Open in your default email client"
+    "message": "Your email app"
   },
   "sendEmailButton.gmail": {
-    "message": "Open in Gmail"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "Open in Yahoo Mail"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "Download it for Chrome"
@@ -1191,39 +1197,39 @@
     "message": "Statistics are not available right now. Please try again later."
   },
   "subscribe.alertsOneLiner1": {
-    "message": "Stay ahead of online threats and take control of your personal data with Privacy Alerts! Our newsletter provides the latest expert advice, tips, and tricks to safeguard your privacy in the digital world. Subscribe now to stay informed and empowered!"
+    "message": "Our newsletter on protecting your personal data: practical advice, and what to do when something changes."
   },
   "subscribe.title": {
-    "message": "Subscribe To Privacy Alerts!"
+    "message": "Get Privacy Alerts"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "has been copied to the clipboard, all you need to do is paste it in an email, reivew it, and click Send."
+  "thankyou.copyAccess": {
+    "message": "Your access request is copied. Paste it into a new email, read it through and press Send."
   },
-  "thankyou.copyPart1Email": {
-    "message": "email should have opened in your email application, all you need to do is review it and click Send."
+  "thankyou.copyDeletion": {
+    "message": "Your deletion request is copied. Paste it into a new email, read it through and press Send."
   },
   "thankyou.description": {
-    "message": "Thank you"
+    "message": "Your request is ready to send."
   },
   "thankyou.donation": {
-    "message": "Help us keep this service free by <a>making a donation</a> to help ensure our long-term financial stability and independence."
+    "message": "Thank you for using YourDigitalRights.org. It is free because people donate. If it helped you, <a>make a donation</a>."
+  },
+  "thankyou.emailAccess": {
+    "message": "Your access request has opened in your email app. Read it through and press Send. Nothing has gone out yet."
+  },
+  "thankyou.emailDeletion": {
+    "message": "Your deletion request has opened in your email app. Read it through and press Send. Nothing has gone out yet."
   },
   "thankyou.findCompany": {
     "message": "Find another organization"
   },
   "thankyou.howLongToReply": {
-    "message": "Organizations have {days} to comply, and may request additional information in order to verify your identity."
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "An access request"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "A deletion request"
+    "message": "The organization has <em>{days, plural, one {# day} other {# days}}</em> to comply. It may first ask you to confirm who you are."
   },
   "thankyou.seotitle": {
-    "message": "Thank You"
+    "message": "Your request is ready"
   },
   "thankyou.title": {
-    "message": "Thank You!"
+    "message": "One step left: press Send"
   }
 }

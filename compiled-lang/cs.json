@@ -231,52 +231,10 @@
       "value": "Rádi bychom poděkovali následujícím organizacím, které podpořily náš open-source projekt poskytnutím bezplatné nebo zlevněné verze svých služeb:"
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410 000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "Žádostí o údaje odeslaných organizacím po celém světě"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1 800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "Stížností podaných dozorovým úřadům"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41 000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "Společností v naší databázi"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1 000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "Zprostředkovatelů dat sledovaných prostřednictvím DataBrokersWatch.org"
     }
   ],
   "about.supportText": [
@@ -342,37 +300,37 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "E-mail:"
+      "value": "E-mail pro ochranu soukromí"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "Založeno:"
+      "value": "Rok založení"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "Sídlo:"
+      "value": "Sídlo"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "Odvětví:"
+      "value": "Odvětví"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
       "type": 0,
-      "value": "Zobrazit "
+      "value": "Přečtěte si "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Zásady ochrany osobních údajů"
+          "value": "zásady ochrany osobních údajů"
         }
       ],
       "type": 8,
@@ -390,13 +348,13 @@
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "Specializace společnosti:"
+      "value": "Specializace"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "Typ společnosti:"
+      "value": "Typ"
     }
   ],
   "contribute.creadit": [
@@ -550,25 +508,25 @@
   "deletePII.deleteAllPII": [
     {
       "type": 0,
-      "value": "Všechny žádosti"
+      "value": "Všechny moje žádosti"
     }
   ],
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "Tato žádost"
+      "value": "Jen tato žádost"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "Úspěšně jsme vymazali osobní údaje spojené se všemi vašimi žádostmi."
+      "value": "Hotovo. Smazali jsme údaje, které jsme o všech vašich žádostech uchovávali."
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "Úspěšně jsme vymazali osobní údaje spojené s touto žádostí."
+      "value": "Hotovo. Smazali jsme údaje, které jsme o této žádosti uchovávali."
     }
   ],
   "deletePII.heading": [
@@ -580,7 +538,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "Vaše osobní údaje budou automaticky vymazány 120 dní po odeslání žádosti, můžete je však smazat i nyní. Přejete si smazat údaje spojené s touto žádostí (ref: "
+      "value": "Údaje o žádosti mažeme 120 dní po jejím odeslání. Můžete je ale smazat hned. Chcete smazat údaje jen u této žádosti ("
     },
     {
       "type": 1,
@@ -588,7 +546,7 @@
     },
     {
       "type": 0,
-      "value": "), nebo se všemi vašimi žádostmi?"
+      "value": "), nebo u všech svých žádostí?"
     }
   ],
   "deletemydata.description": [
@@ -854,25 +812,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "YourDigitalRights.org je bezplatná služba, která vám pomáhá znovu získat kontrolu nad vaším online soukromím tím, že usnadňuje požádat společnosti o smazání nebo poskytnutí kopie vašich osobních údajů. Dosahujeme toho zjednodušením procesu stanoveného silnými zákony na ochranu osobních údajů, které vám dávají právo nechat si smazat nebo získat kopii svých dat. Kromě odesílání žádostí organizacím vám můžeme pomoci zajistit, aby byly žádosti vyřešeny ve váš prospěch."
+      "value": "Bezplatná služba, díky které organizace smažou vaše osobní údaje nebo vám pošlou jejich kopii. Obě tato práva vám dávají zákony na ochranu osobních údajů. Žádost napíšeme za vás a pomůžeme vám s dalšími kroky, pokud organizace nevyhoví."
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "Vezměte prosím na vědomí, že nemůžeme poskytovat osobní podporu týkající se konkrétních datových žádostí nebo vaší zkušenosti s konkrétní organizací. Uvědomujeme si, že někteří poskytovatelé mohou být frustrující, ale bohužel s tím nemůžeme pomoci a na takové e-maily nebudeme reagovat."
+      "value": "Nemůžeme pomáhat s jednotlivými žádostmi ani s konkrétní organizací a na takové e-maily neodpovídáme."
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "Ohledně všech ostatních dotazů nás prosím kontaktujte prostřednictvím "
+      "value": "S čímkoli jiným "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "emailu"
+          "value": "nám napište"
         }
       ],
       "type": 8,
@@ -886,19 +844,19 @@
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "Ano, prosím!"
+      "value": "Ano."
     }
   ],
   "faq.body.contribute.2": [
     {
       "type": 0,
-      "value": "Spoléháme na "
+      "value": "Díky "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "dary"
+          "value": "darům"
         }
       ],
       "type": 8,
@@ -906,19 +864,19 @@
     },
     {
       "type": 0,
-      "value": " k zajištění naší dlouhodobé finanční stability a nezávislosti. Přispět můžete zde."
+      "value": " zůstává služba bezplatná a nezávislá."
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "Informace o tom, jak nahlásit chybu, přispět k vývoji nebo se zapojit do výzkumu, najdete na "
+      "value": "Pokud chcete nahlásit chybu, pomoci s vývojem služby nebo ji využít pro výzkum, navštivte stránku "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "této stránce"
+          "value": "Zapojte se"
         }
       ],
       "type": 8,
@@ -932,37 +890,37 @@
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "Zákony na ochranu osobních údajů chrání jednotlivce při zpracování jejich osobních informací organizacemi. Definují povinnosti organizací při zpracování osobních informací a poskytují jednotlivcům určitá práva týkající se jejich dat. Mnoho zemí má své předpisy na ochranu osobních údajů; některé z nich jdou dále ohledně ochrany, kterou poskytují, než jiné."
+      "value": "Zákony, které stanoví, jak organizace zacházejí s vašimi osobními údaji, a dávají vám práva k nim, například právo na jejich výmaz nebo na kopii. Má je mnoho zemí. Některé vás chrání lépe než jiné."
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "Zákony na ochranu osobních údajů stanovují různé mechanismy eskalace, včetně možnosti podat stížnost na organizaci u vládní regulační agentury nebo ji žalovat (tzv. právo na soukromou žalobu)."
+      "value": "Můžete podat stížnost úřadu na ochranu osobních údajů a v některých zemích také zažalovat organizaci u soudu."
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "Pokud vám to zní složitě, nemusíte se bát; můžeme vám pomoci. Když při odesílání datové žádosti prostřednictvím této služby zapnete volitelnou funkci „Chytrá následná asistence“, poskytneme vám individuální rady ohledně kroků v případě, že organizace vaší žádosti nevyhoví. Pomůžeme vám komunikovat s organizací a v případě potřeby eskalovat na vládní regulační úřad."
+      "value": "S prvním vám umíme pomoci. Zapněte při odeslání žádosti chytré následné kroky a my vám pošleme e-mail, až bude čas poslat připomínku nebo podat stížnost, a pomůžeme vám ji podat."
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "Po výběru organizace a vyplnění krátkého formuláře vám vygenerujeme žádost, která je adresována vámi zvolené organizaci. E-mail se otevře ve vaší e-mailové aplikaci, kde ho můžete zkontrolovat a odeslat. Volitelně vás můžeme po odeslání žádosti za nějaký čas znovu kontaktovat, abychom se ujistili, že byla vyřešena ve váš prospěch. To může zahrnovat zaslání připomínkových e-mailů organizaci nebo eskalaci na vládní regulační úřad."
+      "value": "Vyberte organizaci a vyplňte krátký formulář. Napíšeme e-mail se žádostí adresovaný této organizaci a otevře se ve vaší e-mailové aplikaci, abyste ho zkontrolovali a odeslali. Pokud zapnete chytré následné kroky, pošleme vám e-mail, až bude čas poslat připomínku nebo podat stížnost úřadu na ochranu osobních údajů."
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "Rádi bychom podporovali všechny zákony na ochranu osobních údajů, které poskytují jednotlivcům právo na přístup k jejich osobním informacím a jejich vymazání. Pokud byste rádi, abychom přidali podporu pro konkrétní legislativu, "
+      "value": "Chceme podporovat každý zákon, který lidem dává právo smazat své údaje nebo získat jejich kopii. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "kontaktujte nás"
+          "value": "Napište nám"
         }
       ],
       "type": 8,
@@ -970,55 +928,51 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ", pokud nějaký chybí."
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "Zákony na ochranu osobních údajů umožňují organizacím odmítnout vymazání vašich osobních informací za určitých výjimečných okolností. Níže uvádíme obecné příklady, ale konkrétní detaily byste měli hledat v příslušném právním předpisu:"
+      "value": "Někdy. Zákony umožňují organizaci odmítnout žádost o výmaz v několika případech. Zjistěte, jaký zákon se vás týká. Běžné příklady:"
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "Pokud je organizace povinna vaše údaje uchovávat ze zákona (například finanční instituce musí uchovávat záznamy o vašich transakcích kvůli dodržování zákonů proti praní špinavých peněz)"
+      "value": "Zákon organizaci ukládá údaje uchovávat, například záznamy o transakcích v bance."
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "Pokud je uchování vašich údajů nezbytné z důvodu svobody projevu a informací (včetně novinářských a akademických, uměleckých a literárních účelů)"
+      "value": "Svoboda projevu a informací, včetně žurnalistiky, výzkumu, umění a literatury."
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "Pokud je uchování vašich údajů nezbytné z důvodů veřejného zdraví"
+      "value": "Veřejné zdraví."
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "Pokud je nezbytné uchovat vaše data pro založení, výkon nebo obhajobu právních nároků"
+      "value": "Právní nárok, pro který organizace údaje potřebuje."
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "Pokud by vymazání vašich dat bránilo vědeckému nebo historickému výzkumu či archivaci ve veřejném zájmu"
+      "value": "Výzkum nebo archivace ve veřejném zájmu, které by výmaz poškodil."
     }
   ],
   "faq.body.regulations.1": [
     {
-      "type": 0,
-      "value": "Pokud nám chcete pomoci s implementací podpory dalších předpisů, "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "kontaktujte nás"
+          "value": "Napište nám"
         }
       ],
       "type": 8,
@@ -1026,19 +980,73 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ", pokud chcete pomoci přidat další zákon."
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "few": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dny"
+            }
+          ]
+        },
+        "many": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dne"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " den"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dní"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
     {
       "type": 0,
-      "value": "Umístění"
+      "value": "Kde"
     }
   ],
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "Celé jméno"
+      "value": "Zákon"
     }
   ],
   "faq.body.regulations.short-name": [
@@ -1050,13 +1058,13 @@
   "faq.body.regulations.timelimit": [
     {
       "type": 0,
-      "value": "Čas na odpověď"
+      "value": "Lhůta k odpovědi"
     }
   ],
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "Podporujeme dva typy žádostí:"
+      "value": "Dvě věci:"
     }
   ],
   "faq.body.requests.1.1": [
@@ -1064,7 +1072,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Žádosti o vymazání dat"
+          "value": "Žádost o výmaz"
         }
       ],
       "type": 8,
@@ -1072,7 +1080,7 @@
     },
     {
       "type": 0,
-      "value": " (také známé jako žádosti o výmaz nebo právo být zapomenut) vám umožňují požádat organizaci o vymazání vašich osobních údajů."
+      "value": " (říká se jí také právo být zapomenut) žádá organizaci, aby smazala vaše osobní údaje."
     }
   ],
   "faq.body.requests.1.2": [
@@ -1080,7 +1088,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Žádosti o přístup"
+          "value": "Žádost o přístup"
         }
       ],
       "type": 8,
@@ -1088,14 +1096,10 @@
     },
     {
       "type": 0,
-      "value": " (také známé jako žádosti o přístup k subjektním údajům neboli SAR) vám umožňují požádat organizaci o kopii vašich osobních údajů."
+      "value": " (říká se jí také žádost subjektu údajů o přístup) žádá organizaci o kopii vašich osobních údajů."
     }
   ],
   "faq.body.trust.1": [
-    {
-      "type": 0,
-      "value": "Jsme registrovaná nezisková organizace nazvaná "
-    },
     {
       "children": [
         {
@@ -1108,7 +1112,7 @@
     },
     {
       "type": 0,
-      "value": ". Věříme v transparentnost, a proto je zdrojový kód této služby "
+      "value": ", registrovaná nezisková organizace. Kód je "
     },
     {
       "children": [
@@ -1122,19 +1126,19 @@
     },
     {
       "type": 0,
-      "value": ". K říjnu 2022 jsme pomohli lidem odeslat přes 100 000 žádostí různým organizacím"
+      "value": ", takže každý může zkontrolovat, co dělá. Lidé s ním odeslali už přes 410 000 žádostí."
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "Jsme nezávislí, neprodáváme vaše osobní informace, nejsme propojeni s žádnou z organizací, kterým pomáháme odesílat datové žádosti, ani jim neposkytujeme žádné služby. Jsme financováni z vašich "
+      "value": "Jsme nezávislí: nemáme žádné vazby na organizace, které kontaktujete, nic jim neprodáváme a osobní údaje nikdy neprodáváme. Financují nás "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "dárcovských příspěvků"
+          "value": "dary"
         }
       ],
       "type": 8,
@@ -1148,13 +1152,13 @@
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "Tuto službu jsme navrhli tak, aby od vás ve výchozím nastavení nevyžadovala žádné osobní údaje. Pokud některé volitelné funkce vyžadují poskytnutí osobních informací, po 120 dnech je mažeme. Podrobnosti naleznete v našich "
+      "value": "Služba ve výchozím nastavení neshromažďuje žádné osobní údaje. Pokud zapnete chytré následné kroky, uložíme to, co k tomu potřebujeme, a po 120 dnech to smažeme. Přečtěte si naše "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "zásadách ochrany osobních údajů"
+          "value": "zásady ochrany osobních údajů"
         }
       ],
       "type": 8,
@@ -1168,19 +1172,19 @@
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "Zákony na ochranu osobních údajů vyžadují, aby organizace ověřily totožnost osoby, která žádost podává, aby se zabránilo podvodům. Většina zákonů také uvádí, že metoda ověření by měla být přiměřená povaze daných dat. Například pokud žádáte o kopii své historii zpráv na běžném internetovém fóru, mělo by stačit jednoduché ověření, že vlastníte e-mailovou adresu spojenou s vaším účtem. Pokud ovšem žádáte o historii transakcí u finanční instituce, je oprávněná žádat o další informace, například kopii dokladu totožnosti a potvrzení adresy."
+      "value": "Ano. Organizace musí ověřit, že žádost opravdu pochází od vás. Většina zákonů říká, že ověření musí odpovídat povaze údajů: u účtu na fóru by mělo stačit potvrzení e-mailové adresy, zatímco banka může oprávněně chtít doklad s fotografií."
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "Ve většině případů stačí jednoduché ověření vlastnictví e-mailu spojeného s vaším účtem. Když pomocí této služby odesíláte žádost, pošle se e-mail z vaší e-mailové aplikace, což poskytuje toto základní ověření."
+      "value": "Vaše žádost se odesílá z vašeho vlastního e-mailu, což už samo o sobě poskytuje základní důkaz."
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "Pro další ochranu vašich osobních údajů žádosti, které za vás generujeme, výslovně zakazují organizacím používat osobní údaje uvedené v žádosti k jakémukoli jinému účelu než k jejímu vyřízení."
+      "value": "Žádost, kterou píšeme, také organizaci zakazuje použít to, co jí pošlete, k čemukoli jinému než k vyřízení žádosti."
     }
   ],
   "faq.heading.YDR": [
@@ -1192,13 +1196,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "Mám další dotaz, jak vás mohu kontaktovat?"
+      "value": "Jak vás mohu kontaktovat?"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "Tato služba je skvělá. Mohu pomoci?"
+      "value": "Mohu pomoci?"
     }
   ],
   "faq.heading.data-protection": [
@@ -1210,7 +1214,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "Co mám dělat, pokud organizace zcela nevyhoví mé žádosti?"
+      "value": "Co když organizace moji žádost ignoruje nebo odmítne?"
     }
   ],
   "faq.heading.how": [
@@ -1234,31 +1238,31 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "Které země, státy nebo předpisy jsou podporovány?"
+      "value": "Které zákony podporujete?"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "Jaké typy žádostí mohu prostřednictvím této služby podávat?"
+      "value": "O co mohu žádat?"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "Kdo tuto službu provozuje? Mohu vám důvěřovat?"
+      "value": "Kdo za tím stojí a mohu tomu věřit?"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "Organizace mě požádala o poskytnutí dalších osobních údajů k ověření totožnosti. Je to legální? Mohou tyto informace používat k jiným účelům?"
+      "value": "Organizace mě požádala o prokázání totožnosti. Smí to?"
     }
   ],
   "faq.title": [
     {
       "type": 0,
-      "value": "Často kladené dotazy"
+      "value": "Otázky a odpovědi"
     }
   ],
   "footer.disclaimer": [
@@ -1322,7 +1326,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "Donuťte organizace vymazat váš účet nebo vám poskytnout kopii vašich osobních údajů."
+      "value": "Smažte svůj účet nebo získejte kopii svých údajů od jakékoli organizace."
     }
   ],
   "hero.heading": [
@@ -1334,19 +1338,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "Mnoho organizací shromažďuje a prodává vaše osobní údaje, často bez vašeho souhlasu. Pomocí této bezplatné služby jim můžete poslat žádost o výmaz nebo přístup k vašim údajům. Začněte vyhledáním organizace níže."
+      "value": "Zdarma a od neziskové organizace. Vyhledejte organizaci, vyplňte krátký formulář a pošlete právně závaznou žádost ze svého e-mailu."
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "stížností podaných úřadům na ochranu osobních údajů"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "podporovaných zákonů na ochranu osobních údajů"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "organizací, které můžete kontaktovat"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "žádostí odeslaných organizacím"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "V číslech"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "použitím naší chytré asistence následných kroků, která zajistí, že organizace vyhoví vaší žádosti, a v případě potřeby vám pomůže eskalovat žádost k příslušnému státnímu orgánu."
+      "value": "Zapněte chytré následné kroky a my vám pošleme e-mail, až bude čas poslat připomínku nebo podat stížnost úřadu na ochranu osobních údajů."
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "Následné kroky"
+      "value": "Navažte."
     }
   ],
   "howItWorks.imgAlt": [
@@ -1358,25 +1392,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "pro organizaci pomocí vyhledávacího pole v horní části této stránky."
+      "value": "Najděte organizaci, která má vaše údaje."
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "Vyhledávání"
+      "value": "Vyhledejte."
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "organizaci žádost o vymazání nebo poskytnutí kopie vašich dat."
+      "value": "Vyplňte krátký formulář. Právní žádost napíšeme my a otevře se ve vašem e-mailu, připravená k odeslání."
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "Odeslat"
+      "value": "Odešlete."
     }
   ],
   "howItWorks.title": [
@@ -1386,10 +1420,6 @@
     }
   ],
   "howItWorks.whyBody": [
-    {
-      "type": 0,
-      "value": "Jsme registrovaná charitativní organizace "
-    },
     {
       "children": [
         {
@@ -1402,13 +1432,13 @@
     },
     {
       "type": 0,
-      "value": ". Tuto službu jsme vytvořili, protože věříme, že na soukromí záleží a že by uplatnění vašeho práva na soukromí mělo být jednoduché a bezplatné. Neshromažďujeme ani neprodáváme osobní údaje. Provoz služby je financován jejími tvůrci a s pomocí vašich "
+      "value": ", registrovaná nezisková organizace. Služba je bezplatná a open source a financují ji "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "darů"
+          "value": "dary"
         }
       ],
       "type": 8,
@@ -1416,31 +1446,31 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ". Vaše žádost odchází z vašeho vlastního e-mailu, takže ji nikdy nevidíme, pokud nezapnete chytré následné kroky."
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "Proč nám věřit?"
+      "value": "Kdo za tím stojí"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "Zákony na ochranu osobních údajů vyžadují, aby organizace na vaši žádost vymazaly nebo poskytly kopii vašich dat. Organizace mají na vyhovění relativně krátkou lhůtu a v případě neplnění jim hrozí vysoké pokuty. Naším cílem je usnadnit vám uplatnění vašich zákonných práv."
+      "value": "Zákony na ochranu osobních údajů vyžadují, aby organizace na vaši žádost smazaly vaše údaje nebo vám poskytly jejich kopii. Mají na to pevně daný počet dní a při nesplnění jim hrozí pokuta."
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "Máte právo na soukromí!"
+      "value": "Zákon je na vaší straně"
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "Vymažte svůj účet nebo získejte přístup k osobním údajům, které o vás organizace mají, pomocí této bezplatné služby."
+      "value": "Smažte svůj účet nebo získejte kopii svých osobních údajů od jakékoli organizace. Zdarma, od neziskové organizace."
     }
   ],
   "nav.about": [
@@ -1465,12 +1495,6 @@
     {
       "type": 0,
       "value": "Přispět"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "Zprostředkovatelé dat"
     }
   ],
   "nav.donate": [
@@ -1536,7 +1560,7 @@
   "org.descriptionExistingOrg": [
     {
       "type": 0,
-      "value": "Požádejte "
+      "value": "Pošlete organizaci "
     },
     {
       "type": 1,
@@ -1544,7 +1568,7 @@
     },
     {
       "type": 0,
-      "value": " o vymazání účtu nebo kopii vašich osobních údajů rychle a snadno."
+      "value": " právně závaznou žádost o smazání účtu nebo o zaslání kopie vašich údajů. Zdarma, od neziskové organizace."
     }
   ],
   "org.titleExistingOrg": [
@@ -1586,7 +1610,7 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "Odešlete žádost o výmaz nebo přístup k údajům."
+      "value": "Pošlete žádost o výmaz nebo o přístup jakékoli organizaci."
     }
   ],
   "orgHero.subTitle2": [
@@ -1600,13 +1624,13 @@
     },
     {
       "type": 0,
-      "value": " žádost o výmaz nebo přístup k údajům pomocí této bezplatné a nezávislé služby."
+      "value": " právně závaznou žádost ze svého e-mailu. Zdarma, nezávisle a od neziskové organizace."
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "Požádejte organizace, aby vymazaly vaše osobní údaje nebo vám poslaly jejich kopii, pomocí této bezplatné a nezávislé služby."
+      "value": "Níže doplňte údaje o organizaci a my napíšeme žádost. Zdarma, nezávisle a od neziskové organizace."
     }
   ],
   "orgHero.title": [
@@ -1626,7 +1650,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "Zvolte typ žádosti a doplňte své jméno."
+      "value": "Zvolte výmaz nebo kopii svých údajů a doplňte své jméno."
     }
   ],
   "orgSteps.fillTitle": [
@@ -1638,7 +1662,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "Zapněte chytrou asistenci následných kroků a my vám pošleme e-mail, až bude čas poslat připomínku nebo stížnost úřadu na ochranu osobních údajů."
+      "value": "Zapněte chytré následné kroky a my vám pošleme e-mail, až bude čas poslat připomínku nebo podat stížnost úřadu na ochranu osobních údajů."
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1662,7 +1686,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "Abychom zajistili, že organizace splní vaši žádost, pošleme vám e-mail, až přijde čas podniknout další kroky. Budete mít možnost poslat organizaci připomínku, nebo žádost postoupit místnímu úřadu na ochranu osobních údajů."
+      "value": "Pošleme vám e-mail, až bude čas jednat. Pak se sami rozhodnete, zda pošlete připomínku, nebo podáte stížnost úřadu na ochranu osobních údajů."
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1670,7 +1694,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Výběrem této možnosti souhlasíte, že nám dovolujete zpracovat a uložit následující osobní údaje: vaši e-mailovou adresu, jméno a text vašich e-mailů se žádostmi. Veškeré osobní údaje týkající se této žádosti budou po 120 dnech automaticky vymazány z našich systémů, pokud neurčíte jinak, a vždy máte možnost nechat tato data okamžitě vymazat. Tyto informace shromažďujeme automaticky tím, že do pole CC v e-mailu přidáme speciální adresu."
+          "value": "Pokud zvolíte ano, souhlasíte s tím, že uložíme vaši e-mailovou adresu, vaše jméno a text e-mailů se žádostí. Dostáváme je proto, že e-mail se žádostí se kopíruje (CC) na naši speciální adresu. Vše smažeme do 120 dnů, pokud nám neřeknete jinak, a můžete to kdykoli smazat sami."
         }
       ],
       "type": 8,
@@ -1680,19 +1704,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "Zapnout chytrou asistenci následných kroků"
+      "value": "Zapnout chytré následné kroky?"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "Volitelně uveďte další informace, které pomohou organizaci vyhledat vaše údaje v jejich systémech, například uživatelské jméno, ID zákazníka nebo číslo účtu. "
+      "value": "Uživatelské jméno, číslo zákazníka nebo číslo účtu pomáhá organizaci najít vaše údaje. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Prosím neposkytujte své heslo ani žádné osobní údaje, které organizace ještě nemá."
+          "value": "Nikdy neuvádějte své heslo ani nic, co o vás organizace ještě neví."
         }
       ],
       "type": 8,
@@ -1702,13 +1726,13 @@
   "personalInfoForm.NoFollowUpLabel": [
     {
       "type": 0,
-      "value": "Ne, zvládnu to sám"
+      "value": "Ne, budu to sledovat sám"
     }
   ],
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "Ano, pošlete mi pokyny k dalším krokům e-mailem"
+      "value": "Ano, pošlete mi e-mail, až bude čas jednat"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1720,25 +1744,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "Zadejte prosím doménové jméno organizace (např. google.co.uk nebo facebook.com)."
+      "value": "Pouze adresa, například facebook.com."
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "Doména organizace"
+      "value": "Web organizace"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "E-mailová adresa organizace"
+      "value": "E-mail organizace pro ochranu soukromí"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "Zadejte prosím název organizace, se kterou se chcete spojit."
+      "value": "Organizace, kterou chcete kontaktovat."
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1750,7 +1774,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "Zadejte prosím e-mailovou adresu osoby nebo oddělení odpovědného za zpracování žádostí GDPR/CCPA/ochrany osobních údajů/právních záležitostí. Tyto informace obvykle najdete na webu organizace v zásadách ochrany osobních údajů, v obchodních podmínkách nebo na stránce kontaktů."
+      "value": "Adresa, která vyřizuje žádosti o ochranu soukromí nebo právní žádosti. Obvykle je v zásadách ochrany osobních údajů organizace nebo na její kontaktní stránce."
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1762,19 +1786,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "Vyplňte formulář, abyste vytvořili žádost v podobě e-mailu, který pak můžete zkontrolovat a odeslat."
+      "value": "Vyplňte formulář. E-mail si zkontrolujete, než se cokoli odešle."
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "Další identifikační informace (volitelně)"
+      "value": "Další údaje, které vás identifikují (nepovinné)"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "Organizace to použije k vaší identifikaci."
+      "value": "Organizace podle něj najde váš účet."
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1786,13 +1810,13 @@
   "personalInfoForm.regulationType": [
     {
       "type": 0,
-      "value": "Regulace"
+      "value": "Zákon"
     }
   ],
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "Vyberte regulaci podle místa svého bydliště, pokud nemáte konkrétní důvod vybrat jinou."
+      "value": "Zvolte ten, který platí tam, kde žijete, pokud nemáte důvod použít jiný."
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1836,19 +1860,19 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "Zadejte prosím pouze doménu, například example.com"
+      "value": "Zadejte pouze adresu webu, například example.com"
     }
   ],
   "personalInfoForm.validEmail": [
     {
       "type": 0,
-      "value": "Zadejte prosím platnou e-mailovou adresu."
+      "value": "Zadejte platnou e-mailovou adresu."
     }
   ],
   "pressIntro.title": [
     {
       "type": 0,
-      "value": "Uvádí se v"
+      "value": "Psali o nás"
     }
   ],
   "privacy.additionalPersonalData": [
@@ -2082,7 +2106,7 @@
   "request.description": [
     {
       "type": 0,
-      "value": "Zobrazit podrobnosti o žádosti podle "
+      "value": "Stav žádosti ("
     },
     {
       "type": 1,
@@ -2090,19 +2114,19 @@
     },
     {
       "type": 0,
-      "value": ", která byla odeslána prostřednictvím této bezplatné služby."
+      "value": ") odeslané přes YourDigitalRights.org."
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "Datum odeslání žádosti e-mailem:"
+      "value": "Žádost odeslána"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "Datum e-mailu s eskalací:"
+      "value": "Stížnost odeslána"
     }
   ],
   "request.details.header": [
@@ -2114,7 +2138,7 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "Skrýt e-mail s eskalací"
+      "value": "Skrýt e-mail se stížností"
     }
   ],
   "request.details.hide.reminder": [
@@ -2126,49 +2150,49 @@
   "request.details.hide.request": [
     {
       "type": 0,
-      "value": "Skrýt e-mail s žádostí"
+      "value": "Skrýt e-mail se žádostí"
     }
   ],
   "request.details.name": [
     {
       "type": 0,
-      "value": "Žádost podal:"
+      "value": "Žadatel"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "Podrobnosti žádosti nejsou momentálně k dispozici, prosím obnovte stránku poté, co odešlete e-mail."
+      "value": "Zatím není co zobrazit. Odešlete e-mail se žádostí a pak tuto stránku obnovte."
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "Příjemce:"
+      "value": "Příjemce"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "Regulace:"
+      "value": "Zákon"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "Datum e-mailu s připomínkou:"
+      "value": "Připomínka odeslána"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "E-mailová adresa příjemce:"
+      "value": "Příjemce (e-mail)"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "Zobrazit e-mail s eskalací"
+      "value": "Zobrazit e-mail se stížností"
     }
   ],
   "request.details.show.reminder": [
@@ -2180,13 +2204,25 @@
   "request.details.show.request": [
     {
       "type": 0,
-      "value": "Zobrazit e-mail s žádostí"
+      "value": "Zobrazit e-mail se žádostí"
     }
   ],
   "request.details.type": [
     {
       "type": 0,
-      "value": "Typ žádosti:"
+      "value": "Typ žádosti"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "Přístup"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "Výmaz"
     }
   ],
   "request.hero.declined": [
@@ -2197,64 +2233,78 @@
   ],
   "request.hero.declinedRequest": [
     {
+      "type": 0,
+      "value": "Organizace "
+    },
+    {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " odmítla vaši žádost."
+      "value": " vaši žádost odmítla."
     }
   ],
   "request.hero.didNotReply": [
     {
+      "type": 0,
+      "value": "Organizace "
+    },
+    {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " dosud neodpověděla."
+      "value": " zatím neodpověděla."
     }
   ],
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "Doména:"
+      "value": "Organizace"
     }
   ],
   "request.hero.handledPartially": [
     {
       "type": 0,
-      "value": "Částečně vyřešeno"
+      "value": "Částečně vyhověno"
     }
   ],
   "request.hero.handledRequest": [
+    {
+      "type": 0,
+      "value": "Organizace "
+    },
     {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " úspěšně vyřešila vaši žádost."
+      "value": " udělala, co jste chtěli."
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "Úspěšně vyřešeno"
+      "value": "Vyhověno"
     }
   ],
-  "request.hero.header": [
+  "request.hero.headerAccess": [
     {
       "type": 0,
-      "value": "Vaše žádost o "
+      "value": "Vaše žádost o přístup pro organizaci "
     },
     {
       "type": 1,
-      "value": "requestType"
-    },
+      "value": "companyName"
+    }
+  ],
+  "request.hero.headerDeletion": [
     {
       "type": 0,
-      "value": " dat směrem k "
+      "value": "Vaše žádost o výmaz pro organizaci "
     },
     {
       "type": 1,
@@ -2269,12 +2319,16 @@
   ],
   "request.hero.partiallyHandled": [
     {
+      "type": 0,
+      "value": "Organizace "
+    },
+    {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " částečně vyřešila vaši žádost."
+      "value": " udělala část toho, co jste chtěli."
     }
   ],
   "request.hero.reference": [
@@ -2286,25 +2340,39 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "Referenční číslo:"
+      "value": "Referenční číslo"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "prosím odešlete žádost e-mailem a poté obnovte tuto stránku."
+      "value": "Zatím neodesláno. Odešlete e-mail se žádostí a pak tuto stránku obnovte."
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "Stav žádosti:"
+      "value": "Stav"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 0,
+      "value": "Co udělala organizace "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": "?"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "Existují určité výjimečné okolnosti, kdy je organizace ze zákona oprávněna odmítnout vaší žádosti vyhovět."
+      "value": "Zákon umožňuje organizaci odmítnout v několika případech."
     }
   ],
   "request.next.declineAPPI": [
@@ -5148,7 +5216,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "Doporučení: eskalujte svou žádost na "
+      "value": "Doporučujeme podat stížnost úřadu na ochranu osobních údajů: "
     },
     {
       "type": 1,
@@ -5170,7 +5238,7 @@
   "request.next.escalateToAuthorityPartial": [
     {
       "type": 0,
-      "value": "Doporučení: pokud se domníváte, že "
+      "value": "Pokud si myslíte, že organizace "
     },
     {
       "type": 1,
@@ -5178,7 +5246,7 @@
     },
     {
       "type": 0,
-      "value": " měla vaší žádosti zcela vyhovět, doporučujeme eskalovat žádost na "
+      "value": " měla vyhovět úplně, doporučujeme podat stížnost úřadu: "
     },
     {
       "type": 1,
@@ -5200,7 +5268,7 @@
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "Svoji žádost jste eskalovali k "
+      "value": "Vaše stížnost je u úřadu: "
     },
     {
       "type": 1,
@@ -5216,13 +5284,13 @@
     },
     {
       "type": 0,
-      "value": "), prosím pokračujte v komunikaci přímo s nimi. My už vám zde více pomoci nemůžeme."
+      "value": "). Dál už jednejte přímo s ním. Dál vám pomoci nemůžeme."
     }
   ],
   "request.next.esclateButton": [
     {
       "type": 0,
-      "value": "Eskalovat na "
+      "value": "Podat stížnost úřadu: "
     },
     {
       "type": 1,
@@ -5232,13 +5300,13 @@
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "Více informací o těchto výjimkách"
+      "value": "Přečtěte si o těchto případech"
     }
   ],
   "request.next.organizationsHaveXDays": [
     {
       "type": 0,
-      "value": "Podle "
+      "value": "Podle zákona ("
     },
     {
       "type": 1,
@@ -5246,7 +5314,7 @@
     },
     {
       "type": 0,
-      "value": " mají organizace "
+      "value": ") mají organizace "
     },
     {
       "type": 1,
@@ -5254,43 +5322,43 @@
     },
     {
       "type": 0,
-      "value": " dní na odpověď na vaši žádost."
+      "value": " dní na odpověď."
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "Pošlete připomínkový e-mail organizaci"
+      "value": "Poslat připomínku"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "Vyberte prosím z následujících možností:"
+      "value": "Vaše možnosti:"
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "Pokud chcete podniknout další kroky, vyberte prosím z následujících možností:"
+      "value": "Pokud chcete udělat víc:"
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "Pokud nechcete čekat, vyberte prosím z následujících možností:"
+      "value": "Pokud nechcete čekat:"
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "Doporučení: pošlete organizaci připomínkový e-mail."
+      "value": "Doporučujeme poslat připomínku. Lhůta už uplynula."
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "Doporučení: počkejte, dokud neuplyne "
+      "value": "Doporučujeme počkat. Organizace má ještě čas odpovědět v rámci "
     },
     {
       "type": 1,
@@ -5298,13 +5366,13 @@
     },
     {
       "type": 0,
-      "value": " dnů, aby společnosti zbyl čas na zpracování vaší žádosti."
+      "value": " dní."
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "Doporučení: počkejte, dokud neuplyne "
+      "value": "Doporučujeme počkat. Dejte organizaci čas do "
     },
     {
       "type": 1,
@@ -5312,7 +5380,7 @@
     },
     {
       "type": 0,
-      "value": " dnů od data odeslání žádosti, abyste organizaci dali čas na její zpracování po vaší připomínce."
+      "value": " dní od původní žádosti, aby na vaši připomínku zareagovala."
     }
   ],
   "request.next.whatsNext": [
@@ -5324,7 +5392,7 @@
   "request.success": [
     {
       "type": 0,
-      "value": "Gratulujeme, "
+      "value": "Organizace "
     },
     {
       "type": 1,
@@ -5332,13 +5400,13 @@
     },
     {
       "type": 0,
-      "value": " úspěšně vyhověla vaší žádosti. Vaše osobní údaje budou automaticky vymazány z tohoto webu do 120 dnů od data vaší původní žádosti. Případně můžete "
+      "value": " udělala, co jste chtěli. Údaje o této žádosti mažeme do 120 dnů ode dne, kdy jste ji odeslali. Můžete je také "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "odstranit své osobní údaje ihned"
+          "value": "smazat hned"
         }
       ],
       "type": 8,
@@ -5352,7 +5420,7 @@
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "Eskalovat vaši žádost"
+      "value": "Podat stížnost úřadu na ochranu osobních údajů"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5376,13 +5444,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "Časová osa vaší žádosti"
+      "value": "Časová osa"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "Eskalace odeslána"
+      "value": "Stížnost odeslána"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5749,35 +5817,39 @@
   "request.title": [
     {
       "type": 0,
-      "value": "Podrobnosti o vaší žádosti podle "
+      "value": "Vaše žádost ("
     },
     {
       "type": 1,
       "value": "regulationType"
+    },
+    {
+      "type": 0,
+      "value": ")"
     }
   ],
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "Další podrobnosti"
+      "value": "Co se nepovedlo"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "Vysvětlete prosím, proč nejste spokojeni se způsobem, jakým organizace vyřídila vaši žádost"
+      "value": "Napište, proč nejste spokojeni s tím, jak organizace vaši žádost vyřídila."
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "Otevřít formulář eskalace"
+      "value": "Otevřít formulář stížnosti"
     }
   ],
   "requestEscalation.formDisclamer": [
     {
       "type": 0,
-      "value": "Pro eskalaci vaší žádosti budete muset vyplnit formulář na webu "
+      "value": "Úřad ("
     },
     {
       "type": 1,
@@ -5785,25 +5857,25 @@
     },
     {
       "type": 0,
-      "value": ". Kliknutím na tlačítko níže otevřete formulář v novém panelu."
+      "value": ") přijímá stížnosti přes formulář na svém webu. Tlačítko ho otevře na nové kartě."
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "Umístění"
+      "value": "Kde bydlíte"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "Vyberte prosím své místo bydliště"
+      "value": "Vyberte, kde bydlíte"
     }
   ],
   "requestEscalation.phoneDisclamer": [
     {
       "type": 0,
-      "value": "Chcete-li eskalovat svou žádost, zavolejte prosím na "
+      "value": "Úřad ("
     },
     {
       "type": 1,
@@ -5811,7 +5883,7 @@
     },
     {
       "type": 0,
-      "value": " na čísle "
+      "value": ") přijímá stížnosti telefonicky. Zavolejte na číslo "
     },
     {
       "type": 1,
@@ -5837,13 +5909,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "Nemůžete najít organizaci?"
+      "value": "Nemůžete ji najít?"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "Klikněte sem a přidejte ji"
+      "value": "Přidejte organizaci sami"
     }
   ],
   "sendEmailButton.choose": [
@@ -5855,25 +5927,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "Zkopírovat text e-mailu do schránky"
+      "value": "Zkopírovat text e-mailu"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "Otevřít ve výchozím e-mailovém klientu"
+      "value": "Vaše e-mailová aplikace"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "Otevřít v Gmailu"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "Otevřít v Yahoo Mail"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -6010,43 +6082,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "Buďte o krok napřed před online hrozbami a získejte kontrolu nad svými osobními údaji s Privacy Alerts! Náš newsletter vám poskytne nejnovější odborné rady, tipy a triky, jak chránit vaše soukromí v digitálním světě. Přihlaste se hned a zůstaňte v obraze i v bezpečí!"
+      "value": "Náš newsletter o ochraně osobních údajů: praktické rady a co dělat, když se něco změní."
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "Přihlaste se k odběru Privacy Alerts!"
+      "value": "Odebírejte Privacy Alerts"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "byl zkopírován do schránky, stačí jej vložit do e-mailu, zkontrolovat a kliknout na Odeslat."
+      "value": "Vaše žádost o přístup je zkopírovaná. Vložte ji do nového e-mailu, přečtěte si ji a stiskněte Odeslat."
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "e-mail by se měl otevřít ve vaší e-mailové aplikaci, stačí jej zkontrolovat a kliknout na Odeslat."
+      "value": "Vaše žádost o výmaz je zkopírovaná. Vložte ji do nového e-mailu, přečtěte si ji a stiskněte Odeslat."
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "Děkujeme"
+      "value": "Vaše žádost je připravená k odeslání."
     }
   ],
   "thankyou.donation": [
     {
       "type": 0,
-      "value": "Pomozte nám udržet tuto službu zdarma tím, že "
+      "value": "Děkujeme, že používáte YourDigitalRights.org. Služba je zdarma, protože ji podporují lidé svými dary. Pokud vám pomohla, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "přispějete finančním darem"
+          "value": "přispějte"
         }
       ],
       "type": 8,
@@ -6054,7 +6126,19 @@
     },
     {
       "type": 0,
-      "value": ", abyste podpořili naši dlouhodobou finanční stabilitu a nezávislost."
+      "value": "."
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "Vaše žádost o přístup se otevřela ve vaší e-mailové aplikaci. Přečtěte si ji a stiskněte Odeslat. Zatím nic neodešlo."
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "Vaše žádost o výmaz se otevřela ve vaší e-mailové aplikaci. Přečtěte si ji a stiskněte Odeslat. Zatím nic neodešlo."
     }
   ],
   "thankyou.findCompany": [
@@ -6066,39 +6150,81 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "Organizace mají "
+      "value": "Organizace má na vyhovění "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "few": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dny"
+                }
+              ]
+            },
+            "many": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dne"
+                }
+              ]
+            },
+            "one": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " den"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dní"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " na vyhovění a mohou požádat o dodatečné informace k ověření vaší identity."
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "Žádost o přístup"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "Žádost o odstranění"
+      "value": ". Nejdřív vás může požádat o potvrzení totožnosti."
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "Děkujeme"
+      "value": "Vaše žádost je připravená"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "Děkujeme!"
+      "value": "Zbývá jeden krok: stiskněte Odeslat"
     }
   ]
 }

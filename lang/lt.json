@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "Norime padėkoti šioms organizacijoms, kurios remia mūsų atvirojo kodo veiklą, suteikdamos nemokamas arba su nuolaida savo paslaugų versijas:"
   },
-  "about.stat1Number": {
-    "message": "410 000+"
-  },
-  "about.stat1Text": {
-    "message": "Organizacijoms visame pasaulyje pateiktos duomenų užklausos"
-  },
-  "about.stat2Number": {
-    "message": "1 800+"
-  },
-  "about.stat2Text": {
-    "message": "Priežiūros institucijoms pateikti skundai"
-  },
   "about.stat3Number": {
     "message": "41 000+"
-  },
-  "about.stat3Text": {
-    "message": "Įmonės mūsų duomenų bazėje"
-  },
-  "about.stat4Number": {
-    "message": "1 000+"
-  },
-  "about.stat4Text": {
-    "message": "Duomenų tarpininkai, stebimi per DataBrokersWatch.org"
   },
   "about.supportText": {
     "message": "Nuo pirmosios užklausos išsiuntimo iki skundo pateikimo priežiūros institucijai mūsų įrankiai padeda jums kiekviename žingsnyje."
@@ -150,25 +129,25 @@
     "message": "Apie {org}"
   },
   "aboutOrg.email": {
-    "message": "El. paštas:"
+    "message": "Privatumo el. pašto adresas"
   },
   "aboutOrg.founded": {
-    "message": "Įkurta:"
+    "message": "Įsteigta"
   },
   "aboutOrg.headquarters": {
-    "message": "Buveinė:"
+    "message": "Būstinė"
   },
   "aboutOrg.industry": {
-    "message": "Pramonė:"
+    "message": "Sritis"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "Peržiūrėti {org} <a>privatumo politiką</a>"
+    "message": "Perskaitykite organizacijos {org} <a>privatumo politiką</a>"
   },
   "aboutOrg.specialties": {
-    "message": "Įmonės specializacijos:"
+    "message": "Specializacija"
   },
   "aboutOrg.type": {
-    "message": "Įmonės tipas:"
+    "message": "Tipas"
   },
   "contribute.creadit": {
     "message": "Nors negalime sumokėti už jūsų darbą, mielai paminėsime jūsų indėlį – nesvarbu, ar tai būtų šioje svetainėje, GitHub'e ar kitais būdais."
@@ -210,22 +189,22 @@
     "message": "Duomenų dalijimasis ir tvarkytojai"
   },
   "deletePII.deleteAllPII": {
-    "message": "Visos užklausos"
+    "message": "Visi mano prašymai"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "Ši užklausa"
+    "message": "Tik šis prašymas"
   },
   "deletePII.doneAll": {
-    "message": "Sėkmingai ištrynėme su visais jūsų prašymais susijusius asmens duomenis."
+    "message": "Atlikta. Ištrynėme duomenis, kuriuos saugojome apie visus jūsų prašymus."
   },
   "deletePII.doneRequest": {
-    "message": "Sėkmingai ištrynėme su šiuo prašymu susijusius asmens duomenis."
+    "message": "Atlikta. Ištrynėme duomenis, kuriuos saugojome apie šį prašymą."
   },
   "deletePII.heading": {
     "message": "Ištrinkite mano duomenis"
   },
   "deletePII.intro": {
-    "message": "Jūsų asmens duomenys bus automatiškai ištrinti praėjus 120 dienų po užklausos pateikimo, tačiau galite juos ištrinti dabar. Ar norėtumėte ištrinti duomenis, susijusius su šia užklausa (nuoroda: {ref}), ar su visomis savo užklausomis?"
+    "message": "Prašymo duomenis ištriname praėjus 120 dienų nuo jo išsiuntimo. Galite juos ištrinti ir dabar. Ar ištrinti duomenis tik apie šį prašymą ({ref}), ar apie visus jūsų prašymus?"
   },
   "deletemydata.description": {
     "message": "Ištrinkite mano duomenis"
@@ -339,112 +318,115 @@
     "message": "Mums reikia jūsų palaikymo"
   },
   "faq.body.YDR.1": {
-    "message": "YourDigitalRights.org yra nemokama paslauga, padedanti atgauti kontrolę dėl savo privatumo internete, supaprastinant užklausų teikimą organizacijoms dėl jūsų asmens duomenų ištrynimo ar kopijos pateikimo. Tai įgyvendiname automatizuodami procesą, aprašytą stipriuose duomenų apsaugos įstatymuose, kurie suteikia jums teisę ištrinti arba gauti prieigą prie savo duomenų. Be užklausų siuntimo organizacijoms, mes taip pat padedame užtikrinti, kad užklausos būtų išspręstos jūsų naudai."
+    "message": "Nemokama paslauga, padedanti pasiekti, kad organizacijos ištrintų jūsų asmens duomenis arba atsiųstų jų kopiją. Duomenų apsaugos įstatymai suteikia jums abi teises. Prašymą parašome už jus ir galime padėti jį sekti toliau, jei organizacija jo nevykdo."
   },
   "faq.body.contact.1": {
-    "message": "Atminkite, kad mes negalime suteikti asmeninės pagalbos dėl konkrečių duomenų užklausų ar jūsų patirties su tam tikra organizacija. Suprantame, kad kai kuriais atvejais organizacijos gali būti tikrai varginančios, tačiau, deja, mes negalime padėti ir atsakyti į tokius laiškus."
+    "message": "Negalime padėti dėl atskirų prašymų ar konkrečios organizacijos ir į tokius laiškus neatsakome."
   },
   "faq.body.contact.2": {
-    "message": "Dėl visų kitų užklausų susisiekite su mumis <a>el. paštu</a>."
+    "message": "Dėl visko kito <a>rašykite mums</a>."
   },
   "faq.body.contribute.1": {
-    "message": "Taip, prašau!"
+    "message": "Taip."
   },
   "faq.body.contribute.2": {
-    "message": "Mes remiamės <a>aukomis</a>, kad užtikrintume ilgalaikį finansinį stabilumą ir nepriklausomybę. Savo indėlį galite suteikti čia."
+    "message": "<a>Aukos</a> padeda paslaugai likti nemokamai ir nepriklausomai."
   },
   "faq.body.contribute.3": {
-    "message": "Jei norite pranešti apie klaidą, prisidėti prie kūrimo ar atlikti tyrimus, prašome žr. informaciją <a>šiame puslapyje</a>."
+    "message": "Jei norite pranešti apie klaidą, padėti kurti paslaugą ar naudoti ją tyrimams, žr. <a>puslapį Prisidėkite</a>."
   },
   "faq.body.data-protection.1": {
-    "message": "Duomenų apsaugos įstatymai saugo asmenis, kai organizacijos tvarko jų asmeninę informaciją. Jie apibrėžia organizacijų atsakomybes tvarkant asmeninę informaciją ir suteikia asmenims tam tikras teises jų duomenų atžvilgiu. Daugelis šalių turi duomenų apsaugos įstatymus; kai kurie iš jų suteikia platesnę apsaugą nei kiti."
+    "message": "Įstatymai, nustatantys, kaip organizacijos tvarko jūsų asmens duomenis, ir suteikiantys jums teises į juos, pavyzdžiui, teisę juos ištrinti ar gauti kopiją. Daug šalių tokį įstatymą turi. Vieni jus saugo labiau nei kiti."
   },
   "faq.body.escalate.1": {
-    "message": "Duomenų apsaugos įstatymai numato įvairius eskalavimo mechanizmus tokiems atvejams, įskaitant galimybę pateikti skundą vyriausybinei priežiūros institucijai arba kreiptis į teismą (vadinamą privačiu ieškiniu)."
+    "message": "Galite pateikti skundą valstybinei duomenų apsaugos institucijai, o kai kuriose vietose ir paduoti organizaciją į teismą."
   },
   "faq.body.escalate.2": {
-    "message": "Jei tai skamba sudėtingai, nesijaudinkite – mes galime padėti. Pateikdami duomenų užklausą per šią paslaugą, įjunkite „Išmaniąją tolesnę pagalbą“, kad gautumėte suasmenintų patarimų, ką daryti, jei organizacija neįvykdė jūsų užklausos. Mes padėsime jums bendrauti su organizacija, o prireikus – kreipsimės į vyriausybinę priežiūros instituciją."
+    "message": "Su pirmuoju galime padėti. Siųsdami prašymą įjunkite išmanųjį tolesnių veiksmų sekimą, ir mes el. paštu pranešime, kada laikas siųsti priminimą ar pateikti skundą, ir padėsime jį pateikti."
   },
   "faq.body.how.1": {
-    "message": "Pasirinkę organizaciją ir užpildę trumpą formą, mes suformuosime užklausos el. laišką, skirtą pasirinktai organizacijai. El. laiškas bus atidarytas jūsų el. pašto programoje, kad galėtumėte jį peržiūrėti ir išsiųsti. Pasirinktinai, mes galime su jumis susisiekti praėjus šiek tiek laiko nuo užklausos išsiuntimo, kad įsitikintume, jog užklausa išspręsta jums palankiai. Tai gali apimti priminimo el. laiškų siuntimą organizacijai arba kreipimąsi į vyriausybinę priežiūros instituciją."
+    "message": "Pasirinkite organizaciją ir užpildykite trumpą formą. Parašome šiai organizacijai skirtą prašymo laišką, ir jis atsidaro jūsų el. pašto programoje, kad galėtumėte jį peržiūrėti ir išsiųsti. Jei įjungsite išmanųjį tolesnių veiksmų sekimą, el. paštu pranešime, kada laikas siųsti priminimą ar pateikti skundą duomenų apsaugos institucijai."
   },
   "faq.body.new-regulation.1": {
-    "message": "Mes norėtume palaikyti visus duomenų apsaugos įstatymus, suteikiančius asmenims teisę prieiti prie savo asmeninės informacijos ir ją ištrinti. Prašome <a>susisiekti su mumis</a>, jei norėtumėte, kad pridėtume palaikymą konkrečiam reglamentui."
+    "message": "Siekiame palaikyti kiekvieną įstatymą, suteikiantį žmonėms teisę ištrinti savo duomenis ar gauti jų kopiją. <a>Susisiekite su mumis</a>, jei norite kokio nors paprašyti."
   },
   "faq.body.refuse.1": {
-    "message": "Duomenų apsaugos įstatymai leidžia organizacijoms atsisakyti ištrinti jūsų asmens duomenis tam tikromis išimtinėmis aplinkybėmis. Čia pateikiami bendri pavyzdžiai, tačiau išsamiai informacijai prašome perskaityti konkrečiai jums taikomą reglamentą:"
+    "message": "Kartais. Įstatymai leidžia organizacijai kai kuriais atvejais atsisakyti vykdyti ištrynimo prašymą. Pasitikrinkite jums taikomą įstatymą. Dažni pavyzdžiai:"
   },
   "faq.body.refuse.1.1": {
-    "message": "Kai organizacija privalo teisiškai saugoti jūsų duomenis (pavyzdžiui, finansų įstaigos privalo saugoti jūsų sandorių įrašus, kad laikytųsi kovos su pinigų plovimu reglamentų)"
+    "message": "Įstatymas įpareigoja juos saugoti duomenis, pavyzdžiui, banko operacijų įrašus."
   },
   "faq.body.refuse.1.2": {
-    "message": "Kai jūsų duomenis būtina saugoti dėl saviraiškos ir informacijos laisvės (tai apima žurnalistiką, akademinius, meninius ir literatūrinius tikslus)"
+    "message": "Saviraiškos ir informacijos laisvė, įskaitant žurnalistiką, mokslinius tyrimus, meną ir literatūrą."
   },
   "faq.body.refuse.1.3": {
-    "message": "Kai jūsų duomenis būtina saugoti dėl visuomenės sveikatos priežasčių"
+    "message": "Visuomenės sveikata."
   },
   "faq.body.refuse.1.4": {
-    "message": "Kai jūsų duomenis būtina saugoti siekiant nustatyti, įgyvendinti arba apginti teisinius reikalavimus"
+    "message": "Teisinis reikalavimas, kuriam jiems reikalingi duomenys."
   },
   "faq.body.refuse.1.5": {
-    "message": "Kai jūsų duomenų ištrynimas pakenktų moksliniams ar istoriniams tyrimams arba archyvavimui, kurie yra viešojo intereso dalis"
+    "message": "Viešojo intereso tyrimai ar archyvavimas, kuriems ištrynimas pakenktų."
   },
   "faq.body.regulations.1": {
-    "message": "Prašome <a>susisiekti su mumis</a>, jei norėtumėte padėti įgyvendinti papildomų reglamentų palaikymą."
+    "message": "<a>Susisiekite su mumis</a>, jei norite padėti pridėti dar vieną įstatymą."
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, one {# diena} few {# dienos} many {# dienos} other {# dienų}}"
   },
   "faq.body.regulations.location": {
-    "message": "Vieta"
+    "message": "Kur"
   },
   "faq.body.regulations.name": {
-    "message": "Pilnas vardas"
+    "message": "Įstatymas"
   },
   "faq.body.regulations.short-name": {
-    "message": "Sutrumpinimas"
+    "message": "Trumpas pavadinimas"
   },
   "faq.body.regulations.timelimit": {
-    "message": "Atsakymo laikas"
+    "message": "Atsakymo terminas"
   },
   "faq.body.requests.1": {
-    "message": "Mes palaikome dviejų tipų užklausas:"
+    "message": "Du dalykai:"
   },
   "faq.body.requests.1.1": {
-    "message": "<b>Duomenų ištrynimo užklausos</b> (dar vadinamos ištrynimo užklausomis arba teise būti pamirštam) leidžia jums paprašyti organizacijos ištrinti jūsų asmeninę informaciją."
+    "message": "<b>Ištrynimo prašymas</b> (dar vadinamas panaikinimo prašymu ar teise būti pamirštam) prašo organizacijos ištrinti jūsų asmens duomenis."
   },
   "faq.body.requests.1.2": {
-    "message": "<b>Prieigos užklausos</b> (dar vadinamos subjekto prieigos užklausomis arba trumpai SAR) suteikia galimybę paprašyti organizacijos pateikti jūsų asmeninės informacijos kopiją."
+    "message": "<b>Prieigos prašymas</b> (dar vadinamas duomenų subjekto prieigos prašymu) prašo organizacijos jūsų asmens duomenų kopijos."
   },
   "faq.body.trust.1": {
-    "message": "Mes esame registruota ne pelno organizacija, vadinama <a>Conscious Digital</a>. Tikime skaidrumu, todėl šios paslaugos išeities kodas yra <aa>atvirojo kodo</aa>. Nuo 2022 m. spalio padėjome asmenims pateikti daugiau nei 100 000 užklausų įvairioms organizacijoms"
+    "message": "<a>Conscious Digital</a>, registruota ne pelno organizacija. Kodas yra <aa>atviro kodo</aa>, todėl kiekvienas gali patikrinti, ką jis daro. Su juo jau išsiųsta daugiau nei 410 000 prašymų."
   },
   "faq.body.trust.2": {
-    "message": "Mes esame nepriklausomi, neparduodame jūsų asmeninės informacijos, nesame susiję su jokiomis organizacijomis, kurioms padedame jums siųsti duomenų užklausas. Mes taip pat neteikiame jokių paslaugų šioms organizacijoms. Galiausiai, mus finansuoja jūsų <a>aukos</a>."
+    "message": "Esame nepriklausomi: neturime ryšių su organizacijomis, kurioms rašote, jokių paslaugų joms neparduodame ir niekada neparduodame asmens duomenų. Finansuojamės iš <a>aukų</a>."
   },
   "faq.body.trust.3": {
-    "message": "Mes sukūrėme šią paslaugą taip, kad pagal nutylėjimą nereikėtų rinkti jokios jūsų asmeninės informacijos. Kai kurios pasirenkamos funkcijos reikalauja pateikti asmeninę informaciją, tačiau mes ištriname šiuos duomenis po 120 dienų. Išsamesnę informaciją rasite mūsų <a>privatumo politikoje</a>."
+    "message": "Pagal numatytuosius nustatymus paslauga nerenka asmens duomenų. Jei įjungsite išmanųjį tolesnių veiksmų sekimą, saugome tai, ko jam reikia, ir po 120 dienų ištriname. Žr. mūsų <a>privatumo politiką</a>."
   },
   "faq.body.verify.1": {
-    "message": "Duomenų apsaugos įstatymai reikalauja, kad organizacijos patikrintų asmens, pateikiančio užklausą, tapatybę, siekiant išvengti sukčiavimo. Dauguma įstatymų taip pat nurodo, kad patikros metodas turėtų būti proporcingas duomenų pobūdžiui. Pavyzdžiui, jei prašote pateikti savo pranešimų istoriją iš įprasto interneto forumo, paprastas patvirtinimas, kad naudojate su savo paskyra susietą el. pašto adresą, turėtų būti pakankamas. Kita vertus, jei prašote savo finansinės institucijos pateikti jūsų finansinių operacijų istoriją, ji turi teisę paprašyti papildomos informacijos, pavyzdžiui, nuotraukos tapatybės dokumento ir adreso patvirtinimo."
+    "message": "Taip. Organizacijos privalo patikrinti, ar prašymas tikrai jūsų. Pagal daugumą įstatymų patikrinimas turi atitikti duomenis: forumo paskyrai turėtų pakakti patvirtinti el. pašto adresą, o bankas pagrįstai gali paprašyti dokumento su nuotrauka."
   },
   "faq.body.verify.2": {
-    "message": "Daugeliu atvejų paprasta patikra, patvirtinanti, kad turite prieigą prie su paskyra susietojo el. pašto adreso, turėtų būti pakankama. Kai naudojatės šia paslauga išsiųsti užklausą, iš jūsų el. pašto programos išsiunčiamas laiškas, kuris pateikia pagrindinę patikrą."
+    "message": "Jūsų prašymas siunčiamas iš jūsų paties el. pašto, o tai jau yra pagrindinis įrodymas."
   },
   "faq.body.verify.3": {
-    "message": "Siekdami dar geriau apsaugoti jūsų asmeninę informaciją, jūsų vardu sugeneruotose užklausose aiškiai draudžiame organizacijoms naudoti užklausoje pateiktą asmeninę informaciją bet kokiais kitais tikslais, išskyrus užklausos įvykdymą."
+    "message": "Mūsų parašytas prašymas taip pat draudžia organizacijai naudoti jūsų atsiųstą informaciją bet kam, išskyrus prašymo nagrinėjimą."
   },
   "faq.heading.YDR": {
     "message": "Kas yra YourDigitalRights.org?"
   },
   "faq.heading.contact": {
-    "message": "Turiu papildomą klausimą, kaip galiu su jumis susisiekti?"
+    "message": "Kaip su jumis susisiekti?"
   },
   "faq.heading.contribute": {
-    "message": "Ši paslauga yra puiki. Ar galiu kuo nors padėti?"
+    "message": "Ar galiu padėti?"
   },
   "faq.heading.data-protection": {
     "message": "Kas yra duomenų apsaugos įstatymai?"
   },
   "faq.heading.escalate": {
-    "message": "Ką turėčiau daryti, jei organizacija visiškai nevykdo mano užklausos?"
+    "message": "Ką daryti, jei organizacija ignoruoja arba atmeta mano prašymą?"
   },
   "faq.heading.how": {
     "message": "Kaip veikia ši paslauga?"
@@ -456,19 +438,19 @@
     "message": "Ar organizacijos gali atsisakyti?"
   },
   "faq.heading.regulations": {
-    "message": "Kokios šalys, valstijos ar reguliavimai yra palaikomi?"
+    "message": "Kokius įstatymus palaikote?"
   },
   "faq.heading.requests": {
-    "message": "Kokias užklausas galiu pateikti naudodamasis šia paslauga?"
+    "message": "Ko galiu prašyti?"
   },
   "faq.heading.trust": {
-    "message": "Kas valdo šią paslaugą? Ar galiu jumis pasitikėti?"
+    "message": "Kas tai valdo ir ar galiu tuo pasitikėti?"
   },
   "faq.heading.verify": {
-    "message": "Organizacija paprašė pateikti daugiau asmeninės informacijos, kad patvirtintų mano tapatybę. Ar tai teisėta? Ar jie gali naudoti šią informaciją kitais tikslais?"
+    "message": "Organizacija paprašė įrodyti, kas esu. Ar tai leidžiama?"
   },
   "faq.title": {
-    "message": "Dažniausiai užduodami klausimai"
+    "message": "Klausimai ir atsakymai"
   },
   "footer.disclaimer": {
     "message": "<span>Atsakomybės apribojimas:</span> Ši paslauga teikiama tokia, kokia yra, be jokios garantijos. Naudojatės šia paslauga visiškai savo rizika. Mes neprisiimame atsakomybės už bet kokią tiesioginę ar netiesioginę žalą, patirtą naudojantis šia paslauga. Šios paslaugos teikiama informacija kartu su mūsų svetainėje pateikiamu teisiniu turiniu yra skirta tik jūsų asmeniniam naudojimui ir nelaikoma teisine konsultacija. Jeigu jums reikia teisinės konsultacijos dėl konkrečios situacijos, turėtumėte pasikonsultuoti su licencijuotu teisininku."
@@ -486,52 +468,67 @@
     "message": "pateikite pageidavimą mūsų veiksmų plane"
   },
   "hero.headerText": {
-    "message": "Prašykite organizacijų ištrinti jūsų paskyrą arba pateikti jūsų asmeninę informaciją."
+    "message": "Ištrinkite savo paskyrą arba gaukite savo duomenų kopiją iš bet kurios organizacijos."
   },
   "hero.heading": {
     "message": "Valdykite savo duomenis"
   },
   "hero.intro": {
-    "message": "Daugelis organizacijų renka ir parduoda jūsų asmens duomenis, dažnai be jūsų sutikimo. Naudokite šią nemokamą paslaugą, kad išsiųstumėte joms duomenų ištrynimo arba prieigos užklausą. Pradėkite, ieškodami organizacijos žemiau."
+    "message": "Nemokama, ją valdo ne pelno organizacija. Susiraskite organizaciją, užpildykite trumpą formą ir iš savo el. pašto išsiųskite teisiškai įpareigojantį prašymą."
+  },
+  "hero.statComplaints": {
+    "message": "skundų, pateiktų duomenų apsaugos institucijoms"
+  },
+  "hero.statLaws": {
+    "message": "palaikomų duomenų apsaugos įstatymų"
+  },
+  "hero.statOrgs": {
+    "message": "organizacijų, su kuriomis galite susisiekti"
+  },
+  "hero.statRequests": {
+    "message": "prašymų, išsiųstų organizacijoms"
+  },
+  "hero.statsTitle": {
+    "message": "Skaičiais"
   },
   "howItWorks.followUp": {
-    "message": "naudojantis mūsų išmaniuoju tolesnių veiksmų asistentu, kuris padeda užtikrinti, kad organizacija laikytųsi jūsų užklausos, ir netgi padeda jums eskaluoti užklausą atitinkamai vyriausybinei priežiūros institucijai."
+    "message": "Įjunkite išmanųjį tolesnių veiksmų sekimą, ir mes el. paštu pranešime, kada laikas siųsti priminimą ar pateikti skundą duomenų apsaugos institucijai."
   },
   "howItWorks.followUpTitle": {
-    "message": "Tolesni veiksmai"
+    "message": "Sekite."
   },
   "howItWorks.imgAlt": {
     "message": "Grafinis vaizdas, vaizduojantis naudotojo sąsają"
   },
   "howItWorks.search": {
-    "message": "organizacijai, pasinaudodami paieškos laukeliu šio puslapio viršuje."
+    "message": "Raskite organizaciją, kuri saugo jūsų duomenis."
   },
   "howItWorks.searchTitle": {
-    "message": "Ieškoti"
+    "message": "Ieškokite."
   },
   "howItWorks.send": {
-    "message": "organizacijai užklausą ištrinti arba pateikti jūsų duomenų kopiją."
+    "message": "Užpildykite trumpą formą. Mes parašome teisinį prašymą, ir jis atsidaro jūsų el. pašte, paruoštas siųsti."
   },
   "howItWorks.sendTitle": {
-    "message": "Siųsti"
+    "message": "Siųskite."
   },
   "howItWorks.title": {
     "message": "Kaip tai veikia"
   },
   "howItWorks.whyBody": {
-    "message": "Mes esame registruota labdaringa organizacija, vadinama <cd>Conscious Digital</cd>. Mes sukūrėme šią paslaugą, nes tikime, kad privatumas yra svarbus ir kad naudotis savo teise į privatumą turėtų būti paprasta ir nemokama. Mes nerenkame ir neparduodame asmens duomenų. Paslauga finansuojama jos kūrėjų ir su jūsų <donations>aukomis</donations>."
+    "message": "<cd>Conscious Digital</cd>, registruota ne pelno organizacija. Paslauga nemokama, atviro kodo ir finansuojama iš <donations>aukų</donations>. Jūsų prašymas išeina iš jūsų paties el. pašto, todėl jo nematome, nebent įjungtumėte išmanųjį tolesnių veiksmų sekimą."
   },
   "howItWorks.whyTitle": {
-    "message": "Kodėl verta mumis pasitikėti?"
+    "message": "Kas tai valdo"
   },
   "howItWorks.yourData": {
-    "message": "Duomenų apsaugos įstatymai reikalauja, kad organizacijos ištrintų ar pateiktų jūsų duomenų kopiją pagal pareikalavimą. Organizacijoms suteikiamas trumpas laikotarpis reikalavimui įvykdyti, antraip joms gali būti skirtos didelės baudos. Mūsų užduotis – padėti jums lengvai pasinaudoti savo teisinėmis teisėmis."
+    "message": "Duomenų apsaugos įstatymai įpareigoja organizacijas ištrinti jūsų duomenis arba pateikti kopiją, kai to paprašote. Joms skiriamas nustatytas dienų skaičius, o jei nevykdo, joms gali būti skirta bauda."
   },
   "howItWorks.yourDataTitle": {
-    "message": "Jūs turite teisę į privatumą!"
+    "message": "Įstatymas jūsų pusėje"
   },
   "index.description": {
-    "message": "Ištrinkite savo paskyrą arba gaukite prieigą prie organizacijų turimų asmens duomenų naudodamiesi šia nemokama paslauga."
+    "message": "Ištrinkite savo paskyrą arba gaukite savo asmens duomenų kopiją iš bet kurios organizacijos. Nemokamai, iš ne pelno organizacijos."
   },
   "nav.about": {
     "message": "Apie"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "Prisidėti"
-  },
-  "nav.data-brokers": {
-    "message": "Duomenų tarpininkai"
   },
   "nav.donate": {
     "message": "Paaukokite"
@@ -579,7 +573,7 @@
     "message": "Greitai ir paprastai siųskite GDPR, CCPA ir LGPD duomenų ištrynimo bei prieigos užklausas bet kuriai organizacijai."
   },
   "org.descriptionExistingOrg": {
-    "message": "Greitai ir paprastai paprašykite ištrinti paskyrą ar gauti jūsų asmens duomenų kopiją iš {org}."
+    "message": "Išsiųskite organizacijai {org} teisiškai įpareigojantį prašymą ištrinti jūsų paskyrą arba atsiųsti jūsų duomenų kopiją. Nemokamai, iš ne pelno organizacijos."
   },
   "org.titleExistingOrg": {
     "message": "Ištrinkite savo {org} paskyrą arba gaukite savo duomenų kopiją"
@@ -594,25 +588,25 @@
     "message": "dienų terminas pagal {regulation}"
   },
   "orgHero.newOrgTitle": {
-    "message": "Siųskite duomenų ištrynimo ar prieigos užklausą."
+    "message": "Siųskite ištrynimo ar prieigos prašymą bet kuriai organizacijai."
   },
   "orgHero.subTitle2": {
-    "message": "Nusiųskite duomenų ištrynimo ar prieigos užklausą organizacijai {name}, naudodamiesi šia nemokama ir nepriklausoma paslauga."
+    "message": "Išsiųskite organizacijai {name} teisiškai įpareigojantį prašymą iš savo el. pašto. Nemokama, nepriklausoma, ją valdo ne pelno organizacija."
   },
   "orgHero.subTitleNewOrg": {
-    "message": "Naudodamiesi šia nemokama ir nepriklausoma paslauga, paprašykite organizacijų ištrinti jūsų asmens duomenis arba atsiųsti jums jų kopiją."
+    "message": "Žemiau įrašykite organizacijos duomenis, o prašymą parašysime mes. Nemokama, nepriklausoma, ją valdo ne pelno organizacija."
   },
   "orgHero.title": {
     "message": "Ištrinkite savo {domain} paskyrą arba paprašykite savo duomenų."
   },
   "orgSteps.fillBody": {
-    "message": "Pasirinkite užklausos tipą ir įrašykite savo vardą."
+    "message": "Pasirinkite ištrynimą arba savo duomenų kopiją ir įrašykite savo vardą."
   },
   "orgSteps.fillTitle": {
     "message": "Užpildykite formą"
   },
   "orgSteps.followUpBody": {
-    "message": "Įjunkite išmanų tolesnių veiksmų pagalbininką, ir mes el. paštu pranešime, kada laikas siųsti priminimą arba skundą duomenų apsaugos institucijai."
+    "message": "Įjunkite išmanųjį tolesnių veiksmų sekimą, ir mes el. paštu pranešime, kada laikas siųsti priminimą ar pateikti skundą duomenų apsaugos institucijai."
   },
   "orgSteps.followUpTitle": {
     "message": "Pagalba, jei organizacija neatsako"
@@ -624,70 +618,70 @@
     "message": "Išsiųskite iš savo el. pašto"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "Kad užtikrintume, jog organizacija vykdo jūsų užklausą, el. paštu informuosime jus, kada reikėtų imtis tolesnių veiksmų. Tuomet turėsite galimybę išsiųsti organizacijai priminimo laišką arba kreiptis į vietinę duomenų apsaugos instituciją."
+    "message": "Parašome jums, kai laikas imtis veiksmų. Tada patys pasirenkate, ar siųsti priminimą, ar pateikti skundą duomenų apsaugos institucijai."
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>Pasirinkdami šią parinktį, sutinkate, kad mes apdorotume ir saugotume šią asmeninę informaciją: jūsų el. pašto adresą, vardą ir jūsų užklausos el. laiškų tekstą. Visa su šia užklausa susijusi asmeninė informacija bus automatiškai ištrinta iš mūsų sistemų per 120 dienų, nebent nurodysite kitaip, ir visuomet turite galimybę šiuos duomenis ištrinti nedelsiant. Šią informaciją renkame automatiškai, įtraukdami specialų el. pašto adresą į užklausos el. laiško CC lauką.</strong>"
+    "message": "<strong>Jei pasirinksite taip, sutiksite, kad saugotume jūsų el. pašto adresą, vardą ir prašymo laiškų tekstą. Juos gauname todėl, kad prašymo laiškas kopija (CC) siunčiamas į specialų mūsų adresą. Viską ištriname per 120 dienų, nebent pasakysite kitaip, o jūs patys galite tai ištrinti bet kada.</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "Įjungti išmanų tolesnių veiksmų pagalbininką"
+    "message": "Įjungti išmanųjį tolesnių veiksmų sekimą?"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "Laisvai pateikite bet kokią papildomą informaciją, kuri padėtų organizacijai surasti jūsų duomenis jų informacinėse sistemose, pvz., vartotojo vardą, kliento ID ar paskyros numerį. <strong>Neprašome pateikti slaptažodžio ar kitos asmeninės informacijos, kurios organizacija dar neturi.</strong>"
+    "message": "Vartotojo vardas, kliento numeris ar paskyros numeris padeda organizacijai rasti jūsų duomenis. <strong>Niekada nenurodykite slaptažodžio ar ko nors, ko organizacija apie jus dar nežino.</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
-    "message": "Ne, susitvarkysiu pats"
+    "message": "Ne, sekiu pats"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "Taip, atsiųskite man tolesnių veiksmų instrukcijas el. paštu"
+    "message": "Taip, parašykite, kai laikas imtis veiksmų"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "Atsiųskite man mano duomenų kopiją"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "Prašome įvesti organizacijos domeno pavadinimą (pavyzdžiui, google.co.uk arba facebook.com)."
+    "message": "Tik adresas, pavyzdžiui, facebook.com."
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "Organizacijos domenas"
+    "message": "Organizacijos svetainė"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "Organizacijos el. pašto adresas"
+    "message": "Organizacijos privatumo el. pašto adresas"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "Prašome įvesti organizacijos, su kuria norite susisiekti, pavadinimą."
+    "message": "Organizacija, su kuria norite susisiekti."
   },
   "personalInfoForm.companyNameLabel": {
     "message": "Organizacijos pavadinimas"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "Įveskite asmens ar skyriaus, atsakingo už GDPR / CCPA / privatumą / teisinius užklausimus, el. pašto adresą. Paprastai jį rasite organizacijos svetainėje, privatumo politikoje, taisyklėse ir sąlygose arba puslapyje \"Susisiekite su mumis\"."
+    "message": "Adresas, kuriuo priimami privatumo ar teisiniai prašymai. Dažniausiai jis nurodytas organizacijos privatumo politikoje arba kontaktų puslapyje."
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "Ištrinkite mano duomenis"
   },
   "personalInfoForm.headline": {
-    "message": "Užpildykite formą, kad sukurtumėte užklausos el. laišką, kurį vėliau galėsite peržiūrėti ir išsiųsti."
+    "message": "Užpildykite formą. Laišką peržiūrite prieš tai, kai ką nors išsiunčiama."
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "Papildoma identifikavimo informacija (neprivaloma)"
+    "message": "Kiti jus identifikuojantys duomenys (neprivaloma)"
   },
   "personalInfoForm.nameHelper": {
-    "message": "Organizacija naudos tai jūsų tapatybei nustatyti."
+    "message": "Organizacija jį naudoja jūsų paskyrai rasti."
   },
   "personalInfoForm.nameLabel": {
     "message": "Pilnas vardas ir pavardė"
   },
   "personalInfoForm.regulationType": {
-    "message": "Reglamentas"
+    "message": "Įstatymas"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "Pasirinkite reglamentą pagal savo gyvenamąją vietą, nebent turite konkrečią priežastį pasirinkti kitą."
+    "message": "Pasirinkite tą, kuris taikomas ten, kur gyvenate, nebent turite priežastį rinktis kitą."
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "Užklausos tipas"
   },
   "personalInfoForm.sendButton": {
-    "message": "Peržiūrėti ir išsiųsti"
+    "message": "Peržiūrėti ir siųsti"
   },
   "personalInfoForm.sendHint": {
     "message": "Jūsų užklausa atsidarys jūsų el. pašte, adresuota {email}. Niekas nebus išsiųsta, kol nepaspausite siuntimo mygtuko."
@@ -699,13 +693,13 @@
     "message": "Pagalba"
   },
   "personalInfoForm.validDomain": {
-    "message": "Prašome įvesti tik domeną, pavyzdžiui, example.com"
+    "message": "Įrašykite tik svetainės adresą, pavyzdžiui, example.com"
   },
   "personalInfoForm.validEmail": {
-    "message": "Prašome įvesti galiojantį el. pašto adresą."
+    "message": "Įveskite tinkamą el. pašto adresą."
   },
   "pressIntro.title": {
-    "message": "Kaip skelbiama"
+    "message": "Apie mus rašė"
   },
   "privacy.additionalPersonalData": {
     "message": "Prašymų tolesnis nagrinėjimas"
@@ -810,55 +804,61 @@
     "message": "Sukūrėme \"Privacy Alerts\" atsižvelgdami į mūsų paslaugų naudotojų atsiliepimus. Tai paprastas būdas ilgainiui pagerinti savo internetinį privatumą, kiekvieną mėnesį skiriant tik penkias minutes blogiausioms įmonėms, kurias atrenka mūsų tyrimų komanda, atsisakyti."
   },
   "request.description": {
-    "message": "Peržiūrėkite išsamią informaciją apie {regulationType} užklausą, pateiktą naudojantis šia nemokama paslauga."
+    "message": "Prašymo pagal {regulationType}, išsiųsto per YourDigitalRights.org, būsena."
   },
   "request.details.date": {
-    "message": "Prašymo el. laiško data:"
+    "message": "Prašymas išsiųstas"
   },
   "request.details.escalationDate": {
-    "message": "Eskalacijos el. laiško data:"
+    "message": "Skundas išsiųstas"
   },
   "request.details.header": {
     "message": "Prašymo detalės"
   },
   "request.details.hide.escalation": {
-    "message": "Slėpti eskalacijos el. laišką"
+    "message": "Slėpti skundo laišką"
   },
   "request.details.hide.reminder": {
-    "message": "Slėpti priminimo el. laišką"
+    "message": "Slėpti priminimo laišką"
   },
   "request.details.hide.request": {
-    "message": "Slėpti prašymo el. laišką"
+    "message": "Slėpti prašymo laišką"
   },
   "request.details.name": {
-    "message": "Prašymą pateikė:"
+    "message": "Prašymą pateikė"
   },
   "request.details.nowDetails": {
-    "message": "Šiuo metu prašymo detalės nepasiekiamos, pateikę prašymo el. laišką atnaujinkite puslapį."
+    "message": "Kol kas nėra ką rodyti. Išsiųskite prašymo laišką ir atnaujinkite šį puslapį."
   },
   "request.details.organization": {
-    "message": "Gavėjas:"
+    "message": "Išsiųsta"
   },
   "request.details.regulation": {
-    "message": "Reglamentas:"
+    "message": "Įstatymas"
   },
   "request.details.reminderDate": {
-    "message": "Priminto el. laiško data:"
+    "message": "Priminimas išsiųstas"
   },
   "request.details.sentTo": {
-    "message": "Gavėjo el. pašto adresas:"
+    "message": "Gavėjas (el. paštas)"
   },
   "request.details.show.escalation": {
-    "message": "Rodyti eskalacijos el. laišką"
+    "message": "Rodyti skundo laišką"
   },
   "request.details.show.reminder": {
-    "message": "Rodyti priminimo el. laišką"
+    "message": "Rodyti priminimo laišką"
   },
   "request.details.show.request": {
-    "message": "Rodyti prašymo el. laišką"
+    "message": "Rodyti prašymo laišką"
   },
   "request.details.type": {
-    "message": "Prašymo tipas:"
+    "message": "Prašymo tipas"
+  },
+  "request.details.typeAccess": {
+    "message": "Prieiga"
+  },
+  "request.details.typeDeletion": {
+    "message": "Ištrynimas"
   },
   "request.hero.declined": {
     "message": "Atmesta"
@@ -870,40 +870,46 @@
     "message": "{companyName} dar neatsakė."
   },
   "request.hero.domainTitle": {
-    "message": "Domenas:"
+    "message": "Organizacija"
   },
   "request.hero.handledPartially": {
-    "message": "Iš dalies įvykdytas"
+    "message": "Įvykdyta iš dalies"
   },
   "request.hero.handledRequest": {
-    "message": "{companyName} sėkmingai įvykdė jūsų prašymą."
+    "message": "{companyName} padarė tai, ko prašėte."
   },
   "request.hero.handledSuccessfully": {
-    "message": "Sėkmingai įvykdytas"
+    "message": "Įvykdyta"
   },
-  "request.hero.header": {
-    "message": "Jūsų duomenų {requestType} prašymas {companyName}"
+  "request.hero.headerAccess": {
+    "message": "Jūsų prieigos prašymas organizacijai {companyName}"
+  },
+  "request.hero.headerDeletion": {
+    "message": "Jūsų ištrynimo prašymas organizacijai {companyName}"
   },
   "request.hero.noReply": {
     "message": "Nėra atsakymo"
   },
   "request.hero.partiallyHandled": {
-    "message": "{companyName} iš dalies įvykdė jūsų prašymą."
+    "message": "{companyName} padarė dalį to, ko prašėte."
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "Nuoroda:"
+    "message": "Nuorodos numeris"
   },
   "request.hero.requestNotSent": {
-    "message": "prašome išsiųsti prašymo el. laišką, tada atnaujinti šį puslapį."
+    "message": "Dar neišsiųsta. Išsiųskite prašymo laišką ir atnaujinkite šį puslapį."
   },
   "request.hero.requestStatus": {
-    "message": "Prašymo būsena:"
+    "message": "Būsena"
+  },
+  "request.hero.statusQuestion": {
+    "message": "Ką padarė {companyName}?"
   },
   "request.next.circumstancesToDecline": {
-    "message": "Yra tam tikrų išimčių, kai organizacijai teisiškai leidžiama atmesti jūsų prašymą."
+    "message": "Įstatymas leidžia organizacijai kai kuriais atvejais atsisakyti."
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>Bet kokie asmens duomenys, kurių žinomas buvimas ar nebuvimas duomenų bazėje gali kelti grėsmę asmens gyvybei, sveikatai ar turtui;</li><li>Bet kokie asmens duomenys, kurių žinomas buvimas ar nebuvimas duomenų bazėje gali paskatinti ar sukelti neteisėtą veiklą ar netinkamą elgesį;</li><li>Bet kokie asmens duomenys, kurių žinomas buvimas ar nebuvimas duomenų bazėje gali pakenkti nacionaliniam saugumui, pakenkti pasitikėjimui santykiuose su užsienio šalimi ar tarptautine organizacija arba sukliudyti derybas su kita šalimi ar tarptautine organizacija;</li><li>Bet kokie asmens duomenys, kurių žinomas buvimas ar nebuvimas duomenų bazėje gali trukdyti nusikaltimų prevencijai, kontrolei ar tyrimams arba kitoms visuomenės saugumo ir tvarkos palaikymo priemonėms.</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>Saugoma sveikatos informacija pagal HIPAA;</li><li>Sveikatos įrašai, vykdant Title 32.1 nuostatas;</li><li>Paciento identifikuojanti informacija pagal 42 U.S.C. § 290dd-2;</li><li>Identifikuojanti privati informacija, kuriai taikoma federalinė tyrimų dalyvių apsaugos politika pagal 45 C.F.R. Part 46; identifikuojanti privati informacija, surinkta vykdant tyrimus pagal Tarptautinės farmacijos harmonizacijos tarybos geros klinikinės praktikos gaires; tyrimų dalyvių apsaugos reikalavimai pagal 21 C.F.R. Parts 6, 50, and 56, arba asmens duomenys, naudojami ar bendrinami vykdant tyrimus laikantis šiame skyriuje nurodytų ar kitų taikytinų teisės aktų reikalavimų;</li> <li>Informacija ir dokumentai, sukurti pagal federalinį Sveikatos priežiūros kokybės gerinimo įstatymą (42 U.S.C. § 11101 et seq.);</li><li>Pacientų saugos darbo produktas, numatytas Federalinio pacientų saugos ir kokybės gerinimo akto (42 U.S.C. § 299b-21 et seq.);</li><li>Informacija, gauta iš bet kurios iš aukščiau nurodytų sveikatos priežiūros informacijos rūšių, kuri buvo deidentifikuota laikantis HIPAA reikalavimų;</li><li>Informacija, gaunama iš kito šaltinio ir susimaišiusi su informacija, išvardinta šiame papunktyje, arba vertinama taip pat, kaip informacija, išimta pagal HIPAA, kurią tvarko HIPAA apibrėžtos apdraustosios įstaigos ar verslo partneriai arba programa ar kvalifikuota paslaugų organizacija, apibrėžta 42 U.S.C. § 290dd-2;</li><li>Informacija, naudojama tik visuomenės sveikatos veiklai ir tikslams, kuriuos leidžia HIPAA;</li><li>Bet kokie asmens duomenys, susiję su vartotojo kreditingumu, kredito būsena, kredito galimybe, charakteriu, bendra reputacija, asmeninėmis savybėmis ar gyvenimo būdu, kurie tvarkomi pagal federalinį Sąžiningo kredito ataskaitų įstatymą (15 U.S.C. § 1681 et seq.);</li> <li>Asmens duomenys, renkami, tvarkomi, parduodami ar atskleidžiami laikantis federalinio Vairuotojų privatumo apsaugos akto (18 U.S.C. § 2721 et seq.);</li><li>Asmens duomenys, reguliuojami federalinio Šeimos švietimo teisių ir privatumo akto (20 U.S.C. § 1232g et seq.);</li> <li>Asmens duomenys, renkami, tvarkomi, parduodami ar atskleidžiami laikantis federalinio Farm Credit akto (12 U.S.C. § 2001 et seq.);</li><li>Duomenys, tvarkomi ar laikomi (i) kai asmuo kreipiasi dėl darbo, dirba ar veikia kaip valdytojo, tvarkytojo ar trečiosios šalies agentas ar nepriklausomas rangovas, tiek, kiek duomenys renkami ir naudojami šio vaidmens kontekste; (ii) kaip asmens skubios pagalbos kontaktinė informacija pagal šį skyrių; arba (iii) kurie yra būtini siekiant teikti išmokas kitam asmeniui, susijusiam su asmeniu pagal punktą (i), ir naudojami tik šių išmokų administravimui.</li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "Rekomendacija: perduokite savo užklausą savo { authorityLong } ({authorityShort})."
+    "message": "Rekomenduojame pateikti skundą duomenų apsaugos institucijai: {authorityLong} ({authorityShort})."
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "Rekomendacija: jei manote, kad { companyName } turėjo visiškai įvykdyti jūsų užklausą, tuomet rekomenduojame perduoti užklausą { authorityLong } ({authorityShort})."
+    "message": "Jei manote, kad {companyName} turėjo padaryti viską, ko prašėte, rekomenduojame pateikti skundą institucijai {authorityLong} ({authorityShort})."
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "Jūs perdavėte savo užklausą {dpaLong} ({dpaShort}), toliau bendraukite su jais tiesiogiai. Daugiau niekuo negalime padėti."
+    "message": "Jūsų skundas yra institucijoje {dpaLong} ({dpaShort}). Toliau bendraukite su ja tiesiogiai. Toliau mes pagelbėti negalime."
   },
   "request.next.esclateButton": {
-    "message": "Pateikti eskalaciją { authority }"
+    "message": "Skundas institucijai: {authority}"
   },
   "request.next.findOutMore": {
-    "message": "Sužinoti daugiau apie šias išimtis"
+    "message": "Skaitykite apie šiuos atvejus"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "Pagal {regulationType} organizacijos turi { timeLimit } dienų atsakyti į jūsų prašymą."
+    "message": "Pagal {regulationType} organizacijos atsakyti turi {timeLimit} d."
   },
   "request.next.reminderButton": {
-    "message": "Išsiųsti organizacijai priminimo el. laišką"
+    "message": "Siųsti priminimą"
   },
   "request.next.selectTheOptions1": {
-    "message": "Pasirinkite iš toliau pateiktų parinkčių:"
+    "message": "Jūsų galimybės:"
   },
   "request.next.selectTheOptions2": {
-    "message": "Jei norite atlikti tolesnius veiksmus, pasirinkite iš toliau pateiktų parinkčių:"
+    "message": "Jei norite padaryti daugiau:"
   },
   "request.next.selectTheOptions3": {
-    "message": "Jei nenorite laukti, pasirinkite iš toliau pateiktų parinkčių:"
+    "message": "Jei nenorite laukti:"
   },
   "request.next.sendAReminderEmail": {
-    "message": "Rekomendacija: išsiųsti organizacijai priminimo el. laišką."
+    "message": "Rekomenduojame išsiųsti priminimą. Terminas praėjo."
   },
   "request.next.waitUntilXDays": {
-    "message": "Rekomendacija: palaukite, kol praeis { timeLimit } dienų, kad įmonė turėtų laiko apdoroti jūsų prašymą."
+    "message": "Rekomenduojame palaukti. Organizacija dar turi laiko atsakyti per savo {timeLimit} d. terminą."
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "Rekomendacija: palaukite, kol praeis { timeLimit } dienų nuo prašymo išsiuntimo datos, kad organizacija turėtų laiko apdoroti jūsų prašymą po jūsų priminimo el. laiško."
+    "message": "Rekomenduojame palaukti. Duokite organizacijai laiko iki {timeLimit} d. po jūsų pradinio prašymo, kad ji sureaguotų į priminimą."
   },
   "request.next.whatsNext": {
     "message": "Ką daryti toliau"
   },
   "request.success": {
-    "message": "Sveikiname, { companyName } sėkmingai įvykdė jūsų užklausą. Jūsų asmens duomenys bus automatiškai ištrinti iš šios svetainės per 120 dienų nuo pirminės užklausos datos. Taip pat galite <a>ištrinti savo asmens duomenis dabar</a>."
+    "message": "{companyName} padarė tai, ko prašėte. Duomenis, kuriuos saugome apie šį prašymą, ištriname per 120 dienų nuo jo išsiuntimo dienos. Taip pat galite juos <a>ištrinti dabar</a>."
   },
   "request.timeline.esclateTo": {
-    "message": "Eskaluoti jūsų prašymą"
+    "message": "Skundas duomenų apsaugos institucijai"
   },
   "request.timeline.reminderSent": {
     "message": "Priminta"
@@ -1053,10 +1059,10 @@
     "message": "Prašymas išsiųstas"
   },
   "request.timeline.requestTimeline": {
-    "message": "Jūsų prašymo eiga"
+    "message": "Eiga"
   },
   "request.timeline.sendEscalation": {
-    "message": "Eskalacija išsiųsta"
+    "message": "Skundas išsiųstas"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {šiandien} =1 {rytoj} few {po # dienas} many {po # dienų} other {po # dienų}}"
@@ -1077,55 +1083,55 @@
     "message": "{days, plural, =0 {šiandien} =1 {vakar} few {prieš # dienas} many {prieš # dienų} other {prieš # dienų}}"
   },
   "request.title": {
-    "message": "Jūsų {regulationType} prašymo detalės"
+    "message": "Jūsų prašymas pagal {regulationType}"
   },
   "requestEscalation.complaint": {
-    "message": "Papildoma informacija"
+    "message": "Kas nepavyko"
   },
   "requestEscalation.complaintText": {
-    "message": "Prašome paaiškinti, kodėl nesate patenkinti, kaip organizacija įvykdė jūsų prašymą"
+    "message": "Parašykite, kodėl nesate patenkinti tuo, kaip organizacija tvarkė jūsų prašymą."
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "Atidaryti eskalavimo formą"
+    "message": "Atidaryti skundo formą"
   },
   "requestEscalation.formDisclamer": {
-    "message": "Norėdami perduoti savo užklausą aukštesnei institucijai, turėsite užpildyti formą {authority} svetainėje. Spustelėkite toliau esantį mygtuką, kad atidarytumėte formą naujame skirtuke."
+    "message": "Institucija {authority} skundus priima per formą savo svetainėje. Mygtukas ją atveria naujame skirtuke."
   },
   "requestEscalation.geography": {
-    "message": "Vieta"
+    "message": "Kur gyvenate"
   },
   "requestEscalation.geographyText ": {
-    "message": "Prašome pasirinkti savo gyvenamąją vietą"
+    "message": "Pasirinkite, kur gyvenate"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "Norėdami eskaluoti savo užklausą, susisiekite su {authority} telefonu {phone}."
+    "message": "Institucija {authority} skundus priima telefonu. Skambinkite {phone}."
   },
   "requestEscalation.submit": {
-    "message": "Peržiūrėti ir išsiųsti"
+    "message": "Peržiūrėti ir siųsti"
   },
   "search.companyPlaceholder": {
     "message": "Ieškokite organizacijos"
   },
   "search.noResults": {
-    "message": "Nerandate organizacijos?"
+    "message": "Nerandate?"
   },
   "search.noResultsMore": {
-    "message": "Spustelėkite čia, kad pridėtumėte ją"
+    "message": "Pridėkite organizaciją patys"
   },
   "sendEmailButton.choose": {
     "message": "Pasirinkite siuntimo būdą"
   },
   "sendEmailButton.copy": {
-    "message": "Nukopijuoti el. laiško tekstą į iškarpinę"
+    "message": "Kopijuoti laiško tekstą"
   },
   "sendEmailButton.default": {
-    "message": "Atidaryti numatytoje el. pašto programoje"
+    "message": "Jūsų el. pašto programa"
   },
   "sendEmailButton.gmail": {
-    "message": "Atidaryti „Gmail“"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "Atidaryti „Yahoo Mail“"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "Atsisiųskite \"Chrome\""
@@ -1191,39 +1197,39 @@
     "message": "Statistika šiuo metu nepasiekiama. Prašome bandyti dar kartą vėliau."
   },
   "subscribe.alertsOneLiner1": {
-    "message": "Būkite žingsniu priekyje internetinių grėsmių ir valdykite savo asmens duomenis su \"Privacy Alerts\"! Mūsų naujienlaiškyje pateikiami naujausi profesionalūs patarimai, patarimai ir gudrybės, padėsiančios apsaugoti jūsų privatumą skaitmeniniame pasaulyje. Prenumeruokite dabar ir išlikite informuoti bei įgalinti!"
+    "message": "Mūsų naujienlaiškis apie jūsų asmens duomenų apsaugą: praktiniai patarimai ir ką daryti, kai kas nors pasikeičia."
   },
   "subscribe.title": {
-    "message": "Prenumeruokite \"Privacy Alerts\"!"
+    "message": "Prenumeruokite Privacy Alerts"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "buvo nukopijuotas į iškarpinę, tereikia jį įklijuoti į el. laišką, peržiūrėti ir spustelėti Siųsti."
+  "thankyou.copyAccess": {
+    "message": "Jūsų prieigos prašymas nukopijuotas. Įklijuokite jį į naują laišką, perskaitykite ir paspauskite Siųsti."
   },
-  "thankyou.copyPart1Email": {
-    "message": "el. laiškas turėjo būti atidarytas jūsų el. pašto programoje, belieka jį peržiūrėti ir spustelėti Siųsti."
+  "thankyou.copyDeletion": {
+    "message": "Jūsų ištrynimo prašymas nukopijuotas. Įklijuokite jį į naują laišką, perskaitykite ir paspauskite Siųsti."
   },
   "thankyou.description": {
-    "message": "Ačiū"
+    "message": "Jūsų prašymas paruoštas siųsti."
   },
   "thankyou.donation": {
-    "message": "Padėkite mums išlaikyti šią paslaugą nemokamą, <a>paskirdami auką</a>, kad užtikrintume mūsų ilgalaikį finansinį stabilumą ir nepriklausomybę."
+    "message": "Dėkojame, kad naudojatės YourDigitalRights.org. Ji nemokama, nes žmonės aukoja. Jei ji jums padėjo, <a>paaukokite</a>."
+  },
+  "thankyou.emailAccess": {
+    "message": "Jūsų prieigos prašymas atsidarė jūsų el. pašto programoje. Perskaitykite jį ir paspauskite Siųsti. Kol kas niekas neišsiųsta."
+  },
+  "thankyou.emailDeletion": {
+    "message": "Jūsų ištrynimo prašymas atsidarė jūsų el. pašto programoje. Perskaitykite jį ir paspauskite Siųsti. Kol kas niekas neišsiųsta."
   },
   "thankyou.findCompany": {
     "message": "Raskite kitą organizaciją"
   },
   "thankyou.howLongToReply": {
-    "message": "Organizacijos turi {days} laiko atsakymui, be to, jos gali paprašyti papildomos informacijos siekiant patvirtinti jūsų tapatybę."
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "Prieigos užklausa"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "Ištrynimo užklausa"
+    "message": "Organizacija prašymą turi įvykdyti per <em>{days, plural, one {# dieną} few {# dienas} many {# dienos} other {# dienų}}</em>. Pirmiausia ji gali paprašyti patvirtinti, kas esate."
   },
   "thankyou.seotitle": {
-    "message": "Ačiū"
+    "message": "Jūsų prašymas paruoštas"
   },
   "thankyou.title": {
-    "message": "Ačiū!"
+    "message": "Liko vienas žingsnis: paspauskite Siųsti"
   }
 }

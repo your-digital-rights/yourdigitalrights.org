@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "我们要感谢以下组织以免费或优惠的方式提供服务，支持我们的开源工作："
   },
-  "about.stat1Number": {
-    "message": "410,000+"
-  },
-  "about.stat1Text": {
-    "message": "向全球各组织提交的数据请求"
-  },
-  "about.stat2Number": {
-    "message": "1,800+"
-  },
-  "about.stat2Text": {
-    "message": "向监管机构提交的投诉"
-  },
   "about.stat3Number": {
     "message": "41,000+"
-  },
-  "about.stat3Text": {
-    "message": "数据库中收录的公司"
-  },
-  "about.stat4Number": {
-    "message": "1,000+"
-  },
-  "about.stat4Text": {
-    "message": "通过 DataBrokersWatch.org 追踪的数据经纪商"
   },
   "about.supportText": {
     "message": "从发送第一个请求到向监管机构提交投诉，我们的工具在每一步都为您提供帮助。"
@@ -150,25 +129,25 @@
     "message": "关于 {org}"
   },
   "aboutOrg.email": {
-    "message": "电子邮件："
+    "message": "隐私邮箱"
   },
   "aboutOrg.founded": {
-    "message": "已填写："
+    "message": "成立时间"
   },
   "aboutOrg.headquarters": {
-    "message": "总部："
+    "message": "总部"
   },
   "aboutOrg.industry": {
-    "message": "行业："
+    "message": "行业"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "查看 {org}的 <a>隐私政策</a>"
+    "message": "阅读 {org} 的<a>隐私政策</a>"
   },
   "aboutOrg.specialties": {
-    "message": "公司专业："
+    "message": "专长"
   },
   "aboutOrg.type": {
-    "message": "公司类型："
+    "message": "类型"
   },
   "contribute.creadit": {
     "message": "虽然我们无力为您的工作付费，但我们非常高兴地感谢您的贡献。 是否以其他方式出现在这个网站、Github上。"
@@ -210,22 +189,22 @@
     "message": "数据共享和处理器"
   },
   "deletePII.deleteAllPII": {
-    "message": "所有请求"
+    "message": "我的所有请求"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "此请求"
+    "message": "仅此请求"
   },
   "deletePII.doneAll": {
-    "message": "我们已成功删除与您所有请求相关联的个人数据。"
+    "message": "已完成。我们已删除所持有的与您全部请求相关的数据。"
   },
   "deletePII.doneRequest": {
-    "message": "我们已成功删除与此请求相关的个人数据。"
+    "message": "已完成。我们已删除所持有的与此请求相关的数据。"
   },
   "deletePII.heading": {
     "message": "删除我的数据"
   },
   "deletePII.intro": {
-    "message": "您的个人数据将在请求发出 120 天后自动删除，但您可以选择立即删除数据。您希望删除与此请求相关的数据（参考： {ref}），还是删除所有请求相关的数据？"
+    "message": "请求发送 120 天后，我们会删除所持有的相关数据。您也可以现在就删除。是只删除此请求（{ref}）的数据，还是删除您所有请求的数据？"
   },
   "deletemydata.description": {
     "message": "删除我的数据"
@@ -339,112 +318,115 @@
     "message": "我们需要您的支持"
   },
   "faq.body.YDR.1": {
-    "message": "YourDigitalRights. rg 是一种免费服务，通过让组织很容易删除或提供他们在您身上拥有的个人信息副本，帮助您重新控制您的在线隐私。 我们这样做的方法是实现强大的数据保护法中概述的过程自动化，使您有权删除或访问您的数据。 除了向各组织发出请求外，我们还可以帮助确保这些请求在你们最喜欢的地方得到解决。"
+    "message": "一项免费服务，帮助您让组织删除您的个人数据，或把数据副本发给您。数据保护法律赋予您这两项权利。我们为您撰写请求，如果组织不予配合，还可以帮助您跟进。"
   },
   "faq.body.contact.1": {
-    "message": "请了解我们无法提供个人支持的特定数据请求或您在特定组织中的经验。 我们知道，在某些情况下，各组织可能非常令人沮丧，但不幸的是，我们不能也不会回复这种电子邮件。"
+    "message": "我们无法协助处理个人请求或某个具体组织的问题，也不会回复这类邮件。"
   },
   "faq.body.contact.2": {
-    "message": "对于所有其他请求，请通过 <a>电子邮件</a>联系我们。"
+    "message": "其他任何事宜，请<a>给我们发邮件</a>。"
   },
   "faq.body.contribute.1": {
-    "message": "是的，请！"
+    "message": "可以。"
   },
   "faq.body.contribute.2": {
-    "message": "我们依靠 <a>捐款</a> 来确保我们的长期财务稳定和独立。您可以在此处捐款。"
+    "message": "<a>捐款</a>让这项服务保持免费和独立。"
   },
   "faq.body.contribute.3": {
-    "message": "如果您想报告错误、协助开发或开展研究，请查看<a>此页面</a>上的信息。"
+    "message": "如果您想报告错误、参与开发服务或将其用于研究，请查看<a>参与页面</a>。"
   },
   "faq.body.data-protection.1": {
-    "message": "数据保护法在组织处理个人资料方面保护个人。 它们界定了各组织在处理个人信息时所承担的责任，并授予个人对其数据的某些权利。 许多国家有数据保护法；有些国家比其他国家更多地提供保护。"
+    "message": "规定组织如何处理您的个人数据，并赋予您相关权利的法律，例如要求删除数据或获取副本的权利。很多国家都有这样的法律，有些提供的保护比另一些更充分。"
   },
   "faq.body.escalate.1": {
-    "message": "数据保护法为这类案件提供了各种升级机制。 包括向政府管理机构提出控告或将该组织送交法院的可能性（被称为私人诉讼权）。"
+    "message": "您可以向政府的数据保护机构投诉，在一些地方还可以起诉该组织。"
   },
   "faq.body.escalate.2": {
-    "message": "如果听起来很复杂，请不要担心；我们可以帮助。 通过此服务提交数据请求时， 开启“智能后续援助”选项，在组织未遵守您的请求时获得个性化的建议。 我们将帮助你与该组织沟通，并在必要时向政府管理机构升级。"
+    "message": "前一种我们可以帮您。发送请求时开启智能跟进，到了该发送提醒或提出投诉的时候，我们会给您发邮件，并帮助您提出投诉。"
   },
   "faq.body.how.1": {
-    "message": "在选择一个组织并填写一个短表格后，我们将生成一个请求电子邮件给您选择的组织。 电子邮件将在您的电子邮件应用程序中打开，供您审阅和发送。 可选的 我们可以在发送请求后的短时间内与您进行跟踪，以确保请求在您的喜好中得到解决。 这可以包括向政府监管机构发送提醒邮件或升级提醒邮件。"
+    "message": "选择一个组织，填写一份简短的表格。我们会写好发给该组织的请求邮件，并在您的邮件应用中打开，供您检查后发送。如果开启智能跟进，到了该发送提醒或向数据保护机构投诉的时候，我们会给您发邮件。"
   },
   "faq.body.new-regulation.1": {
-    "message": "我们支持所有数据保护法，这些法律赋予个人获取和删除个人信息的权利。 如果您想要我们添加对特定规则的支持，请 <a>联系我们</a>"
+    "message": "我们的目标是支持所有赋予人们删除或获取数据副本权利的法律。想要我们增加某部法律，请<a>联系我们</a>。"
   },
   "faq.body.refuse.1": {
-    "message": "数据保护法允许各组织在某些特殊情况下拒绝删除您的个人信息。 这里有一些一般的例子，但你应该阅读适用于你的具体条例："
+    "message": "有时可以。法律允许组织在少数情况下拒绝删除请求。请查看适用于您的法律。常见的例子："
   },
   "faq.body.refuse.1.1": {
-    "message": "当组织在法律上有义务保存您的数据时(例如) 金融机构必须保存贵国交易的记录，以便遵守反洗钱条例）"
+    "message": "法律要求组织保留数据，例如银行的交易记录。"
   },
   "faq.body.refuse.1.2": {
-    "message": "为了言论自由和信息自由，有必要保存您的数据(包括新闻和学术、艺术和文学目的)"
+    "message": "言论自由和信息自由，包括新闻、研究、艺术和文学。"
   },
   "faq.body.refuse.1.3": {
-    "message": "当保存您的数据是出于公共健康原因所必需的"
+    "message": "公共卫生。"
   },
   "faq.body.refuse.1.4": {
-    "message": "当保存数据是建立、行使或维护法律要求所必需的"
+    "message": "组织为法律主张需要使用这些数据。"
   },
   "faq.body.refuse.1.5": {
-    "message": "当删除您的数据会损害符合公众利益的科学或历史研究或存档"
+    "message": "为公共利益进行的研究或存档，删除数据会对其造成损害。"
   },
   "faq.body.regulations.1": {
-    "message": "如果您想要帮助我们实现对附加规则的支持，请 <a>联系我们</a>"
+    "message": "如果您想帮助增加其他法律，请<a>联系我们</a>。"
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, other {# 天}}"
   },
   "faq.body.regulations.location": {
-    "message": "地点"
+    "message": "地区"
   },
   "faq.body.regulations.name": {
-    "message": "全名"
+    "message": "法律"
   },
   "faq.body.regulations.short-name": {
-    "message": "缩写"
+    "message": "简称"
   },
   "faq.body.regulations.timelimit": {
-    "message": "回复时间"
+    "message": "答复时限"
   },
   "faq.body.requests.1": {
-    "message": "我们支持两类请求："
+    "message": "有两种："
   },
   "faq.body.requests.1.1": {
-    "message": "<b>数据删除请求</b> (也称为删除请求或被遗忘请求权) 允许您请求组织删除您的个人信息。"
+    "message": "<b>删除请求</b>（也称为擦除请求或被遗忘权请求）要求组织删除您的个人数据。"
   },
   "faq.body.requests.1.2": {
-    "message": "<b>访问请求</b> (也称为主题访问请求或短暂搜索条件)允许您要求组织提供您的个人信息副本。"
+    "message": "<b>访问请求</b>（也称为数据主体访问请求）要求组织提供您的个人数据副本。"
   },
   "faq.body.trust.1": {
-    "message": "我们是一家注册的非营利组织，名为 <a>Conscious Digital</a>。我们相信透明度，因此这项服务的源代码是 <aa>开源</aa>。截至 2022 年 10 月，我们已帮助个人向各种组织提交了超过 100,000 个请求"
+    "message": "<a>Conscious Digital</a>，一家已注册的非营利组织。代码是<aa>开源</aa>的，任何人都可以检查它的作用。人们已通过它发送了超过 410,000 份请求。"
   },
   "faq.body.trust.2": {
-    "message": "我们是独立的，不会出售您的个人信息，也不隶属于我们帮助您发送数据请求的任何组织。我们也不向这些组织提供任何服务。最后，我们的资金来自您的 <a>捐款</a>。"
+    "message": "我们是独立的：与您联系的组织没有任何关联，不向它们出售任何东西，也绝不出售个人数据。我们的资金来自<a>捐款</a>。"
   },
   "faq.body.trust.3": {
-    "message": "我们设计此服务是为了默认不要求我们收集您的任何个人信息。 当某些可选功能要求您提供个人信息时，我们在 120 天后删除此数据。 详情请查看我们的 <a>隐私政策</a>。"
+    "message": "默认情况下，本服务不收集任何个人数据。如果您开启智能跟进，我们只保存所需的数据，并在 120 天后删除。请参阅我们的<a>隐私政策</a>。"
   },
   "faq.body.verify.1": {
-    "message": "数据保护法要求各组织核实提出预防欺诈请求的个人的身份。 大多数法律还规定，核查方法应与所涉数据的性质相称。 例如， 如果您要求从一个典型的互联网论坛上复制您的消息历史，那么您拥有与您的帐户相关联的电子邮件地址的简单验证就足够了。 另一方面，如果您向金融机构请求您的交易历史， 他们有正当理由要求您提供额外信息，例如照片身份证件和地址证明。"
+    "message": "可以。组织必须核实请求确实来自您。大多数法律规定，核实的程度要与数据相称：对论坛账号来说，确认邮箱地址就足够了，而银行可以合理地要求提供带照片的身份证件。"
   },
   "faq.body.verify.2": {
-    "message": "在大多数情况下，简单地验证您拥有与您的帐户相关联的电子邮件地址就足够了。 当您使用此服务发送请求时，您的电子邮件应用将发送一封电子邮件，提供此基本验证。"
+    "message": "您的请求是从您自己的邮箱发出的，这已经提供了基本的证明。"
   },
   "faq.body.verify.3": {
-    "message": "为了进一步保护您的个人信息，我们代表您生成的请求会明确禁止组织将请求中包含的个人信息用于履行该请求以外的任何目的。"
+    "message": "我们撰写的请求还禁止组织将您提供的信息用于处理请求以外的任何用途。"
   },
   "faq.heading.YDR": {
     "message": "什么是 YourDigitalRights.org？"
   },
   "faq.heading.contact": {
-    "message": "我还有一个问题，我如何与你联系？"
+    "message": "如何联系你们？"
   },
   "faq.heading.contribute": {
-    "message": "这个服务很幻想。我能帮忙吗？"
+    "message": "我可以帮忙吗？"
   },
   "faq.heading.data-protection": {
     "message": "什么是数据保护法？"
   },
   "faq.heading.escalate": {
-    "message": "如果一个组织不完全遵守我的要求，我应该怎么办？"
+    "message": "如果组织无视或拒绝我的请求怎么办？"
   },
   "faq.heading.how": {
     "message": "服务是如何运作的？"
@@ -456,16 +438,16 @@
     "message": "各组织能否说不？"
   },
   "faq.heading.regulations": {
-    "message": "支持哪些国家、州或条例？"
+    "message": "你们支持哪些法律？"
   },
   "faq.heading.requests": {
-    "message": "我可以使用这个服务提出什么样的请求？"
+    "message": "我可以提出什么请求？"
   },
   "faq.heading.trust": {
-    "message": "谁在操作此服务？我能信任您吗？"
+    "message": "这项服务由谁运营，可信吗？"
   },
   "faq.heading.verify": {
-    "message": "一个组织要求我提供更多的个人信息来核实我的身份，这是合法的吗？他们能否将这种信息用于其他目的？"
+    "message": "组织要求我证明身份，这样可以吗？"
   },
   "faq.title": {
     "message": "常见问题"
@@ -486,52 +468,67 @@
     "message": "在我们的行进图上表示一种祝愿。"
   },
   "hero.headerText": {
-    "message": "获取组织删除您的帐户或提供您的个人信息的副本。"
+    "message": "从任何组织删除您的账号，或获取您的数据副本。"
   },
   "hero.heading": {
     "message": "拥有您的数据"
   },
   "hero.intro": {
-    "message": "许多组织往往在未经您同意的情况下收集和出售您的个人资料。 使用此免费服务向他们发送数据删除或访问请求。开始搜索下面的组织。"
+    "message": "免费，由非营利组织运营。搜索组织，填写一份简短的表格，用您自己的邮箱发送具有法律约束力的请求。"
+  },
+  "hero.statComplaints": {
+    "message": "份投诉已提交给数据保护机构"
+  },
+  "hero.statLaws": {
+    "message": "部数据保护法律获得支持"
+  },
+  "hero.statOrgs": {
+    "message": "个组织可供联系"
+  },
+  "hero.statRequests": {
+    "message": "份请求已发送给组织"
+  },
+  "hero.statsTitle": {
+    "message": "数据一览"
   },
   "howItWorks.followUp": {
-    "message": "使用我们的智能后续行动助理来帮助确保本组织遵守您的要求。 甚至帮助您将您的请求升级到相关的政府管理机构。"
+    "message": "开启智能跟进，到了该发送提醒或向数据保护机构投诉的时候，我们会给您发邮件。"
   },
   "howItWorks.followUpTitle": {
-    "message": "后续行动"
+    "message": "跟进。"
   },
   "howItWorks.imgAlt": {
     "message": "显示用户界面的图形"
   },
   "howItWorks.search": {
-    "message": "对于使用此页面顶部的搜索框的组织。"
+    "message": "找到持有您数据的组织。"
   },
   "howItWorks.searchTitle": {
-    "message": "搜索"
+    "message": "搜索。"
   },
   "howItWorks.send": {
-    "message": "请求删除或提供数据副本的组织。"
+    "message": "填写一份简短的表格。我们撰写法律请求，并在您自己的邮箱中打开，随时可以发送。"
   },
   "howItWorks.sendTitle": {
-    "message": "发送"
+    "message": "发送。"
   },
   "howItWorks.title": {
     "message": "它的工作方式"
   },
   "howItWorks.whyBody": {
-    "message": "我们是一家注册慈善机构，名为 <cd>Conscious Digital</cd>。我们创建这项服务是因为我们认为隐私很重要，行使隐私权应该简单且免费。我们不会收集或出售个人数据。该服务由其创建者资助，并借助您的 <donations>捐款</donations>。"
+    "message": "<cd>Conscious Digital</cd>，一家已注册的非营利组织。本服务免费且开源，资金来自<donations>捐款</donations>。您的请求从您自己的邮箱发出，因此我们看不到，除非您开启智能跟进。"
   },
   "howItWorks.whyTitle": {
-    "message": "为什么信任我们？"
+    "message": "谁在运营"
   },
   "howItWorks.yourData": {
-    "message": "数据保护法要求各组织应要求删除或向你提供一份数据副本。 各组织遵守规定的时间很短，否则会面临巨额罚款。 我们的使命是使你能够很容易地行使自己的合法权利。"
+    "message": "数据保护法律要求组织在您提出要求时删除您的数据，或向您提供副本。组织有固定的天数来履行，不履行可能被罚款。"
   },
   "howItWorks.yourDataTitle": {
-    "message": "你有隐私权！"
+    "message": "法律站在您这边"
   },
   "index.description": {
-    "message": "删除您的帐户或访问您使用此免费服务的个人数据组织。"
+    "message": "从任何组织删除您的账号或获取您的个人数据副本。免费，由非营利组织运营。"
   },
   "nav.about": {
     "message": "关于"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "贡献"
-  },
-  "nav.data-brokers": {
-    "message": "数据经纪商"
   },
   "nav.donate": {
     "message": "捐款："
@@ -579,7 +573,7 @@
     "message": "向任何组织发送GDPR、CCPA和LGPD数据删除和访问请求。"
   },
   "org.descriptionExistingOrg": {
-    "message": "快速轻松地向 {org} 请求删除帐户或复制您的个人数据。"
+    "message": "向 {org} 发送具有法律约束力的请求，要求删除您的账号或把数据副本发给您。免费，由非营利组织运营。"
   },
   "org.titleExistingOrg": {
     "message": "删除你的 {org} 帐户或获取你的数据副本"
@@ -594,25 +588,25 @@
     "message": "天（依据 {regulation}）"
   },
   "orgHero.newOrgTitle": {
-    "message": "发送数据删除或访问请求。"
+    "message": "向任何组织发送删除或访问请求。"
   },
   "orgHero.subTitle2": {
-    "message": "使用此 免费且独立的 服务向 {name} 发送数据删除或访问请求。"
+    "message": "用您自己的邮箱向 {name} 发送具有法律约束力的请求。免费、独立，由非营利组织运营。"
   },
   "orgHero.subTitleNewOrg": {
-    "message": "使用此免费且独立的服务，让组织删除您的个人数据或向您发送一份副本。"
+    "message": "在下方填写组织的信息，我们来撰写请求。免费、独立，由非营利组织运营。"
   },
   "orgHero.title": {
     "message": "删除您的 {domain} 帐户或请求您的数据。"
   },
   "orgSteps.fillBody": {
-    "message": "选择请求类型并填写您的姓名。"
+    "message": "选择删除或获取数据副本，并填写您的姓名。"
   },
   "orgSteps.fillTitle": {
     "message": "填写表单"
   },
   "orgSteps.followUpBody": {
-    "message": "开启智能跟进帮助后，当需要发送提醒或向数据保护机构投诉时，我们会通过电子邮件通知您。"
+    "message": "开启智能跟进，到了该发送提醒或向数据保护机构投诉的时候，我们会给您发邮件。"
   },
   "orgSteps.followUpTitle": {
     "message": "对方未回复时获得帮助"
@@ -624,70 +618,70 @@
     "message": "从您自己的邮箱发送"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "为了确保该组织遵守您的请求，我们将在采取进一步行动的时候给您发送电子邮件。 您将被赋予发送提醒电子邮件或升级到本地数据保护机构的选择。"
+    "message": "到了该采取行动的时候，我们会给您发邮件。然后由您选择是发送提醒还是向数据保护机构投诉。"
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>选择此选项即表示您同意我们处理和存储以下个人信息：您的电子邮件地址、姓名和请求电子邮件的文本。与此请求相关的所有个人信息将在 120 天内自动从我们的系统中删除，除非您另有说明，并且您始终可以选择立即删除这些数据。我们通过在请求电子邮件的抄送字段中添加特殊电子邮件地址来自动收集这些信息。</strong>"
+    "message": "<strong>如果您选择“是”，即表示您同意我们保存您的邮箱地址、姓名和请求邮件的内容。我们能收到这些内容，是因为请求邮件会抄送（CC）到我们的一个专用地址。除非您另行告知，我们会在 120 天内全部删除，您也可以随时自行删除。</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "开启智能跟进帮助"
+    "message": "开启智能跟进？"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "可选择提供任何其他信息，以帮助组织在其信息系统中找到您的数据，例如用户名、客户 ID 或帐号。 <strong>请不要提供您的密码或组织尚未拥有的任何个人信息。</strong>"
+    "message": "用户名、客户编号或账号有助于组织找到您的数据。<strong>切勿提供您的密码，也不要提供组织尚不了解的任何关于您的信息。</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
-    "message": "不，我可以自己管理"
+    "message": "不，我自己来跟进"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "是的，请给我发电子邮件给我跟进说明"
+    "message": "是，到了该采取行动时给我发邮件"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "给我发送我的数据副本"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "请输入组织的域名(例如：google.co.uk 或 facebook.com)。"
+    "message": "只填网址，例如 facebook.com。"
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "组织域"
+    "message": "组织网站"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "组织电子邮件地址"
+    "message": "组织的隐私邮箱"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "请输入您想要联系的组织名称。"
+    "message": "您想联系的组织。"
   },
   "personalInfoForm.companyNameLabel": {
     "message": "组织名称"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "请输入负责处理GDPR / CCPA / 隐私/法律请求的个人或部门的电子邮件地址。 您通常可以在隐私政策、条款和条件下在组织网站上找到此信息，或联系我们页面。"
+    "message": "负责处理隐私或法律请求的邮箱地址。通常可以在组织的隐私政策或联系页面中找到。"
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "删除我的数据"
   },
   "personalInfoForm.headline": {
-    "message": "填写表格以创建请求电子邮件，然后您可以查看和发送。"
+    "message": "填写表格。发送之前，您可以先检查邮件。"
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "附加识别信息(可选)"
+    "message": "其他可识别您身份的信息（可选）"
   },
   "personalInfoForm.nameHelper": {
-    "message": "这将被本组织用来识别您。"
+    "message": "组织用它来查找您的账号。"
   },
   "personalInfoForm.nameLabel": {
     "message": "全名"
   },
   "personalInfoForm.regulationType": {
-    "message": "条例"
+    "message": "法律"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "选择基于您的居住地的规章，除非您有其他选择的具体理由。"
+    "message": "请选择您所在地区适用的法律，除非您有理由选用其他的。"
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "请求类型"
   },
   "personalInfoForm.sendButton": {
-    "message": "审核并发送"
+    "message": "检查并发送"
   },
   "personalInfoForm.sendHint": {
     "message": "您的请求将在您自己的邮箱中打开，收件人为 {email}。在您点击发送之前，不会发出任何内容。"
@@ -699,13 +693,13 @@
     "message": "支持"
   },
   "personalInfoForm.validDomain": {
-    "message": "请只输入域名，例如 example.com"
+    "message": "只输入网站地址，例如 example.com"
   },
   "personalInfoForm.validEmail": {
-    "message": "请输入有效的电子邮件。"
+    "message": "请输入有效的邮箱地址。"
   },
   "pressIntro.title": {
-    "message": "推荐于"
+    "message": "媒体报道"
   },
   "privacy.additionalPersonalData": {
     "message": "请求跟随Ups"
@@ -810,55 +804,61 @@
     "message": "我们根据使用我们的服务的人的反馈设计了隐私警报。 这是一种随着时间的推移改善您在线隐私的简单方法，每月只花5分钟的时间离开我们的研究团队所挑选的最严重的冒险公司。"
   },
   "request.description": {
-    "message": "查看通过此免费服务提交的 {regulationType} 请求的详细信息。"
+    "message": "通过 YourDigitalRights.org 发送的 {regulationType} 请求的状态。"
   },
   "request.details.date": {
-    "message": "请求电子邮件日期："
+    "message": "请求发送时间"
   },
   "request.details.escalationDate": {
-    "message": "升级电子邮件日期："
+    "message": "投诉发送时间"
   },
   "request.details.header": {
     "message": "请求详情"
   },
   "request.details.hide.escalation": {
-    "message": "隐藏升级电子邮件"
+    "message": "隐藏投诉邮件"
   },
   "request.details.hide.reminder": {
     "message": "隐藏提醒邮件"
   },
   "request.details.hide.request": {
-    "message": "隐藏请求电子邮件"
+    "message": "隐藏请求邮件"
   },
   "request.details.name": {
-    "message": "请求人："
+    "message": "请求人"
   },
   "request.details.nowDetails": {
-    "message": "此时请求的详细信息不可用。一旦您发送了电子邮件，请刷新页面。"
+    "message": "暂无内容。请发送请求邮件，然后刷新此页面。"
   },
   "request.details.organization": {
-    "message": "收件人："
+    "message": "发送给"
   },
   "request.details.regulation": {
-    "message": "条例："
+    "message": "法律"
   },
   "request.details.reminderDate": {
-    "message": "提醒电子邮件日期："
+    "message": "提醒发送时间"
   },
   "request.details.sentTo": {
-    "message": "收件人电子邮件地址："
+    "message": "发送至（邮箱）"
   },
   "request.details.show.escalation": {
-    "message": "查看升级电子邮件"
+    "message": "显示投诉邮件"
   },
   "request.details.show.reminder": {
-    "message": "查看提醒电子邮件"
+    "message": "显示提醒邮件"
   },
   "request.details.show.request": {
-    "message": "查看请求电子邮件"
+    "message": "显示请求邮件"
   },
   "request.details.type": {
-    "message": "请求类型："
+    "message": "请求类型"
+  },
+  "request.details.typeAccess": {
+    "message": "访问"
+  },
+  "request.details.typeDeletion": {
+    "message": "删除"
   },
   "request.hero.declined": {
     "message": "已拒绝"
@@ -870,40 +870,46 @@
     "message": "{companyName} 尚未回复。"
   },
   "request.hero.domainTitle": {
-    "message": "域名："
+    "message": "组织"
   },
   "request.hero.handledPartially": {
-    "message": "部分处理"
+    "message": "部分履行"
   },
   "request.hero.handledRequest": {
-    "message": "{companyName} 成功处理了您的请求。"
+    "message": "{companyName} 已按您的要求处理。"
   },
   "request.hero.handledSuccessfully": {
-    "message": "处理成功"
+    "message": "已履行"
   },
-  "request.hero.header": {
-    "message": "您的数据 {requestType} 请求 {companyName}"
+  "request.hero.headerAccess": {
+    "message": "您向 {companyName} 提出的访问请求"
+  },
+  "request.hero.headerDeletion": {
+    "message": "您向 {companyName} 提出的删除请求"
   },
   "request.hero.noReply": {
     "message": "没有回复"
   },
   "request.hero.partiallyHandled": {
-    "message": "{companyName} 部分处理了您的请求。"
+    "message": "{companyName} 只按您的要求处理了一部分。"
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "参考："
+    "message": "编号"
   },
   "request.hero.requestNotSent": {
-    "message": "请发送请求电子邮件，然后刷新此页面。"
+    "message": "尚未发送。请发送请求邮件，然后刷新此页面。"
   },
   "request.hero.requestStatus": {
-    "message": "请求状态："
+    "message": "状态"
+  },
+  "request.hero.statusQuestion": {
+    "message": "{companyName} 是怎么处理的？"
   },
   "request.next.circumstancesToDecline": {
-    "message": "在某些特殊情况下，在法律上允许一个组织拒绝满足您的要求。"
+    "message": "法律允许组织在少数情况下拒绝。"
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>已知存在或没有数据库可能威胁生命的任何个人数据 身体或可识别个人的财产；</li><li>已知存在或没有数据库可能会引发或触发非法活动或不法行为的任何个人资料；</li><li>已知存在或没有数据库可能损害国家安全的任何个人数据。 损害与外国或国际组织的信任关系 或使该国在与另一国或国际组织的谈判中处于不利地位；</li><li>已知存在或没有数据库可能妨碍预防犯罪的任何个人数据。 在这方面，委员会建议缔约国采取一切适当措施，包括采取有效措施打击犯罪，或进行刑事调查，或以其他方式维护公共安全和秩序。</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>受 HIPAA 保护的健康信息；</li><li>第 32.1 篇中的健康记录；</li><li>美国法典》第 42 编第 290dd-2 条规定的患者身份信息；</li><li>45 C.F.R. 第 46 部分规定的联邦人类受试者保护政策中的可识别私人信息；根据人 用药品技术要求国际协调理事会发布的良好临床实践指南，作为人类受试者研 究的一部分而收集的可识别私人信息；21 C.F.R. 第 6、50 和 56 部分规定的人 类受试者保护，或根据本章规定的要求进行的研究中使用或共享的个人数据， 或根据适用法律进行的其他研究中使用或共享的个人数据；</li> <li>为执行《1986 年联邦医疗质量改进法案》（42 U.S.C. § 11101 et seq；）</li><li>为联邦《患者安全和质量改进法案》（42 U.S.C. § 299b-21 et seq；）</li><li>从本分节所列的任何医疗保健相关信息中提取的信息，该信息已根据 HIPAA 的去标识化要求进行了去标识化；</li><li>源自 HIPAA 或 42 U.S.C. § 290dd-2 所定义的计划或合格服务组织的承保实体或业务协 理方维护的信息，与本分节规定的豁免信息混合后无法区分，或以相同方式处理的信 息；</li><li>仅用于 HIPAA 授权的公共卫生活动和目的的信息；</li><li>由消费者报告机构或提供信息用于消费者报告的提供者，以及消费者报告的使用者收集、维护、披露、出售、交流或使用与消费者的信用价值、信用状况、信用能力、性格、一般声誉、个人特征或生活方式有关的任何个人信息，但仅限于此类活动受联邦《公平信用报告法》（15 U.S.C. § 1681 et seq；）</li> <li>根据 1994 年《联邦驾驶员隐私保护法》（18 U.S.C. § 2721 et seq；）</li><li>受联邦《家庭教育权利和隐私法案》（20 U.S.C. § 1232g et seq；）</li> <li>根据《联邦农业信贷法》（12 U.S.C. § 2001 et seq；）</li><li>在以下情况下处理或维护的数据：(i) 个人向控制者、处理者或第三方提出申请、受其雇佣或作为其代理或独立承包商行事的过程中，且数据是在该角色范围内收集和使用的；(ii) 作为本章规定的个人紧急联系信息，用于紧急联系目的；或 (iii) 为管理与第 (i) 项所述个人相关的另一个人的福利而必须保留的数据，用于管理这些福利。</li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "建议：将您的请求升级至您的 { authorityLong } ({authorityShort})。"
+    "message": "我们建议向数据保护机构投诉，即 {authorityLong}（{authorityShort}）。"
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "建议：如果您认为 { companyName } 本应完全满足您的请求，那么我们建议您将请求升级到 { authorityLong } ({authorityShort})。"
+    "message": "如果您认为 {companyName} 应该完全按您的要求处理，我们建议向 {authorityLong}（{authorityShort}）投诉。"
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "您已将请求升级到 {dpaLong} ({dpaShort})，请继续直接与他们联系。我们无能为力。"
+    "message": "您的投诉已提交至 {dpaLong}（{dpaShort}）。接下来请直接与其联系。我们能做的就到这里。"
   },
   "request.next.esclateButton": {
-    "message": "升级至 { authority }"
+    "message": "向 {authority} 投诉"
   },
   "request.next.findOutMore": {
-    "message": "了解更多关于这些异常"
+    "message": "了解这些情形"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "根据 {regulationType} ，组织有 { timeLimit } 天的时间回复您的请求。"
+    "message": "根据 {regulationType}，组织有 {timeLimit} 天的时间答复。"
   },
   "request.next.reminderButton": {
-    "message": "向机构发送提醒邮件"
+    "message": "发送提醒"
   },
   "request.next.selectTheOptions1": {
-    "message": "请从以下选项中选择："
+    "message": "您的选择："
   },
   "request.next.selectTheOptions2": {
-    "message": "如果您想要采取进一步行动，请从以下选项中选择："
+    "message": "如果您想做更多："
   },
   "request.next.selectTheOptions3": {
-    "message": "如果您不想等待，请从以下选项中选择："
+    "message": "如果您不想等待："
   },
   "request.next.sendAReminderEmail": {
-    "message": "建议：向该组织发送提醒邮件。"
+    "message": "我们建议发送提醒。期限已过。"
   },
   "request.next.waitUntilXDays": {
-    "message": "建议：等待 { timeLimit } 天，以便公司有时间处理您的请求。"
+    "message": "我们建议等待。组织在其 {timeLimit} 天的期限内仍有时间答复。"
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "建议：从发送请求之日起等待 { timeLimit } 天，以便组织有时间在收到提醒邮件后预先处理您的请求。"
+    "message": "我们建议等待。请给组织留出从您最初请求起 {timeLimit} 天的时间来处理您的提醒。"
   },
   "request.next.whatsNext": {
-    "message": "下一步"
+    "message": "接下来怎么做"
   },
   "request.success": {
-    "message": "恭喜您， { companyName } 成功处理了您的请求。您的个人数据将在您最初提出申请之日起 120 天内从本网站自动删除。或者，您也可以<a>现在就删除您的个人数据</a>。"
+    "message": "{companyName} 已按您的要求处理。我们会在您发送之日起 120 天内删除所持有的与此请求相关的数据。您也可以<a>现在就删除</a>。"
   },
   "request.timeline.esclateTo": {
-    "message": "升级您的请求"
+    "message": "向数据保护机构投诉"
   },
   "request.timeline.reminderSent": {
     "message": "已发送提醒"
@@ -1053,10 +1059,10 @@
     "message": "请求已发送"
   },
   "request.timeline.requestTimeline": {
-    "message": "您的请求时间表"
+    "message": "时间线"
   },
   "request.timeline.sendEscalation": {
-    "message": "升级已发送"
+    "message": "投诉已发送"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {今天} =1 {明天} other {#天内}}"
@@ -1077,55 +1083,55 @@
     "message": "{days, plural, =0 {今天} =1 {昨天} other {#天前}}"
   },
   "request.title": {
-    "message": "您的 {regulationType} 请求的详细信息"
+    "message": "您的 {regulationType} 请求"
   },
   "requestEscalation.complaint": {
-    "message": "更多详细信息"
+    "message": "出了什么问题"
   },
   "requestEscalation.complaintText": {
-    "message": "请解释为什么您不满意组织如何处理您的请求"
+    "message": "说明您为什么对组织处理您请求的方式不满意。"
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "打开升级表单"
+    "message": "打开投诉表格"
   },
   "requestEscalation.formDisclamer": {
-    "message": "为了升级您的请求，您需要在 {authority} 网站上填写一份表格。单击下面的按钮在新选项卡中打开该表格。"
+    "message": "{authority} 通过其网站上的表格受理投诉。按钮会在新标签页中打开该表格。"
   },
   "requestEscalation.geography": {
-    "message": "地点"
+    "message": "您所在的地区"
   },
   "requestEscalation.geographyText ": {
-    "message": "请选择您的居住地点"
+    "message": "选择您所在的地区"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "为了升级您的请求，请拨打 {phone}上的 {authority}。"
+    "message": "{authority} 通过电话受理投诉。请拨打 {phone}。"
   },
   "requestEscalation.submit": {
-    "message": "审核并发送"
+    "message": "检查并发送"
   },
   "search.companyPlaceholder": {
     "message": "搜索组织"
   },
   "search.noResults": {
-    "message": "找不到一个组织？"
+    "message": "找不到？"
   },
   "search.noResultsMore": {
-    "message": "点击这里添加一个"
+    "message": "自行添加组织"
   },
   "sendEmailButton.choose": {
     "message": "选择发送方式"
   },
   "sendEmailButton.copy": {
-    "message": "复制电子邮件文本到剪贴板"
+    "message": "复制邮件文本"
   },
   "sendEmailButton.default": {
-    "message": "在您的默认电子邮件客户端打开"
+    "message": "您的邮件应用"
   },
   "sendEmailButton.gmail": {
-    "message": "在 Gmail 中打开"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "在 Yahoo Mail 中打开"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "为Chrome下载"
@@ -1191,39 +1197,39 @@
     "message": "统计数据暂时无法显示。请稍后再试。"
   },
   "subscribe.alertsOneLiner1": {
-    "message": "保持在线威胁之前, 并使用隐私警告控制您的个人资料! 我们的通讯提供最新的专家咨询、提示和技巧，以保护您在数字世界的隐私。 立即订阅以随时了解情况并获得授权！"
+    "message": "我们的个人数据保护通讯：实用建议，以及情况有变时该怎么做。"
   },
   "subscribe.title": {
-    "message": "订阅隐私提醒！"
+    "message": "订阅隐私提醒"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "已复制到剪贴板，您需要将其粘贴到电子邮件中，并点击发送。"
+  "thankyou.copyAccess": {
+    "message": "您的访问请求已复制。请粘贴到新邮件中，通读后点击发送。"
   },
-  "thankyou.copyPart1Email": {
-    "message": "电子邮件应该已经在您的电子邮件应用程序中打开，您需要进行的只是审核并单击发送。"
+  "thankyou.copyDeletion": {
+    "message": "您的删除请求已复制。请粘贴到新邮件中，通读后点击发送。"
   },
   "thankyou.description": {
-    "message": "谢谢你"
+    "message": "您的请求已准备好发送。"
   },
   "thankyou.donation": {
-    "message": "通过 <a>帮助我们保持免费服务，捐款</a> 以帮助确保我们的长期财政稳定和独立。"
+    "message": "感谢您使用 YourDigitalRights.org。它之所以免费，是因为有人捐款。如果它帮到了您，请<a>捐款支持</a>。"
+  },
+  "thankyou.emailAccess": {
+    "message": "您的访问请求已在邮件应用中打开。请通读后点击发送。目前尚未发出任何内容。"
+  },
+  "thankyou.emailDeletion": {
+    "message": "您的删除请求已在邮件应用中打开。请通读后点击发送。目前尚未发出任何内容。"
   },
   "thankyou.findCompany": {
     "message": "寻找另一个组织"
   },
   "thankyou.howLongToReply": {
-    "message": "组织必须遵守 {days} ，并且可能会要求提供更多信息以验证您的身份。"
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "访问请求"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "删除请求"
+    "message": "组织有 <em>{days, plural, other {# 天}}</em>的时间履行。它可能会先要求您确认身份。"
   },
   "thankyou.seotitle": {
-    "message": "谢谢您！"
+    "message": "您的请求已准备好"
   },
   "thankyou.title": {
-    "message": "谢谢！"
+    "message": "还差一步：点击发送"
   }
 }

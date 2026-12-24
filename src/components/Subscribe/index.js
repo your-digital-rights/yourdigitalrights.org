@@ -17,18 +17,18 @@ const Subscribe = () => {
             className="absolute -top-[0.9rem] left-5 size-7 bg-paper px-1 text-ink-3 sm:left-8 md:left-10"
           />
           <div className="grid gap-7 lg:grid-cols-12 lg:gap-6">
-            <div className="lg:col-span-6">
-              <h2 className="text-[2rem] font-black leading-[1.08] tracking-[-0.01em] text-brand">
-                <FormattedMessage id="subscribe.title" defaultMessage="Subscribe To Privacy Alerts!" />
+            <div className="min-w-0 lg:col-span-6">
+              <h2 className="hyphens-auto break-words text-[2rem] font-black leading-[1.08] tracking-[-0.01em] text-brand">
+                <FormattedMessage id="subscribe.title" defaultMessage="Get Privacy Alerts" />
               </h2>
               <p className="mt-3 max-w-[56ch] text-[1.0625rem] leading-relaxed text-ink-2">
                 <FormattedMessage
                   id="subscribe.alertsOneLiner1"
-                  defaultMessage="Stay ahead of online threats and take control of your personal data with Privacy Alerts! Our newsletter provides the latest expert advice, tips, and tricks to safeguard your privacy in the digital world. Subscribe now to stay informed and empowered!"
+                  defaultMessage="Our newsletter on protecting your personal data: practical advice, and what to do when something changes."
                 />
               </p>
             </div>
-            <div className="flex items-end lg:col-span-6 lg:col-start-7">
+            <div className="flex min-w-0 items-end lg:col-span-6 lg:col-start-7">
               <NewsletterSignupForm layout="compact" />
             </div>
           </div>

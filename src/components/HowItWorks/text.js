@@ -10,58 +10,58 @@ const TitleImgAlt = (
 );
 
 const SearchTitle = (
-  <FormattedMessage id="howItWorks.searchTitle" defaultMessage="Search" />
+  <FormattedMessage id="howItWorks.searchTitle" defaultMessage="Search." />
 );
 
 const SearchBody = (
   <FormattedMessage
     id="howItWorks.search"
-    defaultMessage="for an organization using the search box at the top of this page."
+    defaultMessage="Find the organization that holds your data."
   />
 );
 
 const FillInTitle = (
-  <FormattedMessage id="howItWorks.sendTitle" defaultMessage="Send" />
+  <FormattedMessage id="howItWorks.sendTitle" defaultMessage="Send." />
 );
 
 const FillInBody = (
   <FormattedMessage
     id="howItWorks.send"
-    defaultMessage="the organization a request to delete, or provide a copy of your data."
+    defaultMessage="Fill in a short form. We write the legal request, and it opens in your own email, ready to send."
   />
 );
 
-const SendTitle = <FormattedMessage id="howItWorks.followUpTitle" defaultMessage="Follow-up" />;
+const SendTitle = <FormattedMessage id="howItWorks.followUpTitle" defaultMessage="Follow up." />;
 
 const SendBody = (
   <FormattedMessage
     id="howItWorks.followUp"
-    defaultMessage="using our smart follow-up assistant to help ensure that the organization complies with your request, and even help you escalate your request to the relevant government regulator."
+    defaultMessage="Turn on Smart Follow-up and we email you when it is time to send a reminder or complain to the regulator."
   />
 );
 
 const YourDataTitle = (
   <FormattedMessage
     id="howItWorks.yourDataTitle"
-    defaultMessage="You have the right to privacy!"
+    defaultMessage="The law is on your side"
   />
 );
 
 const YourDataBody = (
   <FormattedMessage
     id="howItWorks.yourData"
-    defaultMessage="Data protection laws require organizations to delete or provide you with a copy of your data upon request. Organizations have a short time period to comply, otherwise, they can face steep fines. Our mission is to make it easy for you to exercise your legal rights."
+    defaultMessage="Data protection laws require organizations to delete your data, or give you a copy, when you ask. They have a fixed number of days to comply and can be fined if they do not."
   />
 );
 
 const WhyTitle = (
-  <FormattedMessage id="howItWorks.whyTitle" defaultMessage="Why Trust Us?" />
+  <FormattedMessage id="howItWorks.whyTitle" defaultMessage="Who runs this" />
 );
 
 const WhyBody = (
   <FormattedMessage
     id="howItWorks.whyBody"
-    defaultMessage="We are a registered charity called <cd>Conscious Digital</cd>. We created this service because we believe that privacy matters, and that exercising your right to privacy should be easy and free. We do not collect or sell personal data. The service is funded by its creators and with the help of your <donations>donations</donations>."
+    defaultMessage="<cd>Conscious Digital</cd>, a registered nonprofit. The service is free and open source, and it is funded by <donations>donations</donations>. Your request goes from your own email, so we never see it unless you turn on Smart Follow-up."
     values={{
       cd: txt => (
         <a key="howitworks-conscious-digital-link" target="_blank" href="https://consciousdigital.org">

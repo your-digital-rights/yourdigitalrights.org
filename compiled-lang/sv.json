@@ -231,52 +231,10 @@
       "value": "Vi vill tacka följande organisationer för att de stöder vårt arbete med öppen källkod genom att erbjuda sina tjänster gratis eller till rabatterat pris:"
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410 000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "Dataförfrågningar skickade till organisationer över hela världen"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1 800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "Klagomål inlämnade till tillsynsmyndigheter"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41 000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "Företag i vår databas"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1 000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "Datamäklare som bevakas via DataBrokersWatch.org"
     }
   ],
   "about.supportText": [
@@ -342,31 +300,31 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "E-post:"
+      "value": "E-post för integritetsfrågor"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "Grundat:"
+      "value": "Grundad"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "Huvudkontor:"
+      "value": "Huvudkontor"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "Bransch:"
+      "value": "Bransch"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
       "type": 0,
-      "value": "Visa "
+      "value": "Läs "
     },
     {
       "type": 1,
@@ -374,13 +332,13 @@
     },
     {
       "type": 0,
-      "value": ":s "
+      "value": "s "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Integritetspolicy"
+          "value": "integritetspolicy"
         }
       ],
       "type": 8,
@@ -390,13 +348,13 @@
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "Företagsspecialiteter:"
+      "value": "Specialiteter"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "Företagstyp:"
+      "value": "Typ"
     }
   ],
   "contribute.creadit": [
@@ -550,25 +508,25 @@
   "deletePII.deleteAllPII": [
     {
       "type": 0,
-      "value": "Alla förfrågningar"
+      "value": "Alla mina begäranden"
     }
   ],
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "Denna förfrågan"
+      "value": "Bara den här begäran"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "Vi har framgångsrikt raderat de personuppgifter som är kopplade till alla dina förfrågningar."
+      "value": "Klart. Vi har raderat uppgifterna om alla dina begäranden."
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "Vi har framgångsrikt raderat de personuppgifter som är kopplade till denna förfrågan."
+      "value": "Klart. Vi har raderat uppgifterna om den här begäran."
     }
   ],
   "deletePII.heading": [
@@ -580,7 +538,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "Dina personuppgifter raderas automatiskt 120 dagar efter att en förfrågan gjorts, men du kan välja att radera dina uppgifter nu. Vill du radera uppgifterna som är kopplade till denna förfrågan (ref: "
+      "value": "Vi raderar uppgifterna om en begäran 120 dagar efter att du skickat den. Du kan radera dem redan nu. Vill du radera uppgifterna bara för den här begäran ("
     },
     {
       "type": 1,
@@ -588,7 +546,7 @@
     },
     {
       "type": 0,
-      "value": "), eller för alla dina förfrågningar?"
+      "value": ") eller för alla dina begäranden?"
     }
   ],
   "deletemydata.description": [
@@ -850,25 +808,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "YourDigitalRights.org är en kostnadsfri tjänst som hjälper dig att återfå kontroll över din personliga integritet på nätet genom att göra det enkelt att få organisationer att radera eller ge dig en kopia av den personliga information de har om dig. Vi gör detta genom att automatisera den process som beskrivs i kraftfulla dataskyddslagar som ger dig rätten att radera eller få åtkomst till dina data. Utöver att skicka begäranden till organisationer kan vi hjälpa till att säkerställa att begäranden löses till din fördel."
+      "value": "En gratis tjänst för att få organisationer att radera dina personuppgifter eller skicka dig en kopia av dem. Båda rättigheterna ger dataskyddslagarna dig. Vi skriver begäran åt dig och hjälper dig att följa upp om organisationen inte gör som den ska."
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "Vänligen förstå att vi inte kan erbjuda personlig support för specifika databegräranden eller din upplevelse av en viss organisation. Vi vet att organisationer ibland kan vara mycket frustrerande, men tyvärr kan vi inte hjälpa till och kommer inte att svara på sådana e-postmeddelanden."
+      "value": "Vi kan inte hjälpa till med enskilda begäranden eller med en viss organisation, och vi svarar inte på sådana mejl."
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "För alla andra förfrågningar, vänligen kontakta oss via "
+      "value": "I alla andra frågor kan du "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "e-post"
+          "value": "mejla oss"
         }
       ],
       "type": 8,
@@ -882,19 +840,15 @@
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "Ja, gärna!"
+      "value": "Ja."
     }
   ],
   "faq.body.contribute.2": [
     {
-      "type": 0,
-      "value": "Vi förlitar oss på "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "donationer"
+          "value": "Donationer"
         }
       ],
       "type": 8,
@@ -902,19 +856,19 @@
     },
     {
       "type": 0,
-      "value": " för att säkerställa vår långsiktiga finansiella stabilitet och vårt oberoende. Du kan ge ett bidrag här."
+      "value": " gör att tjänsten kan vara gratis och oberoende."
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "Läs informationen på "
+      "value": "Vill du rapportera ett fel, hjälpa till att bygga tjänsten eller använda den för forskning, se sidan "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "denna sida"
+          "value": "Bidra"
         }
       ],
       "type": 8,
@@ -922,43 +876,43 @@
     },
     {
       "type": 0,
-      "value": " om du vill rapportera ett fel, bidra till utvecklingen eller bedriva forskning."
+      "value": "."
     }
   ],
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "Dataskyddslagar skyddar individer när det gäller organisationers behandling av deras personliga information. De definierar organisationers ansvar vid behandling av personlig information och ger individer vissa rättigheter i relation till deras data. Många länder har dataskyddslagar; vissa går längre i det skydd de erbjuder än andra."
+      "value": "Lagar som sätter regler för hur organisationer hanterar dina personuppgifter och ger dig rättigheter över dem, till exempel att få dem raderade eller att få en kopia. Många länder har en sådan lag. Vissa skyddar dig bättre än andra."
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "Dataskyddslagar tillhandahåller olika eskaleringsmekanismer för sådana fall, inklusive möjligheten att lämna in ett klagomål mot organisationen till en statlig tillsynsmyndighet eller att stämma organisationen (kallat en privat rätt att agera)."
+      "value": "Du kan klaga hos tillsynsmyndigheten, och på vissa håll kan du stämma organisationen."
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "Om detta låter komplicerat, oroa dig inte; vi kan hjälpa till. När du skickar in en databegräran via denna tjänst slår du på alternativet \"Smart uppföljningshjälp\" för att få personliga råd om vad du ska göra om en organisation inte har uppfyllt din begäran. Vi hjälper dig att kommunicera med organisationen och eskalerar vid behov till den statliga tillsynsmyndigheten."
+      "value": "Med det första kan vi hjälpa dig. Aktivera smart uppföljning när du skickar din begäran. Då mejlar vi dig när det är dags för en påminnelse eller ett klagomål, och hjälper dig att lämna in det."
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "Efter att du valt en organisation och fyllt i ett kort formulär genererar vi ett begärande e-postmeddelande adresserat till den valda organisationen. E-postmeddelandet öppnas i din e-postapp för att du ska kunna granska och skicka det. Om du vill kan vi följa upp med dig en tid efter att en begäran skickats för att säkerställa att den löses till din fördel. Detta kan innebära att man skickar påminnelsemejl till organisationen eller eskalerar till den statliga tillsynsmyndigheten."
+      "value": "Välj en organisation och fyll i ett kort formulär. Vi skriver ett begärandemejl till organisationen. Det öppnas i din mejlapp så att du kan läsa igenom och skicka det. Om du aktiverar smart uppföljning mejlar vi dig när det är dags för en påminnelse eller ett klagomål hos tillsynsmyndigheten."
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "Vi vill stödja alla dataskyddslagar som ger individer rätt att få åtkomst till och radera sin personliga information. Vänligen "
+      "value": "Vi vill stödja varje lag som ger människor rätt att radera sina uppgifter eller få en kopia. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "kontakta oss"
+          "value": "Kontakta oss"
         }
       ],
       "type": 8,
@@ -966,55 +920,51 @@
     },
     {
       "type": 0,
-      "value": " om du vill att vi lägger till stöd för en viss förordning."
+      "value": " om du vill föreslå en."
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "Dataskyddslagar tillåter organisationer att vägra radera din personliga information under vissa exceptionella omständigheter. Här är några generella exempel, men du bör läsa den specifika förordning som gäller dig för detaljer:"
+      "value": "Ibland. Lagarna tillåter en organisation att avslå en raderingsbegäran i några fall. Kontrollera vilken lag som gäller för dig. Vanliga exempel:"
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "När organisationen är juridiskt skyldig att behålla dina data (till exempel måste finansiella institutioner spara dina transaktionsuppgifter för att följa penningtvättsregler)"
+      "value": "Lagen kräver att de sparar uppgifterna, till exempel en banks transaktionsuppgifter."
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "När det är nödvändigt att behålla dina data av yttrandefrihets- och informationsskäl (detta inkluderar journalistik samt akademiska, konstnärliga och litterära ändamål)"
+      "value": "Yttrande- och informationsfrihet, bland annat för journalistik, forskning, konst och litteratur."
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "När det är nödvändigt att behålla dina data av folkhälsoskäl"
+      "value": "Folkhälsa."
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "När det är nödvändigt att behålla dina data för att fastställa, göra gällande eller försvara rättsliga anspråk"
+      "value": "Ett rättsligt anspråk som de behöver uppgifterna för."
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "När radering av dina data skulle skada vetenskaplig eller historisk forskning eller arkivering som är av allmänintresse"
+      "value": "Forskning eller arkivering av allmänt intresse som skulle skadas av radering."
     }
   ],
   "faq.body.regulations.1": [
     {
-      "type": 0,
-      "value": "Vänligen "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "kontakta oss"
+          "value": "Kontakta oss"
         }
       ],
       "type": 8,
@@ -1022,19 +972,51 @@
     },
     {
       "type": 0,
-      "value": " om du vill hjälpa oss att implementera stöd för ytterligare förordningar."
+      "value": " om du vill hjälpa till att lägga till en lag."
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dag"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dagar"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
     {
       "type": 0,
-      "value": "Plats"
+      "value": "Var"
     }
   ],
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "Fullständigt namn"
+      "value": "Lag"
     }
   ],
   "faq.body.regulations.short-name": [
@@ -1046,21 +1028,25 @@
   "faq.body.regulations.timelimit": [
     {
       "type": 0,
-      "value": "Tidsfrist för svar"
+      "value": "Svarstid"
     }
   ],
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "Vi stödjer två typer av förfrågningar:"
+      "value": "Två saker:"
     }
   ],
   "faq.body.requests.1.1": [
     {
+      "type": 0,
+      "value": "En "
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "Begäran om dataradering"
+          "value": "raderingsbegäran"
         }
       ],
       "type": 8,
@@ -1068,15 +1054,19 @@
     },
     {
       "type": 0,
-      "value": " (även kallad raderingsbegäran eller rätten att bli bortglömd) gör det möjligt för dig att be en organisation radera din personliga information."
+      "value": " (kallas också rätten att bli bortglömd) ber en organisation att radera dina personuppgifter."
     }
   ],
   "faq.body.requests.1.2": [
     {
+      "type": 0,
+      "value": "En "
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "Begäran om tillgång"
+          "value": "begäran om tillgång"
         }
       ],
       "type": 8,
@@ -1084,14 +1074,10 @@
     },
     {
       "type": 0,
-      "value": " (även känd som subjektbegäran om tillgång eller SAR) gör det möjligt för dig att be en organisation tillhandahålla en kopia av din personliga information."
+      "value": " (kallas också registerutdrag) ber en organisation om en kopia av dina personuppgifter."
     }
   ],
   "faq.body.trust.1": [
-    {
-      "type": 0,
-      "value": "Vi är en registrerad ideell organisation som heter "
-    },
     {
       "children": [
         {
@@ -1104,13 +1090,13 @@
     },
     {
       "type": 0,
-      "value": ". Vi tror på öppenhet och därför är källkoden för denna tjänst "
+      "value": ", en registrerad ideell organisation. Koden är "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "open source"
+          "value": "öppen källkod"
         }
       ],
       "type": 8,
@@ -1118,13 +1104,13 @@
     },
     {
       "type": 0,
-      "value": ". Sedan oktober 2022 har vi hjälpt individer att skicka in över 100 000 begäranden till olika organisationer"
+      "value": ", så vem som helst kan kontrollera vad den gör. Över 410 000 begäranden har skickats med den."
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "Vi är oberoende, säljer inte din personliga information, och är inte anslutna till någon av de organisationer som vi hjälper dig att skicka förfrågningar om data till. Vi tillhandahåller inte heller några tjänster åt dessa organisationer. Slutligen finansieras vi av dina "
+      "value": "Vi är oberoende: vi har inga kopplingar till organisationerna du kontaktar, vi säljer ingenting till dem och vi säljer aldrig personuppgifter. Vi finansieras av "
     },
     {
       "children": [
@@ -1144,13 +1130,13 @@
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "Vi har utformat den här tjänsten så att den som standard inte kräver att vi samlar in någon av din personliga information. När vissa valfria funktioner kräver att du tillhandahåller personlig information raderar vi dessa uppgifter efter 120 dagar. Se vår "
+      "value": "Som standard samlar tjänsten inte in några personuppgifter. Om du aktiverar smart uppföljning sparar vi det som behövs för den och raderar det efter 120 dagar. Se vår "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "sekretesspolicy"
+          "value": "integritetspolicy"
         }
       ],
       "type": 8,
@@ -1158,25 +1144,25 @@
     },
     {
       "type": 0,
-      "value": " för mer information."
+      "value": "."
     }
   ],
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "Dataskyddslagar kräver att organisationer verifierar identiteten på den person som lämnar in en förfrågan för att förhindra bedrägeri. De flesta lagar anger också att verifieringsmetoden ska vara proportionerlig mot arten av de uppgifter som berörs. Om du till exempel begär en kopia av din meddelandehistorik från ett vanligt internetforum bör det räcka med en enkel verifiering av att du äger den e-postadress som är kopplad till ditt konto. Å andra sidan, om du begär din transaktionshistorik från en finansiell institution, är det motiverat att be dig tillhandahålla ytterligare information såsom en fotolegitimation och bevis på adress."
+      "value": "Ja. Organisationer måste kontrollera att en begäran verkligen kommer från dig. De flesta lagar säger att kontrollen ska passa uppgifterna: för ett forumkonto bör det räcka att bekräfta din e-postadress, medan en bank rimligen kan be om id-handling med foto."
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "I de flesta fall bör en enkel verifiering av att du äger den e-postadress som är kopplad till ditt konto räcka. När du använder den här tjänsten för att skicka en förfrågan skickas ett e-postmeddelande från din e-postapp, vilket ger denna grundläggande verifiering."
+      "value": "Din begäran skickas från din egen e-postadress, och det är redan ett grundläggande bevis."
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "För att ytterligare skydda dina personuppgifter förbjuder de förfrågningar vi skapar åt dig uttryckligen organisationer att använda personuppgifterna i förfrågan för något annat syfte än att uppfylla förfrågan."
+      "value": "Den begäran vi skriver förbjuder dessutom organisationen att använda det du skickar till något annat än att hantera begäran."
     }
   ],
   "faq.heading.YDR": [
@@ -1188,13 +1174,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "Jag har ytterligare en fråga, hur kan jag kontakta er?"
+      "value": "Hur kontaktar jag er?"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "Den här tjänsten är fantastisk. Kan jag hjälpa till?"
+      "value": "Kan jag hjälpa till?"
     }
   ],
   "faq.heading.data-protection": [
@@ -1206,7 +1192,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "Vad ska jag göra om en organisation inte följer min förfrågan fullt ut?"
+      "value": "Vad händer om organisationen ignorerar eller avslår min begäran?"
     }
   ],
   "faq.heading.how": [
@@ -1230,31 +1216,31 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "Vilka länder, delstater eller regelverk stöds?"
+      "value": "Vilka lagar stöder ni?"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "Vilken typ av förfrågningar kan jag göra med den här tjänsten?"
+      "value": "Vad kan jag begära?"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "Vem driver den här tjänsten? Kan jag lita på er?"
+      "value": "Vem driver det här, och kan jag lita på det?"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "En organisation har bett mig att ge ytterligare personlig information för att verifiera min identitet. Är detta lagligt? Kan de använda informationen för andra ändamål?"
+      "value": "Organisationen bad mig bevisa vem jag är. Är det tillåtet?"
     }
   ],
   "faq.title": [
     {
       "type": 0,
-      "value": "Vanliga frågor och svar"
+      "value": "Frågor och svar"
     }
   ],
   "footer.disclaimer": [
@@ -1318,7 +1304,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "Be organisationer att radera ditt konto eller ge dig en kopia av din personliga information."
+      "value": "Radera ditt konto, eller få en kopia av dina uppgifter, hos vilken organisation som helst."
     }
   ],
   "hero.heading": [
@@ -1330,19 +1316,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "Många organisationer samlar in och säljer din personliga data, ofta utan ditt samtycke. Använd den här kostnadsfria tjänsten för att skicka en begäran om dataradering eller tillgång. Börja med att söka efter en organisation nedan."
+      "value": "Gratis och drivet av en ideell organisation. Sök efter en organisation, fyll i ett kort formulär och skicka en juridiskt bindande begäran från din egen e-post."
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "klagomål inlämnade till tillsynsmyndigheter"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "dataskyddslagar som stöds"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "organisationer du kan kontakta"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "begäranden skickade till organisationer"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "I siffror"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "genom att använda vår smarta uppföljningsassistent för att hjälpa till att säkerställa att organisationen uppfyller din förfrågan, och även hjälpa dig att eskalera din förfrågan till relevant myndighet."
+      "value": "Aktivera smart uppföljning så mejlar vi dig när det är dags att skicka en påminnelse eller klaga hos tillsynsmyndigheten."
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "Uppföljning"
+      "value": "Följ upp."
     }
   ],
   "howItWorks.imgAlt": [
@@ -1354,25 +1370,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "för en organisation genom att använda sökrutan högst upp på den här sidan."
+      "value": "Hitta organisationen som har dina uppgifter."
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "Sök"
+      "value": "Sök."
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "organisationen en förfrågan om att radera eller tillhandahålla en kopia av dina data."
+      "value": "Fyll i ett kort formulär. Vi skriver den juridiska begäran, och den öppnas i din egen e-post, redo att skickas."
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "Skicka"
+      "value": "Skicka."
     }
   ],
   "howItWorks.title": [
@@ -1382,10 +1398,6 @@
     }
   ],
   "howItWorks.whyBody": [
-    {
-      "type": 0,
-      "value": "Vi är en registrerad välgörenhetsorganisation som heter "
-    },
     {
       "children": [
         {
@@ -1398,7 +1410,7 @@
     },
     {
       "type": 0,
-      "value": ". Vi skapade den här tjänsten eftersom vi anser att integritet är viktigt och att det ska vara enkelt och kostnadsfritt att utöva sin rätt till integritet. Vi samlar inte in eller säljer personuppgifter. Tjänsten finansieras av dess skapare och med hjälp av dina "
+      "value": ", en registrerad ideell organisation. Tjänsten är gratis och har öppen källkod, och den finansieras av "
     },
     {
       "children": [
@@ -1412,31 +1424,31 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ". Din begäran skickas från din egen e-post, så vi ser den aldrig om du inte aktiverar smart uppföljning."
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "Varför lita på oss?"
+      "value": "Vem som driver tjänsten"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "Dataskyddslagar kräver att organisationer raderar eller tillhandahåller dig en kopia av dina data på begäran. Organisationer har en kort tidsperiod att uppfylla detta, annars riskerar de höga böter. Vårt uppdrag är att göra det enkelt för dig att utöva dina lagliga rättigheter."
+      "value": "Dataskyddslagar kräver att organisationer raderar dina uppgifter, eller ger dig en kopia, när du ber om det. De har ett fast antal dagar på sig och kan få böter om de inte gör det."
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "Du har rätt till integritet!"
+      "value": "Lagen är på din sida"
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "Radera ditt konto eller få tillgång till de personuppgifter organisationer har om dig med den här kostnadsfria tjänsten."
+      "value": "Radera ditt konto eller få en kopia av dina personuppgifter hos vilken organisation som helst. Gratis, från en ideell organisation."
     }
   ],
   "nav.about": [
@@ -1461,12 +1473,6 @@
     {
       "type": 0,
       "value": "Bidra"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "Datamäklare"
     }
   ],
   "nav.donate": [
@@ -1532,7 +1538,7 @@
   "org.descriptionExistingOrg": [
     {
       "type": 0,
-      "value": "Begär kontoradering eller en kopia av dina personuppgifter från "
+      "value": "Skicka "
     },
     {
       "type": 1,
@@ -1540,7 +1546,7 @@
     },
     {
       "type": 0,
-      "value": " snabbt och enkelt."
+      "value": " en juridiskt bindande begäran om att radera ditt konto eller skicka dig en kopia av dina uppgifter. Gratis, från en ideell organisation."
     }
   ],
   "org.titleExistingOrg": [
@@ -1582,13 +1588,13 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "Skicka en begäran om radering eller åtkomst av data."
+      "value": "Skicka en raderingsbegäran eller en begäran om tillgång till vilken organisation som helst."
     }
   ],
   "orgHero.subTitle2": [
     {
       "type": 0,
-      "value": "Skicka en begäran om radering av eller åtkomst till data till "
+      "value": "Skicka "
     },
     {
       "type": 1,
@@ -1596,13 +1602,13 @@
     },
     {
       "type": 0,
-      "value": " med den här kostnadsfria och oberoende tjänsten."
+      "value": " en juridiskt bindande begäran från din egen e-post. Gratis, oberoende och drivet av en ideell organisation."
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "Få organisationer att radera eller skicka dig en kopia av dina personuppgifter med den här kostnadsfria och oberoende tjänsten."
+      "value": "Fyll i organisationens uppgifter nedan så skriver vi begäran. Gratis, oberoende och drivet av en ideell organisation."
     }
   ],
   "orgHero.title": [
@@ -1622,7 +1628,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "Välj typ av förfrågan och ange ditt namn."
+      "value": "Välj radering eller en kopia av dina uppgifter och fyll i ditt namn."
     }
   ],
   "orgSteps.fillTitle": [
@@ -1634,7 +1640,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "Aktivera smart uppföljningsassistans så mejlar vi dig när det är dags att skicka en påminnelse eller ett klagomål till dataskyddsmyndigheten."
+      "value": "Aktivera smart uppföljning så mejlar vi dig när det är dags att skicka en påminnelse eller klaga hos tillsynsmyndigheten."
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1658,7 +1664,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "För att säkerställa att organisationen uppfyller din förfrågan, kommer vi att skicka e-post när det är dags att vidta ytterligare åtgärder. Du får då välja att skicka en påminnelse via e-post till organisationen eller att eskalera ärendet till den lokala dataskyddsmyndigheten."
+      "value": "Vi mejlar dig när det är dags att agera. Då väljer du om du vill skicka en påminnelse eller klaga hos tillsynsmyndigheten."
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1666,7 +1672,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Genom att välja detta alternativ godkänner du att vi behandlar och lagrar följande personuppgifter: din e-postadress, ditt namn och texten i dina begärande e-postmeddelanden. All personlig information som rör denna begäran kommer automatiskt att raderas från våra system inom 120 dagar, såvida du inte anger annat, och du har alltid möjlighet att få dessa uppgifter raderade omedelbart. Vi samlar in denna information automatiskt genom att lägga till en särskild e-postadress i fältet CC i begärans e-postmeddelande."
+          "value": "Om du väljer ja godkänner du att vi sparar din e-postadress, ditt namn och texten i dina begärandemejl. Vi får dem eftersom begärandemejlet skickas i kopia (CC) till en särskild adress hos oss. Vi raderar allt inom 120 dagar om du inte säger något annat, och du kan radera det själv när som helst."
         }
       ],
       "type": 8,
@@ -1676,19 +1682,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "Aktivera smart uppföljningsassistans"
+      "value": "Aktivera smart uppföljning?"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "Valfritt: ange ytterligare information som hjälper organisationen att hitta dina uppgifter i deras datasystem, t.ex. användarnamn, kund-ID eller kontonummer. "
+      "value": "Ett användarnamn, kundnummer eller kontonummer hjälper organisationen att hitta dina uppgifter. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Lämna inte ut ditt lösenord eller någon personlig information som organisationen inte redan har."
+          "value": "Ange aldrig ditt lösenord, eller något som organisationen inte redan vet om dig."
         }
       ],
       "type": 8,
@@ -1698,13 +1704,13 @@
   "personalInfoForm.NoFollowUpLabel": [
     {
       "type": 0,
-      "value": "Nej, jag kan hantera det själv"
+      "value": "Nej, jag håller själv koll"
     }
   ],
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "Ja, skicka uppföljningsinstruktioner via e-post"
+      "value": "Ja, mejla mig när det är dags att agera"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1716,25 +1722,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "Ange domännamnet för den organisationen (exempel: google.co.uk eller facebook.com)."
+      "value": "Bara adressen, till exempel facebook.com."
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "Organisationens domän"
+      "value": "Organisationens webbplats"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "Organisationens e-postadress"
+      "value": "Organisationens e-postadress för integritetsfrågor"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "Ange namnet på den organisation du vill kontakta."
+      "value": "Organisationen du vill kontakta."
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1746,7 +1752,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "Ange e-postadressen till den person eller avdelning som ansvarar för GDPR / CCPA / integritet / juridiska förfrågningar. Du hittar vanligtvis denna information på organisationens webbplats under integritetspolicyn, användarvillkoren eller kontaktsidan."
+      "value": "Adressen som hanterar integritets- eller juridiska ärenden. Den finns oftast i organisationens integritetspolicy eller på dess kontaktsida."
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1758,19 +1764,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "Fyll i formuläret för att skapa en begäran via e-post som du sedan kan granska och skicka."
+      "value": "Fyll i formuläret. Du granskar mejlet innan något skickas."
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "Ytterligare identifierande information (valfritt)"
+      "value": "Andra uppgifter som identifierar dig (valfritt)"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "Detta används av organisationen för att identifiera dig."
+      "value": "Organisationen använder det för att hitta ditt konto."
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1782,13 +1788,13 @@
   "personalInfoForm.regulationType": [
     {
       "type": 0,
-      "value": "Förordning"
+      "value": "Lag"
     }
   ],
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "Välj förordning baserat på din bostadsort, om du inte har en specifik anledning att välja något annat."
+      "value": "Välj den som gäller där du bor, om du inte har skäl att välja en annan."
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1832,7 +1838,7 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "Ange endast en domän, till exempel example.com"
+      "value": "Ange bara webbadressen, till exempel example.com"
     }
   ],
   "personalInfoForm.validEmail": [
@@ -1844,7 +1850,7 @@
   "pressIntro.title": [
     {
       "type": 0,
-      "value": "Som presenterats på"
+      "value": "Omnämnd i"
     }
   ],
   "privacy.additionalPersonalData": [
@@ -2078,7 +2084,7 @@
   "request.description": [
     {
       "type": 0,
-      "value": "Visa detaljer om en "
+      "value": "Status för en "
     },
     {
       "type": 1,
@@ -2086,19 +2092,19 @@
     },
     {
       "type": 0,
-      "value": "-förfrågan som skickats in via denna kostnadsfria tjänst."
+      "value": "-begäran som skickats med YourDigitalRights.org."
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "Datum för förfrågningsmejl:"
+      "value": "Begäran skickad"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "Datum för eskaleringsmejl:"
+      "value": "Klagomål skickat"
     }
   ],
   "request.details.header": [
@@ -2110,85 +2116,97 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "Dölj eskaleringsmejl"
+      "value": "Dölj klagomålsmejlet"
     }
   ],
   "request.details.hide.reminder": [
     {
       "type": 0,
-      "value": "Dölj påminnelsemejl"
+      "value": "Dölj påminnelsemejlet"
     }
   ],
   "request.details.hide.request": [
     {
       "type": 0,
-      "value": "Dölj förfrågningsmejl"
+      "value": "Dölj begärandemejlet"
     }
   ],
   "request.details.name": [
     {
       "type": 0,
-      "value": "Begärd av:"
+      "value": "Begärd av"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "Förfrågningsdetaljer är inte tillgängliga för närvarande, vänligen uppdatera sidan när du har skickat mejlet."
+      "value": "Inget att visa än. Skicka begärandemejlet och uppdatera sedan den här sidan."
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "Mottagare:"
+      "value": "Skickad till"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "Förordning:"
+      "value": "Lag"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "Datum för påminnelsemejl:"
+      "value": "Påminnelse skickad"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "Mottagarens mejladress:"
+      "value": "Skickad till (e-post)"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "Visa eskaleringsmejl"
+      "value": "Visa klagomålsmejlet"
     }
   ],
   "request.details.show.reminder": [
     {
       "type": 0,
-      "value": "Visa påminnelsemejl"
+      "value": "Visa påminnelsemejlet"
     }
   ],
   "request.details.show.request": [
     {
       "type": 0,
-      "value": "Visa förfrågningsmejl"
+      "value": "Visa begärandemejlet"
     }
   ],
   "request.details.type": [
     {
       "type": 0,
-      "value": "Typ av förfrågan:"
+      "value": "Typ av begäran"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "Tillgång"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "Radering"
     }
   ],
   "request.hero.declined": [
     {
       "type": 0,
-      "value": "Avböjd"
+      "value": "Avslagen"
     }
   ],
   "request.hero.declinedRequest": [
@@ -2198,7 +2216,7 @@
     },
     {
       "type": 0,
-      "value": " avböjde din förfrågan."
+      "value": " avslog din begäran."
     }
   ],
   "request.hero.didNotReply": [
@@ -2214,13 +2232,13 @@
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "Domän:"
+      "value": "Organisation"
     }
   ],
   "request.hero.handledPartially": [
     {
       "type": 0,
-      "value": "Delvis hanterad"
+      "value": "Delvis uppfylld"
     }
   ],
   "request.hero.handledRequest": [
@@ -2230,27 +2248,29 @@
     },
     {
       "type": 0,
-      "value": " hanterade din förfrågan framgångsrikt."
+      "value": " gjorde som du bad om."
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "Hanterad framgångsrikt"
+      "value": "Uppfylld"
     }
   ],
-  "request.hero.header": [
+  "request.hero.headerAccess": [
     {
       "type": 0,
-      "value": "Din "
+      "value": "Din begäran om tillgång, skickad till "
     },
     {
       "type": 1,
-      "value": "requestType"
-    },
+      "value": "companyName"
+    }
+  ],
+  "request.hero.headerDeletion": [
     {
       "type": 0,
-      "value": "-förfrågan till "
+      "value": "Din raderingsbegäran, skickad till "
     },
     {
       "type": 1,
@@ -2270,7 +2290,7 @@
     },
     {
       "type": 0,
-      "value": " hanterade din förfrågan delvis."
+      "value": " gjorde en del av det du bad om."
     }
   ],
   "request.hero.reference": [
@@ -2282,25 +2302,39 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "Referens:"
+      "value": "Referens"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "vänligen skicka förfrågningsmejlet och uppdatera sedan den här sidan."
+      "value": "Inte skickad än. Skicka begärandemejlet och uppdatera sedan den här sidan."
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "Förfrågningsstatus:"
+      "value": "Status"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 0,
+      "value": "Vad gjorde "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": "?"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "Det finns vissa exceptionella omständigheter när en organisation enligt lag har rätt att avböja att uppfylla din begäran."
+      "value": "Lagen tillåter en organisation att avslå i några fall."
     }
   ],
   "request.next.declineAPPI": [
@@ -5156,7 +5190,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "Rekommendation: eskalera din begäran till din "
+      "value": "Vi rekommenderar att du klagar hos tillsynsmyndigheten, "
     },
     {
       "type": 1,
@@ -5178,7 +5212,7 @@
   "request.next.escalateToAuthorityPartial": [
     {
       "type": 0,
-      "value": "Rekommendation: om du anser att "
+      "value": "Om du anser att "
     },
     {
       "type": 1,
@@ -5186,7 +5220,7 @@
     },
     {
       "type": 0,
-      "value": " borde ha uppfyllt din begäran helt, rekommenderar vi att du eskalerar din begäran till "
+      "value": " borde ha gjort allt du bad om rekommenderar vi att du klagar hos "
     },
     {
       "type": 1,
@@ -5208,7 +5242,7 @@
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "Du har eskalerat din begäran till "
+      "value": "Ditt klagomål ligger hos "
     },
     {
       "type": 1,
@@ -5224,13 +5258,13 @@
     },
     {
       "type": 0,
-      "value": "), vänligen fortsätt att kommunicera direkt med dem. Det finns inget mer vi kan göra för att hjälpa."
+      "value": "). Härifrån sköter du kontakten direkt med dem. Längre kan vi inte hjälpa dig."
     }
   ],
   "request.next.esclateButton": [
     {
       "type": 0,
-      "value": "Eskalera till "
+      "value": "Klaga hos "
     },
     {
       "type": 1,
@@ -5240,7 +5274,7 @@
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "Läs mer om dessa undantag"
+      "value": "Läs om de här fallen"
     }
   ],
   "request.next.organizationsHaveXDays": [
@@ -5262,43 +5296,43 @@
     },
     {
       "type": 0,
-      "value": " dagar på sig att svara på din begäran."
+      "value": " dagar på sig att svara."
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "Skicka en påminnelsemejl till organisationen"
+      "value": "Skicka en påminnelse"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "Vänligen välj från följande alternativ:"
+      "value": "Dina alternativ:"
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "Om du vill gå vidare, välj ett av följande alternativ:"
+      "value": "Om du vill göra mer:"
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "Om du inte vill vänta, välj ett av följande alternativ:"
+      "value": "Om du hellre inte vill vänta:"
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "Rekommendation: skicka en påminnelsemejl till organisationen."
+      "value": "Vi rekommenderar att du skickar en påminnelse. Tiden har gått ut."
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "Rekommendation: vänta tills "
+      "value": "Vi rekommenderar att du väntar. Organisationen har fortfarande tid att svara inom sina "
     },
     {
       "type": 1,
@@ -5306,13 +5340,13 @@
     },
     {
       "type": 0,
-      "value": " dagar har gått så att företaget får tid att behandla din begäran."
+      "value": " dagar."
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "Rekommendation: vänta tills "
+      "value": "Vi rekommenderar att du väntar. Ge organisationen till "
     },
     {
       "type": 1,
@@ -5320,33 +5354,29 @@
     },
     {
       "type": 0,
-      "value": " dagar har gått från datumet då begäran skickades, så att organisationen får tid att behandla din begäran, efter din påminnelsemejl."
+      "value": " dagar efter din ursprungliga begäran att agera på din påminnelse."
     }
   ],
   "request.next.whatsNext": [
     {
       "type": 0,
-      "value": "Vad händer nu"
+      "value": "Vad du kan göra nu"
     }
   ],
   "request.success": [
-    {
-      "type": 0,
-      "value": "Grattis, "
-    },
     {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " har framgångsrikt uppfyllt din begäran. Dina personuppgifter kommer automatiskt att raderas från denna webbplats inom 120 dagar från datumet för din ursprungliga begäran. Alternativt kan du "
+      "value": " gjorde som du bad om. Vi raderar uppgifterna om den här begäran inom 120 dagar från den dag du skickade den. Du kan också "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "ta bort dina personuppgifter nu"
+          "value": "radera dem nu"
         }
       ],
       "type": 8,
@@ -5360,7 +5390,7 @@
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "Eskalera din begäran"
+      "value": "Klaga hos tillsynsmyndigheten"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5384,13 +5414,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "Din förfrågnings tidslinje"
+      "value": "Tidslinje"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "Eskalering skickad"
+      "value": "Klagomål skickat"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5607,7 +5637,7 @@
   "request.title": [
     {
       "type": 0,
-      "value": "Detaljer för din "
+      "value": "Din "
     },
     {
       "type": 1,
@@ -5621,59 +5651,51 @@
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "Ytterligare detaljer"
+      "value": "Vad som gick fel"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "Förklara gärna varför du inte är nöjd med hur organisationen har hanterat din begäran"
+      "value": "Berätta varför du inte är nöjd med hur organisationen hanterade din begäran."
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "Öppna eskaleringsformulär"
+      "value": "Öppna klagomålsformuläret"
     }
   ],
   "requestEscalation.formDisclamer": [
-    {
-      "type": 0,
-      "value": "För att eskalera din begäran måste du fylla i ett formulär på "
-    },
     {
       "type": 1,
       "value": "authority"
     },
     {
       "type": 0,
-      "value": "s webbplats. Klicka på knappen nedan för att öppna formuläret i en ny flik."
+      "value": " tar emot klagomål via ett formulär på sin webbplats. Knappen öppnar det i en ny flik."
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "Plats"
+      "value": "Där du bor"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "Vänligen ange var du är bosatt"
+      "value": "Välj var du bor"
     }
   ],
   "requestEscalation.phoneDisclamer": [
-    {
-      "type": 0,
-      "value": "För att eskalera din förfrågan, vänligen ring "
-    },
     {
       "type": 1,
       "value": "authority"
     },
     {
       "type": 0,
-      "value": " på "
+      "value": " tar emot klagomål per telefon. Ring "
     },
     {
       "type": 1,
@@ -5699,13 +5721,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "Hittar du inte en organisation?"
+      "value": "Hittar du den inte?"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "Klicka här för att lägga till en"
+      "value": "Lägg till organisationen själv"
     }
   ],
   "sendEmailButton.choose": [
@@ -5717,25 +5739,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "Kopiera e-posttext till urklipp"
+      "value": "Kopiera mejltexten"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "Öppna i ditt standardprogram för e-post"
+      "value": "Din mejlapp"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "Öppna i Gmail"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "Öppna i Yahoo Mail"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -5872,43 +5894,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "Håll dig före onlinhot och ta kontroll över dina personuppgifter med Privacy Alerts! Vårt nyhetsbrev ger de senaste expertråden, tipsen och knepen för att skydda din integritet i den digitala världen. Prenumerera nu för att hålla dig informerad och stärkt!"
+      "value": "Vårt nyhetsbrev om att skydda dina personuppgifter: praktiska råd, och vad du ska göra när något förändras."
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "Prenumerera på Privacy Alerts!"
+      "value": "Få Privacy Alerts"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "har kopierats till urklippet, allt du behöver göra är att klistra in den i ett e-postmeddelande, granska den och klicka på Skicka."
+      "value": "Din begäran om tillgång är kopierad. Klistra in den i ett nytt mejl, läs igenom den och tryck på Skicka."
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "E-posten borde ha öppnats i ditt e-postprogram, allt du behöver göra är att granska den och klicka på Skicka."
+      "value": "Din raderingsbegäran är kopierad. Klistra in den i ett nytt mejl, läs igenom den och tryck på Skicka."
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "Tack"
+      "value": "Din begäran är redo att skickas."
     }
   ],
   "thankyou.donation": [
     {
       "type": 0,
-      "value": "Hjälp oss att hålla denna tjänst kostnadsfri genom att "
+      "value": "Tack för att du använder YourDigitalRights.org. Det är gratis tack vare att människor donerar. Om det hjälpte dig, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "göra en donation"
+          "value": "skänk en gåva"
         }
       ],
       "type": 8,
@@ -5916,7 +5938,19 @@
     },
     {
       "type": 0,
-      "value": " för att säkerställa vår långsiktiga ekonomiska stabilitet och oberoende."
+      "value": "."
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "Din begäran om tillgång har öppnats i din mejlapp. Läs igenom den och tryck på Skicka. Inget har skickats än."
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "Din raderingsbegäran har öppnats i din mejlapp. Läs igenom den och tryck på Skicka. Inget har skickats än."
     }
   ],
   "thankyou.findCompany": [
@@ -5928,39 +5962,59 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "Organisationer har "
+      "value": "Organisationen har "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "one": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dag"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dagar"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " på sig att följa begäran och kan be om ytterligare information för att verifiera din identitet."
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "En begäran om åtkomst"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "En begäran om radering"
+      "value": " på sig att följa begäran. Den kan först be dig bekräfta vem du är."
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "Tack"
+      "value": "Din begäran är klar"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "Tack!"
+      "value": "Ett steg kvar: tryck på Skicka"
     }
   ]
 }

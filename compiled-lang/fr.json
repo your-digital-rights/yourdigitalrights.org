@@ -231,52 +231,10 @@
       "value": "Nous remercions les organisations suivantes de soutenir notre projet open source en nous offrant une version gratuite ou à tarif réduit de leurs services :"
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410 000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "Demandes de données envoyées à des organisations dans le monde entier"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1 800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "Plaintes déposées auprès des autorités de contrôle"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41 000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "Entreprises dans notre base de données"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1 000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "Courtiers en données suivis par DataBrokersWatch.org"
     }
   ],
   "about.supportText": [
@@ -342,31 +300,31 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "Courriel :"
+      "value": "Courriel pour la vie privée"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "Fondé :"
+      "value": "Fondation"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "Siège :"
+      "value": "Siège social"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "Industrie :"
+      "value": "Secteur"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
       "type": 0,
-      "value": "Consulter la "
+      "value": "Lire la "
     },
     {
       "children": [
@@ -390,13 +348,13 @@
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "Spécialités de l'entreprise :"
+      "value": "Spécialités"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "Type de société :"
+      "value": "Type"
     }
   ],
   "contribute.creadit": [
@@ -550,25 +508,25 @@
   "deletePII.deleteAllPII": [
     {
       "type": 0,
-      "value": "Toutes les demandes"
+      "value": "Toutes mes demandes"
     }
   ],
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "Cette demande"
+      "value": "Cette demande uniquement"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "Nous avons supprimé avec succès les données personnelles associées à toutes vos demandes."
+      "value": "C’est fait. Nous avons supprimé les données que nous détenions sur toutes vos demandes."
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "Nous avons supprimé avec succès les données personnelles associées à cette demande."
+      "value": "C’est fait. Nous avons supprimé les données que nous détenions sur cette demande."
     }
   ],
   "deletePII.heading": [
@@ -580,7 +538,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "Vos données personnelles seront automatiquement supprimées 120 jours après qu'une demande ait été faite, cependant vous pouvez choisir de supprimer vos données maintenant. Voulez-vous supprimer les données qui sont associées à cette requête (réf : "
+      "value": "Nous supprimons les données d’une demande 120 jours après son envoi. Vous pouvez aussi les supprimer dès maintenant. Voulez-vous supprimer les données de cette demande uniquement ("
     },
     {
       "type": 1,
@@ -588,7 +546,7 @@
     },
     {
       "type": 0,
-      "value": "), ou à toutes vos requêtes ?"
+      "value": ") ou celles de toutes vos demandes ?"
     }
   ],
   "deletemydata.description": [
@@ -854,25 +812,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "YourDigitalRights.org est un service gratuit qui vous aide à reprendre le contrôle de votre vie privée en ligne en permettant aux organisations de supprimer ou de fournir une copie des renseignements personnels qu'elles ont sur vous. Nous le faisons en automatisant le processus décrit dans de puissantes lois sur la protection des données qui vous donnent le droit de supprimer ou d'accéder à vos données. En plus d'envoyer des demandes à des organisations, nous pouvons vous aider à vous assurer que les demandes sont résolues en votre faveur."
+      "value": "Un service gratuit pour demander à des organisations de supprimer vos données personnelles ou de vous en envoyer une copie. Les lois sur la protection des données vous donnent ces deux droits. Nous rédigeons la demande à votre place, et nous pouvons vous aider à relancer l’organisation si elle ne s’y conforme pas."
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "Veuillez comprendre que nous ne pouvons pas fournir de soutien personnel concernant des demandes de données spécifiques ou votre expérience avec une organisation particulière. Nous savons que, dans certains cas, les organisations peuvent être assez frustrantes, mais malheureusement, nous ne pouvons pas aider et ne répondrons pas à de tels courriels."
+      "value": "Nous ne pouvons pas aider pour des demandes individuelles ni pour une organisation en particulier, et nous ne répondons pas à ces courriels."
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "Pour toute autre demande, veuillez nous contacter par "
+      "value": "Pour toute autre question, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "courriel"
+          "value": "écrivez-nous"
         }
       ],
       "type": 8,
@@ -886,13 +844,13 @@
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "Oui, s'il vous plaît !"
+      "value": "Oui."
     }
   ],
   "faq.body.contribute.2": [
     {
       "type": 0,
-      "value": "Nous comptons sur "
+      "value": "Les "
     },
     {
       "children": [
@@ -906,19 +864,19 @@
     },
     {
       "type": 0,
-      "value": " pour assurer notre stabilité financière à long terme et notre indépendance. Vous pouvez y contribuer."
+      "value": " permettent au service de rester gratuit et indépendant."
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "Veuillez consulter les informations sur "
+      "value": "Si vous voulez signaler un bogue, aider à développer le service ou l’utiliser pour des recherches, consultez la "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "cette page"
+          "value": "page Contribuer"
         }
       ],
       "type": 8,
@@ -926,43 +884,43 @@
     },
     {
       "type": 0,
-      "value": " si vous souhaitez signaler un bug, aider au développement ou mener des recherches."
+      "value": "."
     }
   ],
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "Les lois sur la protection des données protègent les personnes en ce qui concerne le traitement de leurs renseignements personnels par les organisations. Ils définissent les responsabilités que les organisations ont dans le traitement des renseignements personnels et accordent à des personnes des droits en rapport avec leurs données. De nombreux pays ont des lois sur la protection des données; certains vont plus loin en termes de protection que d'autres."
+      "value": "Des lois qui fixent les règles de traitement de vos données personnelles par les organisations et qui vous donnent des droits sur elles, comme celui de les faire supprimer ou d’en obtenir une copie. De nombreux pays en ont une. Certaines vous protègent mieux que d’autres."
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "Les lois sur la protection des données fournissent divers mécanismes d'escalade pour de tels cas, y compris la possibilité de déposer une plainte contre l'organisme auprès d'un organisme gouvernemental de réglementation ou de saisir l'organisme en justice (appelé droit d'action privé)."
+      "value": "Vous pouvez porter plainte auprès de l’autorité de protection des données et, dans certains pays, saisir un tribunal contre l’organisation."
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "Si cela semble compliqué, ne vous inquiétez pas, nous pouvons vous aider. Lors de l'envoi d'une demande de données via ce service, activez l’option « Assistance de suivi intelligente » pour obtenir des conseils personnalisés sur ce qu’il faut faire au cas où une organisation n’aurait pas répondu à votre demande. Nous vous aiderons à communiquer avec l'organisme et, si nécessaire, à passer à l'organisme de réglementation gouvernemental."
+      "value": "Nous pouvons vous aider pour la première option. Activez le Suivi intelligent quand vous envoyez votre demande. Nous vous écrivons quand il est temps d’envoyer un rappel ou de déposer une plainte, et nous vous aidons à la déposer."
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "Après avoir sélectionné une organisation et rempli un court formulaire, nous générerons un courriel de demande adressé à l'organisation que vous avez choisie. Le courriel va s'ouvrir dans votre application de messagerie pour que vous puissiez le vérifier et l'envoyer. Optionnellement, nous pouvons suivre avec vous quelques instants après l'envoi d'une demande afin de nous assurer que la demande est résolue en votre faveur. Cela peut inclure l'envoi de courriels de rappel de l'organisation ou l'escalade à l'organisme de réglementation gouvernemental."
+      "value": "Choisissez une organisation et remplissez un court formulaire. Nous rédigeons un courriel de demande adressé à cette organisation. Il s’ouvre dans votre application de messagerie pour que vous le relisiez et l’envoyiez. Si vous activez le Suivi intelligent, nous vous écrivons quand il est temps d’envoyer un rappel ou de porter plainte auprès de l’autorité de protection des données."
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "Nous aimerions soutenir toutes les lois sur la protection des données qui accordent aux personnes le droit d'accéder à leurs renseignements personnels et de les supprimer. Veuillez "
+      "value": "Nous voulons prendre en charge toutes les lois qui donnent le droit de supprimer ses données ou d’en obtenir une copie. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "nous contacter"
+          "value": "Contactez-nous"
         }
       ],
       "type": 8,
@@ -970,55 +928,51 @@
     },
     {
       "type": 0,
-      "value": " si vous souhaitez que nous ajoutions du support pour un règlement particulier."
+      "value": " pour en demander une."
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "Les lois sur la protection des données permettent aux organisations de refuser de supprimer vos renseignements personnels dans certaines circonstances exceptionnelles. Voici quelques exemples généraux, mais vous devriez lire le règlement spécifique qui s'applique à vous pour plus de détails:"
+      "value": "Parfois. Les lois permettent à une organisation de refuser une demande de suppression dans quelques cas. Vérifiez la loi qui s’applique à vous. Exemples courants :"
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "Lorsque l'organisation est légalement obligée de conserver vos données (par exemple, les institutions financières doivent tenir des registres de vos transactions afin de se conformer aux règles de lutte contre le blanchiment de capitaux)"
+      "value": "La loi l’oblige à conserver les données, comme les relevés de transactions d’une banque."
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "Lors de la conservation de vos données est nécessaire pour des raisons de liberté d'expression et d'information (cela inclut le journalisme et des fins académiques, artistiques et littéraires)"
+      "value": "La liberté d’expression et d’information, y compris le journalisme, la recherche, l’art et la littérature."
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "La conservation de vos données est nécessaire pour des raisons de santé publique"
+      "value": "La santé publique."
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "Lorsque vous conservez vos données est nécessaire pour créer, exercer ou défendre des réclamations légales"
+      "value": "Une action en justice pour laquelle elle a besoin des données."
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "L'effacement de vos données nuirait à la recherche scientifique ou historique ou à l'archivage dans l'intérêt du public"
+      "value": "La recherche ou l’archivage dans l’intérêt public, que la suppression compromettrait."
     }
   ],
   "faq.body.regulations.1": [
     {
-      "type": 0,
-      "value": "Veuillez "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "nous contacter"
+          "value": "Contactez-nous"
         }
       ],
       "type": 8,
@@ -1026,45 +980,92 @@
     },
     {
       "type": 0,
-      "value": " si vous souhaitez nous aider à implémenter le support pour des règlements supplémentaires."
+      "value": " si vous voulez aider à ajouter une autre loi."
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "many": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " de jours"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " jour"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " jours"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
     {
       "type": 0,
-      "value": "Localisation"
+      "value": "Lieu"
     }
   ],
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "Nom complet"
+      "value": "Loi"
     }
   ],
   "faq.body.regulations.short-name": [
     {
       "type": 0,
-      "value": "Abréviation"
+      "value": "Nom court"
     }
   ],
   "faq.body.regulations.timelimit": [
     {
       "type": 0,
-      "value": "Il est temps de répondre"
+      "value": "Délai de réponse"
     }
   ],
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "Nous gérons deux types de demandes :"
+      "value": "Deux choses :"
     }
   ],
   "faq.body.requests.1.1": [
     {
+      "type": 0,
+      "value": "Une "
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "Les demandes de suppression de données"
+          "value": "demande de suppression"
         }
       ],
       "type": 8,
@@ -1072,15 +1073,19 @@
     },
     {
       "type": 0,
-      "value": " (également connues sous le nom de demandes d'effacement ou le droit d'être oubliées) vous permettent de demander à une organisation de supprimer vos informations personnelles."
+      "value": " (aussi appelée demande d’effacement ou de droit à l’oubli) demande à une organisation de supprimer vos données personnelles."
     }
   ],
   "faq.body.requests.1.2": [
     {
+      "type": 0,
+      "value": "Une "
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "Les demandes d'accès"
+          "value": "demande d’accès"
         }
       ],
       "type": 8,
@@ -1088,14 +1093,10 @@
     },
     {
       "type": 0,
-      "value": " (également appelées demandes d'accès au sujet ou SAR pour faire court) vous permettent de demander à une organisation de fournir une copie de vos informations personnelles."
+      "value": " demande à une organisation une copie de vos données personnelles."
     }
   ],
   "faq.body.trust.1": [
-    {
-      "type": 0,
-      "value": "Nous sommes une organisation à but non lucratif enregistrée appelée "
-    },
     {
       "children": [
         {
@@ -1108,7 +1109,7 @@
     },
     {
       "type": 0,
-      "value": ". Nous croyons en la transparence, et donc le code source pour ce service est "
+      "value": ", une association à but non lucratif enregistrée. Le code est "
     },
     {
       "children": [
@@ -1122,13 +1123,13 @@
     },
     {
       "type": 0,
-      "value": ". En octobre 2022, nous avons aidé les personnes à soumettre plus de 100 000 demandes à diverses organisations"
+      "value": ", donc chacun peut vérifier ce qu’il fait. Plus de 410 000 demandes ont été envoyées avec ce service."
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "Nous sommes indépendants, ne vendons pas vos informations personnelles, ne sont affiliés à aucune des organisations auxquelles nous vous aidons à envoyer des demandes de données. Nous ne fournissons pas non plus de services à ces organisations. Enfin, nous sommes financés par vos "
+      "value": "Nous sommes indépendants : nous n’avons aucun lien avec les organisations que vous contactez, nous ne leur vendons rien et nous ne vendons jamais de données personnelles. Nous sommes financés par des "
     },
     {
       "children": [
@@ -1148,7 +1149,7 @@
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "Nous avons conçu ce service de manière à ce que, par défaut, il ne nous oblige pas à recueillir des renseignements personnels vous concernant. Lorsque certaines fonctions optionnelles vous demandent de fournir des informations personnelles, nous supprimons ces données après 120 jours. Veuillez consulter notre "
+      "value": "Par défaut, le service ne collecte aucune donnée personnelle. Si vous activez le Suivi intelligent, nous conservons ce dont il a besoin et nous le supprimons après 120 jours. Consultez notre "
     },
     {
       "children": [
@@ -1162,25 +1163,25 @@
     },
     {
       "type": 0,
-      "value": " pour plus de détails."
+      "value": "."
     }
   ],
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "Les lois sur la protection des données exigent que les organismes vérifient l'identité de la personne qui présente une demande de prévention de la fraude. La plupart des lois prévoient également que la méthode de vérification doit être proportionnelle à la nature des données concernées. Par exemple, si vous demandez une copie de l'historique de vos messages à partir d'un forum internet typique, une simple vérification que vous possédez l'adresse e-mail associée à votre compte devrait suffire. Par contre, si vous demandez votre historique de transaction à une institution financière, il est justifié de vous demander de fournir des renseignements supplémentaires tels qu'une pièce d'identité avec photo et un justificatif de domicile."
+      "value": "Oui. Les organisations doivent vérifier que la demande vient bien de vous. La plupart des lois exigent que la vérification soit adaptée aux données : pour un compte de forum, confirmer votre adresse courriel devrait suffire, alors qu’une banque peut légitimement demander une pièce d’identité avec photo."
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "Dans la plupart des cas, une simple vérification de votre adresse e-mail associée à votre compte devrait suffire. Lorsque vous utilisez ce service pour envoyer une demande, un e-mail est envoyé depuis votre application de messagerie, qui fournit cette vérification de base."
+      "value": "Votre demande part de votre propre messagerie, ce qui constitue déjà cette preuve de base."
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "Pour mieux protéger vos informations personnelles, les demandes que nous générons en votre nom interdisent explicitement aux organisations d'utiliser les informations personnelles figurant dans la demande à toute autre fin que le traitement de celle-ci."
+      "value": "La demande que nous rédigeons interdit aussi à l’organisation d’utiliser ce que vous envoyez à une autre fin que le traitement de la demande."
     }
   ],
   "faq.heading.YDR": [
@@ -1192,13 +1193,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "J'ai une question supplémentaire, comment puis-je vous contacter ?"
+      "value": "Comment vous contacter ?"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "Ce service est fantastique. Puis-je m'aider?"
+      "value": "Puis-je aider ?"
     }
   ],
   "faq.heading.data-protection": [
@@ -1210,7 +1211,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "Que dois-je faire si une organisation ne répond pas entièrement à ma demande?"
+      "value": "Que faire si l’organisation ignore ou refuse ma demande ?"
     }
   ],
   "faq.heading.how": [
@@ -1234,31 +1235,31 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "Quels sont les pays, les États ou les règlements qui sont soutenus?"
+      "value": "Quelles lois prenez-vous en charge ?"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "Quels types de demandes puis-je faire à l'aide de ce service ?"
+      "value": "Que puis-je demander ?"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "Qui gère ce service ? Puis-je vous faire confiance ?"
+      "value": "Qui gère ce service, et puis-je lui faire confiance ?"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "Une organisation m'a demandé de fournir des renseignements personnels supplémentaires pour vérifier mon identité. Est-ce légal? Peuvent-ils utiliser ces renseignements à d'autres fins?"
+      "value": "L’organisation m’a demandé de prouver mon identité. Est-ce permis ?"
     }
   ],
   "faq.title": [
     {
       "type": 0,
-      "value": "Questions fréquemment posées"
+      "value": "Questions et réponses"
     }
   ],
   "footer.disclaimer": [
@@ -1322,7 +1323,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "Demandez aux organisations de supprimer votre compte ou de fournir une copie de vos renseignements personnels."
+      "value": "Supprimez votre compte, ou obtenez une copie de vos données, auprès de n’importe quelle organisation."
     }
   ],
   "hero.heading": [
@@ -1334,19 +1335,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "De nombreuses organisations recueillent et vendent vos données personnelles, souvent sans votre consentement. Utilisez ce service gratuit pour leur envoyer une suppression de données ou une demande d'accès. Commencez par rechercher une organisation ci-dessous."
+      "value": "Gratuit, et géré par une association à but non lucratif. Cherchez une organisation, remplissez un court formulaire et envoyez, depuis votre propre messagerie, une demande juridiquement contraignante."
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "plaintes déposées auprès des autorités de protection des données"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "lois sur la protection des données prises en charge"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "organisations que vous pouvez contacter"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "demandes envoyées à des organisations"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "En chiffres"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "en utilisant notre assistant de suivi intelligent pour vous aider à vous assurer que l'organisation respecte votre demande, et même vous aider à augmenter votre demande auprès de l’organisme de réglementation du gouvernement concerné."
+      "value": "Activez le Suivi intelligent et nous vous écrivons quand il est temps d’envoyer un rappel ou de porter plainte auprès de l’autorité de protection des données."
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "Suivi"
+      "value": "Relancez."
     }
   ],
   "howItWorks.imgAlt": [
@@ -1358,25 +1389,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "pour une organisation utilisant la boîte de recherche en haut de cette page."
+      "value": "Trouvez l’organisation qui détient vos données."
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "Chercher"
+      "value": "Cherchez."
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "l'organisation demande de supprimer ou de fournir une copie de vos données."
+      "value": "Remplissez un court formulaire. Nous rédigeons la demande juridique, et elle s’ouvre dans votre propre messagerie, prête à être envoyée."
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "Envoyer"
+      "value": "Envoyez."
     }
   ],
   "howItWorks.title": [
@@ -1386,10 +1417,6 @@
     }
   ],
   "howItWorks.whyBody": [
-    {
-      "type": 0,
-      "value": "Nous sommes un organisme de bienfaisance enregistré appelé "
-    },
     {
       "children": [
         {
@@ -1402,7 +1429,7 @@
     },
     {
       "type": 0,
-      "value": ". Nous avons créé ce service parce que nous croyons que la protection de la vie privée est importante et que l'exercice de votre droit à la vie privée devrait être facile et gratuit. Nous ne recueillons ni ne vendons de données personnelles. Le service est financé par ses créateurs et avec l'aide de vos "
+      "value": ", une association à but non lucratif enregistrée. Le service est gratuit et open source, et il est financé par des "
     },
     {
       "children": [
@@ -1416,31 +1443,31 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ". Votre demande part de votre propre messagerie, donc nous ne la voyons jamais, sauf si vous activez le Suivi intelligent."
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "Pourquoi nous faire confiance ?"
+      "value": "Qui gère ce service"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "Les lois sur la protection des données exigent que les organisations vous suppriment ou vous fournissent une copie de vos données sur demande. Les organisations ont peu de temps pour se conformer, faute de quoi elles peuvent faire face à des amendes élevées. Notre mission est de vous faciliter l'exercice de vos droits juridiques."
+      "value": "Les lois sur la protection des données obligent les organisations à supprimer vos données, ou à vous en donner une copie, quand vous le demandez. Elles ont un nombre de jours fixe pour s’y conformer et risquent une amende si elles ne le font pas."
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "Vous avez le droit à la vie privée !"
+      "value": "La loi est de votre côté"
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "Supprimez votre compte ou accédez aux données personnelles que les organisations possèdent sur vous en utilisant ce service gratuit."
+      "value": "Supprimez votre compte ou obtenez une copie de vos données personnelles auprès de n’importe quelle organisation. Gratuit, par une association à but non lucratif."
     }
   ],
   "nav.about": [
@@ -1465,12 +1492,6 @@
     {
       "type": 0,
       "value": "Contribuer"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "Courtiers en données"
     }
   ],
   "nav.donate": [
@@ -1536,7 +1557,7 @@
   "org.descriptionExistingOrg": [
     {
       "type": 0,
-      "value": "Demandez la suppression de votre compte ou une copie de vos données personnelles à partir de "
+      "value": "Envoyez à "
     },
     {
       "type": 1,
@@ -1544,7 +1565,7 @@
     },
     {
       "type": 0,
-      "value": " rapidement et facilement."
+      "value": " une demande juridiquement contraignante pour supprimer votre compte ou vous envoyer une copie de vos données. Gratuit, par une association à but non lucratif."
     }
   ],
   "org.titleExistingOrg": [
@@ -1586,7 +1607,7 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "Envoyer une demande de suppression de données ou d'accès."
+      "value": "Envoyez une demande de suppression ou d’accès à n’importe quelle organisation."
     }
   ],
   "orgHero.subTitle2": [
@@ -1600,13 +1621,13 @@
     },
     {
       "type": 0,
-      "value": " une demande de suppression ou d'accès à vos données grâce à ce service gratuit et indépendant."
+      "value": " une demande juridiquement contraignante depuis votre propre messagerie. Gratuit, indépendant et géré par une association à but non lucratif."
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "Obtenez des organisations qu'elles suppriment vos données personnelles ou vous en envoient une copie grâce à ce service gratuit et indépendant."
+      "value": "Ajoutez ci-dessous les coordonnées de l’organisation et nous rédigeons la demande. Gratuit, indépendant et géré par une association à but non lucratif."
     }
   ],
   "orgHero.title": [
@@ -1626,7 +1647,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "Choisissez un type de demande et indiquez votre nom."
+      "value": "Choisissez la suppression ou une copie de vos données, et indiquez votre nom."
     }
   ],
   "orgSteps.fillTitle": [
@@ -1638,7 +1659,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "Activez l'assistance de suivi intelligente et nous vous enverrons un courriel lorsqu'il sera temps d'envoyer un rappel ou une plainte à l'agence de protection des données."
+      "value": "Activez le Suivi intelligent et nous vous écrivons quand il est temps d’envoyer un rappel ou de porter plainte auprès de l’autorité de protection des données."
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1662,7 +1683,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "Pour vous assurer que l'organisation répond à votre demande, nous vous enverrons un courriel dès qu'il sera temps de prendre des mesures supplémentaires. Vous aurez le choix d'envoyer un courriel de rappel à l'organisation ou de passer à l'agence locale de protection des données."
+      "value": "Nous vous écrivons quand il est temps d’agir. Vous choisissez ensuite d’envoyer un rappel ou de porter plainte auprès de l’autorité de protection des données."
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1670,7 +1691,7 @@
       "children": [
         {
           "type": 0,
-          "value": "En sélectionnant cette option, vous acceptez que nous traitions et stockions les informations personnelles suivantes : votre adresse e-mail, votre nom et le texte de vos e-mails de demande. Toutes les informations personnelles relatives à cette demande seront automatiquement supprimées de nos systèmes dans un délai de 120 jours, sauf indication contraire de votre part et vous avez toujours le choix de faire supprimer ces données immédiatement. Nous collectons ces informations automatiquement en ajoutant une adresse e-mail spéciale au champ Copie Carbonne (CC) de l'e-mail de demande."
+          "value": "Si vous répondez oui, vous acceptez que nous conservions votre adresse courriel, votre nom et le texte de vos courriels de demande. Nous les recevons parce que le courriel de demande est copié (CC) à une adresse spéciale qui nous appartient. Nous supprimons tout dans un délai de 120 jours, sauf avis contraire de votre part, et vous pouvez tout supprimer vous-même à tout moment."
         }
       ],
       "type": 8,
@@ -1680,19 +1701,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "Activer l'assistance de suivi intelligente"
+      "value": "Activer le Suivi intelligent ?"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "Fournissez éventuellement toute information supplémentaire qui aidera l'organisation à localiser vos données dans ses systèmes d'information, telles que le nom d'utilisateur, l'identifiant client ou le numéro de compte. "
+      "value": "Un nom d’utilisateur, un numéro de client ou un numéro de compte aide l’organisation à retrouver vos données. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Veuillez ne pas fournir votre mot de passe ou toute information personnelle que l'organisation ne possède pas déjà."
+          "value": "Ne donnez jamais votre mot de passe, ni rien que l’organisation ne sache déjà sur vous."
         }
       ],
       "type": 8,
@@ -1702,13 +1723,13 @@
   "personalInfoForm.NoFollowUpLabel": [
     {
       "type": 0,
-      "value": "Non, je peux me débrouiller seul"
+      "value": "Non, je m’en occupe moi-même"
     }
   ],
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "Oui, envoyez-moi des instructions de suivi par courriel"
+      "value": "Oui, écrivez-moi quand il sera temps d’agir"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1720,25 +1741,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "Veuillez saisir le nom de domaine de l'organisation (exemple : google.co.uk ou facebook.com)."
+      "value": "L’adresse uniquement, par exemple facebook.com."
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "Domaine de l'organisation"
+      "value": "Site web de l’organisation"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "Adresse e-mail de l'organisation"
+      "value": "Courriel de l’organisation pour la vie privée"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "Veuillez saisir le nom de l'organisme que vous souhaitez contacter."
+      "value": "L’organisation que vous voulez contacter."
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1750,7 +1771,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "Veuillez saisir l'adresse e-mail de la personne ou du service responsable du traitement des demandes GDPR / CCPA / confidentialité / juridiques. Vous pouvez généralement trouver ces informations sur le site Web de l'organisation sous la politique de confidentialité, les termes et conditions ou la page Contactez-nous."
+      "value": "L’adresse qui traite les demandes liées à la vie privée ou juridiques. Elle figure généralement dans la politique de confidentialité de l’organisation ou sur sa page de contact."
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1762,19 +1783,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "Remplissez le formulaire pour créer un e-mail de demande que vous pouvez ensuite consulter et envoyer."
+      "value": "Remplissez le formulaire. Vous relisez le courriel avant tout envoi."
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "Informations d'identification supplémentaires (facultatif)"
+      "value": "Autres informations qui vous identifient (facultatif)"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "Celui-ci sera utilisé par l'organisation pour vous identifier."
+      "value": "L’organisation s’en sert pour retrouver votre compte."
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1786,13 +1807,13 @@
   "personalInfoForm.regulationType": [
     {
       "type": 0,
-      "value": "Réglementation"
+      "value": "Loi"
     }
   ],
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "Choisissez la réglementation en fonction de votre lieu de résidence, à moins que vous ayez une raison spécifique de choisir autrement."
+      "value": "Choisissez celle du lieu où vous vivez, sauf si vous avez une raison d’en utiliser une autre."
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1804,7 +1825,7 @@
   "personalInfoForm.sendButton": [
     {
       "type": 0,
-      "value": "Vérifier et envoyer"
+      "value": "Relire et envoyer"
     }
   ],
   "personalInfoForm.sendHint": [
@@ -1836,19 +1857,19 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "Veuillez saisir uniquement un domaine, par exemple example.com"
+      "value": "Saisissez uniquement l’adresse du site, par exemple example.com"
     }
   ],
   "personalInfoForm.validEmail": [
     {
       "type": 0,
-      "value": "Veuillez entrer une adresse e-mail valide."
+      "value": "Saisissez une adresse courriel valide."
     }
   ],
   "pressIntro.title": [
     {
       "type": 0,
-      "value": "En vedette sur"
+      "value": "Ils parlent de nous"
     }
   ],
   "privacy.additionalPersonalData": [
@@ -2082,7 +2103,7 @@
   "request.description": [
     {
       "type": 0,
-      "value": "Voir les détails sur une demande de "
+      "value": "L’état d’une demande "
     },
     {
       "type": 1,
@@ -2090,19 +2111,19 @@
     },
     {
       "type": 0,
-      "value": " soumise avec ce service gratuit."
+      "value": " envoyée avec YourDigitalRights.org."
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "Date de la demande d'email :"
+      "value": "Demande envoyée"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "Date de l'escalade :"
+      "value": "Plainte envoyée"
     }
   ],
   "request.details.header": [
@@ -2114,85 +2135,97 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "Cacher l'email d'escalade"
+      "value": "Masquer le courriel de plainte"
     }
   ],
   "request.details.hide.reminder": [
     {
       "type": 0,
-      "value": "Masquer l'e-mail de rappel"
+      "value": "Masquer le courriel de rappel"
     }
   ],
   "request.details.hide.request": [
     {
       "type": 0,
-      "value": "Cacher l'e-mail de la demande"
+      "value": "Masquer le courriel de demande"
     }
   ],
   "request.details.name": [
     {
       "type": 0,
-      "value": "Demandé par :"
+      "value": "Demandeur"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "Les détails de la demande ne sont pas disponibles pour le moment, veuillez actualiser la page une fois que vous avez envoyé l'email."
+      "value": "Rien à afficher pour l’instant. Envoyez le courriel de demande, puis actualisez cette page."
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "Destinataire :"
+      "value": "Envoyée à"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "Règlement :"
+      "value": "Loi"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "Date de rappel de l'email :"
+      "value": "Rappel envoyé"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "Adresse e-mail du destinataire :"
+      "value": "Envoyée à (courriel)"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "Voir l'email d'escalade"
+      "value": "Afficher le courriel de plainte"
     }
   ],
   "request.details.show.reminder": [
     {
       "type": 0,
-      "value": "Voir l'e-mail de rappel"
+      "value": "Afficher le courriel de rappel"
     }
   ],
   "request.details.show.request": [
     {
       "type": 0,
-      "value": "Voir l'e-mail de demande"
+      "value": "Afficher le courriel de demande"
     }
   ],
   "request.details.type": [
     {
       "type": 0,
-      "value": "Type de requête :"
+      "value": "Type de demande"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "Accès"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "Suppression"
     }
   ],
   "request.hero.declined": [
     {
       "type": 0,
-      "value": "Refusé"
+      "value": "Refusée"
     }
   ],
   "request.hero.declinedRequest": [
@@ -2212,19 +2245,19 @@
     },
     {
       "type": 0,
-      "value": " n'a pas encore répondu."
+      "value": " n’a pas encore répondu."
     }
   ],
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "Domaine :"
+      "value": "Organisation"
     }
   ],
   "request.hero.handledPartially": [
     {
       "type": 0,
-      "value": "Manipulé partiellement"
+      "value": "Partiellement respectée"
     }
   ],
   "request.hero.handledRequest": [
@@ -2234,27 +2267,29 @@
     },
     {
       "type": 0,
-      "value": " a traité votre demande avec succès."
+      "value": " a fait ce que vous demandiez."
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "Manipulé avec succès"
+      "value": "Respectée"
     }
   ],
-  "request.hero.header": [
+  "request.hero.headerAccess": [
     {
       "type": 0,
-      "value": "Vos données "
+      "value": "Votre demande d’accès à "
     },
     {
       "type": 1,
-      "value": "requestType"
-    },
+      "value": "companyName"
+    }
+  ],
+  "request.hero.headerDeletion": [
     {
       "type": 0,
-      "value": " demandent à "
+      "value": "Votre demande de suppression à "
     },
     {
       "type": 1,
@@ -2274,7 +2309,7 @@
     },
     {
       "type": 0,
-      "value": " a partiellement traité votre demande."
+      "value": " a fait une partie de ce que vous demandiez."
     }
   ],
   "request.hero.reference": [
@@ -2286,25 +2321,39 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "Référence :"
+      "value": "Référence"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "veuillez envoyer le courriel de la demande, puis actualiser cette page."
+      "value": "Pas encore envoyée. Envoyez le courriel de demande, puis actualisez cette page."
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "Statut de la requête :"
+      "value": "Statut"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 0,
+      "value": "Qu’a fait "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": " ?"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "Il y a certaines circonstances exceptionnelles lorsqu'une organisation est légalement autorisée à refuser de se conformer à votre demande."
+      "value": "La loi permet à une organisation de refuser dans quelques cas."
     }
   ],
   "request.next.declineAPPI": [
@@ -5160,7 +5209,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "Recommandation : faites remonter votre demande à votre "
+      "value": "Nous vous recommandons de porter plainte auprès de l’autorité de protection des données : "
     },
     {
       "type": 1,
@@ -5182,7 +5231,7 @@
   "request.next.escalateToAuthorityPartial": [
     {
       "type": 0,
-      "value": "Recommandation : si vous pensez que "
+      "value": "Si vous pensez que "
     },
     {
       "type": 1,
@@ -5190,7 +5239,7 @@
     },
     {
       "type": 0,
-      "value": " aurait dû répondre entièrement à votre demande, nous vous recommandons de faire remonter votre demande au "
+      "value": " aurait dû faire tout ce que vous demandiez, nous vous recommandons de porter plainte auprès de l’autorité de protection des données : "
     },
     {
       "type": 1,
@@ -5212,7 +5261,7 @@
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "Vous avez transmis votre demande au "
+      "value": "Votre plainte a été déposée auprès de "
     },
     {
       "type": 1,
@@ -5228,13 +5277,13 @@
     },
     {
       "type": 0,
-      "value": "), veuillez continuer à communiquer directement avec eux. Nous ne pouvons rien faire d'autre pour vous aider."
+      "value": "). Vous traitez désormais directement avec cette autorité. Nous ne pouvons pas aller plus loin."
     }
   ],
   "request.next.esclateButton": [
     {
       "type": 0,
-      "value": "Escalade vers le "
+      "value": "Porter plainte auprès de "
     },
     {
       "type": 1,
@@ -5244,13 +5293,13 @@
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "En savoir plus sur ces exceptions"
+      "value": "En savoir plus sur ces cas"
     }
   ],
   "request.next.organizationsHaveXDays": [
     {
       "type": 0,
-      "value": "Selon les organisations "
+      "value": "Selon "
     },
     {
       "type": 1,
@@ -5258,7 +5307,7 @@
     },
     {
       "type": 0,
-      "value": " ont "
+      "value": ", les organisations ont "
     },
     {
       "type": 1,
@@ -5266,43 +5315,43 @@
     },
     {
       "type": 0,
-      "value": " jours pour répondre à votre demande."
+      "value": " jours pour répondre."
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "Envoyer un e-mail de rappel à l'organisation"
+      "value": "Envoyer un rappel"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "Veuillez sélectionner parmi les options suivantes :"
+      "value": "Vos options :"
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "Si vous souhaitez prendre des mesures supplémentaires, veuillez sélectionner parmi les options suivantes :"
+      "value": "Si vous voulez aller plus loin :"
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "Si vous ne souhaitez pas attendre, veuillez sélectionner parmi les options suivantes :"
+      "value": "Si vous préférez ne pas attendre :"
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "Recommandation : envoyer un courriel de rappel à l'organisation."
+      "value": "Nous vous recommandons d’envoyer un rappel. Le délai est dépassé."
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "Recommandation : attendez que "
+      "value": "Nous vous recommandons d’attendre. L’organisation a encore du temps pour répondre dans ses "
     },
     {
       "type": 1,
@@ -5310,13 +5359,13 @@
     },
     {
       "type": 0,
-      "value": " jours se soient écoulés pour donner à l'entreprise le temps de traiter votre demande."
+      "value": " jours."
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "Recommandation : attendez que "
+      "value": "Nous vous recommandons d’attendre. Laissez à l’organisation jusqu’à "
     },
     {
       "type": 1,
@@ -5324,33 +5373,29 @@
     },
     {
       "type": 0,
-      "value": " jours se soient écoulés depuis la date à laquelle la demande a été envoyée pour donner à l'organisation le temps de préocesser votre demande. suivez votre e-mail de rappel."
+      "value": " jours après votre demande initiale pour donner suite à votre rappel."
     }
   ],
   "request.next.whatsNext": [
     {
       "type": 0,
-      "value": "Quoi de neuf"
+      "value": "Que faire ensuite"
     }
   ],
   "request.success": [
-    {
-      "type": 0,
-      "value": "Félicitations, "
-    },
     {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " a répondu à votre demande. Vos données personnelles seront automatiquement supprimées du site internet dans un délai de 120 à compter de la date de votre demande initiale. De plus, vous pouvez "
+      "value": " a fait ce que vous demandiez. Nous supprimons les données que nous détenons sur cette demande dans les 120 jours suivant son envoi. Vous pouvez aussi "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "supprimer vos données personnels maintenant"
+          "value": "les supprimer dès maintenant"
         }
       ],
       "type": 8,
@@ -5364,7 +5409,7 @@
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "Remonter votre demande"
+      "value": "Porter plainte auprès de l’autorité de protection des données"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5388,13 +5433,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "Le calendrier de votre demande"
+      "value": "Chronologie"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "Escalade envoyée"
+      "value": "Plainte envoyée"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5611,7 +5656,7 @@
   "request.title": [
     {
       "type": 0,
-      "value": "Détails de votre demande "
+      "value": "Votre demande "
     },
     {
       "type": 1,
@@ -5621,59 +5666,51 @@
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "Détails supplémentaires"
+      "value": "Ce qui s’est mal passé"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "Veuillez expliquer pourquoi vous n'êtes pas satisfait de la façon dont l'organisation a traité votre demande"
+      "value": "Expliquez pourquoi vous n’êtes pas satisfait de la façon dont l’organisation a traité votre demande."
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "Ouvrir la forme d'escalade"
+      "value": "Ouvrir le formulaire de plainte"
     }
   ],
   "requestEscalation.formDisclamer": [
-    {
-      "type": 0,
-      "value": "Afin d'escalader votre demande, vous devrez remplir un formulaire sur le site web "
-    },
     {
       "type": 1,
       "value": "authority"
     },
     {
       "type": 0,
-      "value": " . Cliquez sur le bouton ci-dessous pour ouvrir le formulaire dans un nouvel onglet."
+      "value": " reçoit les plaintes via un formulaire sur son site web. Le bouton l’ouvre dans un nouvel onglet."
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "Localisation"
+      "value": "Où vous vivez"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "Veuillez sélectionner votre lieu de résidence"
+      "value": "Sélectionnez où vous vivez"
     }
   ],
   "requestEscalation.phoneDisclamer": [
-    {
-      "type": 0,
-      "value": "Afin d'escalader votre demande, veuillez appeler le "
-    },
     {
       "type": 1,
       "value": "authority"
     },
     {
       "type": 0,
-      "value": " le "
+      "value": " reçoit les plaintes par téléphone. Appelez le "
     },
     {
       "type": 1,
@@ -5687,7 +5724,7 @@
   "requestEscalation.submit": [
     {
       "type": 0,
-      "value": "Personnaliser et envoyer"
+      "value": "Relire et envoyer"
     }
   ],
   "search.companyPlaceholder": [
@@ -5699,13 +5736,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "Vous ne trouvez pas d'organisation ?"
+      "value": "Introuvable ?"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "Cliquez ici pour en ajouter un"
+      "value": "Ajoutez vous-même l’organisation"
     }
   ],
   "sendEmailButton.choose": [
@@ -5717,25 +5754,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "Copier le texte du courriel dans le presse-papiers"
+      "value": "Copier le texte du courriel"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "Ouvrir dans votre application de messagerie par défaut"
+      "value": "Votre application de messagerie"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "Ouvrir dans Gmail"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "Ouvrir dans Yahoo Mail"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -5872,43 +5909,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "Restez en avance sur les menaces en ligne et prenez le contrôle de vos données personnelles avec les alertes de confidentialité! Notre lettre d'information fournit les conseils les plus récents d'experts, conseils et astuces pour protéger votre vie privée dans le monde numérique. Abonnez-vous dès maintenant pour rester informé et capable d'agir !"
+      "value": "Notre newsletter sur la protection de vos données personnelles : des conseils pratiques, et quoi faire quand quelque chose change."
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "Abonnez-vous aux alertes de confidentialité !"
+      "value": "Recevez les alertes de confidentialité"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "a été copié(e) dans le presse-papiers, il vous suffit de le coller dans le courriel, de le relire et de cliquer sur Envoyer."
+      "value": "Votre demande d’accès est copiée. Collez-la dans un nouveau courriel, relisez-la et appuyez sur Envoyer."
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "dans un courriel devrait être ouverte dans votre application de messagerie, il ne vous reste plus qu'à vérifier et à cliquer sur Envoyer."
+      "value": "Votre demande de suppression est copiée. Collez-la dans un nouveau courriel, relisez-la et appuyez sur Envoyer."
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "Merci"
+      "value": "Votre demande est prête à être envoyée."
     }
   ],
   "thankyou.donation": [
     {
       "type": 0,
-      "value": "Aidez-nous à maintenir ce service gratuitement par "
+      "value": "Merci d’utiliser YourDigitalRights.org. Le service est gratuit grâce aux dons. S’il vous a aidé, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "faisant un don"
+          "value": "faites un don"
         }
       ],
       "type": 8,
@@ -5916,7 +5953,19 @@
     },
     {
       "type": 0,
-      "value": " pour nous aider à assurer notre stabilité financière à long terme et notre indépendance."
+      "value": "."
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "Votre demande d’accès s’est ouverte dans votre application de messagerie. Relisez-la et appuyez sur Envoyer. Rien n’est encore parti."
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "Votre demande de suppression s’est ouverte dans votre application de messagerie. Relisez-la et appuyez sur Envoyer. Rien n’est encore parti."
     }
   ],
   "thankyou.findCompany": [
@@ -5928,39 +5977,70 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "Les organisations un délai de "
+      "value": "L’organisation a "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "many": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " de jours"
+                }
+              ]
+            },
+            "one": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " jour"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " jours"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " à respecter, et peuvent demander des informations supplémentaires afin de vérifier votre identité."
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "Une demande d'accès"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "Une demande de suppression"
+      "value": " pour s’y conformer. Elle peut d’abord vous demander de confirmer votre identité."
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "Merci"
+      "value": "Votre demande est prête"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "Merci !"
+      "value": "Une dernière étape : appuyez sur Envoyer"
     }
   ]
 }

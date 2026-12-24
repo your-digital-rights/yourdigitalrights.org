@@ -231,52 +231,10 @@
       "value": "Dorim să mulțumim următoarelor organizații pentru că ne susțin efortul open-source, oferindu-ne serviciile lor gratuit sau cu reducere:"
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410.000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "Cereri de date trimise organizațiilor din întreaga lume"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1.800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "Plângeri depuse la autoritățile de reglementare"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41.000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "Companii în baza noastră de date"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1.000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "Brokeri de date monitorizați prin DataBrokersWatch.org"
     }
   ],
   "about.supportText": [
@@ -342,37 +300,37 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "E-mail:"
+      "value": "Email pentru confidențialitate"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "Fondată:"
+      "value": "Fondare"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "Sediul central:"
+      "value": "Sediu central"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "Industrie:"
+      "value": "Domeniu"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
       "type": 0,
-      "value": "Vizualizați "
+      "value": "Citiți "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Politica de confidențialitate"
+          "value": "politica de confidențialitate"
         }
       ],
       "type": 8,
@@ -390,13 +348,13 @@
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "Specializări ale companiei:"
+      "value": "Specializări"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "Tipul companiei:"
+      "value": "Tip"
     }
   ],
   "contribute.creadit": [
@@ -550,25 +508,25 @@
   "deletePII.deleteAllPII": [
     {
       "type": 0,
-      "value": "Toate cererile"
+      "value": "Toate cererile mele"
     }
   ],
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "Această cerere"
+      "value": "Doar această cerere"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "Am șters cu succes datele personale asociate tuturor solicitărilor dvs."
+      "value": "Gata. Am șters datele pe care le aveam despre toate cererile dvs."
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "Am șters cu succes datele personale asociate acestei solicitări."
+      "value": "Gata. Am șters datele pe care le aveam despre această cerere."
     }
   ],
   "deletePII.heading": [
@@ -580,7 +538,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "Datele dvs. personale vor fi șterse automat la 120 de zile după ce a fost făcută o cerere, însă puteți alege să vă ștergeți datele chiar acum. Doriți să ștergeți datele asociate acestei cereri (ref: "
+      "value": "Ștergem datele unei cereri la 120 de zile după ce o trimiteți. Le puteți șterge și acum. Ștergeți datele doar pentru această cerere ("
     },
     {
       "type": 1,
@@ -588,7 +546,7 @@
     },
     {
       "type": 0,
-      "value": ") sau tuturor cererilor dvs.?"
+      "value": ") sau pentru toate cererile dvs.?"
     }
   ],
   "deletemydata.description": [
@@ -854,25 +812,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "YourDigitalRights.org este un serviciu gratuit care vă ajută să recăpătați controlul asupra confidențialității online, facilitând solicitarea către organizații pentru a șterge sau pentru a vă furniza o copie a informațiilor personale pe care le dețin despre dvs. Facem acest lucru prin automatizarea procesului descris în puternicele legi de protecție a datelor care vă oferă dreptul de a vă șterge sau accesa datele. Pe lângă trimiterea cererilor către organizații, vă putem ajuta să vă asigurați că cererile sunt rezolvate în favoarea dvs."
+      "value": "Un serviciu gratuit prin care organizațiile vă șterg datele personale sau vă trimit o copie a lor. Legile privind protecția datelor vă oferă ambele drepturi. Noi scriem cererea pentru dvs. și vă putem ajuta să o urmăriți dacă organizația nu o respectă."
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "Vă rugăm să înțelegeți că nu putem oferi asistență personală cu privire la cereri de date specifice sau la experiența dvs. cu o anumită organizație. Știm că, în unele cazuri, organizațiile pot fi destul de frustrante, dar, din păcate, nu putem ajuta și nu vom răspunde la astfel de emailuri."
+      "value": "Nu vă putem ajuta cu cereri individuale sau cu o anumită organizație și nu răspundem la aceste emailuri."
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "Pentru toate celelalte solicitări, vă rugăm să ne contactați prin "
+      "value": "Pentru orice altceva, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "email"
+          "value": "scrieți-ne"
         }
       ],
       "type": 8,
@@ -886,19 +844,15 @@
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "Da, vă rugăm!"
+      "value": "Da."
     }
   ],
   "faq.body.contribute.2": [
     {
-      "type": 0,
-      "value": "Ne bazăm pe "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "donații"
+          "value": "Donațiile"
         }
       ],
       "type": 8,
@@ -906,19 +860,19 @@
     },
     {
       "type": 0,
-      "value": " pentru a ne asigura stabilitatea financiară pe termen lung și independența. Puteți face o contribuție aici."
+      "value": " mențin serviciul gratuit și independent."
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "Vă rugăm să consultați informațiile de pe "
+      "value": "Dacă doriți să raportați o eroare, să ajutați la dezvoltarea serviciului sau să îl folosiți pentru cercetare, vedeți "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "această pagină"
+          "value": "pagina Contribuie"
         }
       ],
       "type": 8,
@@ -926,43 +880,43 @@
     },
     {
       "type": 0,
-      "value": " dacă doriți să raportați o eroare, să contribuiți la dezvoltare sau să efectuați cercetare."
+      "value": "."
     }
   ],
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "Legile privind protecția datelor protejează persoanele în ceea ce privește prelucrarea informațiilor lor personale de către organizații. Ele definesc responsabilitățile organizațiilor atunci când procesează informații personale și acordă indivizilor anumite drepturi în relație cu datele lor. Multe țări au legi privind protecția datelor; unele merg mai departe în ceea ce privește nivelul de protecție oferit."
+      "value": "Legi care stabilesc cum își tratează organizațiile datele dvs. personale și vă dau drepturi asupra lor, cum ar fi dreptul de a le șterge sau de a primi o copie. Multe țări au o astfel de lege. Unele vă protejează mai mult decât altele."
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "Legile privind protecția datelor prevăd diverse mecanisme de escaladare pentru astfel de situații, inclusiv posibilitatea de a depune o plângere împotriva organizației la o agenție guvernamentală de reglementare sau de a acționa organizația în instanță (denumit drept privat de acțiune)."
+      "value": "Puteți depune o plângere la autoritatea de protecție a datelor și, în unele locuri, puteți da organizația în judecată."
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "Dacă vi se pare complicat, nu vă faceți griji; vă putem ajuta. Când trimiteți o cerere de date prin acest serviciu, activați opțiunea \"Asistență inteligentă de urmărire\" pentru a primi sfaturi personalizate cu privire la ce trebuie făcut în cazul în care o organizație nu v-a îndeplinit cererea. Vă vom ajuta să comunicați cu organizația și, dacă este necesar, să escaladăm la agenția guvernamentală de reglementare."
+      "value": "Vă putem ajuta cu prima variantă. Activați Urmărirea inteligentă când trimiteți cererea. Vă scriem când este momentul să trimiteți o reamintire sau să depuneți o plângere și vă ajutăm să o depuneți."
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "După ce selectați o organizație și completați un formular scurt, vom genera un email de cerere adresat organizației alese. Emailul se va deschide în aplicația dvs. de email pentru a-l revizui și trimite. Opțional, putem reveni la dvs. la scurt timp după ce a fost trimisă o cerere pentru a ne asigura că cererea este rezolvată în favoarea dvs. Acest lucru poate include trimiterea de emailuri de reamintire către organizație sau escaladarea la agenția guvernamentală de reglementare."
+      "value": "Alegeți o organizație și completați un formular scurt. Scriem un email de cerere adresat acelei organizații, care se deschide în aplicația dvs. de email pentru a-l verifica și a-l trimite. Dacă activați Urmărirea inteligentă, vă scriem când este momentul să trimiteți o reamintire sau să depuneți o plângere la autoritatea de protecție a datelor."
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "Ne-am dori să sprijinim toate legile privind protecția datelor care acordă persoanelor dreptul de a-și accesa și șterge informațiile personale. Vă rugăm să ne "
+      "value": "Ne dorim să includem toate legile care dau dreptul de a șterge datele sau de a primi o copie a lor. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "contactați"
+          "value": "Contactați-ne"
         }
       ],
       "type": 8,
@@ -970,55 +924,51 @@
     },
     {
       "type": 0,
-      "value": " dacă doriți să adăugăm suport pentru un anumit regulament."
+      "value": " ca să cereți una."
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "Legile privind protecția datelor permit organizațiilor să refuze ștergerea informațiilor dvs. personale în anumite circumstanțe excepționale. Iată câteva exemple generale, dar ar trebui să citiți reglementarea specifică care vi se aplică pentru detalii:"
+      "value": "Uneori. Legile permit unei organizații să refuze o cerere de ștergere în câteva cazuri. Verificați legea care se aplică în cazul dvs. Exemple frecvente:"
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "Când organizația este obligată prin lege să păstreze datele dvs. (de exemplu, instituțiile financiare trebuie să păstreze evidența tranzacțiilor dvs. pentru a respecta reglementările împotriva spălării banilor)"
+      "value": "Legea o obligă să păstreze datele, cum sunt evidențele tranzacțiilor unei bănci."
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "Când păstrarea datelor dvs. este necesară din motive ce țin de libertatea de exprimare și de informare (acest lucru include jurnalismul și scopuri academice, artistice și literare)"
+      "value": "Libertatea de exprimare și de informare, inclusiv jurnalismul, cercetarea, arta și literatura."
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "Când păstrarea datelor dvs. este necesară din motive de sănătate publică"
+      "value": "Sănătatea publică."
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "Când păstrarea datelor dvs. este necesară pentru stabilirea, exercitarea sau apărarea unor pretenții legale"
+      "value": "O acțiune în justiție pentru care are nevoie de date."
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "Când ștergerea datelor dvs. ar prejudicia cercetarea științifică sau istorică ori arhivarea în interes public"
+      "value": "Cercetarea sau arhivarea în interes public, care ar fi afectate de ștergere."
     }
   ],
   "faq.body.regulations.1": [
     {
-      "type": 0,
-      "value": "Vă rugăm să ne "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "contactați"
+          "value": "Contactați-ne"
         }
       ],
       "type": 8,
@@ -1026,7 +976,50 @@
     },
     {
       "type": 0,
-      "value": " dacă doriți să ne ajutați să implementăm suport pentru reglementări suplimentare."
+      "value": " dacă doriți să ajutați la adăugarea unei alte legi."
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "few": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " zile"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " zi"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " de zile"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
@@ -1038,33 +1031,37 @@
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "Nume complet"
+      "value": "Lege"
     }
   ],
   "faq.body.regulations.short-name": [
     {
       "type": 0,
-      "value": "Abreviere"
+      "value": "Nume scurt"
     }
   ],
   "faq.body.regulations.timelimit": [
     {
       "type": 0,
-      "value": "Timp de răspuns"
+      "value": "Termen de răspuns"
     }
   ],
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "Acceptăm două tipuri de solicitări:"
+      "value": "Două lucruri:"
     }
   ],
   "faq.body.requests.1.1": [
     {
+      "type": 0,
+      "value": "O "
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "Cererile de ștergere a datelor"
+          "value": "cerere de ștergere"
         }
       ],
       "type": 8,
@@ -1072,15 +1069,19 @@
     },
     {
       "type": 0,
-      "value": " (cunoscute și ca cereri de ștergere sau dreptul de a fi uitat) vă permit să solicitați unei organizații să vă șteargă informațiile personale."
+      "value": " (numită și cerere de ștergere a datelor sau dreptul de a fi uitat) cere unei organizații să vă șteargă datele personale."
     }
   ],
   "faq.body.requests.1.2": [
     {
+      "type": 0,
+      "value": "O "
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "Cererile de acces"
+          "value": "cerere de acces"
         }
       ],
       "type": 8,
@@ -1088,14 +1089,10 @@
     },
     {
       "type": 0,
-      "value": " (cunoscute și ca Cereri de acces la date sau SAR) vă permit să solicitați unei organizații să vă furnizeze o copie a informațiilor dvs. personale."
+      "value": " cere unei organizații o copie a datelor dvs. personale."
     }
   ],
   "faq.body.trust.1": [
-    {
-      "type": 0,
-      "value": "Suntem o organizație nonprofit înregistrată, numită "
-    },
     {
       "children": [
         {
@@ -1108,7 +1105,7 @@
     },
     {
       "type": 0,
-      "value": ". Credem în transparență, iar prin urmare, codul sursă al acestui serviciu este "
+      "value": ", o organizație nonprofit înregistrată. Codul este "
     },
     {
       "children": [
@@ -1122,19 +1119,19 @@
     },
     {
       "type": 0,
-      "value": ". Până în octombrie 2022, am ajutat persoane să trimită peste 100.000 de cereri către diferite organizații"
+      "value": ", așa că oricine poate verifica ce face. Cu serviciul au fost trimise peste 410.000 de cereri."
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "Suntem independenți, nu vă vindem informațiile personale, nu suntem afiliați cu nicio organizație căreia vă ajutăm să trimiteți cereri de date. De asemenea, nu furnizăm niciun serviciu acestor organizații. În cele din urmă, suntem finanțați prin "
+      "value": "Suntem independenți: nu avem legături cu organizațiile pe care le contactați, nu le vindem nimic și nu vindem niciodată date personale. Suntem finanțați din "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "donațiile"
+          "value": "donații"
         }
       ],
       "type": 8,
@@ -1142,13 +1139,13 @@
     },
     {
       "type": 0,
-      "value": " dumneavoastră."
+      "value": "."
     }
   ],
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "Am conceput acest serviciu astfel încât, în mod implicit, nu necesită colectarea niciunei informații personale. Atunci când anumite funcționalități opționale vă solicită să furnizați informații personale, noi ștergem aceste date după 120 de zile. Vă rugăm să consultați "
+      "value": "Implicit, serviciul nu colectează date personale. Dacă activați Urmărirea inteligentă, păstrăm ce este necesar pentru ea și ștergem totul după 120 de zile. Citiți "
     },
     {
       "children": [
@@ -1162,25 +1159,25 @@
     },
     {
       "type": 0,
-      "value": " pentru detalii."
+      "value": "."
     }
   ],
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "Legile privind protecția datelor solicită organizațiilor să verifice identitatea persoanei care trimite o cerere pentru a preveni frauda. Majoritatea legilor prevăd, de asemenea, că metoda de verificare trebuie să fie proporțională cu natura datelor implicate. De exemplu, dacă solicitați o copie a istoricului dvs. de mesaje de la un forum tipic de internet, o verificare simplă că dețineți adresa de e-mail asociată contului ar trebui să fie suficientă. Pe de altă parte, dacă solicitați istoricul tranzacțiilor de la o instituție financiară, aceasta este îndreptățită să vă ceară informații suplimentare, cum ar fi un act de identitate cu fotografie și o dovadă de adresă."
+      "value": "Da. Organizațiile trebuie să verifice că cererea vine într-adevăr de la dvs. Majoritatea legilor spun că verificarea trebuie să fie pe măsura datelor: pentru un cont de forum ar trebui să fie suficient să vă confirmați adresa de email, în timp ce o bancă poate cere pe bună dreptate o copie a unui act de identitate cu fotografie."
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "În majoritatea cazurilor, o verificare simplă că dețineți adresa de e-mail asociată contului ar trebui să fie suficientă. Când utilizați acest serviciu pentru a trimite o cerere, un e-mail este trimis din aplicația dvs. de e-mail, oferind această verificare de bază."
+      "value": "Cererea dvs. pleacă din propriul email, ceea ce oferă deja această dovadă de bază."
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "Pentru a vă proteja și mai bine informațiile personale, cererile pe care le generăm în numele dvs. interzic în mod explicit organizațiilor să folosească informațiile personale incluse în cerere în orice alt scop decât soluționarea cererii."
+      "value": "Cererea pe care o scriem interzice, de asemenea, organizației să folosească ce îi trimiteți în alt scop decât tratarea cererii."
     }
   ],
   "faq.heading.YDR": [
@@ -1192,13 +1189,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "Am o altă întrebare, cum pot să vă contactez?"
+      "value": "Cum vă contactez?"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "Acest serviciu este fantastic. Pot să ajut?"
+      "value": "Pot ajuta?"
     }
   ],
   "faq.heading.data-protection": [
@@ -1210,7 +1207,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "Ce ar trebui să fac dacă o organizație nu respectă pe deplin cererea mea?"
+      "value": "Ce fac dacă organizația îmi ignoră sau îmi refuză cererea?"
     }
   ],
   "faq.heading.how": [
@@ -1234,31 +1231,31 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "Ce țări, state sau reglementări sunt acceptate?"
+      "value": "Ce legi susțineți?"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "Ce fel de cereri pot face folosind acest serviciu?"
+      "value": "Ce pot cere?"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "Cine administrează acest serviciu? Pot să am încredere în voi?"
+      "value": "Cine administrează serviciul și pot avea încredere în el?"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "O organizație mi-a cerut să furnizez informații personale suplimentare pentru a-mi verifica identitatea. Este acest lucru legal? Pot folosi aceste informații în alte scopuri?"
+      "value": "Organizația mi-a cerut să dovedesc cine sunt. Este permis?"
     }
   ],
   "faq.title": [
     {
       "type": 0,
-      "value": "Întrebări frecvente"
+      "value": "Întrebări și răspunsuri"
     }
   ],
   "footer.disclaimer": [
@@ -1322,7 +1319,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "Determinați organizațiile să vă șteargă contul sau să vă furnizeze o copie a informațiilor personale."
+      "value": "Ștergeți-vă contul sau obțineți o copie a datelor dvs. de la orice organizație."
     }
   ],
   "hero.heading": [
@@ -1334,19 +1331,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "Multe organizații colectează și vând datele dvs. personale, de multe ori fără consimțământul dvs. Folosiți acest serviciu gratuit pentru a le trimite o cerere de ștergere sau de acces la date. Începeți prin a căuta o organizație mai jos."
+      "value": "Gratuit și administrat de o organizație nonprofit. Căutați o organizație, completați un formular scurt și trimiteți din propriul email o cerere cu forță juridică."
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "plângeri depuse la autoritățile de protecție a datelor"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "legi privind protecția datelor susținute"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "organizații pe care le puteți contacta"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "cereri trimise către organizații"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "În cifre"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "utilizând asistentul nostru inteligent de urmărire pentru a vă asigura că organizația se conformează cererii dvs. și chiar vă ajută să vă escaladați cererea către autoritatea guvernamentală relevantă."
+      "value": "Activați Urmărirea inteligentă și vă scriem când este momentul să trimiteți o reamintire sau să depuneți o plângere la autoritatea de protecție a datelor."
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "Urmărire"
+      "value": "Urmăriți."
     }
   ],
   "howItWorks.imgAlt": [
@@ -1358,25 +1385,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "pentru o organizație folosind caseta de căutare din partea de sus a acestei pagini."
+      "value": "Găsiți organizația care vă deține datele."
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "Căutare"
+      "value": "Căutați."
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "organizației o cerere de a șterge sau de a furniza o copie a datelor dvs."
+      "value": "Completați un formular scurt. Scriem cererea legală, iar ea se deschide în propriul dvs. email, gata de trimis."
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "Trimiteți"
+      "value": "Trimiteți."
     }
   ],
   "howItWorks.title": [
@@ -1386,10 +1413,6 @@
     }
   ],
   "howItWorks.whyBody": [
-    {
-      "type": 0,
-      "value": "Suntem o organizație caritabilă înregistrată, numită "
-    },
     {
       "children": [
         {
@@ -1402,13 +1425,13 @@
     },
     {
       "type": 0,
-      "value": ". Am creat acest serviciu deoarece credem că confidențialitatea este importantă și că exercitarea dreptului la confidențialitate ar trebui să fie ușoară și gratuită. Nu colectăm sau vindem date personale. Serviciul este finanțat de către creatorii săi și cu ajutorul "
+      "value": ", o organizație nonprofit înregistrată. Serviciul este gratuit și open source și este finanțat din "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "donațiilor"
+          "value": "donații"
         }
       ],
       "type": 8,
@@ -1416,31 +1439,31 @@
     },
     {
       "type": 0,
-      "value": " dumneavoastră."
+      "value": ". Cererea dvs. pleacă din propriul email, așa că nu o vedem niciodată, decât dacă activați Urmărirea inteligentă."
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "De ce să ne aveți încredere?"
+      "value": "Cine administrează serviciul"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "Legile privind protecția datelor cer organizațiilor să vă șteargă datele sau să vă furnizeze o copie a datelor la cerere. Organizațiile au la dispoziție un timp scurt pentru a se conforma, în caz contrar riscă amenzi mari. Misiunea noastră este să vă facilităm exercitarea drepturilor legale."
+      "value": "Legile privind protecția datelor obligă organizațiile să vă șteargă datele sau să vă dea o copie a lor atunci când le cereți. Ele au un număr fix de zile ca să respecte cererea și pot fi amendate dacă nu o fac."
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "Aveți dreptul la confidențialitate!"
+      "value": "Legea este de partea dvs."
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "Ștergeți contul dvs. sau accesați datele personale pe care organizațiile le dețin despre dvs. folosind acest serviciu gratuit."
+      "value": "Ștergeți-vă contul sau obțineți o copie a datelor dvs. personale de la orice organizație. Gratuit, de la o organizație nonprofit."
     }
   ],
   "nav.about": [
@@ -1465,12 +1488,6 @@
     {
       "type": 0,
       "value": "Contribuiți"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "Brokeri de date"
     }
   ],
   "nav.donate": [
@@ -1536,7 +1553,7 @@
   "org.descriptionExistingOrg": [
     {
       "type": 0,
-      "value": "Solicitați ștergerea contului sau o copie a datelor dvs. personale de la "
+      "value": "Trimiteți către "
     },
     {
       "type": 1,
@@ -1544,7 +1561,7 @@
     },
     {
       "type": 0,
-      "value": ", rapid și ușor."
+      "value": " o cerere cu forță juridică pentru a vă șterge contul sau a vă trimite o copie a datelor. Gratuit, de la o organizație nonprofit."
     }
   ],
   "org.titleExistingOrg": [
@@ -1586,7 +1603,7 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "Trimiteți o cerere de ștergere a datelor sau de acces."
+      "value": "Trimiteți o cerere de ștergere sau de acces către orice organizație."
     }
   ],
   "orgHero.subTitle2": [
@@ -1600,13 +1617,13 @@
     },
     {
       "type": 0,
-      "value": " o cerere de ștergere a datelor sau de acces folosind acest serviciu gratuit și independent."
+      "value": " o cerere cu forță juridică din propriul email. Gratuit, independent și administrat de o organizație nonprofit."
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "Cereți organizațiilor să vă șteargă datele personale sau să vă trimită o copie a acestora folosind acest serviciu gratuit și independent."
+      "value": "Adăugați mai jos datele organizației și scriem noi cererea. Gratuit, independent și administrat de o organizație nonprofit."
     }
   ],
   "orgHero.title": [
@@ -1626,7 +1643,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "Alegeți tipul cererii și adăugați-vă numele."
+      "value": "Alegeți ștergerea sau o copie a datelor dvs. și adăugați-vă numele."
     }
   ],
   "orgSteps.fillTitle": [
@@ -1638,7 +1655,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "Activați asistența inteligentă de urmărire și vă vom trimite un email când va fi momentul să trimiteți o reamintire sau o plângere la agenția de protecție a datelor."
+      "value": "Activați Urmărirea inteligentă și vă scriem când este momentul să trimiteți o reamintire sau să depuneți o plângere la autoritatea de protecție a datelor."
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1662,7 +1679,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "Pentru a vă asigura că organizația respectă cererea dvs., vă vom trimite un email când va fi momentul să luați măsuri suplimentare. Veți avea posibilitatea de a trimite un email de reamintire organizației sau de a escalada situația la agenția locală de protecție a datelor."
+      "value": "Vă scriem când este momentul să acționați. Apoi alegeți dvs. dacă trimiteți o reamintire sau depuneți o plângere la autoritatea de protecție a datelor."
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1670,7 +1687,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Selectând această opțiune, sunteți de acord să ne permiteți să procesăm și să stocăm următoarele informații personale: adresa de email, numele dvs. și textul emailurilor de solicitare. Toate informațiile personale referitoare la această cerere vor fi șterse automat din sistemele noastre în termen de 120 de zile, cu excepția cazului în care specificați altfel, iar dumneavoastră aveți întotdeauna posibilitatea de a solicita ștergerea imediată a acestor date. Colectăm aceste informații în mod automat prin adăugarea unei adrese de email speciale în câmpul CC al emailului de solicitare."
+          "value": "Dacă alegeți da, sunteți de acord să păstrăm adresa dvs. de email, numele dvs. și textul emailurilor de cerere. Le primim pentru că emailul de cerere este trimis în copie (CC) către o adresă specială a noastră. Ștergem totul în cel mult 120 de zile, dacă nu ne spuneți altceva, și puteți șterge singur totul în orice moment."
         }
       ],
       "type": 8,
@@ -1680,19 +1697,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "Activați asistența inteligentă de urmărire"
+      "value": "Activați Urmărirea inteligentă?"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "Furnizați opțional orice informații suplimentare care vor ajuta organizația să vă localizeze datele în sistemele lor de informații, cum ar fi numele de utilizator, ID-ul de client sau numărul de cont. "
+      "value": "Un nume de utilizator, un cod de client sau un număr de cont ajută organizația să vă găsească datele. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Vă rugăm să nu furnizați parola sau alte informații personale pe care organizația nu le deține deja."
+          "value": "Nu dați niciodată parola, nici altceva ce organizația nu știe deja despre dvs."
         }
       ],
       "type": 8,
@@ -1702,13 +1719,13 @@
   "personalInfoForm.NoFollowUpLabel": [
     {
       "type": 0,
-      "value": "Nu, mă descurc singur"
+      "value": "Nu, țin evidența singur"
     }
   ],
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "Da, trimiteți-mi instrucțiuni de urmărire prin email"
+      "value": "Da, scrieți-mi când este momentul să acționez"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1720,25 +1737,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "Vă rugăm să introduceți numele de domeniu al organizației (exemplu: google.co.uk sau facebook.com)."
+      "value": "Doar adresa, de exemplu facebook.com."
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "Domeniul organizației"
+      "value": "Site-ul organizației"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "Adresa de email a organizației"
+      "value": "Email pentru confidențialitate al organizației"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "Vă rugăm să introduceți numele organizației cu care doriți să luați legătura."
+      "value": "Organizația pe care doriți să o contactați."
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1750,7 +1767,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "Vă rugăm să introduceți adresa de email a persoanei sau departamentului responsabil cu gestionarea cererilor GDPR / CCPA / de confidențialitate / juridice. De obicei, puteți găsi aceste informații pe site-ul organizației, în secțiunea dedicată politicii de confidențialitate, termenilor și condițiilor sau pagina de contact."
+      "value": "Adresa care se ocupă de cererile privind confidențialitatea sau de cele juridice. De obicei se găsește în politica de confidențialitate a organizației sau pe pagina ei de contact."
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1762,19 +1779,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "Completați formularul pentru a crea un e-mail de cerere pe care îl puteți apoi revizui și trimite."
+      "value": "Completați formularul. Verificați emailul înainte să se trimită ceva."
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "Informații suplimentare de identificare (opțional)"
+      "value": "Alte date care vă identifică (opțional)"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "Acestea vor fi folosite de organizație pentru a vă identifica."
+      "value": "Organizația îl folosește ca să vă găsească contul."
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1786,13 +1803,13 @@
   "personalInfoForm.regulationType": [
     {
       "type": 0,
-      "value": "Regulament"
+      "value": "Lege"
     }
   ],
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "Alegeți regulamentul în funcție de locul în care locuiți, cu excepția cazului în care aveți un motiv specific să alegeți altceva."
+      "value": "Alegeți legea locului unde locuiți, dacă nu aveți un motiv să o folosiți pe alta."
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1804,7 +1821,7 @@
   "personalInfoForm.sendButton": [
     {
       "type": 0,
-      "value": "Revizuiește și trimite"
+      "value": "Verificați și trimiteți"
     }
   ],
   "personalInfoForm.sendHint": [
@@ -1836,19 +1853,19 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "Vă rugăm să introduceți doar un domeniu, de exemplu example.com"
+      "value": "Introduceți doar adresa site-ului, de exemplu example.com"
     }
   ],
   "personalInfoForm.validEmail": [
     {
       "type": 0,
-      "value": "Vă rugăm să introduceți o adresă de email validă."
+      "value": "Introduceți o adresă de email validă."
     }
   ],
   "pressIntro.title": [
     {
       "type": 0,
-      "value": "Prezentat în"
+      "value": "Au scris despre noi"
     }
   ],
   "privacy.additionalPersonalData": [
@@ -2082,7 +2099,7 @@
   "request.description": [
     {
       "type": 0,
-      "value": "Vizualizați detalii despre o cerere "
+      "value": "Starea unei cereri "
     },
     {
       "type": 1,
@@ -2090,19 +2107,19 @@
     },
     {
       "type": 0,
-      "value": " trimisă prin acest serviciu gratuit."
+      "value": " trimise cu YourDigitalRights.org."
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "Data emailului de solicitare:"
+      "value": "Cerere trimisă"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "Data emailului de escaladare:"
+      "value": "Plângere trimisă"
     }
   ],
   "request.details.header": [
@@ -2114,7 +2131,7 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "Ascunde emailul de escaladare"
+      "value": "Ascunde emailul de plângere"
     }
   ],
   "request.details.hide.reminder": [
@@ -2126,73 +2143,85 @@
   "request.details.hide.request": [
     {
       "type": 0,
-      "value": "Ascunde emailul de solicitare"
+      "value": "Ascunde emailul de cerere"
     }
   ],
   "request.details.name": [
     {
       "type": 0,
-      "value": "Solicitat de:"
+      "value": "Solicitant"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "Detaliile solicitării nu sunt disponibile în acest moment, vă rugăm să reîmprospătați pagina după ce ați trimis emailul."
+      "value": "Nu este nimic de afișat încă. Trimiteți emailul de cerere, apoi reîmprospătați această pagină."
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "Destinatar:"
+      "value": "Trimisă către"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "Regulament:"
+      "value": "Lege"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "Data emailului de reamintire:"
+      "value": "Reamintire trimisă"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "Adresa de email a destinatarului:"
+      "value": "Trimisă către (email)"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "Vizualizați emailul de escaladare"
+      "value": "Arată emailul de plângere"
     }
   ],
   "request.details.show.reminder": [
     {
       "type": 0,
-      "value": "Vizualizați emailul de reamintire"
+      "value": "Arată emailul de reamintire"
     }
   ],
   "request.details.show.request": [
     {
       "type": 0,
-      "value": "Vizualizați emailul de solicitare"
+      "value": "Arată emailul de cerere"
     }
   ],
   "request.details.type": [
     {
       "type": 0,
-      "value": "Tipul solicitării:"
+      "value": "Tipul cererii"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "Acces"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "Ștergere"
     }
   ],
   "request.hero.declined": [
     {
       "type": 0,
-      "value": "Refuzat"
+      "value": "Refuzată"
     }
   ],
   "request.hero.declinedRequest": [
@@ -2202,7 +2231,7 @@
     },
     {
       "type": 0,
-      "value": " a refuzat solicitarea dvs."
+      "value": " a refuzat cererea dvs."
     }
   ],
   "request.hero.didNotReply": [
@@ -2218,13 +2247,13 @@
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "Domeniu:"
+      "value": "Organizație"
     }
   ],
   "request.hero.handledPartially": [
     {
       "type": 0,
-      "value": "Procesat parțial"
+      "value": "Respectată parțial"
     }
   ],
   "request.hero.handledRequest": [
@@ -2234,27 +2263,29 @@
     },
     {
       "type": 0,
-      "value": " v-a soluționat solicitarea cu succes."
+      "value": " a făcut ce ați cerut."
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "Soluționat cu succes"
+      "value": "Respectată"
     }
   ],
-  "request.hero.header": [
+  "request.hero.headerAccess": [
     {
       "type": 0,
-      "value": "Solicitarea dvs. de tip "
+      "value": "Cererea dvs. de acces către "
     },
     {
       "type": 1,
-      "value": "requestType"
-    },
+      "value": "companyName"
+    }
+  ],
+  "request.hero.headerDeletion": [
     {
       "type": 0,
-      "value": " către "
+      "value": "Cererea dvs. de ștergere către "
     },
     {
       "type": 1,
@@ -2274,7 +2305,7 @@
     },
     {
       "type": 0,
-      "value": " v-a soluționat solicitarea parțial."
+      "value": " a făcut o parte din ce ați cerut."
     }
   ],
   "request.hero.reference": [
@@ -2286,25 +2317,39 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "Referință:"
+      "value": "Referință"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "vă rugăm să trimiteți emailul de solicitare, apoi reîmprospătați această pagină."
+      "value": "Netrimisă încă. Trimiteți emailul de cerere, apoi reîmprospătați această pagină."
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "Starea solicitării:"
+      "value": "Stare"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 0,
+      "value": "Ce a făcut "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": "?"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "Există anumite circumstanțe excepționale când unei organizații i se permite legal să refuze să dea curs solicitării dvs."
+      "value": "Legea permite unei organizații să refuze în câteva cazuri."
     }
   ],
   "request.next.declineAPPI": [
@@ -5160,7 +5205,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "Recomandare: escaladați cererea dvs. către "
+      "value": "Vă recomandăm să depuneți o plângere la autoritatea de protecție a datelor: "
     },
     {
       "type": 1,
@@ -5182,7 +5227,7 @@
   "request.next.escalateToAuthorityPartial": [
     {
       "type": 0,
-      "value": "Recomandare: dacă considerați că "
+      "value": "Dacă credeți că "
     },
     {
       "type": 1,
@@ -5190,7 +5235,7 @@
     },
     {
       "type": 0,
-      "value": " ar fi trebuit să vă respecte pe deplin cererea, vă recomandăm să escaladați cererea dvs. către "
+      "value": " ar fi trebuit să facă tot ce ați cerut, vă recomandăm să depuneți o plângere la autoritatea de protecție a datelor: "
     },
     {
       "type": 1,
@@ -5212,7 +5257,7 @@
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "Ați escaladat cererea dvs. la "
+      "value": "Plângerea dvs. a fost depusă la "
     },
     {
       "type": 1,
@@ -5228,13 +5273,13 @@
     },
     {
       "type": 0,
-      "value": "), vă rugăm să continuați să comunicați direct cu ei. Nu mai există nimic altceva ce putem face pentru a vă ajuta."
+      "value": "). De aici încolo, discutați direct cu această autoritate. Până aici putem merge noi."
     }
   ],
   "request.next.esclateButton": [
     {
       "type": 0,
-      "value": "Escalați către "
+      "value": "Depuneți o plângere la "
     },
     {
       "type": 1,
@@ -5244,7 +5289,7 @@
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "Aflați mai multe despre aceste excepții"
+      "value": "Aflați mai multe despre aceste cazuri"
     }
   ],
   "request.next.organizationsHaveXDays": [
@@ -5261,70 +5306,181 @@
       "value": ", organizațiile au "
     },
     {
-      "type": 1,
+      "offset": 0,
+      "options": {
+        "few": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " zile"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " zi"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " de zile"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
       "value": "timeLimit"
     },
     {
       "type": 0,
-      "value": " zile pentru a răspunde la solicitarea dvs."
+      "value": " ca să răspundă."
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "Trimiteți organizației un email de reamintire"
+      "value": "Trimiteți o reamintire"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "Vă rugăm să selectați din următoarele opțiuni:"
+      "value": "Opțiunile dvs.:"
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "Dacă doriți să luați măsuri suplimentare, vă rugăm să selectați din următoarele opțiuni:"
+      "value": "Dacă doriți să faceți mai mult:"
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "Dacă nu doriți să așteptați, vă rugăm să selectați din următoarele opțiuni:"
+      "value": "Dacă preferați să nu așteptați:"
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "Recomandare: trimiteți organizației un email de reamintire."
+      "value": "Vă recomandăm să trimiteți o reamintire. Termenul a trecut."
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "Recomandare: așteptați până trec "
+      "value": "Vă recomandăm să așteptați. Organizația mai are timp să răspundă în cele "
     },
     {
-      "type": 1,
+      "offset": 0,
+      "options": {
+        "few": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " zile"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " zi"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " de zile"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
       "value": "timeLimit"
     },
     {
       "type": 0,
-      "value": " zile pentru a oferi companiei timp să vă proceseze solicitarea."
+      "value": " ale sale."
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "Recomandare: așteptați până trec "
+      "value": "Vă recomandăm să așteptați. Dați organizației timp până la "
     },
     {
-      "type": 1,
+      "offset": 0,
+      "options": {
+        "few": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " zile"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " zi"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " de zile"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
       "value": "timeLimit"
     },
     {
       "type": 0,
-      "value": " zile de la data trimiterii solicitării pentru a oferi organizației timp să vă proceseze solicitarea, în urma emailului de reamintire."
+      "value": " de la cererea inițială ca să acționeze după reamintirea dvs."
     }
   ],
   "request.next.whatsNext": [
@@ -5335,22 +5491,18 @@
   ],
   "request.success": [
     {
-      "type": 0,
-      "value": "Felicitări, "
-    },
-    {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " a respectat cu succes cererea dvs. Datele dvs. personale vor fi șterse automat de pe acest site în termen de 120 de zile de la data cererii inițiale. Alternativ, puteți "
+      "value": " a făcut ce ați cerut. Ștergem datele pe care le avem despre această cerere în cel mult 120 de zile de la ziua în care ați trimis-o. Le puteți și "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "șterge acum datele dvs. personale"
+          "value": "șterge acum"
         }
       ],
       "type": 8,
@@ -5364,7 +5516,7 @@
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "Escalați-vă solicitarea"
+      "value": "Depuneți o plângere la autoritatea de protecție a datelor"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5388,13 +5540,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "Cronologia solicitării dvs."
+      "value": "Cronologie"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "Escaladare trimisă"
+      "value": "Plângere trimisă"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5686,7 +5838,7 @@
   "request.title": [
     {
       "type": 0,
-      "value": "Detalii pentru solicitarea dvs. "
+      "value": "Cererea dvs. "
     },
     {
       "type": 1,
@@ -5696,59 +5848,51 @@
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "Detalii suplimentare"
+      "value": "Ce a mers prost"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "Vă rugăm să explicați de ce nu sunteți mulțumit de modul în care organizația a tratat solicitarea dvs."
+      "value": "Spuneți de ce nu sunteți mulțumit de felul în care organizația v-a tratat cererea."
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "Deschideți Formularul de Escaladare"
+      "value": "Deschideți formularul de plângere"
     }
   ],
   "requestEscalation.formDisclamer": [
-    {
-      "type": 0,
-      "value": "Pentru a vă escalada cererea, va trebui să completați un formular pe site-ul "
-    },
     {
       "type": 1,
       "value": "authority"
     },
     {
       "type": 0,
-      "value": ". Faceți clic pe butonul de mai jos pentru a deschide formularul într-o filă nouă."
+      "value": " primește plângeri printr-un formular de pe site-ul său. Butonul îl deschide într-o filă nouă."
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "Locație"
+      "value": "Unde locuiți"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "Vă rugăm să selectați locul de reședință"
+      "value": "Selectați unde locuiți"
     }
   ],
   "requestEscalation.phoneDisclamer": [
-    {
-      "type": 0,
-      "value": "Pentru a vă escalada cererea, vă rugăm să apelați "
-    },
     {
       "type": 1,
       "value": "authority"
     },
     {
       "type": 0,
-      "value": " la numărul "
+      "value": " primește plângeri prin telefon. Sunați la "
     },
     {
       "type": 1,
@@ -5762,7 +5906,7 @@
   "requestEscalation.submit": [
     {
       "type": 0,
-      "value": "Revizuiește și trimite"
+      "value": "Verificați și trimiteți"
     }
   ],
   "search.companyPlaceholder": [
@@ -5774,13 +5918,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "Nu găsiți o organizație?"
+      "value": "Nu o găsiți?"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "Faceți clic aici pentru a adăuga una"
+      "value": "Adăugați dvs. organizația"
     }
   ],
   "sendEmailButton.choose": [
@@ -5792,25 +5936,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "Copiați textul emailului în clipboard"
+      "value": "Copiați textul emailului"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "Deschideți în clientul de email implicit"
+      "value": "Aplicația dvs. de email"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "Deschideți în Gmail"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "Deschideți în Yahoo Mail"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -5947,43 +6091,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "Fiți cu un pas înaintea amenințărilor online și preluați controlul asupra datelor dvs. personale cu Privacy Alerts! Newsletterul nostru oferă cele mai recente sfaturi și recomandări de la experți, pentru a vă proteja confidențialitatea în lumea digitală. Abonați-vă acum și rămâneți informați și încrezători!"
+      "value": "Newsletterul nostru despre protejarea datelor dvs. personale: sfaturi practice și ce să faceți când se schimbă ceva."
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "Abonați-vă la Privacy Alerts!"
+      "value": "Primiți Privacy Alerts"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "a fost copiat în clipboard, tot ce trebuie să faceți este să îl lipiți într-un email, să îl revizuiți și să faceți clic pe Trimite."
+      "value": "Cererea dvs. de acces a fost copiată. Lipiți-o într-un email nou, citiți-o și apăsați Trimite."
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "emailul ar fi trebuit să se deschidă în aplicația dvs. de email, tot ce trebuie să faceți este să îl revizuiți și să faceți clic pe Trimite."
+      "value": "Cererea dvs. de ștergere a fost copiată. Lipiți-o într-un email nou, citiți-o și apăsați Trimite."
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "Vă mulțumim"
+      "value": "Cererea dvs. este gata de trimis."
     }
   ],
   "thankyou.donation": [
     {
       "type": 0,
-      "value": "Ajutați-ne să menținem acest serviciu gratuit prin "
+      "value": "Vă mulțumim că ați folosit YourDigitalRights.org. Este gratuit pentru că oamenii donează. Dacă v-a ajutat, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "făcând o donație"
+          "value": "faceți o donație"
         }
       ],
       "type": 8,
@@ -5991,7 +6135,19 @@
     },
     {
       "type": 0,
-      "value": ", pentru a ne asigura stabilitatea financiară și independența pe termen lung."
+      "value": "."
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "Cererea dvs. de acces s-a deschis în aplicația de email. Citiți-o și apăsați Trimite. Încă nu a plecat nimic."
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "Cererea dvs. de ștergere s-a deschis în aplicația de email. Citiți-o și apăsați Trimite. Încă nu a plecat nimic."
     }
   ],
   "thankyou.findCompany": [
@@ -6003,39 +6159,70 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "Organizațiile au "
+      "value": "Organizația are "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "few": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " zile"
+                }
+              ]
+            },
+            "one": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " zi"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " de zile"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " pentru a da curs solicitării și pot cere informații suplimentare pentru a vă verifica identitatea."
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "O cerere de acces"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "O cerere de ștergere"
+      "value": " ca să respecte cererea. Ea vă poate cere mai întâi să confirmați cine sunteți."
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "Vă mulțumim"
+      "value": "Cererea dvs. este gata"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "Vă mulțumim!"
+      "value": "Mai e un pas: apăsați Trimite"
     }
   ]
 }

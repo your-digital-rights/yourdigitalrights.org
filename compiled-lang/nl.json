@@ -231,52 +231,10 @@
       "value": "We willen de volgende organisaties bedanken voor hun steun aan ons opensourceproject door een gratis of afgeprijsde versie van hun diensten aan te bieden:"
     }
   ],
-  "about.stat1Number": [
-    {
-      "type": 0,
-      "value": "410.000+"
-    }
-  ],
-  "about.stat1Text": [
-    {
-      "type": 0,
-      "value": "Gegevensverzoeken ingediend bij organisaties wereldwijd"
-    }
-  ],
-  "about.stat2Number": [
-    {
-      "type": 0,
-      "value": "1.800+"
-    }
-  ],
-  "about.stat2Text": [
-    {
-      "type": 0,
-      "value": "Klachten ingediend bij toezichthouders"
-    }
-  ],
   "about.stat3Number": [
     {
       "type": 0,
       "value": "41.000+"
-    }
-  ],
-  "about.stat3Text": [
-    {
-      "type": 0,
-      "value": "Bedrijven in onze database"
-    }
-  ],
-  "about.stat4Number": [
-    {
-      "type": 0,
-      "value": "1.000+"
-    }
-  ],
-  "about.stat4Text": [
-    {
-      "type": 0,
-      "value": "Datamakelaars gevolgd via DataBrokersWatch.org"
     }
   ],
   "about.supportText": [
@@ -342,39 +300,31 @@
   "aboutOrg.email": [
     {
       "type": 0,
-      "value": "E-mail:"
+      "value": "Privacy-e-mail"
     }
   ],
   "aboutOrg.founded": [
     {
       "type": 0,
-      "value": "Opgericht:"
+      "value": "Opgericht"
     }
   ],
   "aboutOrg.headquarters": [
     {
       "type": 0,
-      "value": "Hoofdkantoor:"
+      "value": "Hoofdkantoor"
     }
   ],
   "aboutOrg.industry": [
     {
       "type": 0,
-      "value": "Industrie:"
+      "value": "Branche"
     }
   ],
   "aboutOrg.privacyPolicy": [
     {
       "type": 0,
-      "value": "Bekijk "
-    },
-    {
-      "type": 1,
-      "value": "org"
-    },
-    {
-      "type": 0,
-      "value": "'s "
+      "value": "Lees het "
     },
     {
       "children": [
@@ -385,18 +335,26 @@
       ],
       "type": 8,
       "value": "a"
+    },
+    {
+      "type": 0,
+      "value": " van "
+    },
+    {
+      "type": 1,
+      "value": "org"
     }
   ],
   "aboutOrg.specialties": [
     {
       "type": 0,
-      "value": "Specialisaties van het bedrijf:"
+      "value": "Specialiteiten"
     }
   ],
   "aboutOrg.type": [
     {
       "type": 0,
-      "value": "Bedrijfstype:"
+      "value": "Type"
     }
   ],
   "contribute.creadit": [
@@ -550,25 +508,25 @@
   "deletePII.deleteAllPII": [
     {
       "type": 0,
-      "value": "Alle verzoeken"
+      "value": "Al mijn verzoeken"
     }
   ],
   "deletePII.deleteSpecificPII": [
     {
       "type": 0,
-      "value": "Dit verzoek"
+      "value": "Alleen dit verzoek"
     }
   ],
   "deletePII.doneAll": [
     {
       "type": 0,
-      "value": "We hebben met succes de persoonsgegevens verwijderd die aan al uw verzoeken zijn gekoppeld."
+      "value": "Klaar. Wij hebben de gegevens over al uw verzoeken verwijderd."
     }
   ],
   "deletePII.doneRequest": [
     {
       "type": 0,
-      "value": "We hebben met succes de persoonsgegevens verwijderd die aan dit verzoek zijn gekoppeld."
+      "value": "Klaar. Wij hebben de gegevens over dit verzoek verwijderd."
     }
   ],
   "deletePII.heading": [
@@ -580,7 +538,7 @@
   "deletePII.intro": [
     {
       "type": 0,
-      "value": "Uw persoonlijke gegevens worden automatisch 120 dagen na het indienen van een verzoek verwijderd, maar u kunt er nu voor kiezen om uw gegevens te verwijderen. Wilt u de gegevens verwijderen die gekoppeld zijn aan dit verzoek (ref: "
+      "value": "Wij verwijderen de gegevens over een verzoek 120 dagen nadat u het verstuurt. U kunt ze ook nu al verwijderen. Wilt u de gegevens alleen voor dit verzoek ("
     },
     {
       "type": 1,
@@ -588,7 +546,7 @@
     },
     {
       "type": 0,
-      "value": "), of aan al uw verzoeken?"
+      "value": ") verwijderen, of voor al uw verzoeken?"
     }
   ],
   "deletemydata.description": [
@@ -850,25 +808,25 @@
   "faq.body.YDR.1": [
     {
       "type": 0,
-      "value": "YourDigitalRights.org is een gratis dienst die u helpt de controle over uw online privacy te herwinnen door het gemakkelijk te maken organisaties te verzoeken uw persoonlijke gegevens te verwijderen of een kopie daarvan te verschaffen. Wij doen dit door het proces te automatiseren dat wordt beschreven in sterke gegevensbeschermingswetten die u het recht geven uw gegevens te verwijderen of te raadplegen. Naast het versturen van verzoeken aan organisaties, kunnen wij ook helpen om ervoor te zorgen dat verzoeken in uw voordeel worden afgehandeld."
+      "value": "Een gratis dienst om organisaties uw persoonsgegevens te laten verwijderen of u een kopie ervan te laten sturen. Beide rechten krijgt u van de wetten voor gegevensbescherming. Wij schrijven het verzoek voor u en helpen u bij de opvolging als de organisatie zich er niet aan houdt."
     }
   ],
   "faq.body.contact.1": [
     {
       "type": 0,
-      "value": "Houd er rekening mee dat wij geen persoonlijke ondersteuning kunnen bieden met betrekking tot specifieke gegevensverzoeken of uw ervaringen met een bepaalde organisatie. We weten dat organisaties in sommige gevallen behoorlijk frustrerend kunnen zijn, maar helaas kunnen we niet helpen en zullen we niet op dergelijke e-mails reageren."
+      "value": "Wij kunnen niet helpen bij individuele verzoeken of bij een bepaalde organisatie, en wij beantwoorden die e-mails niet."
     }
   ],
   "faq.body.contact.2": [
     {
       "type": 0,
-      "value": "Voor alle andere verzoeken kunt u contact met ons opnemen via "
+      "value": "Voor al het andere kunt u "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "e-mail"
+          "value": "ons mailen"
         }
       ],
       "type": 8,
@@ -882,19 +840,15 @@
   "faq.body.contribute.1": [
     {
       "type": 0,
-      "value": "Ja, graag!"
+      "value": "Ja."
     }
   ],
   "faq.body.contribute.2": [
     {
-      "type": 0,
-      "value": "Wij vertrouwen op "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "donaties"
+          "value": "Donaties"
         }
       ],
       "type": 8,
@@ -902,19 +856,19 @@
     },
     {
       "type": 0,
-      "value": " om onze financiële stabiliteit en onafhankelijkheid op de lange termijn te waarborgen. U kunt hier een bijdrage doen."
+      "value": " houden de dienst gratis en onafhankelijk."
     }
   ],
   "faq.body.contribute.3": [
     {
       "type": 0,
-      "value": "Raadpleeg de informatie op "
+      "value": "Wilt u een fout melden, meebouwen aan de dienst of die gebruiken voor onderzoek, kijk dan op de "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "deze pagina"
+          "value": "pagina Bijdragen"
         }
       ],
       "type": 8,
@@ -922,43 +876,43 @@
     },
     {
       "type": 0,
-      "value": " als u een bug wilt melden, wilt helpen met de ontwikkeling of onderzoek wilt doen."
+      "value": "."
     }
   ],
   "faq.body.data-protection.1": [
     {
       "type": 0,
-      "value": "Gegevensbeschermingswetten beschermen individuen bij de verwerking van hun persoonlijke gegevens door organisaties. Ze definiëren de verantwoordelijkheden die organisaties hebben bij het verwerken van persoonlijke gegevens en geven individuen bepaalde rechten met betrekking tot hun gegevens. Veel landen hebben gegevensbeschermingswetten; sommige gaan verder in de bescherming die ze bieden dan andere."
+      "value": "Wetten die regels stellen aan hoe organisaties met uw persoonsgegevens omgaan en u rechten geven over die gegevens, zoals het recht om ze te laten verwijderen of een kopie te krijgen. Veel landen hebben zo’n wet. De ene beschermt u beter dan de andere."
     }
   ],
   "faq.body.escalate.1": [
     {
       "type": 0,
-      "value": "Gegevensbeschermingswetten bieden verschillende escalatiemechanismen voor dergelijke gevallen, waaronder de mogelijkheid om een klacht in te dienen tegen de organisatie bij een overheidsinstantie of de organisatie voor de rechter te dagen (een zogenaamd privaat vorderingsrecht)."
+      "value": "U kunt een klacht indienen bij de toezichthouder van de overheid, en op sommige plaatsen kunt u de organisatie voor de rechter dagen."
     }
   ],
   "faq.body.escalate.2": [
     {
       "type": 0,
-      "value": "Als dit ingewikkeld klinkt, hoeft u zich geen zorgen te maken; wij kunnen helpen. Wanneer u via deze dienst een gegevensverzoek indient, schakel dan de optie 'Slimme vervolghulp' in om gepersonaliseerd advies te krijgen over wat te doen als een organisatie niet aan uw verzoek heeft voldaan. Wij helpen u communiceren met de organisatie en indien nodig escaleren we naar de overheidsinstantie."
+      "value": "Met het eerste kunnen wij helpen. Schakel slimme opvolging in wanneer u uw verzoek verstuurt. Dan mailen wij u wanneer het tijd is voor een herinnering of een klacht, en helpen wij u bij het indienen."
     }
   ],
   "faq.body.how.1": [
     {
       "type": 0,
-      "value": "Na het selecteren van een organisatie en het invullen van een kort formulier, genereren wij een verzoek-e-mail gericht aan de organisatie die u hebt gekozen. Deze e-mail wordt geopend in uw e-mailapp, zodat u deze kunt bekijken en verzenden. Desgewenst kunnen we enige tijd nadat een verzoek is verzonden contact met u opnemen om te zorgen dat het verzoek in uw voordeel wordt opgelost. Dit kan onder andere betekenen dat we de organisatie herinneringsmails sturen of de zaak escaleren naar de overheidsinstantie."
+      "value": "Kies een organisatie en vul een kort formulier in. Wij schrijven een verzoek-e-mail aan die organisatie. Die opent in uw e-mailapp, zodat u hem kunt nalezen en versturen. Schakelt u slimme opvolging in, dan mailen wij u wanneer het tijd is voor een herinnering of een klacht bij de toezichthouder."
     }
   ],
   "faq.body.new-regulation.1": [
     {
       "type": 0,
-      "value": "Wij willen alle gegevensbeschermingswetten ondersteunen die individuen het recht geven hun persoonlijke informatie in te zien en te verwijderen. Neem "
+      "value": "Wij willen elke wet ondersteunen die mensen het recht geeft hun gegevens te laten verwijderen of een kopie te krijgen. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "contact met ons op"
+          "value": "Neem contact met ons op"
         }
       ],
       "type": 8,
@@ -966,55 +920,51 @@
     },
     {
       "type": 0,
-      "value": " als u wilt dat we ondersteuning toevoegen voor een bepaalde regelgeving."
+      "value": " om er een voor te stellen."
     }
   ],
   "faq.body.refuse.1": [
     {
       "type": 0,
-      "value": "Gegevensbeschermingswetten staan organisaties in bepaalde uitzonderlijke omstandigheden toe uw persoonlijke gegevens niet te verwijderen. Hier zijn enkele algemene voorbeelden, maar u moet de specifieke regelgeving die op u van toepassing is raadplegen voor meer informatie:"
+      "value": "Soms. De wetten staan een organisatie toe een verwijderingsverzoek in enkele gevallen te weigeren. Kijk naar de wet die voor u geldt. Veelvoorkomende voorbeelden:"
     }
   ],
   "faq.body.refuse.1.1": [
     {
       "type": 0,
-      "value": "Wanneer de organisatie wettelijk verplicht is uw gegevens te bewaren (bijvoorbeeld, financiële instellingen moeten een administratie van uw transacties bijhouden om te voldoen aan anti-witwasregelgeving)"
+      "value": "De wet verplicht hen de gegevens te bewaren, zoals de transactiegegevens van een bank."
     }
   ],
   "faq.body.refuse.1.2": [
     {
       "type": 0,
-      "value": "Wanneer het bewaren van uw gegevens noodzakelijk is om redenen van vrijheid van meningsuiting en informatie (dit omvat journalistieke en academische, artistieke en literaire doeleinden)"
+      "value": "Vrijheid van meningsuiting en informatie, ook voor journalistiek, onderzoek, kunst en literatuur."
     }
   ],
   "faq.body.refuse.1.3": [
     {
       "type": 0,
-      "value": "Wanneer het bewaren van uw gegevens noodzakelijk is om redenen van volksgezondheid"
+      "value": "Volksgezondheid."
     }
   ],
   "faq.body.refuse.1.4": [
     {
       "type": 0,
-      "value": "Wanneer het bewaren van uw gegevens noodzakelijk is voor het vaststellen, uitoefenen of verdedigen van juridische aanspraken"
+      "value": "Een juridische claim waarvoor zij de gegevens nodig hebben."
     }
   ],
   "faq.body.refuse.1.5": [
     {
       "type": 0,
-      "value": "Wanneer het wissen van uw gegevens nadelig zou zijn voor wetenschappelijk of historisch onderzoek of archivering in het algemeen belang"
+      "value": "Onderzoek of archivering in het algemeen belang die door verwijdering zouden worden geschaad."
     }
   ],
   "faq.body.regulations.1": [
     {
-      "type": 0,
-      "value": "Neem "
-    },
-    {
       "children": [
         {
           "type": 0,
-          "value": "contact met ons op"
+          "value": "Neem contact met ons op"
         }
       ],
       "type": 8,
@@ -1022,19 +972,51 @@
     },
     {
       "type": 0,
-      "value": " als u ons wilt helpen met de implementatie van ondersteuning voor extra regelgeving."
+      "value": " als u wilt helpen een andere wet toe te voegen."
+    }
+  ],
+  "faq.body.regulations.days": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dag"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " dagen"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "days"
     }
   ],
   "faq.body.regulations.location": [
     {
       "type": 0,
-      "value": "Locatie"
+      "value": "Waar"
     }
   ],
   "faq.body.regulations.name": [
     {
       "type": 0,
-      "value": "Volledige naam"
+      "value": "Wet"
     }
   ],
   "faq.body.regulations.short-name": [
@@ -1046,21 +1028,25 @@
   "faq.body.regulations.timelimit": [
     {
       "type": 0,
-      "value": "Reactietijd"
+      "value": "Reactietermijn"
     }
   ],
   "faq.body.requests.1": [
     {
       "type": 0,
-      "value": "We ondersteunen twee soorten verzoeken:"
+      "value": "Twee dingen:"
     }
   ],
   "faq.body.requests.1.1": [
     {
+      "type": 0,
+      "value": "Met een "
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "Verwijderingsverzoeken"
+          "value": "verwijderingsverzoek"
         }
       ],
       "type": 8,
@@ -1068,15 +1054,19 @@
     },
     {
       "type": 0,
-      "value": " (ook bekend als verwijderingsverzoeken of het recht om te worden vergeten) stellen je in staat een organisatie te vragen je persoonsgegevens te verwijderen."
+      "value": " (ook wel recht om vergeten te worden genoemd) vraagt u een organisatie uw persoonsgegevens te verwijderen."
     }
   ],
   "faq.body.requests.1.2": [
     {
+      "type": 0,
+      "value": "Met een "
+    },
+    {
       "children": [
         {
           "type": 0,
-          "value": "Toegangsverzoeken"
+          "value": "inzageverzoek"
         }
       ],
       "type": 8,
@@ -1084,14 +1074,10 @@
     },
     {
       "type": 0,
-      "value": " (ook wel bekend als Subject Access Requests of SAR) stellen je in staat een organisatie te vragen om een kopie van je persoonsgegevens te verstrekken."
+      "value": " (ook wel toegangsverzoek genoemd) vraagt u een organisatie om een kopie van uw persoonsgegevens."
     }
   ],
   "faq.body.trust.1": [
-    {
-      "type": 0,
-      "value": "Wij zijn een geregistreerde non-profitorganisatie genaamd "
-    },
     {
       "children": [
         {
@@ -1104,7 +1090,7 @@
     },
     {
       "type": 0,
-      "value": ". Wij geloven in transparantie en daarom is de broncode van deze service "
+      "value": ", een geregistreerde non-profitorganisatie. De code is "
     },
     {
       "children": [
@@ -1118,13 +1104,13 @@
     },
     {
       "type": 0,
-      "value": ". Sinds oktober 2022 hebben wij individuen geholpen meer dan 100.000 verzoeken in te dienen bij diverse organisaties."
+      "value": ", zodat iedereen kan nagaan wat die doet. Er zijn al meer dan 410.000 verzoeken mee verstuurd."
     }
   ],
   "faq.body.trust.2": [
     {
       "type": 0,
-      "value": "Wij zijn onafhankelijk, verkopen uw persoonlijke gegevens niet en zijn niet verbonden met de organisaties waaraan wij u helpen dataverzoeken te sturen. We leveren deze organisaties ook geen diensten. Tot slot worden we gefinancierd door uw "
+      "value": "Wij zijn onafhankelijk: wij hebben geen banden met de organisaties die u benadert, wij verkopen hun niets en wij verkopen nooit persoonsgegevens. Wij worden gefinancierd met "
     },
     {
       "children": [
@@ -1144,7 +1130,7 @@
   "faq.body.trust.3": [
     {
       "type": 0,
-      "value": "We hebben deze dienst zo ontworpen dat we standaard geen persoonlijke gegevens van u hoeven te verzamelen. Wanneer bepaalde optionele functies vereisen dat u persoonlijke gegevens verstrekt, verwijderen wij deze gegevens na 120 dagen. Raadpleeg ons "
+      "value": "Standaard verzamelt de dienst geen persoonsgegevens. Schakelt u slimme opvolging in, dan bewaren wij wat daarvoor nodig is en verwijderen wij het na 120 dagen. Zie ons "
     },
     {
       "children": [
@@ -1158,25 +1144,25 @@
     },
     {
       "type": 0,
-      "value": " voor meer informatie."
+      "value": "."
     }
   ],
   "faq.body.verify.1": [
     {
       "type": 0,
-      "value": "De privacywetgeving vereist dat organisaties de identiteit van de persoon die een verzoek indient verifiëren om fraude te voorkomen. De meeste wetten geven ook aan dat de verificatiemethode in verhouding moet staan tot de aard van de betrokken gegevens. Als u bijvoorbeeld een kopie van uw berichtenhistorie van een typisch internetforum opvraagt, volstaat een eenvoudige verificatie dat u het e-mailadres bezit dat aan uw account is gekoppeld. Vraagt u echter uw transactiegeschiedenis op bij een financiële instelling, dan zijn zij gerechtigd u om extra informatie te vragen, zoals een geldig identiteitsbewijs en een bewijs van adres."
+      "value": "Ja. Organisaties moeten controleren of een verzoek echt van u komt. De meeste wetten zeggen dat de controle bij de gegevens moet passen: bij een forumaccount hoort de bevestiging van uw e-mailadres te volstaan, terwijl een bank redelijkerwijs om een identiteitsbewijs met foto mag vragen."
     }
   ],
   "faq.body.verify.2": [
     {
       "type": 0,
-      "value": "In de meeste gevallen volstaat een eenvoudige verificatie dat u het e-mailadres bezit dat aan uw account is gekoppeld. Wanneer u deze dienst gebruikt om een verzoek te versturen, wordt er een e-mail verstuurd vanuit uw e-mailapp, wat deze basisverificatie levert."
+      "value": "Uw verzoek wordt verstuurd vanaf uw eigen e-mailadres, en dat is al een eerste bewijs."
     }
   ],
   "faq.body.verify.3": [
     {
       "type": 0,
-      "value": "Om uw persoonsgegevens extra te beschermen, verbieden de verzoeken die wij namens u opstellen organisaties uitdrukkelijk om de persoonsgegevens in het verzoek voor een ander doel te gebruiken dan het afhandelen van het verzoek."
+      "value": "Het verzoek dat wij schrijven verbiedt de organisatie bovendien om wat u opstuurt voor iets anders te gebruiken dan voor de afhandeling van het verzoek."
     }
   ],
   "faq.heading.YDR": [
@@ -1188,13 +1174,13 @@
   "faq.heading.contact": [
     {
       "type": 0,
-      "value": "Ik heb nog een vraag, hoe kan ik contact met u opnemen?"
+      "value": "Hoe neem ik contact met u op?"
     }
   ],
   "faq.heading.contribute": [
     {
       "type": 0,
-      "value": "Deze dienst is fantastisch. Kan ik helpen?"
+      "value": "Kan ik helpen?"
     }
   ],
   "faq.heading.data-protection": [
@@ -1206,7 +1192,7 @@
   "faq.heading.escalate": [
     {
       "type": 0,
-      "value": "Wat moet ik doen als een organisatie niet volledig aan mijn verzoek voldoet?"
+      "value": "Wat als de organisatie mijn verzoek negeert of weigert?"
     }
   ],
   "faq.heading.how": [
@@ -1230,31 +1216,31 @@
   "faq.heading.regulations": [
     {
       "type": 0,
-      "value": "Welke landen, staten of regelgevingen worden ondersteund?"
+      "value": "Welke wetten ondersteunt u?"
     }
   ],
   "faq.heading.requests": [
     {
       "type": 0,
-      "value": "Wat voor soort verzoeken kan ik met deze dienst indienen?"
+      "value": "Wat kan ik aanvragen?"
     }
   ],
   "faq.heading.trust": [
     {
       "type": 0,
-      "value": "Wie beheert deze dienst? Kan ik jullie vertrouwen?"
+      "value": "Wie zit hierachter, en kan ik het vertrouwen?"
     }
   ],
   "faq.heading.verify": [
     {
       "type": 0,
-      "value": "Een organisatie heeft me gevraagd om extra persoonlijke informatie te verstrekken om mijn identiteit te verifiëren. Is dit legaal? Kunnen ze deze informatie voor andere doeleinden gebruiken?"
+      "value": "De organisatie vroeg me te bewijzen wie ik ben. Mag dat?"
     }
   ],
   "faq.title": [
     {
       "type": 0,
-      "value": "Veelgestelde vragen"
+      "value": "Vragen en antwoorden"
     }
   ],
   "footer.disclaimer": [
@@ -1318,7 +1304,7 @@
   "hero.headerText": [
     {
       "type": 0,
-      "value": "Laat organisaties uw account verwijderen of verschaffen u een kopie van uw persoonlijke gegevens."
+      "value": "Verwijder uw account, of vraag een kopie van uw gegevens op, bij elke organisatie."
     }
   ],
   "hero.heading": [
@@ -1330,19 +1316,49 @@
   "hero.intro": [
     {
       "type": 0,
-      "value": "Veel organisaties verzamelen en verkopen uw persoonlijke gegevens, vaak zonder uw toestemming. Gebruik deze gratis dienst om hen een verzoek tot verwijdering of inzage te sturen. Begin door hieronder naar een organisatie te zoeken."
+      "value": "Gratis en beheerd door een non-profitorganisatie. Zoek een organisatie, vul een kort formulier in en verstuur vanaf uw eigen e-mailadres een juridisch bindend verzoek."
+    }
+  ],
+  "hero.statComplaints": [
+    {
+      "type": 0,
+      "value": "klachten ingediend bij toezichthouders"
+    }
+  ],
+  "hero.statLaws": [
+    {
+      "type": 0,
+      "value": "wetten voor gegevensbescherming ondersteund"
+    }
+  ],
+  "hero.statOrgs": [
+    {
+      "type": 0,
+      "value": "organisaties die u kunt benaderen"
+    }
+  ],
+  "hero.statRequests": [
+    {
+      "type": 0,
+      "value": "verzoeken verstuurd naar organisaties"
+    }
+  ],
+  "hero.statsTitle": [
+    {
+      "type": 0,
+      "value": "In cijfers"
     }
   ],
   "howItWorks.followUp": [
     {
       "type": 0,
-      "value": "met behulp van onze slimme follow-up assistent om ervoor te zorgen dat de organisatie aan uw verzoek voldoet, en u zelfs te helpen uw verzoek te escaleren naar de relevante overheidsinstantie."
+      "value": "Schakel slimme opvolging in en wij mailen u wanneer het tijd is voor een herinnering of een klacht bij de toezichthouder."
     }
   ],
   "howItWorks.followUpTitle": [
     {
       "type": 0,
-      "value": "Opvolging"
+      "value": "Opvolgen."
     }
   ],
   "howItWorks.imgAlt": [
@@ -1354,25 +1370,25 @@
   "howItWorks.search": [
     {
       "type": 0,
-      "value": "voor een organisatie via het zoekvak bovenaan deze pagina."
+      "value": "Zoek de organisatie die uw gegevens heeft."
     }
   ],
   "howItWorks.searchTitle": [
     {
       "type": 0,
-      "value": "Zoeken"
+      "value": "Zoeken."
     }
   ],
   "howItWorks.send": [
     {
       "type": 0,
-      "value": "bij de organisatie een verzoek in te dienen om uw gegevens te verwijderen of een kopie van uw gegevens te verstrekken."
+      "value": "Vul een kort formulier in. Wij schrijven het juridische verzoek en het opent in uw eigen e-mail, klaar om te versturen."
     }
   ],
   "howItWorks.sendTitle": [
     {
       "type": 0,
-      "value": "Versturen"
+      "value": "Versturen."
     }
   ],
   "howItWorks.title": [
@@ -1382,10 +1398,6 @@
     }
   ],
   "howItWorks.whyBody": [
-    {
-      "type": 0,
-      "value": "Wij zijn een geregistreerde liefdadigheidsinstelling genaamd "
-    },
     {
       "children": [
         {
@@ -1398,7 +1410,7 @@
     },
     {
       "type": 0,
-      "value": ". Wij hebben deze dienst ontwikkeld omdat we geloven dat privacy ertoe doet en dat het uitoefenen van uw recht op privacy eenvoudig en gratis moet zijn. We verzamelen of verkopen geen persoonlijke gegevens. De dienst wordt gefinancierd door de makers en met de hulp van uw "
+      "value": ", een geregistreerde non-profitorganisatie. De dienst is gratis en open source en wordt gefinancierd met "
     },
     {
       "children": [
@@ -1412,31 +1424,31 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ". Uw verzoek gaat vanaf uw eigen e-mailadres, dus wij zien het nooit, tenzij u slimme opvolging inschakelt."
     }
   ],
   "howItWorks.whyTitle": [
     {
       "type": 0,
-      "value": "Waarom ons vertrouwen?"
+      "value": "Wie zit hierachter"
     }
   ],
   "howItWorks.yourData": [
     {
       "type": 0,
-      "value": "Privacywetten verplichten organisaties om op verzoek uw gegevens te verwijderen of u een kopie ervan te geven. Organisaties hebben een korte termijn om hieraan te voldoen, anders riskeren zij hoge boetes. Onze missie is het u makkelijk te maken om uw wettelijke rechten uit te oefenen."
+      "value": "Wetten voor gegevensbescherming verplichten organisaties uw gegevens te verwijderen, of u een kopie te geven, als u erom vraagt. Zij hebben daarvoor een vast aantal dagen en kunnen een boete krijgen als zij dat niet doen."
     }
   ],
   "howItWorks.yourDataTitle": [
     {
       "type": 0,
-      "value": "U heeft recht op privacy!"
+      "value": "De wet staat aan uw kant"
     }
   ],
   "index.description": [
     {
       "type": 0,
-      "value": "Verwijder je account of vraag toegang tot de persoonlijke gegevens die organisaties over je hebben met deze gratis dienst."
+      "value": "Verwijder uw account of vraag een kopie van uw persoonsgegevens op bij elke organisatie. Gratis, van een non-profitorganisatie."
     }
   ],
   "nav.about": [
@@ -1461,12 +1473,6 @@
     {
       "type": 0,
       "value": "Bijdragen"
-    }
-  ],
-  "nav.data-brokers": [
-    {
-      "type": 0,
-      "value": "Datamakelaars"
     }
   ],
   "nav.donate": [
@@ -1532,7 +1538,7 @@
   "org.descriptionExistingOrg": [
     {
       "type": 0,
-      "value": "Vraag eenvoudig en snel om het verwijderen van uw account of een kopie van uw persoonlijke gegevens bij "
+      "value": "Stuur "
     },
     {
       "type": 1,
@@ -1540,7 +1546,7 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": " een juridisch bindend verzoek om uw account te verwijderen of u een kopie van uw gegevens te sturen. Gratis, van een non-profitorganisatie."
     }
   ],
   "org.titleExistingOrg": [
@@ -1582,7 +1588,7 @@
   "orgHero.newOrgTitle": [
     {
       "type": 0,
-      "value": "Dien een verzoek in tot verwijdering van gegevens of inzageverzoek."
+      "value": "Stuur een verwijderings- of inzageverzoek naar elke organisatie."
     }
   ],
   "orgHero.subTitle2": [
@@ -1596,13 +1602,13 @@
     },
     {
       "type": 0,
-      "value": " een verzoek tot verwijdering van of inzage in gegevens met deze gratis en onafhankelijke dienst."
+      "value": " vanaf uw eigen e-mailadres een juridisch bindend verzoek. Gratis, onafhankelijk en beheerd door een non-profitorganisatie."
     }
   ],
   "orgHero.subTitleNewOrg": [
     {
       "type": 0,
-      "value": "Laat organisaties uw persoonsgegevens verwijderen of u er een kopie van sturen met deze gratis en onafhankelijke dienst."
+      "value": "Vul hieronder de gegevens van de organisatie in en wij schrijven het verzoek. Gratis, onafhankelijk en beheerd door een non-profitorganisatie."
     }
   ],
   "orgHero.title": [
@@ -1622,7 +1628,7 @@
   "orgSteps.fillBody": [
     {
       "type": 0,
-      "value": "Kies een soort verzoek en vul uw naam in."
+      "value": "Kies verwijdering of een kopie van uw gegevens en vul uw naam in."
     }
   ],
   "orgSteps.fillTitle": [
@@ -1634,7 +1640,7 @@
   "orgSteps.followUpBody": [
     {
       "type": 0,
-      "value": "Schakel slimme opvolghulp in en wij mailen u wanneer het tijd is om een herinnering of een klacht naar de gegevensbeschermingsautoriteit te sturen."
+      "value": "Schakel slimme opvolging in en wij mailen u wanneer het tijd is voor een herinnering of een klacht bij de toezichthouder."
     }
   ],
   "orgSteps.followUpTitle": [
@@ -1658,7 +1664,7 @@
   "personalInfoForm.FollowUpDetails": [
     {
       "type": 0,
-      "value": "Om ervoor te zorgen dat de organisatie aan uw verzoek voldoet, sturen we u een e-mail wanneer het tijd is om verdere actie te ondernemen. U krijgt dan de keuze om de organisatie een herinneringsmail te sturen of te escaleren naar de lokale gegevensbeschermingsautoriteit."
+      "value": "Wij mailen u wanneer het tijd is om te handelen. U kiest dan of u een herinnering stuurt of een klacht indient bij de toezichthouder."
     }
   ],
   "personalInfoForm.FollowUpDetailsWarning": [
@@ -1666,7 +1672,7 @@
       "children": [
         {
           "type": 0,
-          "value": "Door deze optie te selecteren, stemt u ermee in dat wij de volgende persoonlijke informatie verwerken en opslaan: uw e-mailadres, naam en de tekst van uw verzoek-e-mails. Alle persoonlijke informatie die op dit verzoek betrekking heeft, wordt binnen 120 dagen automatisch uit onze systemen gewist, tenzij u anders aangeeft en u hebt altijd de mogelijkheid om deze gegevens direct te laten verwijderen. Wij verzamelen deze informatie automatisch door een speciaal e-mailadres aan het CC-veld van de verzoek-e-mail toe te voegen."
+          "value": "Kiest u ja, dan gaat u ermee akkoord dat wij uw e-mailadres, uw naam en de tekst van uw verzoek-e-mails bewaren. Wij ontvangen ze omdat de verzoek-e-mail in kopie (CC) naar een speciaal adres van ons gaat. Wij verwijderen alles binnen 120 dagen, tenzij u anders aangeeft, en u kunt het op elk moment zelf verwijderen."
         }
       ],
       "type": 8,
@@ -1676,19 +1682,19 @@
   "personalInfoForm.FollowUpLabel": [
     {
       "type": 0,
-      "value": "Schakel slimme opvolghulp in"
+      "value": "Slimme opvolging inschakelen?"
     }
   ],
   "personalInfoForm.IdentifyingInfoHelper": [
     {
       "type": 0,
-      "value": "Geef optioneel aanvullende informatie op die de organisatie kan helpen om uw gegevens in hun informatiesystemen te lokaliseren, zoals gebruikersnaam, klant-ID of accountnummer. "
+      "value": "Een gebruikersnaam, klantnummer of accountnummer helpt de organisatie uw gegevens te vinden. "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Geef alstublieft niet uw wachtwoord of andere persoonlijke informatie die de organisatie nog niet heeft."
+          "value": "Geef nooit uw wachtwoord op, of iets wat de organisatie nog niet over u weet."
         }
       ],
       "type": 8,
@@ -1698,13 +1704,13 @@
   "personalInfoForm.NoFollowUpLabel": [
     {
       "type": 0,
-      "value": "Nee, ik kan het zelf afhandelen"
+      "value": "Nee, ik houd zelf de voortgang bij"
     }
   ],
   "personalInfoForm.YesFollowUpLabel": [
     {
       "type": 0,
-      "value": "Ja, e-mail me opvolginstructies"
+      "value": "Ja, mail mij wanneer het tijd is om te handelen"
     }
   ],
   "personalInfoForm.accessRequestLabelText": [
@@ -1716,25 +1722,25 @@
   "personalInfoForm.companyDomainHelper": [
     {
       "type": 0,
-      "value": "Voer de domeinnaam van de organisatie in (bijvoorbeeld: google.co.uk of facebook.com)."
+      "value": "Alleen het adres, bijvoorbeeld facebook.com."
     }
   ],
   "personalInfoForm.companyDomainLabel": [
     {
       "type": 0,
-      "value": "Domein van de organisatie"
+      "value": "Website van de organisatie"
     }
   ],
   "personalInfoForm.companyEmailLabel": [
     {
       "type": 0,
-      "value": "E-mailadres van de organisatie"
+      "value": "Privacy-e-mail van de organisatie"
     }
   ],
   "personalInfoForm.companyNameHelper": [
     {
       "type": 0,
-      "value": "Voer de naam in van de organisatie waarmee u contact wilt opnemen."
+      "value": "De organisatie die u wilt benaderen."
     }
   ],
   "personalInfoForm.companyNameLabel": [
@@ -1746,7 +1752,7 @@
   "personalInfoForm.compnayEmailHelper": [
     {
       "type": 0,
-      "value": "Voer het e-mailadres in van de persoon of afdeling die verantwoordelijk is voor het afhandelen van GDPR- / CCPA- / privacy- / juridische verzoeken. U kunt deze informatie meestal vinden op de website van de organisatie onder de privacyverklaring, algemene voorwaarden of contactpagina."
+      "value": "Het adres dat privacy- of juridische verzoeken afhandelt. Het staat meestal in het privacybeleid van de organisatie of op de contactpagina."
     }
   ],
   "personalInfoForm.deletionRequestLabelText": [
@@ -1758,19 +1764,19 @@
   "personalInfoForm.headline": [
     {
       "type": 0,
-      "value": "Vul het formulier in om een verzoek-e-mail op te stellen die u vervolgens kunt bekijken en verzenden."
+      "value": "Vul het formulier in. U leest de e-mail na voordat er iets wordt verstuurd."
     }
   ],
   "personalInfoForm.identifyingInfoLabel": [
     {
       "type": 0,
-      "value": "Aanvullende identificerende informatie (optioneel)"
+      "value": "Andere gegevens waarmee u te herkennen bent (optioneel)"
     }
   ],
   "personalInfoForm.nameHelper": [
     {
       "type": 0,
-      "value": "Dit wordt door de organisatie gebruikt om u te identificeren."
+      "value": "De organisatie gebruikt die om uw account te vinden."
     }
   ],
   "personalInfoForm.nameLabel": [
@@ -1782,13 +1788,13 @@
   "personalInfoForm.regulationType": [
     {
       "type": 0,
-      "value": "Regulering"
+      "value": "Wet"
     }
   ],
   "personalInfoForm.regulationTypeHelper": [
     {
       "type": 0,
-      "value": "Kies de regulering op basis van uw woonplaats, tenzij u een specifieke reden hebt om anders te kiezen."
+      "value": "Kies de wet voor de plaats waar u woont, tenzij u een reden hebt om een andere te gebruiken."
     }
   ],
   "personalInfoForm.requestTypeLabelText": [
@@ -1832,19 +1838,19 @@
   "personalInfoForm.validDomain": [
     {
       "type": 0,
-      "value": "Voer alleen een domein in, bijvoorbeeld example.com"
+      "value": "Vul alleen het websiteadres in, bijvoorbeeld example.com"
     }
   ],
   "personalInfoForm.validEmail": [
     {
       "type": 0,
-      "value": "Voer een geldig e-mailadres in."
+      "value": "Vul een geldig e-mailadres in."
     }
   ],
   "pressIntro.title": [
     {
       "type": 0,
-      "value": "Vermeld in"
+      "value": "Bekend van"
     }
   ],
   "privacy.additionalPersonalData": [
@@ -2078,7 +2084,7 @@
   "request.description": [
     {
       "type": 0,
-      "value": "Bekijk details over een "
+      "value": "De status van een "
     },
     {
       "type": 1,
@@ -2086,19 +2092,19 @@
     },
     {
       "type": 0,
-      "value": "-verzoek dat is ingediend met deze gratis dienst."
+      "value": "-verzoek, verstuurd met YourDigitalRights.org."
     }
   ],
   "request.details.date": [
     {
       "type": 0,
-      "value": "Datum van de verzoek-e-mail:"
+      "value": "Verzoek verstuurd"
     }
   ],
   "request.details.escalationDate": [
     {
       "type": 0,
-      "value": "Datum van de escalatie-e-mail:"
+      "value": "Klacht verstuurd"
     }
   ],
   "request.details.header": [
@@ -2110,13 +2116,13 @@
   "request.details.hide.escalation": [
     {
       "type": 0,
-      "value": "Escalatie-e-mail verbergen"
+      "value": "Klacht-e-mail verbergen"
     }
   ],
   "request.details.hide.reminder": [
     {
       "type": 0,
-      "value": "Herinnerings-e-mail verbergen"
+      "value": "Herinneringsmail verbergen"
     }
   ],
   "request.details.hide.request": [
@@ -2128,67 +2134,79 @@
   "request.details.name": [
     {
       "type": 0,
-      "value": "Aangevraagd door:"
+      "value": "Aangevraagd door"
     }
   ],
   "request.details.nowDetails": [
     {
       "type": 0,
-      "value": "Verzoekdetails zijn op dit moment niet beschikbaar, vernieuw de pagina nadat u de e-mail hebt verzonden."
+      "value": "Nog niets te tonen. Verstuur de verzoek-e-mail en vernieuw daarna deze pagina."
     }
   ],
   "request.details.organization": [
     {
       "type": 0,
-      "value": "Ontvanger:"
+      "value": "Verstuurd naar"
     }
   ],
   "request.details.regulation": [
     {
       "type": 0,
-      "value": "Regelgeving:"
+      "value": "Wet"
     }
   ],
   "request.details.reminderDate": [
     {
       "type": 0,
-      "value": "Datum van de herinnerings-e-mail:"
+      "value": "Herinnering verstuurd"
     }
   ],
   "request.details.sentTo": [
     {
       "type": 0,
-      "value": "E-mailadres van de ontvanger:"
+      "value": "Verstuurd naar (e-mail)"
     }
   ],
   "request.details.show.escalation": [
     {
       "type": 0,
-      "value": "Escalatie-e-mail bekijken"
+      "value": "Klacht-e-mail tonen"
     }
   ],
   "request.details.show.reminder": [
     {
       "type": 0,
-      "value": "Herinnerings-e-mail bekijken"
+      "value": "Herinneringsmail tonen"
     }
   ],
   "request.details.show.request": [
     {
       "type": 0,
-      "value": "Verzoek-e-mail bekijken"
+      "value": "Verzoek-e-mail tonen"
     }
   ],
   "request.details.type": [
     {
       "type": 0,
-      "value": "Type verzoek:"
+      "value": "Soort verzoek"
+    }
+  ],
+  "request.details.typeAccess": [
+    {
+      "type": 0,
+      "value": "Inzage"
+    }
+  ],
+  "request.details.typeDeletion": [
+    {
+      "type": 0,
+      "value": "Verwijdering"
     }
   ],
   "request.hero.declined": [
     {
       "type": 0,
-      "value": "Afgewezen"
+      "value": "Geweigerd"
     }
   ],
   "request.hero.declinedRequest": [
@@ -2198,7 +2216,7 @@
     },
     {
       "type": 0,
-      "value": " heeft uw verzoek afgewezen."
+      "value": " heeft uw verzoek geweigerd."
     }
   ],
   "request.hero.didNotReply": [
@@ -2214,13 +2232,13 @@
   "request.hero.domainTitle": [
     {
       "type": 0,
-      "value": "Domein:"
+      "value": "Organisatie"
     }
   ],
   "request.hero.handledPartially": [
     {
       "type": 0,
-      "value": "Gedeeltelijk behandeld"
+      "value": "Deels voldaan"
     }
   ],
   "request.hero.handledRequest": [
@@ -2230,27 +2248,29 @@
     },
     {
       "type": 0,
-      "value": " heeft uw verzoek met succes afgehandeld."
+      "value": " heeft gedaan wat u vroeg."
     }
   ],
   "request.hero.handledSuccessfully": [
     {
       "type": 0,
-      "value": "Succesvol afgehandeld"
+      "value": "Voldaan"
     }
   ],
-  "request.hero.header": [
+  "request.hero.headerAccess": [
     {
       "type": 0,
-      "value": "Uw gegevens "
+      "value": "Uw inzageverzoek aan "
     },
     {
       "type": 1,
-      "value": "requestType"
-    },
+      "value": "companyName"
+    }
+  ],
+  "request.hero.headerDeletion": [
     {
       "type": 0,
-      "value": "-verzoek aan "
+      "value": "Uw verwijderingsverzoek aan "
     },
     {
       "type": 1,
@@ -2270,7 +2290,7 @@
     },
     {
       "type": 0,
-      "value": " heeft uw verzoek gedeeltelijk afgehandeld."
+      "value": " heeft een deel gedaan van wat u vroeg."
     }
   ],
   "request.hero.reference": [
@@ -2282,25 +2302,39 @@
   "request.hero.referenceTitle": [
     {
       "type": 0,
-      "value": "Referentie:"
+      "value": "Referentie"
     }
   ],
   "request.hero.requestNotSent": [
     {
       "type": 0,
-      "value": "Stuur alstublieft de verzoek-e-mail en vernieuw vervolgens deze pagina."
+      "value": "Nog niet verstuurd. Verstuur de verzoek-e-mail en vernieuw daarna deze pagina."
     }
   ],
   "request.hero.requestStatus": [
     {
       "type": 0,
-      "value": "Verzoekstatus:"
+      "value": "Status"
+    }
+  ],
+  "request.hero.statusQuestion": [
+    {
+      "type": 0,
+      "value": "Wat heeft "
+    },
+    {
+      "type": 1,
+      "value": "companyName"
+    },
+    {
+      "type": 0,
+      "value": " gedaan?"
     }
   ],
   "request.next.circumstancesToDecline": [
     {
       "type": 0,
-      "value": "Er zijn bepaalde uitzonderlijke omstandigheden waarin een organisatie wettelijk is toegestaan uw verzoek niet te honoreren."
+      "value": "De wet staat een organisatie toe in enkele gevallen te weigeren."
     }
   ],
   "request.next.declineAPPI": [
@@ -5156,7 +5190,7 @@
   "request.next.escalateToAuthorityNoReply": [
     {
       "type": 0,
-      "value": "Aanbeveling: escaleer uw verzoek naar uw "
+      "value": "Wij raden aan een klacht in te dienen bij de toezichthouder, de "
     },
     {
       "type": 1,
@@ -5178,7 +5212,7 @@
   "request.next.escalateToAuthorityPartial": [
     {
       "type": 0,
-      "value": "Aanbeveling: als u van mening bent dat "
+      "value": "Vindt u dat "
     },
     {
       "type": 1,
@@ -5186,7 +5220,7 @@
     },
     {
       "type": 0,
-      "value": " volledig aan uw verzoek had moeten voldoen, raden we u aan uw verzoek te escaleren naar de "
+      "value": " alles had moeten doen wat u vroeg, dan raden wij aan een klacht in te dienen bij de "
     },
     {
       "type": 1,
@@ -5208,7 +5242,7 @@
   "request.next.escalatedAndNoSuccess": [
     {
       "type": 0,
-      "value": "U hebt uw verzoek geëscaleerd naar de "
+      "value": "Uw klacht ligt bij de "
     },
     {
       "type": 1,
@@ -5224,13 +5258,13 @@
     },
     {
       "type": 0,
-      "value": "); blijf alstublieft rechtstreeks met hen communiceren. Er is verder niets wat wij kunnen doen om te helpen."
+      "value": "). Vanaf hier regelt u het rechtstreeks met hen. Verder kunnen wij u niet helpen."
     }
   ],
   "request.next.esclateButton": [
     {
       "type": 0,
-      "value": "Escaleren naar de "
+      "value": "Klacht indienen bij de "
     },
     {
       "type": 1,
@@ -5240,7 +5274,7 @@
   "request.next.findOutMore": [
     {
       "type": 0,
-      "value": "Meer informatie over deze uitzonderingen"
+      "value": "Lees meer over deze gevallen"
     }
   ],
   "request.next.organizationsHaveXDays": [
@@ -5262,43 +5296,43 @@
     },
     {
       "type": 0,
-      "value": " dagen om op uw verzoek te reageren."
+      "value": " dagen om te reageren."
     }
   ],
   "request.next.reminderButton": [
     {
       "type": 0,
-      "value": "Stuur de organisatie een herinnerings-e-mail"
+      "value": "Herinnering sturen"
     }
   ],
   "request.next.selectTheOptions1": [
     {
       "type": 0,
-      "value": "Selecteer alstublieft een van de volgende opties:"
+      "value": "Uw opties:"
     }
   ],
   "request.next.selectTheOptions2": [
     {
       "type": 0,
-      "value": "Als u verdere stappen wilt ondernemen, selecteer dan alstublieft een van de volgende opties:"
+      "value": "Als u meer wilt doen:"
     }
   ],
   "request.next.selectTheOptions3": [
     {
       "type": 0,
-      "value": "Als u niet wilt wachten, selecteer dan alstublieft een van de volgende opties:"
+      "value": "Als u liever niet wacht:"
     }
   ],
   "request.next.sendAReminderEmail": [
     {
       "type": 0,
-      "value": "Aanbeveling: stuur de organisatie een herinnerings-e-mail."
+      "value": "Wij raden aan een herinnering te sturen. De termijn is verstreken."
     }
   ],
   "request.next.waitUntilXDays": [
     {
       "type": 0,
-      "value": "Aanbeveling: wacht totdat "
+      "value": "Wij raden aan te wachten. De organisatie heeft binnen haar "
     },
     {
       "type": 1,
@@ -5306,13 +5340,13 @@
     },
     {
       "type": 0,
-      "value": " dagen zijn verstreken om het bedrijf de tijd te geven uw verzoek te verwerken."
+      "value": " dagen nog tijd om te reageren."
     }
   ],
   "request.next.waitUntilXDaysAfterReminder": [
     {
       "type": 0,
-      "value": "Aanbeveling: wacht totdat "
+      "value": "Wij raden aan te wachten. Geef de organisatie tot "
     },
     {
       "type": 1,
@@ -5320,33 +5354,29 @@
     },
     {
       "type": 0,
-      "value": " dagen zijn verstreken vanaf de datum waarop het verzoek is verzonden, na uw herinnerings-e-mail, om de organisatie de tijd te geven uw verzoek te verwerken."
+      "value": " dagen na uw oorspronkelijke verzoek de tijd om op uw herinnering te reageren."
     }
   ],
   "request.next.whatsNext": [
     {
       "type": 0,
-      "value": "Wat nu"
+      "value": "Wat u hierna kunt doen"
     }
   ],
   "request.success": [
-    {
-      "type": 0,
-      "value": "Gefeliciteerd, "
-    },
     {
       "type": 1,
       "value": "companyName"
     },
     {
       "type": 0,
-      "value": " heeft met succes aan uw verzoek voldaan. Uw persoonlijke gegevens worden automatisch verwijderd van deze website binnen 120 dagen vanaf de datum van uw oorspronkelijke verzoek. U kunt er ook voor kiezen om "
+      "value": " heeft gedaan wat u vroeg. Wij verwijderen de gegevens over dit verzoek binnen 120 dagen na de dag waarop u het verstuurde. U kunt ze ook "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "uw persoonlijke gegevens nu te verwijderen"
+          "value": "nu verwijderen"
         }
       ],
       "type": 8,
@@ -5360,7 +5390,7 @@
   "request.timeline.esclateTo": [
     {
       "type": 0,
-      "value": "Escaleren van uw verzoek"
+      "value": "Klacht indienen bij de toezichthouder"
     }
   ],
   "request.timeline.reminderSent": [
@@ -5384,13 +5414,13 @@
   "request.timeline.requestTimeline": [
     {
       "type": 0,
-      "value": "Tijdlijn van uw verzoek"
+      "value": "Tijdlijn"
     }
   ],
   "request.timeline.sendEscalation": [
     {
       "type": 0,
-      "value": "Escalatie verzonden"
+      "value": "Klacht verstuurd"
     }
   ],
   "request.timeline.sendEscalationDays": [
@@ -5595,7 +5625,7 @@
   "request.title": [
     {
       "type": 0,
-      "value": "Details voor uw "
+      "value": "Uw "
     },
     {
       "type": 1,
@@ -5609,25 +5639,25 @@
   "requestEscalation.complaint": [
     {
       "type": 0,
-      "value": "Aanvullende details"
+      "value": "Wat er misging"
     }
   ],
   "requestEscalation.complaintText": [
     {
       "type": 0,
-      "value": "Leg alstublieft uit waarom u niet tevreden bent met de manier waarop de organisatie uw verzoek heeft behandeld"
+      "value": "Leg uit waarom u niet tevreden bent over hoe de organisatie uw verzoek heeft afgehandeld."
     }
   ],
   "requestEscalation.esclateButtonForm": [
     {
       "type": 0,
-      "value": "Open escalatieformulier"
+      "value": "Klachtformulier openen"
     }
   ],
   "requestEscalation.formDisclamer": [
     {
       "type": 0,
-      "value": "Om uw verzoek te escaleren, moet u een formulier invullen op de website van "
+      "value": "De "
     },
     {
       "type": 1,
@@ -5635,25 +5665,25 @@
     },
     {
       "type": 0,
-      "value": ". Klik op de onderstaande knop om het formulier in een nieuw tabblad te openen."
+      "value": " neemt klachten in behandeling via een formulier op haar website. De knop opent het in een nieuw tabblad."
     }
   ],
   "requestEscalation.geography": [
     {
       "type": 0,
-      "value": "Locatie"
+      "value": "Waar u woont"
     }
   ],
   "requestEscalation.geographyText ": [
     {
       "type": 0,
-      "value": "Selecteer alstublieft uw woonplaats"
+      "value": "Kies waar u woont"
     }
   ],
   "requestEscalation.phoneDisclamer": [
     {
       "type": 0,
-      "value": "Om uw verzoek te escaleren kunt u contact opnemen met de "
+      "value": "De "
     },
     {
       "type": 1,
@@ -5661,7 +5691,7 @@
     },
     {
       "type": 0,
-      "value": " via "
+      "value": " neemt klachten telefonisch in behandeling. Bel "
     },
     {
       "type": 1,
@@ -5687,13 +5717,13 @@
   "search.noResults": [
     {
       "type": 0,
-      "value": "Kan je geen organisatie vinden?"
+      "value": "Niet gevonden?"
     }
   ],
   "search.noResultsMore": [
     {
       "type": 0,
-      "value": "Klik hier om er een toe te voegen"
+      "value": "Voeg de organisatie zelf toe"
     }
   ],
   "sendEmailButton.choose": [
@@ -5705,25 +5735,25 @@
   "sendEmailButton.copy": [
     {
       "type": 0,
-      "value": "Kopieer e-mailtekst naar klembord"
+      "value": "E-mailtekst kopiëren"
     }
   ],
   "sendEmailButton.default": [
     {
       "type": 0,
-      "value": "Open in uw standaard e-mailclient"
+      "value": "Uw e-mailapp"
     }
   ],
   "sendEmailButton.gmail": [
     {
       "type": 0,
-      "value": "Openen in Gmail"
+      "value": "Gmail"
     }
   ],
   "sendEmailButton.yahoo": [
     {
       "type": 0,
-      "value": "Openen in Yahoo Mail"
+      "value": "Yahoo Mail"
     }
   ],
   "social.chromeCTA": [
@@ -5860,43 +5890,43 @@
   "subscribe.alertsOneLiner1": [
     {
       "type": 0,
-      "value": "Blijf cyberdreigingen een stap voor en houd controle over uw persoonlijke gegevens met Privacy Alerts! Onze nieuwsbrief biedt het nieuwste deskundige advies, tips en trucs om uw privacy in de digitale wereld te beschermen. Schrijf u nu in om op de hoogte te blijven en sterker te staan!"
+      "value": "Onze nieuwsbrief over het beschermen van uw persoonsgegevens: praktisch advies, en wat u doet als er iets verandert."
     }
   ],
   "subscribe.title": [
     {
       "type": 0,
-      "value": "Abonneer u op Privacy Alerts!"
+      "value": "Ontvang Privacy Alerts"
     }
   ],
-  "thankyou.copyPart1Copy": [
+  "thankyou.copyAccess": [
     {
       "type": 0,
-      "value": "is gekopieerd naar het klembord, u hoeft het alleen in een e-mail te plakken, te controleren en op Verzenden te klikken."
+      "value": "Uw inzageverzoek is gekopieerd. Plak het in een nieuwe e-mail, lees het door en druk op Verzenden."
     }
   ],
-  "thankyou.copyPart1Email": [
+  "thankyou.copyDeletion": [
     {
       "type": 0,
-      "value": "er zou een e-mail zijn geopend in uw e-mailtoepassing, u hoeft deze alleen te controleren en op Verzenden te klikken."
+      "value": "Uw verwijderingsverzoek is gekopieerd. Plak het in een nieuwe e-mail, lees het door en druk op Verzenden."
     }
   ],
   "thankyou.description": [
     {
       "type": 0,
-      "value": "Dank u"
+      "value": "Uw verzoek is klaar om te versturen."
     }
   ],
   "thankyou.donation": [
     {
       "type": 0,
-      "value": "Help ons deze service gratis te houden door "
+      "value": "Bedankt dat u YourDigitalRights.org gebruikt. Het is gratis omdat mensen doneren. Heeft het u geholpen, "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "een donatie te doen"
+          "value": "doe dan een donatie"
         }
       ],
       "type": 8,
@@ -5904,7 +5934,19 @@
     },
     {
       "type": 0,
-      "value": " om onze financiële stabiliteit en onafhankelijkheid op lange termijn te waarborgen."
+      "value": "."
+    }
+  ],
+  "thankyou.emailAccess": [
+    {
+      "type": 0,
+      "value": "Uw inzageverzoek is geopend in uw e-mailapp. Lees het door en druk op Verzenden. Er is nog niets verstuurd."
+    }
+  ],
+  "thankyou.emailDeletion": [
+    {
+      "type": 0,
+      "value": "Uw verwijderingsverzoek is geopend in uw e-mailapp. Lees het door en druk op Verzenden. Er is nog niets verstuurd."
     }
   ],
   "thankyou.findCompany": [
@@ -5916,39 +5958,59 @@
   "thankyou.howLongToReply": [
     {
       "type": 0,
-      "value": "Organisaties hebben "
+      "value": "De organisatie heeft "
     },
     {
-      "type": 1,
-      "value": "days"
+      "children": [
+        {
+          "offset": 0,
+          "options": {
+            "one": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dag"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 7
+                },
+                {
+                  "type": 0,
+                  "value": " dagen"
+                }
+              ]
+            }
+          },
+          "pluralType": "cardinal",
+          "type": 6,
+          "value": "days"
+        }
+      ],
+      "type": 8,
+      "value": "em"
     },
     {
       "type": 0,
-      "value": " de tijd om aan het verzoek te voldoen en kunnen om extra informatie vragen om uw identiteit te verifiëren."
-    }
-  ],
-  "thankyou.requestTypeAccess": [
-    {
-      "type": 0,
-      "value": "Een toegangsverzoek"
-    }
-  ],
-  "thankyou.requestTypeDelete": [
-    {
-      "type": 0,
-      "value": "Een verwijderingsverzoek"
+      "value": " om eraan te voldoen. Zij kan u eerst vragen te bevestigen wie u bent."
     }
   ],
   "thankyou.seotitle": [
     {
       "type": 0,
-      "value": "Dank u"
+      "value": "Uw verzoek is klaar"
     }
   ],
   "thankyou.title": [
     {
       "type": 0,
-      "value": "Dank u!"
+      "value": "Nog één stap: druk op Verzenden"
     }
   ]
 }

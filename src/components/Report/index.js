@@ -35,7 +35,7 @@ export function PageHead({ title, lead, id, children }) {
   return (
     <header className="pb-8 pt-10 md:pb-10 md:pt-14">
       <Container>
-        <h1 id={id} className="max-w-[22ch] text-[2.5rem] font-black leading-[1.04] tracking-[-0.015em] text-brand md:text-display">
+        <h1 id={id} className="max-w-[22ch] hyphens-auto break-words text-[2.5rem] font-black leading-[1.04] tracking-[-0.015em] text-brand md:text-display">
           {title}
         </h1>
         {lead && <div className="mt-4 max-w-[60ch] text-lg text-ink-2 md:text-[1.1875rem]">{lead}</div>}

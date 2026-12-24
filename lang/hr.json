@@ -101,29 +101,8 @@
   "about.sponsorsTitle": {
     "message": "Zahvaljujemo sljedećim organizacijama što podržavaju naš rad na otvorenom kodu pružajući besplatnu ili sniženu verziju svojih usluga:"
   },
-  "about.stat1Number": {
-    "message": "410.000+"
-  },
-  "about.stat1Text": {
-    "message": "Zahtjevi za podatke poslani organizacijama diljem svijeta"
-  },
-  "about.stat2Number": {
-    "message": "1.800+"
-  },
-  "about.stat2Text": {
-    "message": "Pritužbe podnesene nadzornim tijelima"
-  },
   "about.stat3Number": {
     "message": "41.000+"
-  },
-  "about.stat3Text": {
-    "message": "Tvrtke u našoj bazi podataka"
-  },
-  "about.stat4Number": {
-    "message": "1.000+"
-  },
-  "about.stat4Text": {
-    "message": "Posrednici s podacima praćeni putem DataBrokersWatch.org"
   },
   "about.supportText": {
     "message": "Od slanja prvog zahtjeva do podnošenja pritužbe nadzornom tijelu, naši alati pomažu vam na svakom koraku."
@@ -150,25 +129,25 @@
     "message": "O {org}"
   },
   "aboutOrg.email": {
-    "message": "E-pošta:"
+    "message": "E-adresa za privatnost"
   },
   "aboutOrg.founded": {
-    "message": "Osnovano:"
+    "message": "Godina osnivanja"
   },
   "aboutOrg.headquarters": {
-    "message": "Sjedište:"
+    "message": "Sjedište"
   },
   "aboutOrg.industry": {
-    "message": "Industrija:"
+    "message": "Djelatnost"
   },
   "aboutOrg.privacyPolicy": {
-    "message": "Pogledajte {org}-ova <a>Pravila o privatnosti</a>"
+    "message": "Pročitajte <a>pravila privatnosti</a> organizacije {org}"
   },
   "aboutOrg.specialties": {
-    "message": "Specijalizacije tvrtke:"
+    "message": "Specijalnosti"
   },
   "aboutOrg.type": {
-    "message": "Vrsta tvrtke:"
+    "message": "Vrsta"
   },
   "contribute.creadit": {
     "message": "Iako vas ne možemo platiti za vaš rad, rado ćemo vam iskazati priznanje za vaš doprinos, bilo na ovoj web stranici, GitHubu ili na druge načine."
@@ -210,22 +189,22 @@
     "message": "Dijeljenje podataka i procesori"
   },
   "deletePII.deleteAllPII": {
-    "message": "Svi zahtjevi"
+    "message": "Svi moji zahtjevi"
   },
   "deletePII.deleteSpecificPII": {
-    "message": "Ovaj zahtjev"
+    "message": "Samo ovaj zahtjev"
   },
   "deletePII.doneAll": {
-    "message": "Uspješno smo izbrisali osobne podatke povezane sa svim vašim zahtjevima."
+    "message": "Gotovo. Izbrisali smo podatke koje smo čuvali o svim vašim zahtjevima."
   },
   "deletePII.doneRequest": {
-    "message": "Uspješno smo izbrisali osobne podatke povezane s ovim zahtjevom."
+    "message": "Gotovo. Izbrisali smo podatke koje smo čuvali o ovom zahtjevu."
   },
   "deletePII.heading": {
     "message": "Izbriši moje podatke"
   },
   "deletePII.intro": {
-    "message": "Vaši će se osobni podaci automatski izbrisati 120 dana nakon što je podnesen zahtjev, ali možete odmah odlučiti obrisati svoje podatke. Želite li obrisati podatke koji su povezani s ovim zahtjevom (ref: {ref}), ili sa svim vašim zahtjevima?"
+    "message": "Podatke o zahtjevu brišemo 120 dana nakon slanja. Možete ih ipak izbrisati odmah. Želite li izbrisati podatke samo za ovaj zahtjev ({ref}) ili za sve svoje zahtjeve?"
   },
   "deletemydata.description": {
     "message": "Izbriši moje podatke"
@@ -339,64 +318,67 @@
     "message": "Treba nam vaša podrška"
   },
   "faq.body.YDR.1": {
-    "message": "YourDigitalRights.org je besplatna usluga koja vam pomaže ponovno steći kontrolu nad svojom internetskom privatnošću tako što olakšava dobivanje od organizacija da obrišu ili vam dostave kopiju osobnih podataka koje imaju o vama. To činimo automatiziranjem procesa definiranog snažnim zakonima o zaštiti podataka koji vam daju pravo na brisanje ili pristup vašim podacima. Osim slanja zahtjeva organizacijama, možemo vam pomoći i kako biste bili sigurni da će zahtjevi biti riješeni u vašu korist."
+    "message": "Besplatna usluga kojom postižete da organizacije izbrišu vaše osobne podatke ili vam pošalju njihovu kopiju. Oba prava daju vam zakoni o zaštiti podataka. Zahtjev pišemo umjesto vas i možemo vam pomoći u daljnjim koracima ako organizacija ne postupi po njemu."
   },
   "faq.body.contact.1": {
-    "message": "Molimo shvatite da ne možemo pružiti osobnu podršku u vezi s određenim zahtjevima za podatke ili vašim iskustvom s određenom organizacijom. Znamo da organizacije ponekad mogu biti vrlo frustrirajuće, ali nažalost ne možemo pomoći i nećemo odgovoriti na takve e-poruke."
+    "message": "Ne možemo pomoći oko pojedinačnih zahtjeva ni oko određene organizacije i na takve e-poruke ne odgovaramo."
   },
   "faq.body.contact.2": {
-    "message": "Za sve ostale upite, molimo kontaktirajte nas putem <a>e-pošte</a>."
+    "message": "Za sve ostalo <a>pišite nam</a>."
   },
   "faq.body.contribute.1": {
-    "message": "Da, molimo!"
+    "message": "Da."
   },
   "faq.body.contribute.2": {
-    "message": "Ovisimo o <a>donacijama</a> kako bismo osigurali svoju dugoročnu financijsku stabilnost i neovisnost. Ovdje možete dati svoj doprinos."
+    "message": "<a>Donacije</a> održavaju uslugu besplatnom i neovisnom."
   },
   "faq.body.contribute.3": {
-    "message": "Molimo pogledajte informacije na <a>ovoj stranici</a> ako želite prijaviti grešku, sudjelovati u razvoju ili provoditi istraživanje."
+    "message": "Ako želite prijaviti grešku, pomoći u razvoju usluge ili je koristiti za istraživanje, pogledajte stranicu <a>Uključite se</a>."
   },
   "faq.body.data-protection.1": {
-    "message": "Zakoni o zaštiti podataka štite pojedince u vezi s obradom njihovih osobnih podataka od strane organizacija. Definiraju odgovornosti organizacija pri obradi osobnih informacija i daju pojedincima određena prava u vezi s njihovim podacima. Mnoge države imaju zakone o zaštiti podataka; neki od njih idu i dalje u zaštiti nego drugi."
+    "message": "Zakoni koji određuju kako organizacije postupaju s vašim osobnim podacima i daju vam prava nad njima, na primjer pravo na njihovo brisanje ili na kopiju. Imaju ih mnoge zemlje. Neki vas štite bolje od drugih."
   },
   "faq.body.escalate.1": {
-    "message": "Zakoni o zaštiti podataka nude različite mehanizme eskalacije za takve slučajeve, uključujući mogućnost podnošenja pritužbe protiv organizacije vladinoj agenciji za nadzor ili pokretanje sudskog postupka protiv organizacije (poznato i kao privatno pravo na tužbu)."
+    "message": "Možete se požaliti tijelu za zaštitu podataka, a na nekim područjima organizaciju možete i tužiti."
   },
   "faq.body.escalate.2": {
-    "message": "Ako vam to zvuči komplicirano, ne brinite; mi možemo pomoći. Kada podnosite zahtjev za podatke putem ove usluge, uključite opciju \"Smart Follow-up Assistance\" kako biste dobili personalizirane savjete što učiniti ako organizacija ne udovolji vašem zahtjevu. Pomoći ćemo vam komunicirati s organizacijom i, ako bude potrebno, eskalirati vaš zahtjev regulatornoj agenciji."
+    "message": "S prvim vam možemo pomoći. Uključite pametno praćenje kad šaljete zahtjev, a mi ćemo vam poslati e-poruku kad bude vrijeme za podsjetnik ili pritužbu i pomoći vam da je podnesete."
   },
   "faq.body.how.1": {
-    "message": "Nakon što odaberete organizaciju i ispunite kratki obrazac, generirat ćemo zahtjevnu e-poštu upućenu organizaciji koju ste odabrali. E-pošta će se otvoriti u vašoj aplikaciji za e-poštu kako biste je mogli pregledati i poslati. Opcionalno, možemo vas kontaktirati neko vrijeme nakon što je zahtjev poslan kako bismo se uvjerili da je zahtjev riješen u vašu korist. To može uključivati slanje podsjetničkih poruka organizaciji ili eskalaciju regulatornoj agenciji."
+    "message": "Odaberite organizaciju i ispunite kratak obrazac. Napisat ćemo e-poruku sa zahtjevom upućenu toj organizaciji, a ona će se otvoriti u vašoj aplikaciji za e-poštu da je pregledate i pošaljete. Ako uključite pametno praćenje, poslat ćemo vam e-poruku kad bude vrijeme za podsjetnik ili pritužbu tijelu za zaštitu podataka."
   },
   "faq.body.new-regulation.1": {
-    "message": "Želimo podržati sve zakone o zaštiti podataka koji pojedincima daju pravo na pristup i brisanje osobnih informacija. Molimo <a>kontaktirajte nas</a> ako biste željeli da podržimo određenu uredbu."
+    "message": "Želimo podržati svaki zakon koji ljudima daje pravo na brisanje podataka ili na njihovu kopiju. <a>Pišite nam</a> ako neki nedostaje."
   },
   "faq.body.refuse.1": {
-    "message": "Zakoni o zaštiti podataka omogućuju organizacijama da odbiju izbrisati vaše osobne podatke u određenim iznimnim okolnostima. Ovo su neki općeniti primjeri, ali trebali biste pročitati konkretne odredbe koje se na vas odnose za detalje:"
+    "message": "Ponekad. Zakoni dopuštaju organizaciji da u nekoliko slučajeva odbije zahtjev za brisanje. Provjerite zakon koji se odnosi na vas. Uobičajeni primjeri:"
   },
   "faq.body.refuse.1.1": {
-    "message": "Kada je organizacija zakonski obvezna zadržati vaše podatke (na primjer, financijske institucije moraju čuvati zapise o vašim transakcijama da bi ispunile propise protiv pranja novca)"
+    "message": "Zakon od organizacije traži da čuva podatke, na primjer evidenciju transakcija u banci."
   },
   "faq.body.refuse.1.2": {
-    "message": "Kada je čuvanje vaših podataka nužno radi slobode izražavanja i informacija (što uključuje novinarstvo te akademske, umjetničke i književne svrhe)"
+    "message": "Sloboda izražavanja i informiranja, uključujući novinarstvo, istraživanje, umjetnost i književnost."
   },
   "faq.body.refuse.1.3": {
-    "message": "Kada je zadržavanje vaših podataka nužno iz javnozdravstvenih razloga"
+    "message": "Javno zdravlje."
   },
   "faq.body.refuse.1.4": {
-    "message": "Kada je zadržavanje vaših podataka nužno za utvrđivanje, ostvarivanje ili obranu pravnih zahtjeva"
+    "message": "Pravni zahtjev za koji su organizaciji potrebni podaci."
   },
   "faq.body.refuse.1.5": {
-    "message": "Kada bi se brisanjem vaših podataka ugrozila znanstvena ili povijesna istraživanja, ili arhiviranje u javnom interesu"
+    "message": "Istraživanje ili arhiviranje u javnom interesu koje bi brisanje ugrozilo."
   },
   "faq.body.regulations.1": {
-    "message": "Molimo <a>kontaktirajte nas</a> ako želite pomoći u implementaciji podrške za dodatne zakone."
+    "message": "<a>Pišite nam</a> ako želite pomoći pri dodavanju još jednog zakona."
+  },
+  "faq.body.regulations.days": {
+    "message": "{days, plural, one {# dan} few {# dana} other {# dana}}"
   },
   "faq.body.regulations.location": {
-    "message": "Lokacija"
+    "message": "Gdje"
   },
   "faq.body.regulations.name": {
-    "message": "Puno ime"
+    "message": "Zakon"
   },
   "faq.body.regulations.short-name": {
     "message": "Kratica"
@@ -405,46 +387,46 @@
     "message": "Rok za odgovor"
   },
   "faq.body.requests.1": {
-    "message": "Podržavamo dvije vrste zahtjeva:"
+    "message": "Dvije stvari:"
   },
   "faq.body.requests.1.1": {
-    "message": "<b>Zahtjevi za brisanje podataka</b> (poznati i kao zahtjevi za brisanje ili pravo na zaborav) omogućuju vam da zatražite od organizacije brisanje vaših osobnih informacija."
+    "message": "<b>Zahtjev za brisanje</b> (zove se i pravo na zaborav) traži od organizacije da izbriše vaše osobne podatke."
   },
   "faq.body.requests.1.2": {
-    "message": "<b>Zahtjevi za pristup</b> (također poznati kao Zahtjevi za pristup ispitanika ili SAR) omogućuju vam da od organizacije zatražite kopiju vaših osobnih informacija."
+    "message": "<b>Zahtjev za pristup</b> (zove se i zahtjev ispitanika za pristup podacima) traži od organizacije kopiju vaših osobnih podataka."
   },
   "faq.body.trust.1": {
-    "message": "Mi smo registrirana neprofitna organizacija pod nazivom <a>Conscious Digital</a>. Vjerujemo u transparentnost, stoga je izvorni kôd ove usluge <aa>otvorenog koda</aa>. Od listopada 2022. pomogli smo pojedincima poslati više od 100.000 zahtjeva raznim organizacijama"
+    "message": "<a>Conscious Digital</a>, registrirana neprofitna organizacija. Kôd je <aa>otvorenog koda</aa>, pa svatko može provjeriti što radi. Ljudi su s njim poslali više od 410.000 zahtjeva."
   },
   "faq.body.trust.2": {
-    "message": "Neovisni smo, ne prodajemo vaše osobne podatke i nismo povezani ni s jednom od organizacija kojima pomažemo poslati zahtjeve za podatke. Također, ne pružamo tim organizacijama nikakve usluge. Na kraju, financiramo se vašim <a>donacijama</a>."
+    "message": "Neovisni smo: nemamo veza s organizacijama koje kontaktirate, ništa im ne prodajemo i osobne podatke nikad ne prodajemo. Financiramo se <a>donacijama</a>."
   },
   "faq.body.trust.3": {
-    "message": "Ovu smo uslugu dizajnirali tako da, prema zadanim postavkama, ne zahtijeva prikupljanje bilo kakvih vaših osobnih informacija. Kada neke dodatne značajke zahtijevaju da navedete osobne podatke, te podatke brišemo nakon 120 dana. Molimo pogledajte naša <a>pravila o privatnosti</a> za detalje."
+    "message": "Usluga prema zadanim postavkama ne prikuplja nikakve osobne podatke. Ako uključite pametno praćenje, pohranjujemo ono što je za to potrebno i brišemo nakon 120 dana. Pogledajte naša <a>pravila privatnosti</a>."
   },
   "faq.body.verify.1": {
-    "message": "Zakoni o zaštiti podataka obvezuju organizacije da provjere identitet pojedinca koji podnosi zahtjev kako bi se spriječile prijevare. Većina zakona također navodi da metoda provjere treba biti razmjerna prirodi traženih podataka. Primjerice, ako tražite kopiju povijesti poruka s tipičnog internetskog foruma, jednostavna provjera da ste vlasnik adrese e-pošte pridružene vašem računu trebala bi biti dovoljna. S druge strane, ako tražite povijest transakcija od financijske institucije, ona ima pravo tražiti dodatne informacije poput osobne iskaznice i dokaza o adresi."
+    "message": "Da. Organizacije moraju provjeriti dolazi li zahtjev doista od vas. Većina zakona kaže da provjera mora odgovarati podacima: za račun na forumu trebalo bi biti dovoljno potvrditi e-adresu, a banka opravdano može tražiti osobnu iskaznicu sa slikom."
   },
   "faq.body.verify.2": {
-    "message": "U većini slučajeva jednostavna provjera da posjedujete adresu e-pošte pridruženu vašem računu trebala bi biti dovoljna. Kada putem ove usluge šaljete zahtjev, e-pošta se šalje iz vaše aplikacije za e-poštu, što osigurava ovu osnovnu provjeru."
+    "message": "Vaš zahtjev šalje se s vaše vlastite e-adrese, što već samo po sebi daje osnovni dokaz."
   },
   "faq.body.verify.3": {
-    "message": "Radi dodatne zaštite vaših osobnih podataka, zahtjevi koje generiramo u vaše ime izričito zabranjuju organizacijama da osobne podatke navedene u zahtjevu koriste u bilo koju drugu svrhu osim ispunjenja zahtjeva."
+    "message": "Zahtjev koji pišemo također zabranjuje organizaciji da ono što joj pošaljete koristi za bilo što osim za obradu zahtjeva."
   },
   "faq.heading.YDR": {
     "message": "Što je YourDigitalRights.org?"
   },
   "faq.heading.contact": {
-    "message": "Imam dodatno pitanje, kako vas mogu kontaktirati?"
+    "message": "Kako vas mogu kontaktirati?"
   },
   "faq.heading.contribute": {
-    "message": "Ova je usluga fantastična. Mogu li pomoći?"
+    "message": "Mogu li pomoći?"
   },
   "faq.heading.data-protection": {
     "message": "Što su zakoni o zaštiti podataka?"
   },
   "faq.heading.escalate": {
-    "message": "Što bih trebao učiniti ako organizacija ne ispuni u potpunosti moj zahtjev?"
+    "message": "Što ako organizacija zanemari ili odbije moj zahtjev?"
   },
   "faq.heading.how": {
     "message": "Kako funkcionira usluga?"
@@ -456,19 +438,19 @@
     "message": "Mogu li organizacije odbiti?"
   },
   "faq.heading.regulations": {
-    "message": "Koje zemlje, države ili propisi su podržani?"
+    "message": "Koje zakone podržavate?"
   },
   "faq.heading.requests": {
-    "message": "Kakve zahtjeve mogu podnijeti ovom uslugom?"
+    "message": "Što mogu zatražiti?"
   },
   "faq.heading.trust": {
-    "message": "Tko upravlja ovom uslugom? Mogu li vam vjerovati?"
+    "message": "Tko stoji iza ovoga i mogu li mu vjerovati?"
   },
   "faq.heading.verify": {
-    "message": "Organizacija me tražila da pružim dodatne osobne podatke za provjeru identiteta. Je li to legalno? Mogu li te informacije koristiti u druge svrhe?"
+    "message": "Organizacija je od mene zatražila dokaz identiteta. Je li to dopušteno?"
   },
   "faq.title": {
-    "message": "Često postavljana pitanja"
+    "message": "Pitanja i odgovori"
   },
   "footer.disclaimer": {
     "message": "<span>Odricanje od odgovornosti:</span> Ova usluga se pruža \"kakva jest\", bez ikakvog jamstva. Korištenje ove usluge u potpunosti je na vlastitu odgovornost. Ne možemo snositi odgovornost za bilo kakvu izravnu ili neizravnu štetu nastalu uporabom ove usluge. Informacije koje pruža ova usluga, zajedno sa sadržajem na našoj internetskoj stranici vezanim uz pravna pitanja, dostupne su isključivo za vašu osobnu upotrebu i ne predstavljaju pravni savjet. Ako vam je potreban pravni savjet za konkretan problem, trebali biste se obratiti ovlaštenom odvjetniku."
@@ -486,52 +468,67 @@
     "message": "Poželite nešto na našem planu (roadmapu)"
   },
   "hero.headerText": {
-    "message": "Neka organizacije obrišu vaš račun ili vam pruže kopiju vaših osobnih informacija."
+    "message": "Izbrišite svoj račun ili dobijte kopiju svojih podataka od bilo koje organizacije."
   },
   "hero.heading": {
     "message": "Preuzmite kontrolu nad svojim podacima"
   },
   "hero.intro": {
-    "message": "Mnoge organizacije prikupljaju i prodaju vaše osobne podatke, često bez vašeg pristanka. Upotrijebite ovu besplatnu uslugu kako biste im poslali zahtjev za brisanje ili pristup podacima. Počnite pretraživanjem organizacije u nastavku."
+    "message": "Besplatno, od neprofitne organizacije. Potražite organizaciju, ispunite kratak obrazac i sa svoje e-adrese pošaljite pravno obvezujući zahtjev."
+  },
+  "hero.statComplaints": {
+    "message": "pritužbi podnesenih tijelima za zaštitu podataka"
+  },
+  "hero.statLaws": {
+    "message": "podržanih zakona o zaštiti podataka"
+  },
+  "hero.statOrgs": {
+    "message": "organizacija koje možete kontaktirati"
+  },
+  "hero.statRequests": {
+    "message": "zahtjeva poslanih organizacijama"
+  },
+  "hero.statsTitle": {
+    "message": "U brojkama"
   },
   "howItWorks.followUp": {
-    "message": "koristeći našu pametnu pomoć pri praćenju kako biste bili sigurni da se organizacija pridržava vašeg zahtjeva i čak vam pomogli eskalirati zahtjev nadležnom državnom tijelu."
+    "message": "Uključite pametno praćenje, a mi ćemo vam poslati e-poruku kad bude vrijeme za podsjetnik ili pritužbu tijelu za zaštitu podataka."
   },
   "howItWorks.followUpTitle": {
-    "message": "Praćenje"
+    "message": "Pratite."
   },
   "howItWorks.imgAlt": {
     "message": "Grafički prikaz korisničkog sučelja"
   },
   "howItWorks.search": {
-    "message": "za organizaciju pomoću okvira za pretraživanje na vrhu ove stranice."
+    "message": "Pronađite organizaciju koja ima vaše podatke."
   },
   "howItWorks.searchTitle": {
-    "message": "Pretraži"
+    "message": "Potražite."
   },
   "howItWorks.send": {
-    "message": "organizaciji zahtjev za brisanje ili kopiju vaših podataka."
+    "message": "Ispunite kratak obrazac. Pravni zahtjev pišemo mi, a otvara se u vašoj e-pošti, spreman za slanje."
   },
   "howItWorks.sendTitle": {
-    "message": "Pošalji"
+    "message": "Pošaljite."
   },
   "howItWorks.title": {
     "message": "Kako funkcionira"
   },
   "howItWorks.whyBody": {
-    "message": "Mi smo registrirana humanitarna organizacija nazvana <cd>Conscious Digital</cd>. Stvorili smo ovu uslugu jer vjerujemo da je privatnost važna te da ostvarivanje prava na privatnost treba biti jednostavno i besplatno. Ne prikupljamo ni prodajemo osobne podatke. Usluga se financira od strane njenih kreatora i uz pomoć vaših <donations>donacija</donations>."
+    "message": "<cd>Conscious Digital</cd>, registrirana neprofitna organizacija. Usluga je besplatna i otvorenog koda, a financiraju je <donations>donacije</donations>. Vaš zahtjev odlazi s vaše vlastite e-adrese, pa ga nikad ne vidimo, osim ako uključite pametno praćenje."
   },
   "howItWorks.whyTitle": {
-    "message": "Zašto nam vjerovati?"
+    "message": "Tko stoji iza ovoga"
   },
   "howItWorks.yourData": {
-    "message": "Zakoni o zaštiti podataka obvezuju organizacije da izbrišu ili vam omoguće kopiju vaših podataka na zahtjev. Organizacije imaju kratak rok da ispune te zahtjeve, inače se suočavaju s visokim kaznama. Naša misija je olakšati vam korištenje tih zakonskih prava."
+    "message": "Zakoni o zaštiti podataka traže da organizacije izbrišu vaše podatke ili vam daju njihovu kopiju kad to zatražite. Imaju za to određen broj dana, a ako to ne učine, prijeti im kazna."
   },
   "howItWorks.yourDataTitle": {
-    "message": "Imate pravo na privatnost!"
+    "message": "Zakon je na vašoj strani"
   },
   "index.description": {
-    "message": "Izbrišite svoj račun ili pristupite osobnim podacima koje organizacije čuvaju o vama putem ove besplatne usluge."
+    "message": "Izbrišite svoj račun ili dobijte kopiju svojih osobnih podataka od bilo koje organizacije. Besplatno, od neprofitne organizacije."
   },
   "nav.about": {
     "message": "O nama"
@@ -544,9 +541,6 @@
   },
   "nav.contribute": {
     "message": "Doprinesite"
-  },
-  "nav.data-brokers": {
-    "message": "Posrednici s podacima"
   },
   "nav.donate": {
     "message": "Donirajte"
@@ -579,7 +573,7 @@
     "message": "Pošaljite zahtjeve za brisanje i pristup osobnim podacima prema GDPR, CCPA i LGPD zakonima bilo kojoj organizaciji brzo i jednostavno."
   },
   "org.descriptionExistingOrg": {
-    "message": "Zatražite brisanje vašeg {org} računa ili kopiju vaših podataka brzo i jednostavno."
+    "message": "Pošaljite organizaciji {org} pravno obvezujući zahtjev za brisanje računa ili slanje kopije vaših podataka. Besplatno, od neprofitne organizacije."
   },
   "org.titleExistingOrg": {
     "message": "Izbrišite svoj {org} račun ili zatražite svoje podatke."
@@ -594,25 +588,25 @@
     "message": "dana prema {regulation}"
   },
   "orgHero.newOrgTitle": {
-    "message": "Pošaljite zahtjev za brisanje ili pristup podacima."
+    "message": "Pošaljite zahtjev za brisanje ili pristup bilo kojoj organizaciji."
   },
   "orgHero.subTitle2": {
-    "message": "Pošaljite organizaciji {name} zahtjev za brisanje ili pristup podacima putem ove besplatne i neovisne usluge."
+    "message": "Pošaljite organizaciji {name} pravno obvezujući zahtjev sa svoje e-adrese. Besplatno, neovisno i od neprofitne organizacije."
   },
   "orgHero.subTitleNewOrg": {
-    "message": "Putem ove besplatne i neovisne usluge zatražite od organizacija da izbrišu vaše osobne podatke ili vam pošalju njihovu kopiju."
+    "message": "Dolje dodajte podatke o organizaciji, a mi ćemo napisati zahtjev. Besplatno, neovisno i od neprofitne organizacije."
   },
   "orgHero.title": {
     "message": "Izbrišite svoj {domain} račun ili zatražite kopiju svojih podataka."
   },
   "orgSteps.fillBody": {
-    "message": "Odaberite vrstu zahtjeva i dodajte svoje ime."
+    "message": "Odaberite brisanje ili kopiju svojih podataka i dodajte svoje ime."
   },
   "orgSteps.fillTitle": {
     "message": "Ispunite obrazac"
   },
   "orgSteps.followUpBody": {
-    "message": "Uključite pametnu pomoć pri praćenju i javit ćemo vam e-poštom kada bude vrijeme za podsjetnik ili pritužbu agenciji za zaštitu podataka."
+    "message": "Uključite pametno praćenje, a mi ćemo vam poslati e-poruku kad bude vrijeme za podsjetnik ili pritužbu tijelu za zaštitu podataka."
   },
   "orgSteps.followUpTitle": {
     "message": "Pomoć ako ne odgovore"
@@ -624,70 +618,70 @@
     "message": "Pošaljite ga sa svoje e-pošte"
   },
   "personalInfoForm.FollowUpDetails": {
-    "message": "Kako biste bili sigurni da se organizacija pridržava vašeg zahtjeva, obavijestit ćemo vas kada bude vrijeme za daljnje postupanje. Moći ćete odabrati slanje podsjetničke e-pošte organizaciji ili podnošenje pritužbe lokalnoj agenciji za zaštitu podataka."
+    "message": "Poslat ćemo vam e-poruku kad bude vrijeme za djelovanje. Tada sami birate hoćete li poslati podsjetnik ili se požaliti tijelu za zaštitu podataka."
   },
   "personalInfoForm.FollowUpDetailsWarning": {
-    "message": "<strong>Odabirom ove opcije prihvaćate da ćemo obrađivati i pohraniti sljedeće osobne podatke: vašu adresu e-pošte, ime i tekst vaših zahtjeva e-poštom. Svi osobni podaci vezani uz ovaj zahtjev bit će automatski izbrisani iz naših sustava u roku od 120 dana, osim ako ne naznačite drukčije, a uvijek imate mogućnost odmah obrisati te podatke. Te podatke prikupljamo automatski tako što dodajemo posebnu adresu e-pošte u polje CC u zahtjevu.</strong>"
+    "message": "<strong>Ako odaberete da, pristajete da pohranimo vašu e-adresu, vaše ime i tekst e-poruka sa zahtjevom. Primamo ih jer se e-poruka sa zahtjevom šalje i u kopiji (CC) na našu posebnu adresu. Sve brišemo u roku od 120 dana, osim ako nam ne kažete drukčije, a možete ih i sami izbrisati u bilo kojem trenutku.</strong>"
   },
   "personalInfoForm.FollowUpLabel": {
-    "message": "Uključite pametnu pomoć pri praćenju"
+    "message": "Uključiti pametno praćenje?"
   },
   "personalInfoForm.IdentifyingInfoHelper": {
-    "message": "Neobavezno navedite sve dodatne informacije koje će pomoći organizaciji da pronađe vaše podatke u njihovim sustavima, kao što su Korisničko ime, ID korisnika ili Broj računa. <strong>Molimo nemojte davati svoju lozinku ili bilo kakve osobne podatke koje organizacija već ne posjeduje.</strong>"
+    "message": "Korisničko ime, broj korisnika ili broj računa pomaže organizaciji da pronađe vaše podatke. <strong>Nikad ne navodite svoju lozinku ni išta što organizacija o vama već ne zna.</strong>"
   },
   "personalInfoForm.NoFollowUpLabel": {
-    "message": "Ne, mogu samostalno upravljati"
+    "message": "Ne, pratit ću sam"
   },
   "personalInfoForm.YesFollowUpLabel": {
-    "message": "Da, pošaljite mi upute za daljnje postupanje e-poštom"
+    "message": "Da, pošaljite mi e-poruku kad bude vrijeme za djelovanje"
   },
   "personalInfoForm.accessRequestLabelText": {
     "message": "Pošaljite mi kopiju mojih podataka"
   },
   "personalInfoForm.companyDomainHelper": {
-    "message": "Molimo unesite naziv domene organizacije (primjer: google.co.uk ili facebook.com)."
+    "message": "Samo adresa, na primjer facebook.com."
   },
   "personalInfoForm.companyDomainLabel": {
-    "message": "Domena organizacije"
+    "message": "Web stranica organizacije"
   },
   "personalInfoForm.companyEmailLabel": {
-    "message": "Adresa e-pošte organizacije"
+    "message": "E-adresa organizacije za privatnost"
   },
   "personalInfoForm.companyNameHelper": {
-    "message": "Molimo unesite naziv organizacije s kojom želite stupiti u kontakt."
+    "message": "Organizacija koju želite kontaktirati."
   },
   "personalInfoForm.companyNameLabel": {
     "message": "Naziv organizacije"
   },
   "personalInfoForm.compnayEmailHelper": {
-    "message": "Molimo unesite adresu e-pošte osobe ili odjela odgovornog za rješavanje GDPR / CCPA / zahtjeva vezanih uz privatnost / pravnih zahtjeva. Obično ove podatke možete pronaći na mrežnoj stranici organizacije u pravilima o privatnosti, uvjetima i odredbama ili na stranici za kontakt."
+    "message": "Adresa koja obrađuje zahtjeve o privatnosti ili pravne zahtjeve. Obično je u pravilima privatnosti organizacije ili na njezinoj stranici za kontakt."
   },
   "personalInfoForm.deletionRequestLabelText": {
     "message": "Izbriši moje podatke"
   },
   "personalInfoForm.headline": {
-    "message": "Ispunite obrazac za stvaranje zahtjeva putem e-pošte koji zatim možete pregledati i poslati."
+    "message": "Ispunite obrazac. E-poruku pregledavate prije nego što se išta pošalje."
   },
   "personalInfoForm.identifyingInfoLabel": {
-    "message": "Dodatne informacije za identifikaciju (opcionalno)"
+    "message": "Ostali podaci koji vas identificiraju (neobavezno)"
   },
   "personalInfoForm.nameHelper": {
-    "message": "Ove informacije organizacija će koristiti kako bi vas identificirala."
+    "message": "Organizacija ga koristi da pronađe vaš račun."
   },
   "personalInfoForm.nameLabel": {
     "message": "Puno ime i prezime"
   },
   "personalInfoForm.regulationType": {
-    "message": "Uredba"
+    "message": "Zakon"
   },
   "personalInfoForm.regulationTypeHelper": {
-    "message": "Odaberite uredbu na temelju mjesta prebivališta, osim ako nemate poseban razlog za odabrati drugu."
+    "message": "Odaberite onaj koji vrijedi tamo gdje živite, osim ako imate razlog za neki drugi."
   },
   "personalInfoForm.requestTypeLabelText": {
     "message": "Vrsta zahtjeva"
   },
   "personalInfoForm.sendButton": {
-    "message": "Pregledajte i pošaljite"
+    "message": "Pregledaj i pošalji"
   },
   "personalInfoForm.sendHint": {
     "message": "Vaš se zahtjev otvara u vašoj e-pošti, naslovljen na {email}. Ništa se ne šalje dok ne pritisnete Pošalji."
@@ -699,13 +693,13 @@
     "message": "Podrška"
   },
   "personalInfoForm.validDomain": {
-    "message": "Molimo unesite samo domenu, na primjer example.com"
+    "message": "Unesite samo adresu web stranice, na primjer example.com"
   },
   "personalInfoForm.validEmail": {
-    "message": "Molimo unesite valjanu adresu e-pošte."
+    "message": "Unesite ispravnu e-adresu."
   },
   "pressIntro.title": {
-    "message": "Istaknuto u"
+    "message": "Pisali su o nama"
   },
   "privacy.additionalPersonalData": {
     "message": "Praćenje zahtjeva"
@@ -810,100 +804,112 @@
     "message": "Obavijesti o privatnosti osmislili smo na temelju povratnih informacija korisnika. To je jednostavan način da poboljšate svoju internetsku privatnost tijekom vremena, posvećujući samo pet minuta mjesečno za odjavu od najgorih tvrtki koje je odabrao naš istraživački tim."
   },
   "request.description": {
-    "message": "Pogledajte detalje o zahtjevu {regulationType} podnesenom putem ove besplatne usluge."
+    "message": "Status zahtjeva ({regulationType}) poslanog preko YourDigitalRights.org."
   },
   "request.details.date": {
-    "message": "Datum zahtjeva putem e-pošte:"
+    "message": "Zahtjev poslan"
   },
   "request.details.escalationDate": {
-    "message": "Datum eskalacijske e-pošte:"
+    "message": "Pritužba poslana"
   },
   "request.details.header": {
     "message": "Pojedinosti zahtjeva"
   },
   "request.details.hide.escalation": {
-    "message": "Sakrij eskalacijsku e-poštu"
+    "message": "Sakrij e-poruku s pritužbom"
   },
   "request.details.hide.reminder": {
-    "message": "Sakrij podsjetničku e-poštu"
+    "message": "Sakrij e-poruku s podsjetnikom"
   },
   "request.details.hide.request": {
-    "message": "Sakrij zahtjevnu e-poštu"
+    "message": "Sakrij e-poruku sa zahtjevom"
   },
   "request.details.name": {
-    "message": "Zahtjev poslao/poslala:"
+    "message": "Podnositelj"
   },
   "request.details.nowDetails": {
-    "message": "Detalji zahtjeva trenutačno nisu dostupni, molimo osvježite stranicu nakon što pošaljete e-poštu."
+    "message": "Za sada nema ničega za prikaz. Pošaljite e-poruku sa zahtjevom, a zatim osvježite ovu stranicu."
   },
   "request.details.organization": {
-    "message": "Primatelj:"
+    "message": "Primatelj"
   },
   "request.details.regulation": {
-    "message": "Uredba:"
+    "message": "Zakon"
   },
   "request.details.reminderDate": {
-    "message": "Datum podsjetničke e-pošte:"
+    "message": "Podsjetnik poslan"
   },
   "request.details.sentTo": {
-    "message": "Adresa e-pošte primatelja:"
+    "message": "Primatelj (e-adresa)"
   },
   "request.details.show.escalation": {
-    "message": "Prikaži eskalacijsku e-poštu"
+    "message": "Prikaži e-poruku s pritužbom"
   },
   "request.details.show.reminder": {
-    "message": "Prikaži podsjetničku e-poštu"
+    "message": "Prikaži e-poruku s podsjetnikom"
   },
   "request.details.show.request": {
-    "message": "Prikaži zahtjevnu e-poštu"
+    "message": "Prikaži e-poruku sa zahtjevom"
   },
   "request.details.type": {
-    "message": "Vrsta zahtjeva:"
+    "message": "Vrsta zahtjeva"
+  },
+  "request.details.typeAccess": {
+    "message": "Pristup"
+  },
+  "request.details.typeDeletion": {
+    "message": "Brisanje"
   },
   "request.hero.declined": {
     "message": "Odbijeno"
   },
   "request.hero.declinedRequest": {
-    "message": "{companyName} je odbio/la vaš zahtjev."
+    "message": "Organizacija {companyName} odbila je vaš zahtjev."
   },
   "request.hero.didNotReply": {
-    "message": "{companyName} još nije odgovorio/la."
+    "message": "Organizacija {companyName} još nije odgovorila."
   },
   "request.hero.domainTitle": {
-    "message": "Domena:"
+    "message": "Organizacija"
   },
   "request.hero.handledPartially": {
-    "message": "Djelomično riješeno"
+    "message": "Djelomično ispunjeno"
   },
   "request.hero.handledRequest": {
-    "message": "{companyName} je uspješno obradio/la vaš zahtjev."
+    "message": "Organizacija {companyName} učinila je što ste tražili."
   },
   "request.hero.handledSuccessfully": {
-    "message": "Uspješno riješeno"
+    "message": "Ispunjeno"
   },
-  "request.hero.header": {
-    "message": "Vaš zahtjev za {requestType} podacima upućen {companyName}"
+  "request.hero.headerAccess": {
+    "message": "Vaš zahtjev za pristup za organizaciju {companyName}"
+  },
+  "request.hero.headerDeletion": {
+    "message": "Vaš zahtjev za brisanje za organizaciju {companyName}"
   },
   "request.hero.noReply": {
     "message": "Nema odgovora"
   },
   "request.hero.partiallyHandled": {
-    "message": "{companyName} je djelomično obradio/la vaš zahtjev."
+    "message": "Organizacija {companyName} učinila je dio onoga što ste tražili."
   },
   "request.hero.reference": {
     "message": "{ref}"
   },
   "request.hero.referenceTitle": {
-    "message": "Referenca:"
+    "message": "Referentni broj"
   },
   "request.hero.requestNotSent": {
-    "message": "molimo pošaljite zahtjev putem e-pošte, a zatim osvježite ovu stranicu."
+    "message": "Još nije poslano. Pošaljite e-poruku sa zahtjevom, a zatim osvježite ovu stranicu."
   },
   "request.hero.requestStatus": {
-    "message": "Status zahtjeva:"
+    "message": "Status"
+  },
+  "request.hero.statusQuestion": {
+    "message": "Što je učinila organizacija {companyName}?"
   },
   "request.next.circumstancesToDecline": {
-    "message": "Postoje određene iznimne okolnosti kada je organizacija zakonski ovlaštena odbiti ispuniti vaš zahtjev."
+    "message": "Zakon dopušta organizaciji da u nekoliko slučajeva odbije zahtjev."
   },
   "request.next.declineAPPI": {
     "message": "<ul><li>Bilo koji osobni podaci čije bi otkrivanje ili postojanje u bazi podataka moglo ugroziti život, tijelo ili imovinu dotične osobe;</li><li>Bilo koji osobni podaci čije bi otkrivanje ili postojanje u bazi podataka moglo potaknuti ili omogućiti nezakonitu aktivnost ili neprikladno ponašanje;</li><li>Bilo koji osobni podaci čije bi otkrivanje ili postojanje u bazi podataka moglo ugroziti nacionalnu sigurnost, narušiti povjerenje s inozemnom državom ili međunarodnom organizacijom ili staviti zemlju u nepovoljan položaj u pregovorima s drugom državom ili međunarodnom organizacijom;</li><li>Bilo koji osobni podaci čije bi otkrivanje ili postojanje u bazi podataka moglo ometati sprječavanje kriminala, kontrolu kriminala ili kaznena istraživanja ili pak narušiti javnu sigurnost i red.</li></ul>"
@@ -996,52 +1002,52 @@
     "message": "<ul><li>Zaštićeni zdravstveni podaci prema HIPAA-i;</li><li>Zdravstveni zapisi u svrhu Naslova 32.1;</li><li>Identificirajući podaci o pacijentu u svrhu 42 U.S.C. § 290dd-2;</li><li>Prepoznatljivi privatni podaci u svrhu federalne politike zaštite ljudskih subjekata prema 45 C.F.R. Dijelu 46; prepoznatljivi privatni podaci koji se inače prikupljaju kao dio istraživanja ljudskih subjekata u skladu s dobrim praksama kliničkog ispitivanja koje je izdala Međunarodna konferencija za usklađivanje; zaštita ljudskih subjekata prema 21 C.F.R. Dijelovima 6, 50 i 56 ili osobni podaci korišteni ili dijeljeni u istraživanju provedenom u skladu s odredbama ovog poglavlja ili drugim istraživanjem provedenim u skladu s važećim zakonom;</li> <li>Informacije i dokumenti stvoreni u svrhu saveznog zakona o kvaliteti poboljšanja zdravstvene skrbi iz 1986. (42 U.S.C. § 11101 i dalje);</li><li>Podaci o sigurnosti pacijenata u svrhu saveznog zakona o sigurnosti i kvaliteti poboljšanja (42 U.S.C. § 299b-21 i dalje);</li><li>Podaci proizišli iz bilo kojih gore navedenih zdravstvenih podataka koji su deidentificirani u skladu s HIPAA zahtjevima;</li><li>Informacije koje potječu iz ili su pomiješane do neprepoznatljivosti s podacima izuzetim ovom točkom, a koje održava subjekti obuhvaćeni HIPAA-om ili programi ili kvalificirane organizacije kako je definirano s 42 U.S.C. § 290dd-2;</li><li>Podaci korišteni samo za javnozdravstvene aktivnosti i svrhe ovlaštene HIPAA-om;</li><li>Prikupljanje, održavanje, otkrivanje, prodaja, komunikacija ili korištenje bilo kojih osobnih podataka koji utječu na kreditnu sposobnost potrošača, kreditni rejting ili slične karakteristike od strane agencije za izvješćivanje o kreditima ili drugih subjekata u mjeri u kojoj je takva aktivnost regulirana i dopuštena prema federalnom Zakonu o poštenom izvješćivanju o kreditima (15 U.S.C. § 1681 i dalje);</li> <li>Osobni podaci prikupljeni, obrađeni, prodani ili otkriveni u skladu sa saveznim Zakonom o zaštiti privatnosti vozača iz 1994. (18 U.S.C. § 2721 i dalje);</li><li>Osobni podaci regulirani federalnim Zakonom o pravima i privatnosti u obrazovanju (20 U.S.C. § 1232g i dalje);</li> <li>Osobni podaci prikupljeni, obrađeni, prodani ili otkriveni u skladu sa saveznim Zakonom o kreditiranju poljoprivrede (12 U.S.C. § 2001 i dalje);</li><li>Podaci obrađeni ili održavani (i) u postupku prijave za posao, zapošljavanja ili djelovanja u ulozi agenta ili neovisnog suradnika kontrolora, procesora ili treće strane, u mjeri u kojoj su podaci prikupljeni i korišteni u tom kontekstu; (ii) kao podaci za hitni kontakt i korišteni samo u svrhu hitnog kontaktiranja; ili (iii) koji su nužni za administraciju beneficija za drugu osobu povezanu s pojedincem navedenim u točki (i) i korišteni samo za tu svrhu.</li></ul>"
   },
   "request.next.escalateToAuthorityNoReply": {
-    "message": "Preporuka: eskalirajte svoj zahtjev svom { authorityLong } ({authorityShort})."
+    "message": "Preporučujemo pritužbu tijelu za zaštitu podataka: {authorityLong} ({authorityShort})."
   },
   "request.next.escalateToAuthorityPartial": {
-    "message": "Preporuka: ako smatrate da je { companyName } trebao u potpunosti ispuniti vaš zahtjev, preporučujemo da eskalirate zahtjev svom { authorityLong } ({authorityShort})."
+    "message": "Ako smatrate da je organizacija {companyName} trebala ispuniti sve što ste tražili, preporučujemo pritužbu tijelu: {authorityLong} ({authorityShort})."
   },
   "request.next.escalatedAndNoSuccess": {
-    "message": "Eskalirali ste svoj zahtjev prema {dpaLong} ({dpaShort}), molimo nastavite komunicirati izravno s njima. Ne možemo učiniti više kako bismo vam pomogli."
+    "message": "Vaša je pritužba kod tijela: {dpaLong} ({dpaShort}). Dalje se obraćajte izravno njemu. Dalje vam ne možemo pomoći."
   },
   "request.next.esclateButton": {
-    "message": "Eskalirajte nadležnom tijelu { authority }"
+    "message": "Požalite se tijelu: {authority}"
   },
   "request.next.findOutMore": {
-    "message": "Saznajte više o tim iznimkama"
+    "message": "Pročitajte o tim slučajevima"
   },
   "request.next.organizationsHaveXDays": {
-    "message": "Prema {regulationType} organizacije imaju { timeLimit } dana za odgovor na vaš zahtjev."
+    "message": "Prema zakonu ({regulationType}) organizacije imaju {timeLimit} dana za odgovor."
   },
   "request.next.reminderButton": {
-    "message": "Pošaljite organizaciji podsjetnički e-mail"
+    "message": "Pošalji podsjetnik"
   },
   "request.next.selectTheOptions1": {
-    "message": "Molimo odaberite jednu od sljedećih mogućnosti:"
+    "message": "Vaše mogućnosti:"
   },
   "request.next.selectTheOptions2": {
-    "message": "Ako želite poduzeti daljnje korake, odaberite jednu od sljedećih mogućnosti:"
+    "message": "Ako želite učiniti više:"
   },
   "request.next.selectTheOptions3": {
-    "message": "Ako ne želite čekati, odaberite jednu od sljedećih mogućnosti:"
+    "message": "Ako ne želite čekati:"
   },
   "request.next.sendAReminderEmail": {
-    "message": "Preporuka: pošaljite organizaciji podsjetnički e-mail."
+    "message": "Preporučujemo slanje podsjetnika. Rok je istekao."
   },
   "request.next.waitUntilXDays": {
-    "message": "Preporuka: pričekajte dok ne prođe { timeLimit } dana kako biste dali tvrtki vremena da obradi vaš zahtjev."
+    "message": "Preporučujemo čekanje. Organizacija još ima vremena za odgovor u roku od {timeLimit} dana."
   },
   "request.next.waitUntilXDaysAfterReminder": {
-    "message": "Preporuka: pričekajte dok ne prođe { timeLimit } dana od datuma slanja zahtjeva kako biste organizaciji dali vremena za obradu vašeg zahtjeva, nakon podsjetnika."
+    "message": "Preporučujemo čekanje. Dajte organizaciji vremena do {timeLimit} dana od izvornog zahtjeva da reagira na vaš podsjetnik."
   },
   "request.next.whatsNext": {
     "message": "Što dalje"
   },
   "request.success": {
-    "message": "Čestitamo, { companyName } je uspješno udovoljio vašem zahtjevu. Vaši osobni podaci bit će automatski izbrisani s ove web stranice u roku od 120 dana od datuma kada je zahtjev prvi put poslan. Alternativno, možete <a>odmah izbrisati svoje osobne podatke</a>."
+    "message": "Organizacija {companyName} učinila je što ste tražili. Podatke o ovom zahtjevu brišemo u roku od 120 dana od dana kad ste ga poslali. Možete ih i <a>izbrisati odmah</a>."
   },
   "request.timeline.esclateTo": {
-    "message": "Eskalirajte svoj zahtjev"
+    "message": "Požalite se tijelu za zaštitu podataka"
   },
   "request.timeline.reminderSent": {
     "message": "Podsjetnik poslan"
@@ -1053,10 +1059,10 @@
     "message": "Zahtjev poslan"
   },
   "request.timeline.requestTimeline": {
-    "message": "Vremenska crta vašeg zahtjeva"
+    "message": "Vremenski slijed"
   },
   "request.timeline.sendEscalation": {
-    "message": "Eskalacijski e-mail poslan"
+    "message": "Pritužba poslana"
   },
   "request.timeline.sendEscalationDays": {
     "message": "{days, plural, =0 {danas} =1 {sutra} few {za # dana} other {za # dana}}"
@@ -1077,55 +1083,55 @@
     "message": "{days, plural, =0 {danas} =1 {jučer} few {prije # dana} other {prije # dana}}"
   },
   "request.title": {
-    "message": "Detalji za vaš {regulationType} zahtjev"
+    "message": "Vaš zahtjev ({regulationType})"
   },
   "requestEscalation.complaint": {
-    "message": "Dodatni detalji"
+    "message": "Što je pošlo po zlu"
   },
   "requestEscalation.complaintText": {
-    "message": "Molimo objasnite zašto niste zadovoljni načinom na koji je organizacija riješila vaš zahtjev"
+    "message": "Napišite zašto niste zadovoljni načinom na koji je organizacija obradila vaš zahtjev."
   },
   "requestEscalation.esclateButtonForm": {
-    "message": "Otvori obrazac za eskalaciju"
+    "message": "Otvori obrazac za pritužbu"
   },
   "requestEscalation.formDisclamer": {
-    "message": "Kako biste eskalirali svoj zahtjev, trebat ćete ispuniti obrazac na stranici {authority}. Kliknite gumb ispod da otvorite obrazac u novoj kartici."
+    "message": "Tijelo ({authority}) prima pritužbe putem obrasca na svojoj web stranici. Gumb ga otvara u novoj kartici."
   },
   "requestEscalation.geography": {
-    "message": "Lokacija"
+    "message": "Gdje živite"
   },
   "requestEscalation.geographyText ": {
-    "message": "Molimo odaberite mjesto svog prebivališta"
+    "message": "Odaberite gdje živite"
   },
   "requestEscalation.phoneDisclamer": {
-    "message": "Kako biste eskalirali svoj zahtjev, nazovite {authority} na {phone}."
+    "message": "Tijelo ({authority}) prima pritužbe telefonom. Nazovite broj {phone}."
   },
   "requestEscalation.submit": {
-    "message": "Pregledajte i pošaljite"
+    "message": "Pregledaj i pošalji"
   },
   "search.companyPlaceholder": {
     "message": "Pretražite organizaciju"
   },
   "search.noResults": {
-    "message": "Ne možete pronaći organizaciju?"
+    "message": "Ne možete je pronaći?"
   },
   "search.noResultsMore": {
-    "message": "Kliknite ovdje kako biste dodali organizaciju"
+    "message": "Dodajte organizaciju sami"
   },
   "sendEmailButton.choose": {
     "message": "Odaberite način slanja"
   },
   "sendEmailButton.copy": {
-    "message": "Kopirajte tekst e-pošte u međuspremnik"
+    "message": "Kopiraj tekst e-poruke"
   },
   "sendEmailButton.default": {
-    "message": "Otvori u zadanom klijentu e-pošte"
+    "message": "Vaša aplikacija za e-poštu"
   },
   "sendEmailButton.gmail": {
-    "message": "Otvori u Gmailu"
+    "message": "Gmail"
   },
   "sendEmailButton.yahoo": {
-    "message": "Otvori u Yahoo Mailu"
+    "message": "Yahoo Mail"
   },
   "social.chromeCTA": {
     "message": "Preuzmite za Chrome"
@@ -1191,39 +1197,39 @@
     "message": "Statistika trenutačno nije dostupna. Molimo pokušajte ponovno kasnije."
   },
   "subscribe.alertsOneLiner1": {
-    "message": "Budite korak ispred internetskih prijetnji i preuzmite kontrolu nad svojim osobnim podacima uz Privacy Alerts! Naš newsletter donosi najnovije stručne savjete, upute i trikove za zaštitu vaše privatnosti u digitalnom svijetu. Pretplatite se sada da biste ostali informirani i osnaženi!"
+    "message": "Naš newsletter o zaštiti osobnih podataka: praktični savjeti i što učiniti kad se nešto promijeni."
   },
   "subscribe.title": {
-    "message": "Prijavite se na Privacy Alerts!"
+    "message": "Prijavite se na Privacy Alerts"
   },
-  "thankyou.copyPart1Copy": {
-    "message": "je kopiran u međuspremnik, sve što trebate je zalijepiti ga u e-poštu, pregledati i kliknuti Pošalji."
+  "thankyou.copyAccess": {
+    "message": "Vaš zahtjev za pristup je kopiran. Zalijepite ga u novu e-poruku, pročitajte ga i pritisnite Pošalji."
   },
-  "thankyou.copyPart1Email": {
-    "message": "e-pošta bi se trebala otvoriti u vašem e-mail programu, sve što trebate je pregledati je i kliknuti Pošalji."
+  "thankyou.copyDeletion": {
+    "message": "Vaš zahtjev za brisanje je kopiran. Zalijepite ga u novu e-poruku, pročitajte ga i pritisnite Pošalji."
   },
   "thankyou.description": {
-    "message": "Hvala vam"
+    "message": "Vaš zahtjev je spreman za slanje."
   },
   "thankyou.donation": {
-    "message": "Pomozite nam održati ovu uslugu besplatnom tako što ćete <a>donirati</a> i osigurati našu dugoročnu financijsku stabilnost i neovisnost."
+    "message": "Hvala što koristite YourDigitalRights.org. Besplatan je jer ga ljudi podupiru donacijama. Ako vam je pomogao, <a>donirajte</a>."
+  },
+  "thankyou.emailAccess": {
+    "message": "Vaš zahtjev za pristup otvorio se u vašoj aplikaciji za e-poštu. Pročitajte ga i pritisnite Pošalji. Još ništa nije otišlo."
+  },
+  "thankyou.emailDeletion": {
+    "message": "Vaš zahtjev za brisanje otvorio se u vašoj aplikaciji za e-poštu. Pročitajte ga i pritisnite Pošalji. Još ništa nije otišlo."
   },
   "thankyou.findCompany": {
     "message": "Pronađite drugu organizaciju"
   },
   "thankyou.howLongToReply": {
-    "message": "Organizacije imaju {days, plural, one{# dan} few{# dana} other{# dana}} da se usklade i mogu zatražiti dodatne informacije za potvrdu vašeg identiteta."
-  },
-  "thankyou.requestTypeAccess": {
-    "message": "Zahtjev za pristup"
-  },
-  "thankyou.requestTypeDelete": {
-    "message": "Zahtjev za brisanje"
+    "message": "Organizacija ima <em>{days, plural, one {# dan} few {# dana} other {# dana}}</em> za ispunjenje zahtjeva. Prvo vas može zatražiti potvrdu identiteta."
   },
   "thankyou.seotitle": {
-    "message": "Hvala Vam"
+    "message": "Vaš zahtjev je spreman"
   },
   "thankyou.title": {
-    "message": "Hvala!"
+    "message": "Preostaje jedan korak: pritisnite Pošalji"
   }
 }

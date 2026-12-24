@@ -106,7 +106,7 @@ const RequestEscalation = ({ intl, requestItem, status }) => {
         <form className={panel} onSubmit={handleFormSubmit} ref={form}>
           <div>
             <Label htmlFor="location">
-              {intl.formatMessage({ id: "requestEscalation.geography", defaultMessage: "Location" })}
+              {intl.formatMessage({ id: "requestEscalation.geography", defaultMessage: "Where you live" })}
               <span aria-hidden="true" className="text-ink-3"> *</span>
             </Label>
             <NativeSelect
@@ -124,13 +124,13 @@ const RequestEscalation = ({ intl, requestItem, status }) => {
             <p id="location-helper" className="mt-1.5 text-sm text-ink-3">
               {intl.formatMessage({
                 id: "requestEscalation.geographyText ",
-                defaultMessage: "Please select your place of residence",
+                defaultMessage: "Select where you live",
               })}
             </p>
           </div>
           <div className="mt-5">
             <Label htmlFor="complaint">
-              {intl.formatMessage({ id: "requestEscalation.complaint", defaultMessage: "Additional details" })}
+              {intl.formatMessage({ id: "requestEscalation.complaint", defaultMessage: "What went wrong" })}
             </Label>
             <Textarea
               id="complaint"
@@ -143,7 +143,7 @@ const RequestEscalation = ({ intl, requestItem, status }) => {
             <p id="complaint-helper" className="mt-1.5 text-sm text-ink-3">
               {intl.formatMessage({
                 id: "requestEscalation.complaintText",
-                defaultMessage: "Please explain why you are not satisfied with how the organization has dealt with your request",
+                defaultMessage: "Say why you are not satisfied with how the organization handled your request.",
               })}
             </p>
           </div>
@@ -153,7 +153,7 @@ const RequestEscalation = ({ intl, requestItem, status }) => {
               emailType="ESCALATION"
               onClick={handleEscalationEmailClick}
             >
-              <FormattedMessage id="requestEscalation.submit" defaultMessage="Review and Send" />
+              <FormattedMessage id="requestEscalation.submit" defaultMessage="Review and send" />
             </EmailSendButton>
           </div>
         </form>
@@ -163,7 +163,7 @@ const RequestEscalation = ({ intl, requestItem, status }) => {
           <p className={prose}>
             <FormattedMessage
               id="requestEscalation.formDisclamer"
-              defaultMessage="In order to escalate your request you will need to complete a form on the {authority} website. Click the button bellow to open the form in a new tab."
+              defaultMessage="The {authority} takes complaints through a form on its website. The button opens it in a new tab."
               values={{
                 authority: authority,
               }}
@@ -173,7 +173,7 @@ const RequestEscalation = ({ intl, requestItem, status }) => {
             <a href={regulation.dpa.requestFormURL} onClick={handleEscalationFormClick} target="_blank" rel="noopener noreferrer">
               <FormattedMessage
                 id="requestEscalation.esclateButtonForm"
-                defaultMessage="Open Escalation Form"
+                defaultMessage="Open the complaint form"
               />
             </a>
           </Button>
@@ -184,7 +184,7 @@ const RequestEscalation = ({ intl, requestItem, status }) => {
           <p className={prose}>
             <FormattedMessage
               id="requestEscalation.phoneDisclamer"
-              defaultMessage="In order to escalate your request please call the {authority} on {phone}."
+              defaultMessage="The {authority} takes complaints by phone. Call {phone}."
               values={{
                 authority: authority,
                 phone: <a href={`tel:${regulation.dpa.phoneNumber}`}>{regulation.dpa.phoneNumber}</a>,
