@@ -345,6 +345,46 @@
       "value": "a"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "Vähemalt "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " (seisuga: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "Taotlused YourDigitalRightsi kaudu"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "Näita vähem"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "Näita rohkem"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1581,6 +1621,16 @@
       "value": ")"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " logo"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2075,6 +2125,12 @@
     {
       "type": 0,
       "value": "Oleme kujundanud privaatsusteated lähtudes tagasisidest, mida oleme saanud teenuse kasutajatelt. See on lihtne viis oma veebipõhist privaatsust aja jooksul parandada, kulutades iga kuu kõigest viis minutit meie uurimisrühma käsitsi välja valitud kõige halvemate ettevõtete teenustest loobumiseks."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "Teised selle valdkonna organisatsioonid"
     }
   ],
   "request.description": [

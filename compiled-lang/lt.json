@@ -345,6 +345,46 @@
       "value": "a"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "Mažiausiai "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " (duomenys: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "Prašymai per YourDigitalRights"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "Rodyti mažiau"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "Rodyti daugiau"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1603,6 +1643,16 @@
       "value": "regulation"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 0,
+      "value": "Logotipas: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2097,6 +2147,12 @@
     {
       "type": 0,
       "value": "Sukūrėme \"Privacy Alerts\" atsižvelgdami į mūsų paslaugų naudotojų atsiliepimus. Tai paprastas būdas ilgainiui pagerinti savo internetinį privatumą, kiekvieną mėnesį skiriant tik penkias minutes blogiausioms įmonėms, kurias atrenka mūsų tyrimų komanda, atsisakyti."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "Kitos šios srities organizacijos"
     }
   ],
   "request.description": [

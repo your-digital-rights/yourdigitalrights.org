@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Læs {org}s <a>privatlivspolitik</a>"
   },
+  "aboutOrg.requestCount": {
+    "message": "Mindst {count} (pr. {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Anmodninger via YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Vis mindre"
+  },
+  "aboutOrg.showMore": {
+    "message": "Vis mere"
+  },
   "aboutOrg.specialties": {
     "message": "Specialer"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "dage ifølge {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "{name}-logo"
+  },
   "orgHero.newOrgTitle": {
     "message": "Send en slette- eller indsigtsanmodning til enhver organisation."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "Vi har designet Privacy Alerts baseret på feedback fra de mennesker, der bruger vores tjenester. Det er en enkel måde at forbedre dit online-privatliv over tid ved kun at bruge fem minutter om måneden på at fravælge de værste overtrædere, som vores forskningsteam udvælger."
+  },
+  "relatedOrgs.title": {
+    "message": "Andre organisationer i denne branche"
   },
   "request.description": {
     "message": "Status for en {regulationType}-anmodning sendt med YourDigitalRights.org."

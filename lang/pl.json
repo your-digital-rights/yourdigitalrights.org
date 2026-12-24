@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Przeczytaj <a>politykę prywatności</a> organizacji {org}"
   },
+  "aboutOrg.requestCount": {
+    "message": "Co najmniej {count} (stan: {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Żądania przez YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Pokaż mniej"
+  },
+  "aboutOrg.showMore": {
+    "message": "Pokaż więcej"
+  },
   "aboutOrg.specialties": {
     "message": "Specjalizacje"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "dni zgodnie z {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "Logo: {name}"
+  },
   "orgHero.newOrgTitle": {
     "message": "Wyślij wniosek o usunięcie danych lub o dostęp do nich do dowolnej organizacji."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "Stworzyliśmy Powiadomienia Prywatności na podstawie opinii użytkowników naszych usług. To prosty sposób na stopniową poprawę prywatności w sieci, poświęcając zaledwie pięć minut miesięcznie na wycofanie się z działalności najbardziej problematycznych firm wytypowanych przez nasz zespół badawczy."
+  },
+  "relatedOrgs.title": {
+    "message": "Inne organizacje z tej branży"
   },
   "request.description": {
     "message": "Status wniosku ({regulationType}) wysłanego przez YourDigitalRights.org."

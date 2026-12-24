@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Citiți <a>politica de confidențialitate</a> a {org}"
   },
+  "aboutOrg.requestCount": {
+    "message": "Cel puțin {count} (situația la: {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Cereri prin YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Afișează mai puțin"
+  },
+  "aboutOrg.showMore": {
+    "message": "Afișează mai mult"
+  },
   "aboutOrg.specialties": {
     "message": "Specializări"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "zile conform {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "Sigla {name}"
+  },
   "orgHero.newOrgTitle": {
     "message": "Trimiteți o cerere de ștergere sau de acces către orice organizație."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "Am conceput Alertele de Confidențialitate pe baza feedback-ului primit de la persoanele care utilizează serviciile noastre. Este o modalitate simplă de a vă îmbunătăți confidențialitatea online, petrecând doar cinci minute pe lună pentru a renunța la companiile cu cele mai grave încălcări, selectate de echipa noastră de cercetare."
+  },
+  "relatedOrgs.title": {
+    "message": "Alte organizații din acest domeniu"
   },
   "request.description": {
     "message": "Starea unei cereri {regulationType} trimise cu YourDigitalRights.org."

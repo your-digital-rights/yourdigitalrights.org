@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Read {org}'s <a>privacy policy</a>"
   },
+  "aboutOrg.requestCount": {
+    "message": "At least {count} (as of {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Requests through YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Show less"
+  },
+  "aboutOrg.showMore": {
+    "message": "Show more"
+  },
   "aboutOrg.specialties": {
     "message": "Specialties"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "days under the {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "{name} logo"
+  },
   "orgHero.newOrgTitle": {
     "message": "Send a deletion or access request to any organization."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "We have designed Privacy Alerts based on feedback from the people using our services. It is a simple way to improve your online privacy over time by spending only five minutes a month opting out of the worst-offending companies hand-picked by our research team."
+  },
+  "relatedOrgs.title": {
+    "message": "Other organizations in this industry"
   },
   "request.description": {
     "message": "The status of a {regulationType} request sent with YourDigitalRights.org."

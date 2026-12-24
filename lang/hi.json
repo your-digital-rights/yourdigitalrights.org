@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "{org} की <a>गोपनीयता नीति</a> पढ़ें"
   },
+  "aboutOrg.requestCount": {
+    "message": "कम से कम {count} ({date} तक)"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "YourDigitalRights के माध्यम से अनुरोध"
+  },
+  "aboutOrg.showLess": {
+    "message": "कम दिखाएँ"
+  },
+  "aboutOrg.showMore": {
+    "message": "और दिखाएँ"
+  },
   "aboutOrg.specialties": {
     "message": "विशेषज्ञता"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "दिन, {regulation} के तहत"
   },
+  "orgHero.logoAlt": {
+    "message": "{name} का लोगो"
+  },
   "orgHero.newOrgTitle": {
     "message": "किसी भी संगठन को हटाने या पहुँच का अनुरोध भेजें।"
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "हमने Privacy Alerts को हमारी सेवाओं का उपयोग करने वाले लोगों की प्रतिक्रिया के आधार पर डिजाइन किया है। यह एक आसान तरीका है अपनी ऑनलाइन गोपनीयता को समय के साथ बेहतर बनाने का, केवल पाँच मिनट मासिक समय निकालकर हमारी अनुसंधान टीम द्वारा चुनी गई सबसे खराब उल्लंघन करने वाली कंपनियों से बाहर निकलने का।"
+  },
+  "relatedOrgs.title": {
+    "message": "इस उद्योग के अन्य संगठन"
   },
   "request.description": {
     "message": "YourDigitalRights.org से भेजे गए {regulationType} अनुरोध की स्थिति।"

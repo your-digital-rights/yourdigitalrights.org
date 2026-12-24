@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Preberite <a>pravilnik o zasebnosti</a> organizacije {org}"
   },
+  "aboutOrg.requestCount": {
+    "message": "Vsaj {count} (stanje: {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Zahteve prek YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Prikaži manj"
+  },
+  "aboutOrg.showMore": {
+    "message": "Prikaži več"
+  },
   "aboutOrg.specialties": {
     "message": "Specializacije"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "dni v skladu z {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "Logotip: {name}"
+  },
   "orgHero.newOrgTitle": {
     "message": "Pošljite zahtevo za izbris ali dostop kateri koli organizaciji."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "Zasnovali smo opozorila o zasebnosti na podlagi povratnih informacij uporabnikov naših storitev. To je preprost način, da sčasoma izboljšate svojo spletno zasebnost, tako da vsak mesec porabite le pet minut za odjavo od podjetij z najhujšimi kršitvami, ki jih je izbrala naša raziskovalna skupina."
+  },
+  "relatedOrgs.title": {
+    "message": "Druge organizacije v tej panogi"
   },
   "request.description": {
     "message": "Stanje zahteve ({regulationType}), poslane prek YourDigitalRights.org."

@@ -345,6 +345,46 @@
       "value": "a"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "Minst "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " (per "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "Förfrågningar via YourDigitalRights"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "Visa mindre"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "Visa mer"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1585,6 +1625,16 @@
       "value": "regulation"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 0,
+      "value": "Logotyp för "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2079,6 +2129,12 @@
     {
       "type": 0,
       "value": "Vi har utformat Privacy Alerts baserat på feedback från de som använder våra tjänster. Det är ett enkelt sätt att förbättra din onlineintegritet över tid genom att lägga endast fem minuter i månaden på att välja bort de värsta företagen, noggrant utvalda av vårt forskningsteam."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "Andra organisationer i branschen"
     }
   ],
   "request.description": [

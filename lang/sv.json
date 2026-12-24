@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Läs {org}s <a>integritetspolicy</a>"
   },
+  "aboutOrg.requestCount": {
+    "message": "Minst {count} (per {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Förfrågningar via YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Visa mindre"
+  },
+  "aboutOrg.showMore": {
+    "message": "Visa mer"
+  },
   "aboutOrg.specialties": {
     "message": "Specialiteter"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "dagar enligt {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "Logotyp för {name}"
+  },
   "orgHero.newOrgTitle": {
     "message": "Skicka en raderingsbegäran eller en begäran om tillgång till vilken organisation som helst."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "Vi har utformat Privacy Alerts baserat på feedback från de som använder våra tjänster. Det är ett enkelt sätt att förbättra din onlineintegritet över tid genom att lägga endast fem minuter i månaden på att välja bort de värsta företagen, noggrant utvalda av vårt forskningsteam."
+  },
+  "relatedOrgs.title": {
+    "message": "Andra organisationer i branschen"
   },
   "request.description": {
     "message": "Status för en {regulationType}-begäran som skickats med YourDigitalRights.org."

@@ -353,6 +353,46 @@
       "value": "a"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "Legalább "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " (állapot: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "Kérelmek a YourDigitalRights-on keresztül"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "Kevesebb megjelenítése"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "Több megjelenítése"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1617,6 +1657,16 @@
       "value": " szerint"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " logó"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2111,6 +2161,12 @@
     {
       "type": 0,
       "value": "A Privacy Alerts szolgáltatást a felhasználóinktól kapott visszajelzések alapján hoztuk létre. Ez egy egyszerű módja annak, hogy fokozatosan javítsa online adatvédelmét, ha havonta csak öt percet fordít arra, hogy leiratkozzon a kutatócsapatunk által kiválasztott legrosszabb adatkezelő vállalatokról."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "További szervezetek az ágazatból"
     }
   ],
   "request.description": [

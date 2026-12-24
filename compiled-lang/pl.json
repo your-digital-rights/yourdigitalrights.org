@@ -345,6 +345,46 @@
       "value": "org"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "Co najmniej "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " (stan: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "Żądania przez YourDigitalRights"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "Pokaż mniej"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "Pokaż więcej"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1603,6 +1643,16 @@
       "value": "regulation"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 0,
+      "value": "Logo: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2097,6 +2147,12 @@
     {
       "type": 0,
       "value": "Stworzyliśmy Powiadomienia Prywatności na podstawie opinii użytkowników naszych usług. To prosty sposób na stopniową poprawę prywatności w sieci, poświęcając zaledwie pięć minut miesięcznie na wycofanie się z działalności najbardziej problematycznych firm wytypowanych przez nasz zespół badawczy."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "Inne organizacje z tej branży"
     }
   ],
   "request.description": [

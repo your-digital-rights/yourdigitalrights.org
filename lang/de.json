@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "<a>Datenschutzerklärung</a> von {org} lesen"
   },
+  "aboutOrg.requestCount": {
+    "message": "Mindestens {count} (Stand: {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Anfragen über YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Weniger anzeigen"
+  },
+  "aboutOrg.showMore": {
+    "message": "Mehr anzeigen"
+  },
   "aboutOrg.specialties": {
     "message": "Schwerpunkte"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "Tage gemäß {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "{name}-Logo"
+  },
   "orgHero.newOrgTitle": {
     "message": "Senden Sie an jede Organisation eine Lösch- oder Auskunftsanfrage."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "Wir haben auf der Grundlage von Rückmeldungen von Personen, die unsere Dienste nutzen, personenbezogene Daten erstellt. Es ist eine einfache Möglichkeit, Ihre Online-Privatsphäre im Laufe der Zeit zu verbessern, indem Sie nur fünf Minuten pro Monat dafür verbringen, sich gegen die von unserem Forschungsteam persönlich ausgewählten Unternehmen zu entscheiden."
+  },
+  "relatedOrgs.title": {
+    "message": "Weitere Organisationen dieser Branche"
   },
   "request.description": {
     "message": "Der Status einer Anfrage nach {regulationType}, gesendet mit YourDigitalRights.org."

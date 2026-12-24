@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Lue organisaation {org} <a>tietosuojaseloste</a>"
   },
+  "aboutOrg.requestCount": {
+    "message": "Vähintään {count} (tilanne: {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Pyynnöt YourDigitalRightsin kautta"
+  },
+  "aboutOrg.showLess": {
+    "message": "Näytä vähemmän"
+  },
+  "aboutOrg.showMore": {
+    "message": "Näytä lisää"
+  },
   "aboutOrg.specialties": {
     "message": "Erikoisalat"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "päivää ({regulation})"
   },
+  "orgHero.logoAlt": {
+    "message": "{name}-logo"
+  },
   "orgHero.newOrgTitle": {
     "message": "Lähetä poisto- tai tietopyyntö mille tahansa organisaatiolle."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "Olemme suunnitelleet Privacy Alerts -ominaisuuden palveluidemme käyttäjiltä saadun palautteen perusteella. Se on yksinkertainen tapa parantaa yksityisyyttäsi verkossa ajan mittaan käyttämällä vain viisi minuuttia kuukaudessa luopumalla tutkimiemme pahimpien yritysten palveluista."
+  },
+  "relatedOrgs.title": {
+    "message": "Muut saman alan organisaatiot"
   },
   "request.description": {
     "message": "Palvelulla YourDigitalRights.org lähetetyn pyynnön tila: {regulationType}."

@@ -341,6 +341,46 @@
       "value": "org"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "Pelo menos "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " (em "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "Pedidos através do YourDigitalRights"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "Mostrar menos"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "Mostrar mais"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1608,6 +1648,16 @@
       "value": "regulation"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 0,
+      "value": "Logotipo de "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2102,6 +2152,12 @@
     {
       "type": 0,
       "value": "Nós projetamos Alertas de Privacidade com base no feedback das pessoas que usam nossos serviços. É uma maneira simples de melhorar sua privacidade on-line ao longo do tempo, gastando apenas cinco minutos por mês optando por sair das empresas piores, escolhidas a dedo pela nossa equipe de pesquisa."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "Outras organizações do setor"
     }
   ],
   "request.description": [

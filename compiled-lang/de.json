@@ -341,6 +341,46 @@
       "value": " lesen"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "Mindestens "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " (Stand: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "Anfragen über YourDigitalRights"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "Weniger anzeigen"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "Mehr anzeigen"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1585,6 +1625,16 @@
       "value": "regulation"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "-Logo"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2079,6 +2129,12 @@
     {
       "type": 0,
       "value": "Wir haben auf der Grundlage von Rückmeldungen von Personen, die unsere Dienste nutzen, personenbezogene Daten erstellt. Es ist eine einfache Möglichkeit, Ihre Online-Privatsphäre im Laufe der Zeit zu verbessern, indem Sie nur fünf Minuten pro Monat dafür verbringen, sich gegen die von unserem Forschungsteam persönlich ausgewählten Unternehmen zu entscheiden."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "Weitere Organisationen dieser Branche"
     }
   ],
   "request.description": [

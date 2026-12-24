@@ -349,6 +349,46 @@
       "value": "a"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "Vähintään "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " (tilanne: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "Pyynnöt YourDigitalRightsin kautta"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "Näytä vähemmän"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "Näytä lisää"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1585,6 +1625,16 @@
       "value": ")"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "-logo"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2079,6 +2129,12 @@
     {
       "type": 0,
       "value": "Olemme suunnitelleet Privacy Alerts -ominaisuuden palveluidemme käyttäjiltä saadun palautteen perusteella. Se on yksinkertainen tapa parantaa yksityisyyttäsi verkossa ajan mittaan käyttämällä vain viisi minuuttia kuukaudessa luopumalla tutkimiemme pahimpien yritysten palveluista."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "Muut saman alan organisaatiot"
     }
   ],
   "request.description": [

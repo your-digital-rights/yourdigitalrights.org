@@ -341,6 +341,42 @@
       "value": "を読む"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": "件以上（"
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "時点）"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "YourDigitalRights経由のリクエスト"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "閉じる"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "もっと見る"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1562,6 +1598,16 @@
       "value": "に基づく）"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "のロゴ"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2048,6 +2094,12 @@
     {
       "type": 0,
       "value": "私たちは、当社のサービスを使用している人々からのフィードバックに基づいてプライバシーアラートを設計しました。 これは、当社の研究チームによって選ばれた最悪の企業から選ばれることを選ぶことによって、月に5分しか費やすことなく、オンラインプライバシーを向上させる簡単な方法です。"
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "同じ業種の組織"
     }
   ],
   "request.description": [

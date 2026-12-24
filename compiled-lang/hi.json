@@ -345,6 +345,46 @@
       "value": " पढ़ें"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "कम से कम "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " ("
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": " तक)"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "YourDigitalRights के माध्यम से अनुरोध"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "कम दिखाएँ"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "और दिखाएँ"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1571,6 +1611,16 @@
       "value": " के तहत"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " का लोगो"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2061,6 +2111,12 @@
     {
       "type": 0,
       "value": "हमने Privacy Alerts को हमारी सेवाओं का उपयोग करने वाले लोगों की प्रतिक्रिया के आधार पर डिजाइन किया है। यह एक आसान तरीका है अपनी ऑनलाइन गोपनीयता को समय के साथ बेहतर बनाने का, केवल पाँच मिनट मासिक समय निकालकर हमारी अनुसंधान टीम द्वारा चुनी गई सबसे खराब उल्लंघन करने वाली कंपनियों से बाहर निकलने का।"
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "इस उद्योग के अन्य संगठन"
     }
   ],
   "request.description": [

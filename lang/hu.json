@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Olvassa el a(z) {org} <a>adatvédelmi tájékoztatóját</a>"
   },
+  "aboutOrg.requestCount": {
+    "message": "Legalább {count} (állapot: {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Kérelmek a YourDigitalRights-on keresztül"
+  },
+  "aboutOrg.showLess": {
+    "message": "Kevesebb megjelenítése"
+  },
+  "aboutOrg.showMore": {
+    "message": "Több megjelenítése"
+  },
   "aboutOrg.specialties": {
     "message": "Szakterületek"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "nap a(z) {regulation} szerint"
   },
+  "orgHero.logoAlt": {
+    "message": "{name} logó"
+  },
   "orgHero.newOrgTitle": {
     "message": "Küldjön adattörlési vagy hozzáférési kérelmet bármelyik szervezetnek."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "A Privacy Alerts szolgáltatást a felhasználóinktól kapott visszajelzések alapján hoztuk létre. Ez egy egyszerű módja annak, hogy fokozatosan javítsa online adatvédelmét, ha havonta csak öt percet fordít arra, hogy leiratkozzon a kutatócsapatunk által kiválasztott legrosszabb adatkezelő vállalatokról."
+  },
+  "relatedOrgs.title": {
+    "message": "További szervezetek az ágazatból"
   },
   "request.description": {
     "message": "A YourDigitalRights.org segítségével elküldött {regulationType} szerinti kérelem állapota."

@@ -1,4 +1,4 @@
-import { FormattedMessage } from "react-intl";
+import { FormattedMessage, useIntl } from "react-intl";
 import { useState } from "react";
 import { FactRow, ReportSection, linkClass } from "../Report";
 
@@ -10,7 +10,8 @@ const has = (value) => typeof value === "string" && value.trim().length > 0;
 const noColon = (chunks) => String(chunks.join ? chunks.join("") : chunks).replace(/[:：]\s*$/, "");
 
 // The organization's facts as a report table.
-const AboutOrg = ({ selectedCompany }) => {
+const AboutOrg = ({ selectedCompany, requestCount, countedAt }) => {
+  const intl = useIntl();
   return (
     <ReportSection
       id="about-org"
@@ -40,6 +41,18 @@ const AboutOrg = ({ selectedCompany }) => {
                     {txt}
                   </a>
                 ),
+              }}
+            />
+          </FactRow>
+        )}
+        {Number.isFinite(requestCount) && countedAt && (
+          <FactRow label={<FormattedMessage id="aboutOrg.requestCountLabel" defaultMessage="Requests through YourDigitalRights" />}>
+            <FormattedMessage
+              id="aboutOrg.requestCount"
+              defaultMessage="At least {count} (as of {date})"
+              values={{
+                count: intl.formatNumber(requestCount),
+                date: intl.formatDate(countedAt, { month: "long", year: "numeric", timeZone: "UTC" }),
               }}
             />
           </FactRow>
@@ -77,9 +90,12 @@ export const OrgProfile = ({ selectedCompany }) => {
         {has(selectedCompany.slogan) && <p className="font-semibold text-ink">{selectedCompany.slogan}</p>}
         {has(description) && (
           <div>
+            {/* The whole description is in the page for search engines; the
+                part past 300 characters stays hidden until the visitor asks. */}
             <p id="about-org-description">
-              {showMore ? description.substring(0, 2000) : description.substring(0, 300)}
-              {!showMore && truncated && "…"}
+              {description.substring(0, 300)}
+              {truncated && !showMore && "…"}
+              {truncated && <span hidden={!showMore}>{description.substring(300, 2000)}</span>}
             </p>
             {truncated && (
               <button
@@ -89,7 +105,11 @@ export const OrgProfile = ({ selectedCompany }) => {
                 aria-controls="about-org-description"
                 onClick={() => setShowMore(!showMore)}
               >
-                {showMore ? "Show less" : "Show more"}
+                {showMore ? (
+                  <FormattedMessage id="aboutOrg.showLess" defaultMessage="Show less" />
+                ) : (
+                  <FormattedMessage id="aboutOrg.showMore" defaultMessage="Show more" />
+                )}
               </button>
             )}
           </div>

@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Прочетете <a>политиката за поверителност</a> на {org}"
   },
+  "aboutOrg.requestCount": {
+    "message": "Поне {count} (към {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Заявки чрез YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Покажи по-малко"
+  },
+  "aboutOrg.showMore": {
+    "message": "Покажи още"
+  },
   "aboutOrg.specialties": {
     "message": "Специализация"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "дни съгласно {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "Лого на {name}"
+  },
   "orgHero.newOrgTitle": {
     "message": "Изпратете заявка за изтриване или за достъп до всяка организация."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "Ние създадохме Известия за поверителност въз основа на обратната връзка от хората, които ползват нашите услуги. Това е лесен начин да подобрите своята онлайн поверителност с течение на времето, като отделяте само пет минути месечно, за да се откажете от най-лошите компании, избрани от нашия изследователски екип."
+  },
+  "relatedOrgs.title": {
+    "message": "Други организации в този отрасъл"
   },
   "request.description": {
     "message": "Състоянието на заявка по {regulationType}, изпратена чрез YourDigitalRights.org."

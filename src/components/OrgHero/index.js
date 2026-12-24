@@ -1,6 +1,7 @@
-import { FormattedMessage } from "react-intl";
+import { FormattedMessage, useIntl } from "react-intl";
 import { Container } from "../Report";
 import DeadlineSeal from "./DeadlineSeal";
+import { displayName } from "../../utils/orgName";
 
 function Capitalize(str) {
   return str.charAt(0).toUpperCase() + str.slice(1);
@@ -9,6 +10,8 @@ function Capitalize(str) {
 // The head of the organization report: whose report it is, what the visitor
 // can do, and the legal deadline seal at right.
 const Hero = ({ selectedCompany, regulationType }) => {
+  const intl = useIntl();
+  const name = selectedCompany ? displayName(selectedCompany) : null;
   const subtitleClass = "col-start-1 row-start-2 self-center max-w-[58ch] text-lg font-normal text-ink-2 md:col-span-9 md:mt-3 md:self-start md:text-[1.1875rem]";
   const titleClass = "max-w-[24ch] text-[2.375rem] font-black leading-[1.03] tracking-[-0.015em] text-brand md:text-display";
 
@@ -26,7 +29,7 @@ const Hero = ({ selectedCompany, regulationType }) => {
                     src={`https://logo.uplead.com/${selectedCompany.url}`}
                     width={44}
                     height={44}
-                    alt="Organization logo"
+                    alt={intl.formatMessage({ id: "orgHero.logoAlt", defaultMessage: "{name} logo" }, { name })}
                     loading="lazy"
                     decoding="async"
                     fetchPriority="low"
@@ -41,7 +44,7 @@ const Hero = ({ selectedCompany, regulationType }) => {
                 <FormattedMessage
                   id="orgHero.title"
                   defaultMessage="Delete your {domain} account or request your data."
-                  values={{ domain: selectedCompany.url }}
+                  values={{ domain: name }}
                 />
               </h1>
             </>
@@ -51,7 +54,7 @@ const Hero = ({ selectedCompany, regulationType }) => {
             </h1>
           )}
         </div>
-        <h2 className={subtitleClass}>
+        <p className={subtitleClass}>
           {selectedCompany ? (
             <FormattedMessage
               id="orgHero.subTitle2"
@@ -64,7 +67,7 @@ const Hero = ({ selectedCompany, regulationType }) => {
               defaultMessage="Add the organization's details below and we write the request. Free, independent and run by a nonprofit."
             />
           )}
-        </h2>
+        </p>
         <div className="col-start-2 row-start-2 self-center pr-2 md:col-span-3 md:col-start-10 md:row-span-2 md:row-start-1 md:flex md:justify-end md:self-start md:pr-0">
           <DeadlineSeal regulationType={regulationType} />
         </div>

@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "{org} の<a>プライバシーポリシー</a>を読む"
   },
+  "aboutOrg.requestCount": {
+    "message": "{count}件以上（{date}時点）"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "YourDigitalRights経由のリクエスト"
+  },
+  "aboutOrg.showLess": {
+    "message": "閉じる"
+  },
+  "aboutOrg.showMore": {
+    "message": "もっと見る"
+  },
   "aboutOrg.specialties": {
     "message": "得意分野"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "日（{regulation}に基づく）"
   },
+  "orgHero.logoAlt": {
+    "message": "{name}のロゴ"
+  },
   "orgHero.newOrgTitle": {
     "message": "どの組織にも削除リクエストや開示リクエストを送れます。"
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "私たちは、当社のサービスを使用している人々からのフィードバックに基づいてプライバシーアラートを設計しました。 これは、当社の研究チームによって選ばれた最悪の企業から選ばれることを選ぶことによって、月に5分しか費やすことなく、オンラインプライバシーを向上させる簡単な方法です。"
+  },
+  "relatedOrgs.title": {
+    "message": "同じ業種の組織"
   },
   "request.description": {
     "message": "YourDigitalRights.org で送信された {regulationType} リクエストの状況です。"

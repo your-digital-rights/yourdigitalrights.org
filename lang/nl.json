@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Lees het <a>privacybeleid</a> van {org}"
   },
+  "aboutOrg.requestCount": {
+    "message": "Minstens {count} (stand: {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Verzoeken via YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Minder tonen"
+  },
+  "aboutOrg.showMore": {
+    "message": "Meer tonen"
+  },
   "aboutOrg.specialties": {
     "message": "Specialiteiten"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "dagen volgens de {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "Logo van {name}"
+  },
   "orgHero.newOrgTitle": {
     "message": "Stuur een verwijderings- of inzageverzoek naar elke organisatie."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "We hebben Privacy Alerts ontworpen op basis van feedback van de mensen die onze diensten gebruiken. Het is een eenvoudige manier om uw online privacy in de loop van de tijd te verbeteren door slechts vijf minuten per maand te besteden aan het afmelden bij de ergste overtreders, zorgvuldig geselecteerd door ons onderzoeksteam."
+  },
+  "relatedOrgs.title": {
+    "message": "Andere organisaties in deze branche"
   },
   "request.description": {
     "message": "De status van een {regulationType}-verzoek, verstuurd met YourDigitalRights.org."

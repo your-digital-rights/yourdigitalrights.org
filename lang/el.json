@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Διαβάστε την <a>πολιτική απορρήτου</a> του οργανισμού {org}"
   },
+  "aboutOrg.requestCount": {
+    "message": "Τουλάχιστον {count} (στοιχεία: {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Αιτήματα μέσω YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Εμφάνιση λιγότερων"
+  },
+  "aboutOrg.showMore": {
+    "message": "Εμφάνιση περισσότερων"
+  },
   "aboutOrg.specialties": {
     "message": "Ειδικότητες"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "ημέρες βάσει του {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "Λογότυπο {name}"
+  },
   "orgHero.newOrgTitle": {
     "message": "Στείλτε αίτημα διαγραφής ή πρόσβασης σε οποιονδήποτε οργανισμό."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "Έχουμε σχεδιάσει τις Ειδοποιήσεις Απορρήτου βάσει σχολίων από τους ανθρώπους που χρησιμοποιούν τις υπηρεσίες μας. Είναι ένας απλός τρόπος να βελτιώσετε την διαδικτυακή σας ιδιωτικότητα με την πάροδο του χρόνου αφιερώνοντας μόλις πέντε λεπτά τον μήνα για να εξαιρεθείτε από τις χειρότερες εταιρείες, επιλεγμένες από την ερευνητική μας ομάδα."
+  },
+  "relatedOrgs.title": {
+    "message": "Άλλοι οργανισμοί του κλάδου"
   },
   "request.description": {
     "message": "Η κατάσταση ενός αιτήματος βάσει {regulationType} που στάλθηκε μέσω του YourDigitalRights.org."

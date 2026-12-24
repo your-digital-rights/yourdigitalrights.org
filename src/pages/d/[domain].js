@@ -7,12 +7,15 @@ import Hero from "../../components/OrgHero";
 import Nav from "../../components/Nav";
 import PersonalInfoForm from "../../components/PersonalInfoForm";
 import SearchForm from "../../components/SearchForm";
+import RelatedOrgs from "../../components/RelatedOrgs";
 import { Container, ReportSection } from "../../components/Report";
 import { Title as HowItWorksTitle } from "../../components/HowItWorks/text";
 import { fetchDomainDetails } from "../../utils/domains";
 import { NextSeo } from 'next-seo';
+import Head from "next/head";
 import {generateCanonical, generateLangLinks} from "../../utils/langUtils";
 import { withRouter } from "next/router";
+import { displayName } from "../../utils/orgName";
 
 const STEPS = [
   {
@@ -49,28 +52,53 @@ function OrgSteps() {
   );
 }
 
-function Capitalize(str){
-  return str.charAt(0).toUpperCase() + str.slice(1);
-};
-
-const Org = ({ organization, router, newOrg }) => {
+const Org = ({ organization, requestCount, countedAt, related, router, newOrg }) => {
   const intl = useIntl();
+  const orgName = organization ? displayName(organization) : null;
   const [regulationType, setRegulationType] = useState("GDPR");
   const Title = organization ?
-    intl.formatMessage({id: "org.titleExistingOrg", defaultMessage: "Delete Your {org} Account or Get a Copy of Your Data"},{org: Capitalize(organization.url)}) :
+    intl.formatMessage({id: "org.titleExistingOrg", defaultMessage: "Delete Your {org} Account or Get a Copy of Your Data"},{org: orgName}) :
     intl.formatMessage({id: "org.titleNewOrg", defaultMessage: "Send GDPR, CCPA and LGPD Data Deletion and Access Requests"});
   const Description = organization ?
-    intl.formatMessage({id: "org.descriptionExistingOrg", defaultMessage: "Send {org} a legally binding request to delete your account or send you a copy of your data. Free, from a nonprofit."},{org: Capitalize(organization.url)}) :
+    intl.formatMessage({id: "org.descriptionExistingOrg", defaultMessage: "Send {org} a legally binding request to delete your account or send you a copy of your data. Free, from a nonprofit."},{org: orgName}) :
     intl.formatMessage({id: "org.DescriptionNewOrg", defaultMessage:"Send GDPR, CCPA and LGPD data deletion and access requests to any organization quickly and easily."});
   const BaseURL = organization ?
     "/d/" + organization.url :
     "/d/add";
 
+  const canonical = generateCanonical(BaseURL, router.locale);
+  // Says what the page is about for search engines and AI systems. "<" is
+  // escaped because the organization's details come from the database.
+  const structuredData = organization && JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: Title,
+    description: Description,
+    url: canonical,
+    inLanguage: router.locale,
+    about: {
+      "@type": "Organization",
+      name: orgName,
+      url: "https://" + organization.url,
+      ...(organization.email ? { email: organization.email } : {}),
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "YourDigitalRights.org",
+      url: "https://yourdigitalrights.org",
+    },
+  }).replace(/</g, "\\u003c");
+
   return (
     <div>
+      {structuredData && (
+        <Head>
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: structuredData }} />
+        </Head>
+      )}
       <NextSeo
         title = {Title}
-        canonical = {generateCanonical(BaseURL, router.locale)}
+        canonical = {canonical}
         description = {Description}
         openGraph = {{
           description: Description,
@@ -89,8 +117,9 @@ const Org = ({ organization, router, newOrg }) => {
         <Container className="grid gap-10 pb-16 md:pb-20 lg:grid-cols-12 lg:gap-6">
           <div className="order-2 flex flex-col gap-8 lg:order-1 lg:col-span-5">
             <OrgSteps />
-            {!newOrg && organization && <AboutOrg selectedCompany={organization} />}
+            {!newOrg && organization && <AboutOrg selectedCompany={organization} requestCount={requestCount} countedAt={countedAt} />}
             {!newOrg && organization && <OrgProfile selectedCompany={organization} />}
+            {!newOrg && organization && <RelatedOrgs organizations={related} />}
           </div>
           <div className="order-1 lg:order-2 lg:col-span-6 lg:col-start-7">
             <PersonalInfoForm
@@ -136,14 +165,38 @@ export async function getStaticProps({ params, locale }) {
     }
   }
 
+  // The request count is extra. If it cannot be read the page still builds,
+  // without it, and is rebuilt a day later instead of a year later so the
+  // count is not missing for a year.
+  let requestCount = null;
+  let countFailed = false;
+  try {
+    const { getOrgRequestCount } = await import('../../utils/orgRequestCount');
+    requestCount = await getOrgRequestCount(data['Domain'].url);
+  } catch (error) {
+    countFailed = true;
+    console.error(`Request count lookup failed for ${data['Domain'].url}:`, error);
+  }
+
+  // Other organizations in the same industry, from the file
+  // scripts/build-industry-groups.mjs writes. Read on the server only.
+  const { default: industryGroups } = await import('../../data/industryGroups.json');
+  const { relatedOrgs } = await import('../../utils/relatedOrgs');
+  const related = relatedOrgs(industryGroups, data['Domain']);
+
   return {
     props: {
       organization: data['Domain'],
+      related,
+      requestCount,
+      // When the count was read. The page dates the count with it, so the
+      // number stays true until the next rebuild.
+      countedAt: new Date().toISOString(),
       messages,
     },
     // Domain profiles change infrequently. Refresh them explicitly when the
     // source data changes instead of letting crawler traffic drive regeneration.
-    revalidate: 365 * 24 * 60 * 60, // 1 year
+    revalidate: countFailed ? 24 * 60 * 60 : 365 * 24 * 60 * 60, // 1 day after a failed count, otherwise 1 year
   }
 }
 

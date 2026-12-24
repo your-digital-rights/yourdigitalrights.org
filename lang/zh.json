@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "阅读 {org} 的<a>隐私政策</a>"
   },
+  "aboutOrg.requestCount": {
+    "message": "至少 {count} 次（截至 {date}）"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "通过 YourDigitalRights 发送的请求"
+  },
+  "aboutOrg.showLess": {
+    "message": "收起"
+  },
+  "aboutOrg.showMore": {
+    "message": "显示更多"
+  },
   "aboutOrg.specialties": {
     "message": "专长"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "天（依据 {regulation}）"
   },
+  "orgHero.logoAlt": {
+    "message": "{name} 标志"
+  },
   "orgHero.newOrgTitle": {
     "message": "向任何组织发送删除或访问请求。"
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "我们根据使用我们的服务的人的反馈设计了隐私警报。 这是一种随着时间的推移改善您在线隐私的简单方法，每月只花5分钟的时间离开我们的研究团队所挑选的最严重的冒险公司。"
+  },
+  "relatedOrgs.title": {
+    "message": "同行业的其他组织"
   },
   "request.description": {
     "message": "通过 YourDigitalRights.org 发送的 {regulationType} 请求的状态。"

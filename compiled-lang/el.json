@@ -345,6 +345,46 @@
       "value": "org"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "Τουλάχιστον "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " (στοιχεία: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "Αιτήματα μέσω YourDigitalRights"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "Εμφάνιση λιγότερων"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "Εμφάνιση περισσότερων"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1605,6 +1645,16 @@
       "value": "regulation"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 0,
+      "value": "Λογότυπο "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2099,6 +2149,12 @@
     {
       "type": 0,
       "value": "Έχουμε σχεδιάσει τις Ειδοποιήσεις Απορρήτου βάσει σχολίων από τους ανθρώπους που χρησιμοποιούν τις υπηρεσίες μας. Είναι ένας απλός τρόπος να βελτιώσετε την διαδικτυακή σας ιδιωτικότητα με την πάροδο του χρόνου αφιερώνοντας μόλις πέντε λεπτά τον μήνα για να εξαιρεθείτε από τις χειρότερες εταιρείες, επιλεγμένες από την ερευνητική μας ομάδα."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "Άλλοι οργανισμοί του κλάδου"
     }
   ],
   "request.description": [

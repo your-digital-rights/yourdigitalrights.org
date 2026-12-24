@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "อ่าน<a>นโยบายความเป็นส่วนตัว</a>ของ {org}"
   },
+  "aboutOrg.requestCount": {
+    "message": "อย่างน้อย {count} ครั้ง (ข้อมูล ณ {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "คำขอผ่าน YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "แสดงน้อยลง"
+  },
+  "aboutOrg.showMore": {
+    "message": "แสดงเพิ่มเติม"
+  },
   "aboutOrg.specialties": {
     "message": "ความเชี่ยวชาญ"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "วัน ตาม {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "โลโก้ {name}"
+  },
   "orgHero.newOrgTitle": {
     "message": "ส่งคำร้องลบหรือขอเข้าถึงข้อมูลถึงองค์กรใดก็ได้"
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "เราออกแบบ Privacy Alerts ภายใต้คำแนะนำจากผู้ใช้บริการของเรา มันเป็นวิธีที่ง่ายในการปรับปรุงความเป็นส่วนตัวออนไลน์ของคุณทีละน้อยโดยใช้เวลาเพียงห้านาทีต่อเดือนเพื่อยกเลิกกับบริษัทที่มีประวัติละเมิดความเป็นส่วนตัวที่แย่ที่สุดที่ทีมวิจัยของเราได้คัดสรรไว้."
+  },
+  "relatedOrgs.title": {
+    "message": "องค์กรอื่นในอุตสาหกรรมเดียวกัน"
   },
   "request.description": {
     "message": "สถานะคำร้อง {regulationType} ที่ส่งผ่าน YourDigitalRights.org"

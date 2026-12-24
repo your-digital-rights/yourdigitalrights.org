@@ -345,6 +345,46 @@
       "value": "a"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "至少 "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " 次（截至 "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": "）"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "通过 YourDigitalRights 发送的请求"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "收起"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "显示更多"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1578,6 +1618,16 @@
       "value": "）"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " 标志"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2072,6 +2122,12 @@
     {
       "type": 0,
       "value": "我们根据使用我们的服务的人的反馈设计了隐私警报。 这是一种随着时间的推移改善您在线隐私的简单方法，每月只花5分钟的时间离开我们的研究团队所挑选的最严重的冒险公司。"
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "同行业的其他组织"
     }
   ],
   "request.description": [

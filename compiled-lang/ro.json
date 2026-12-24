@@ -345,6 +345,46 @@
       "value": "org"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "Cel puțin "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " (situația la: "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "Cereri prin YourDigitalRights"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "Afișează mai puțin"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "Afișează mai mult"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1600,6 +1640,16 @@
       "value": "regulation"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 0,
+      "value": "Sigla "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2094,6 +2144,12 @@
     {
       "type": 0,
       "value": "Am conceput Alertele de Confidențialitate pe baza feedback-ului primit de la persoanele care utilizează serviciile noastre. Este o modalitate simplă de a vă îmbunătăți confidențialitatea online, petrecând doar cinci minute pe lună pentru a renunța la companiile cu cele mai grave încălcări, selectate de echipa noastră de cercetare."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "Alte organizații din acest domeniu"
     }
   ],
   "request.description": [

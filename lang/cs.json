@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Přečtěte si <a>zásady ochrany osobních údajů</a> organizace {org}"
   },
+  "aboutOrg.requestCount": {
+    "message": "Nejméně {count} (stav: {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Žádosti přes YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Zobrazit méně"
+  },
+  "aboutOrg.showMore": {
+    "message": "Zobrazit více"
+  },
   "aboutOrg.specialties": {
     "message": "Specializace"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "dní podle {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "Logo: {name}"
+  },
   "orgHero.newOrgTitle": {
     "message": "Pošlete žádost o výmaz nebo o přístup jakékoli organizaci."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "Službu Privacy Alerts jsme navrhli na základě zpětné vazby od uživatelů našich služeb. Je to jednoduchý způsob, jak zlepšit své online soukromí postupně tím, že strávíte pouze pět minut měsíčně odhlašováním od nejhorších společností, které pro vás náš výzkumný tým vybral."
+  },
+  "relatedOrgs.title": {
+    "message": "Další organizace v tomto odvětví"
   },
   "request.description": {
     "message": "Stav žádosti ({regulationType}) odeslané přes YourDigitalRights.org."

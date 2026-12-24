@@ -9,10 +9,12 @@ function generateCanonical(base_url, locale) {
 }
 
 
+// Every language version, plus x-default: the English page for visitors whose
+// language has no version of its own.
 function generateLangLinks(base_url) {
 	return Object.keys(ALT_LANGUAGES).map(locale => (
 		{'hrefLang': locale, 'href': generateCanonical(base_url, locale)})
-	)
+	).concat([{'hrefLang': 'x-default', 'href': generateCanonical(base_url, 'en')}])
 }
 
 

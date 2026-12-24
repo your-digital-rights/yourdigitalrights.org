@@ -345,6 +345,46 @@
       "value": "org"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "อย่างน้อย "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " ครั้ง (ข้อมูล ณ "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "คำขอผ่าน YourDigitalRights"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "แสดงน้อยลง"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "แสดงเพิ่มเติม"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1558,6 +1598,16 @@
       "value": "regulation"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 0,
+      "value": "โลโก้ "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2052,6 +2102,12 @@
     {
       "type": 0,
       "value": "เราออกแบบ Privacy Alerts ภายใต้คำแนะนำจากผู้ใช้บริการของเรา มันเป็นวิธีที่ง่ายในการปรับปรุงความเป็นส่วนตัวออนไลน์ของคุณทีละน้อยโดยใช้เวลาเพียงห้านาทีต่อเดือนเพื่อยกเลิกกับบริษัทที่มีประวัติละเมิดความเป็นส่วนตัวที่แย่ที่สุดที่ทีมวิจัยของเราได้คัดสรรไว้."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "องค์กรอื่นในอุตสาหกรรมเดียวกัน"
     }
   ],
   "request.description": [

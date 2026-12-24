@@ -345,6 +345,46 @@
       "value": "org"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "Поне "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " (към "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "Заявки чрез YourDigitalRights"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "Покажи по-малко"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "Покажи още"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1581,6 +1621,16 @@
       "value": "regulation"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 0,
+      "value": "Лого на "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2075,6 +2125,12 @@
     {
       "type": 0,
       "value": "Ние създадохме Известия за поверителност въз основа на обратната връзка от хората, които ползват нашите услуги. Това е лесен начин да подобрите своята онлайн поверителност с течение на времето, като отделяте само пет минути месечно, за да се откажете от най-лошите компании, избрани от нашия изследователски екип."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "Други организации в този отрасъл"
     }
   ],
   "request.description": [

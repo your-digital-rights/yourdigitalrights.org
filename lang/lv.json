@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Izlasiet organizācijas {org} <a>privātuma politiku</a>"
   },
+  "aboutOrg.requestCount": {
+    "message": "Vismaz {count} (dati: {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Pieprasījumi caur YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Rādīt mazāk"
+  },
+  "aboutOrg.showMore": {
+    "message": "Rādīt vairāk"
+  },
   "aboutOrg.specialties": {
     "message": "Specializācija"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "dienas saskaņā ar {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "Logotips: {name}"
+  },
   "orgHero.newOrgTitle": {
     "message": "Nosūtiet dzēšanas vai piekļuves pieprasījumu jebkurai organizācijai."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "Mēs esam izstrādājuši brīdinājumus par privātumu, balstoties uz atsauksmēm no cilvēkiem, kas izmanto mūsu pakalpojumus. Tas ir vienkāršs veids laika gaitā uzlabot savu privātumu, veltot tikai piecas minūtes mēnesī, lai atteiktos no vissliktākajiem uzņēmumiem, kurus izvēlas mūsu pētniecības komanda."
+  },
+  "relatedOrgs.title": {
+    "message": "Citas šīs nozares organizācijas"
   },
   "request.description": {
     "message": "{regulationType} pieprasījuma statuss, kas nosūtīts ar YourDigitalRights.org."

@@ -143,6 +143,18 @@
   "aboutOrg.privacyPolicy": {
     "message": "Perskaitykite organizacijos {org} <a>privatumo politiką</a>"
   },
+  "aboutOrg.requestCount": {
+    "message": "Mažiausiai {count} (duomenys: {date})"
+  },
+  "aboutOrg.requestCountLabel": {
+    "message": "Prašymai per YourDigitalRights"
+  },
+  "aboutOrg.showLess": {
+    "message": "Rodyti mažiau"
+  },
+  "aboutOrg.showMore": {
+    "message": "Rodyti daugiau"
+  },
   "aboutOrg.specialties": {
     "message": "Specializacija"
   },
@@ -587,6 +599,9 @@
   "orgHero.deadlineUnit": {
     "message": "dienų terminas pagal {regulation}"
   },
+  "orgHero.logoAlt": {
+    "message": "Logotipas: {name}"
+  },
   "orgHero.newOrgTitle": {
     "message": "Siųskite ištrynimo ar prieigos prašymą bet kuriai organizacijai."
   },
@@ -802,6 +817,9 @@
   },
   "privacyAlerts.whyPrivacyBody4": {
     "message": "Sukūrėme \"Privacy Alerts\" atsižvelgdami į mūsų paslaugų naudotojų atsiliepimus. Tai paprastas būdas ilgainiui pagerinti savo internetinį privatumą, kiekvieną mėnesį skiriant tik penkias minutes blogiausioms įmonėms, kurias atrenka mūsų tyrimų komanda, atsisakyti."
+  },
+  "relatedOrgs.title": {
+    "message": "Kitos šios srities organizacijos"
   },
   "request.description": {
     "message": "Prašymo pagal {regulationType}, išsiųsto per YourDigitalRights.org, būsena."

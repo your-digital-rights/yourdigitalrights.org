@@ -345,6 +345,46 @@
       "value": "a"
     }
   ],
+  "aboutOrg.requestCount": [
+    {
+      "type": 0,
+      "value": "Mindst "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " (pr. "
+    },
+    {
+      "type": 1,
+      "value": "date"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "aboutOrg.requestCountLabel": [
+    {
+      "type": 0,
+      "value": "Anmodninger via YourDigitalRights"
+    }
+  ],
+  "aboutOrg.showLess": [
+    {
+      "type": 0,
+      "value": "Vis mindre"
+    }
+  ],
+  "aboutOrg.showMore": [
+    {
+      "type": 0,
+      "value": "Vis mere"
+    }
+  ],
   "aboutOrg.specialties": [
     {
       "type": 0,
@@ -1585,6 +1625,16 @@
       "value": "regulation"
     }
   ],
+  "orgHero.logoAlt": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": "-logo"
+    }
+  ],
   "orgHero.newOrgTitle": [
     {
       "type": 0,
@@ -2079,6 +2129,12 @@
     {
       "type": 0,
       "value": "Vi har designet Privacy Alerts baseret på feedback fra de mennesker, der bruger vores tjenester. Det er en enkel måde at forbedre dit online-privatliv over tid ved kun at bruge fem minutter om måneden på at fravælge de værste overtrædere, som vores forskningsteam udvælger."
+    }
+  ],
+  "relatedOrgs.title": [
+    {
+      "type": 0,
+      "value": "Andre organisationer i denne branche"
     }
   ],
   "request.description": [
