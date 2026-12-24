@@ -54,7 +54,7 @@ function LanguageMenu({ id, className, align = "end" }) {
       <DropdownMenuTrigger
         id={id}
         className={cn(
-          "inline-flex h-10 cursor-pointer items-center gap-1.5 px-2 text-base font-semibold outline-none",
+          "inline-flex h-10 cursor-pointer items-center gap-1.5 px-2 text-base font-semibold",
           className
         )}
         aria-label={intl.formatMessage({ id: "nav.language", defaultMessage: "Language" }) + ": " + current}

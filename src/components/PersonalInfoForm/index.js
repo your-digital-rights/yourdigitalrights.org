@@ -380,7 +380,7 @@ class Form extends Component {
                 <RadioGroupPrimitive.Item
                   key={value}
                   value={value}
-                  className="min-h-12 cursor-pointer border-l border-ink px-3 py-2.5 text-left text-[0.9375rem] font-semibold leading-snug text-ink outline-none transition-colors duration-150 first:border-l-0 hover:bg-brand-tint focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-ink data-[state=checked]:bg-orange data-[state=checked]:font-bold"
+                  className="min-h-12 cursor-pointer border-l border-ink px-3 py-2.5 text-left text-[0.9375rem] font-semibold leading-snug text-ink transition-colors duration-150 first:border-l-0 hover:bg-brand-tint focus-visible:-outline-offset-4 focus-visible:outline-ink data-[state=checked]:bg-orange data-[state=checked]:font-bold"
                 >
                   {text}
                 </RadioGroupPrimitive.Item>

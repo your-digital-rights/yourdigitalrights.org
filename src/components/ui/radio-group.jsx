@@ -23,7 +23,7 @@ function RadioGroupItem({
     <RadioGroupPrimitive.Item
       data-slot="radio-group-item"
       className={cn(
-        "aspect-square size-5 shrink-0 cursor-pointer rounded-full border-[1.5px] border-ink bg-surface text-brand outline-none transition-[border-color] duration-150 hover:border-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand data-[state=checked]:border-brand disabled:cursor-not-allowed disabled:opacity-50",
+        "aspect-square size-5 shrink-0 cursor-pointer rounded-full border-[1.5px] border-ink bg-surface text-brand transition-[border-color] duration-150 hover:border-brand data-[state=checked]:border-brand disabled:cursor-not-allowed disabled:opacity-50",
         className
       )}
       {...props}>
