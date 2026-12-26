@@ -365,7 +365,7 @@ export async function getStaticProps({ locale }) {
   const { getTotalRequestsOrNull } = await import('../utils/requestTotal');
   return {
     props: {
-      messages: await getLocaleMessages(locale),
+      messages: await getLocaleMessages(locale, 'about'),
       totalRequests: await getTotalRequestsOrNull(),
     },
     // Refresh the figure once a day, as the home page does.
