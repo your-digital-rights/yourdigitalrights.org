@@ -147,7 +147,7 @@ function organizationFromRequest(item) {
 
 export async function getServerSideProps(context) {
   const { getLocaleMessages } = await import('../../../utils/localeMessages');
-  const messages = await getLocaleMessages(context.locale);
+  const messages = await getLocaleMessages(context.locale, 'r/[uuid]/index');
   const { uuid } = context.params;
   const requestDetails = await getRequest(uuid);
 

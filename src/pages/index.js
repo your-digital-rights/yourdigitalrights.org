@@ -50,7 +50,7 @@ export async function getStaticProps({ locale }) {
 
   return {
     props: {
-      messages: await getLocaleMessages(locale),
+      messages: await getLocaleMessages(locale, 'index'),
       totalRequests,
     },
     // Refresh the figure once a day.
