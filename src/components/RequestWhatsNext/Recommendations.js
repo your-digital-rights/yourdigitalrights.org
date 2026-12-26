@@ -1,5 +1,6 @@
 import { FormattedMessage } from "react-intl";
 import Regulations from "../../utils/regulations";
+import RegulationExceptions from "../../utils/regulationExceptions";
 import capitalize from "../../utils/capitalize";
 
 const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
@@ -111,7 +112,7 @@ const Recommendations = ({  requestItem, days, selectedCompany, status }) => {
         />
       )
       if (requestItem.requestType == 'DELETION') {
-        reply.push(<span>{requestType.exceptions}</span>);
+        reply.push(<span>{RegulationExceptions[requestItem.regulationType]}</span>);
       }
       reply.push(
         <a href={ requestType.exceptionURL } target="_blank" rel="noreferrer noopener">
