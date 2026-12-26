@@ -143,7 +143,7 @@ export async function getStaticPaths() {
 
 export async function getStaticProps({ params, locale }) {
   const { getLocaleMessages } = await import('../../utils/localeMessages');
-  const messages = await getLocaleMessages(locale);
+  const messages = await getLocaleMessages(locale, 'd/[domain]');
 
   if (params.domain == 'add') {
     return {

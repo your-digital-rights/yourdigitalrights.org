@@ -42,7 +42,7 @@ export async function getServerSideProps(context) {
   return {
     props: {
       initialUuid: context.params.uuid,
-      messages: await getLocaleMessages(context.locale),
+      messages: await getLocaleMessages(context.locale, 'r/[uuid]/delete'),
     },
   };
 }

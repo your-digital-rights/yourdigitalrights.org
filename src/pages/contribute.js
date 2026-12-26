@@ -140,7 +140,7 @@ export async function getStaticProps({ locale }) {
   const { getLocaleMessages } = await import('../utils/localeMessages');
   return {
     props: {
-      messages: await getLocaleMessages(locale),
+      messages: await getLocaleMessages(locale, 'contribute'),
     },
   };
 }
