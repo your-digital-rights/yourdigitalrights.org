@@ -6,8 +6,6 @@
   "scripts": {
     "browser-test": "npx playwright test",
     "test": "npm run build && npx playwright test",
-    "setup-local-dynamo": "node setup/dynamo-tables",
-    "teardown-local-dynamo": "node setup/teardown-dynamo-tables",
     "dev": "npm run extract:i18n && npm run compile:i18n && npm run page-messages && next dev --webpack",
     "debug": "NODE_OPTIONS='--inspect' next dev",
     "start": "next start",

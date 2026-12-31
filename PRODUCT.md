@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Primary: a person who has just searched for how to delete their account at, or get their data from, one specific organization (for example "delete my Facebook account"). They land on that organization's page (`/d/[domain]`, 40,000+ pages, the main search-traffic entry), want to send a legally binding deletion or access request to that one organization, and need to feel sure it is safe and will work. Mostly first-time, often on mobile, in any of 27 languages.
+Primary: a person who has just searched for how to delete their account at, or get their data from, one specific organization (for example "delete my Facebook account"). They land on that organization's page (`/d/[domain]`, 40,000+ pages, the main search-traffic entry), want to send a legally binding deletion or access request to that one organization, and need to feel sure it is safe and will work. Mostly first-time, often on mobile, in any of 26 languages.
 
 Secondary: visitors who start from the home page search, people following up on a request they already sent (`/r/[uuid]`), donors, and press.
 
@@ -27,7 +27,7 @@ All confirmed true, and together the reason to trust it:
 
 ## Operating Context
 
-The visitor uses the site alongside their own email client (mailto) or Gmail, and later returns via a request link to follow up or escalate. Pages are statically generated per organization and per locale; SEO (URLs, canonical, hreflang, sitemap) is critical. Copy is managed in Crowdin across 27 locales (no right-to-left languages today).
+The visitor uses the site alongside their own email client (mailto) or Gmail, and later returns via a request link to follow up or escalate. Pages are statically generated per organization and per locale; SEO (URLs, canonical, hreflang, sitemap) is critical. Copy is managed in the repo (`lang/*.json`) across 26 locales (no right-to-left languages today).
 
 ## Capabilities and Constraints
 
@@ -35,7 +35,7 @@ The visitor uses the site alongside their own email client (mailto) or Gmail, an
 - Stack: Next.js (Pages Router) with react-intl (FormatJS) for translations; the redesign moves the UI from MUI to shadcn/ui (Tailwind, Radix). A separate App Router migration plan exists in `docs/app-router-plan.md`.
 - Public URL patterns, canonical rules, hreflang and sitemap must not change.
 - Delivery: the whole redesign ships as one release, built on a branch.
-- Open decision: copy is not locked for the redesign; any text change needs Yoav's approval and goes through Crowdin for all locales.
+- Open decision: copy is not locked for the redesign; any text change needs Yoav's approval and must be translated into all 25 other locales in the same change.
 
 ## Brand Commitments
 
@@ -59,4 +59,4 @@ The visitor uses the site alongside their own email client (mailto) or Gmail, an
 
 ## Accessibility & Inclusion
 
-Serves a broad public in 27 languages, many on mobile; text expands considerably in some locales. Target WCAG 2.2 AA (assumed standard; not formally confirmed).
+Serves a broad public in 26 languages, many on mobile; text expands considerably in some locales. Target WCAG 2.2 AA (assumed standard; not formally confirmed).
