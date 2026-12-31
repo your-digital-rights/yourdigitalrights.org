@@ -10,9 +10,9 @@ test.describe('DROP promotion', () => {
 
     const section = page.locator('#DropPromo');
     await expect(section).toBeVisible();
-    await expect(section.locator('h2')).toHaveText('Digital Rite of Passage');
+    await expect(section.locator('h2')).toHaveText('How to guide kids into digital life');
 
-    const cta = section.getByRole('link', {name: 'Read the framework'});
+    const cta = section.getByRole('link', {name: 'Read the guide'});
     await expect(cta).toHaveAttribute(
       'href',
       'https://drop.family/?mtm_campaign=ydr&mtm_source=yourdigitalrights&mtm_medium=thankyou'
@@ -40,7 +40,7 @@ test.describe('DROP promotion', () => {
     await page.evaluate(() => {
       document.querySelector('#DropPromo a').addEventListener('click', (e) => e.preventDefault());
     });
-    await page.locator('#DropPromo').getByRole('link', {name: 'Read the framework'}).click();
+    await page.locator('#DropPromo').getByRole('link', {name: 'Read the guide'}).click();
     const events = await page.evaluate(() => window.__ydrTrackedEvents);
     expect(events).toContainEqual(['trackEvent', 'DROP Click', 'DROP From Thank You Component']);
   });
