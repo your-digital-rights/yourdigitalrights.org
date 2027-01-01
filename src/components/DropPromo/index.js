@@ -22,7 +22,7 @@ export default function DropPromo() {
     <section id="DropPromo" aria-labelledby="DropPromoTitle" className="pb-14 md:pb-20">
       <Container>
         <div className="report-section">
-          <p className="report-title">Also from Conscious Digital</p>
+          <p className="report-title">New from Conscious Digital</p>
         </div>
         <div className="mt-3 grid border border-rule bg-surface md:mt-4 md:grid-cols-12 md:gap-6">
           <div className="flex items-end justify-center gap-1.5 bg-[#fbf3e3] px-4 pb-[18px] pt-6 md:col-span-5 md:min-h-[280px] md:gap-2 md:px-6 md:pb-7 md:pt-9">
@@ -49,10 +49,10 @@ export default function DropPromo() {
               id="DropPromoTitle"
               className="mt-1 text-[1.875rem] font-black leading-[1.08] tracking-[-0.01em] text-ink md:mt-1.5 md:text-[2.25rem]"
             >
-              Digital Rite of Passage
+              How to guide kids into digital life
             </h2>
             <p className="mt-3 max-w-[52ch] text-lg leading-relaxed text-ink-2 md:mt-3.5 md:text-[1.1875rem]">
-              A practical framework for guiding your child into digital life, step by step, through a
+              A practical method for guiding your child into digital life, step by step, through a
               series of conversations.
             </p>
             <div className="mt-6 flex flex-col gap-3 md:mt-7 md:flex-row md:items-center md:gap-5">
@@ -63,7 +63,7 @@ export default function DropPromo() {
                   rel="noopener"
                   onClick={() => tracking.trackDrop("Thank You Component")}
                 >
-                  Read the framework
+                  Read the guide
                   <svg
                     aria-hidden="true"
                     viewBox="0 0 24 24"
